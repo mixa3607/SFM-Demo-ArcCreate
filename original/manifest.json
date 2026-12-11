@@ -1,0 +1,353 @@
+{
+  "game": "ArcCreate",
+  "version": "1.2.68",
+  "baseline": "Original ArcCreate v1.2.68 distribution.",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "ArcCreate.exe",
+      "size": 666624,
+      "sha256": "2ffcdbf5efb7d25248ecb3c9bbf19331f9b31aebb5088b116dd758a676165a6d"
+    },
+    {
+      "path": "ArcCreate_Data/Resources/unity default resources",
+      "size": 1564240,
+      "sha256": "a11e3e24520676183b3750564b4d9f5a90e8f41fd3523cbfb0c49f3989453da2"
+    },
+    {
+      "path": "ArcCreate_Data/Resources/unity_builtin_extra",
+      "size": 381684,
+      "sha256": "da6a2d3a5c71cece5cae640de48803250ac93fc5bee09e18fc4c3ba5c353811c"
+    },
+    {
+      "path": "ArcCreate_Data/RuntimeInitializeOnLoads.json",
+      "size": 463,
+      "sha256": "7d11ae70530f382e0163a23e7104d39c100f00043de68c6927f5201784f89921"
+    },
+    {
+      "path": "ArcCreate_Data/ScriptingAssemblies.json",
+      "size": 3659,
+      "sha256": "69cd7340c31a55341efee9ab4ba3eb68f3f4797cf22384ded31a8e7dfe03c505"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/en-us.yml",
+      "size": 38023,
+      "sha256": "cb94e3ba9ea10e01552674e44e1ae1686ca61476f798a8a6bda51e68b7af0f73"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/es-es.yml",
+      "size": 41940,
+      "sha256": "2536ba5f9a804c427101d748ae45e99483a757416b7e9102727dbd532fdb1fbe"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/ja-jp.yml",
+      "size": 34485,
+      "sha256": "de33b3ae941f5f4d3584bf1e739b83b42fb0581574b5a1aa4f68955c6c51afed"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/ko.yml",
+      "size": 35817,
+      "sha256": "b8f638d3d6bbf80260475aa8070b0c9ca8ea8a196aef3fe7e00c9bc9e454dada"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/pl.yml",
+      "size": 40331,
+      "sha256": "11893255732f4a0a42afa36cc9e90bd74f11363cb69dd068c29716c3d2a7aa63"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/pt-br.yml",
+      "size": 40779,
+      "sha256": "6d8100b350b8803791efc74de74deeadd13a132a66c74e4f34cf546245711dbc"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/th-th.yml",
+      "size": 56938,
+      "sha256": "fb0836cce217a2fdde05bb541acb0c08b48f28ee9b81845fc4cef0898e09e946"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/vi.yml",
+      "size": 28169,
+      "sha256": "af0ba98c8184aa06ca10593163b2cc7fe133ac6923646728a8d57121f59847f7"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/zh-cn.yml",
+      "size": 38964,
+      "sha256": "785f77fc7391cedb4cc28d67960f23f9b3d6f7ae961fcee8a7fc1b016f2c6692"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Locales/zh-tw.yml",
+      "size": 37357,
+      "sha256": "686c28676c73216a4b6a6f75baadcefad47d1e537c64ecd1cc35f15c81fbfd6a"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/.vscode/workspace/lib.lua",
+      "size": 29236,
+      "sha256": "4223124121507f4c1bb4170e04128e011a40275a3d6121dfd2350b11072139c1"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/configtool/config.lua",
+      "size": 1703,
+      "sha256": "5c5b2eb98fa04c9cacbcac309f03e81fb0ac3a7ac9338ecaed9a80f2daa6e910"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero.lua",
+      "size": 362,
+      "sha256": "5d09e25b97d0739ad483327fcae5428e6b1f9f64e00840188401529ec23086bb"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/arcmod.lua",
+      "size": 4483,
+      "sha256": "bae0dc84fd07035561f4d945d233a8e3bea02bbb3ff1a4bc8d0ac77b81bd4db3"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/creation.lua",
+      "size": 5947,
+      "sha256": "766353af7d4dcda7238491a55f6d5d930a2f70440f279d3d5110e63c4fde989a"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/curve.lua",
+      "size": 4219,
+      "sha256": "b8ab5ededd8d2fd06151f8d81ea56910d1c613fe73a9c128e38ed4f597beb8d2"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/progress.lua",
+      "size": 4759,
+      "sha256": "48ffefe752af7deb18ace953491df07a9b03c9e9c7d47f1967606c4ef9218cb8"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/segmentation.lua",
+      "size": 15488,
+      "sha256": "89ae77563b8b1468f0a61e0eb5c80c1e376defb96b9e462d7b0c7618bcb118aa"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/Macros/zero/util.lua",
+      "size": 2784,
+      "sha256": "8ff07dc09d74259bef55dd66163049af466d2fcc48193e5343dcb66e4c5cada7"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/credits.txt",
+      "size": 750,
+      "sha256": "a63ada7697dbe08fcaac9cf76b454f9bdbb37379c570890c2a93b76ddb5bbf1e"
+    },
+    {
+      "path": "ArcCreate_Data/StreamingAssets/locale_list.yml",
+      "size": 911,
+      "sha256": "b30845f7c1f5f7dd6c4f7e50bccd8c098f688b8572728ce1db13dbc75ed1bea8"
+    },
+    {
+      "path": "ArcCreate_Data/app.info",
+      "size": 19,
+      "sha256": "c6c8e700509cef64ae9b5107b6b6c4e379a93caec9dc3fa187b967d633ae1454"
+    },
+    {
+      "path": "ArcCreate_Data/boot.config",
+      "size": 144,
+      "sha256": "3ff46c217d50aaba3b8b3031a622bebfe3ca74299e1f501e7acc657af9de53ed"
+    },
+    {
+      "path": "ArcCreate_Data/globalgamemanagers",
+      "size": 115492,
+      "sha256": "5b86c7516b799bbacf0e86cdffa74f6c52172d4a9d2f6558c189453ee276e6e7"
+    },
+    {
+      "path": "ArcCreate_Data/globalgamemanagers.assets",
+      "size": 183712,
+      "sha256": "fbd14b6ae09c7209f701732c60a0afe07b5160703bc616e390707ada8d05d62e"
+    },
+    {
+      "path": "ArcCreate_Data/globalgamemanagers.assets.resS",
+      "size": 2796240,
+      "sha256": "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "size": 9882984,
+      "sha256": "502a4235ccaa43585230d7ec92a839b790601f14d3a589107e54cb33ec44f871"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Resources/NAudio.dll-resources.dat",
+      "size": 6823,
+      "sha256": "43a6a21b2c28bd0fe700b964fd87248b4af26b058c17d378344d07f3b1517a32"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Resources/Newtonsoft.Json.dll-resources.dat",
+      "size": 900,
+      "sha256": "531de49e73ddea25554c9f656f54da2a665946f3fec57048e0cfe3b9e49b03f8"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Resources/System.Data.dll-resources.dat",
+      "size": 93718,
+      "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Resources/System.Drawing.dll-resources.dat",
+      "size": 25453,
+      "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255"
+    },
+    {
+      "path": "ArcCreate_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat",
+      "size": 337563,
+      "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f"
+    },
+    {
+      "path": "ArcCreate_Data/level0",
+      "size": 58284,
+      "sha256": "f2c9ee8278a71cdb70d67f8e8f3dfbae11d4a61348ab7c0f2a2a1ddf380491b4"
+    },
+    {
+      "path": "ArcCreate_Data/level1",
+      "size": 1285264,
+      "sha256": "34d2f74eb4017d59d01b14915d2cf82fc659abc6b4985997b125b24292713592"
+    },
+    {
+      "path": "ArcCreate_Data/level2",
+      "size": 106264,
+      "sha256": "68a2b5299f2f713640623f32ff9922f2814d0323084305ea9a399d95d7e9d078"
+    },
+    {
+      "path": "ArcCreate_Data/level3",
+      "size": 15728,
+      "sha256": "2c956e7320bbdd871d4fd8b5d5eac5671bfb03d42f26e6a87abed07710b40b94"
+    },
+    {
+      "path": "ArcCreate_Data/level4",
+      "size": 322868,
+      "sha256": "8b9208eb35240a8097e9e94083e079d9a974667ee37dfaadd21a1eb0fdd6ec19"
+    },
+    {
+      "path": "ArcCreate_Data/level5",
+      "size": 29080,
+      "sha256": "6254b690d383ae7ffc2320dc9f3c57b02284b41b11520d94ac4af17b4ad97c13"
+    },
+    {
+      "path": "ArcCreate_Data/level6",
+      "size": 50704,
+      "sha256": "91eccf0d6f0c6cfa2f52196dc18be2ccfa8c7d0ee210aa54854763fb9b008750"
+    },
+    {
+      "path": "ArcCreate_Data/level7",
+      "size": 5748,
+      "sha256": "d200d1fdf5acbcc71133faa88fbb9ee5f93fcba41592b41256349c17004e374e"
+    },
+    {
+      "path": "ArcCreate_Data/resources.assets",
+      "size": 26432964,
+      "sha256": "5b73774e07f824b8f64e63f678a4473e23a0f2e338fa5cd6c8581735fbff8220"
+    },
+    {
+      "path": "ArcCreate_Data/resources.assets.resS",
+      "size": 4772432,
+      "sha256": "815b22e9dcd93290dc185dd57baea01b860e4baabe2986691dd002779a05d7d8"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets0.assets",
+      "size": 2085492,
+      "sha256": "86f3084bb3b2521ae08596c235ed96fc891b1d8e91442381572d0bc67c4d8a02"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets0.assets.resS",
+      "size": 308736,
+      "sha256": "dd6a8a39e4a11ca12cf54df356a494e484f17f4277acf20020bd5a16218cc026"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets0.resource",
+      "size": 767680,
+      "sha256": "f985ed0db6812da9b5683c056e0c88c927af5ee5e0df20df855748cb8af27166"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets1.assets",
+      "size": 373928,
+      "sha256": "71a5c481339a10109d7675bf90a550ebe9c1a4e98632415ea23178a297c37d31"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets1.assets.resS",
+      "size": 12741664,
+      "sha256": "93bc7aea9b07f9ac047acdc94f8e7bc1721b7c6254e2f603e72e3a5306c79b15"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets1.resource",
+      "size": 22496,
+      "sha256": "d531cdf7b07f40647cd320f6b20565f77290e7eeeefce4585d1406f088fece80"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets2.assets",
+      "size": 2608444,
+      "sha256": "93e7de9ddb49cccda35d90aed662229a48a33a1fe466e80c4d3671a7a1bdc306"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets2.assets.resS",
+      "size": 14846128,
+      "sha256": "6197346ff73ef8302dd6f6770f36ef352e680a3a33995e00dd09e987bd8afa8d"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets2.resource",
+      "size": 33408,
+      "sha256": "d0935a3eb7ef2bd88c2322ba131c7d9fc32d4382df3e5f80527dda460aba8207"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets3.assets",
+      "size": 4700,
+      "sha256": "d61f92e77e0a248a0ab92532c771bfac3e8b31209de3e440a528c92f7920ad2a"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets4.assets",
+      "size": 92496,
+      "sha256": "c3f4e7a3fb01e42aa2a77fe7bf29d2b61f0c2f32a389d69e192b98ddbd309c16"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets4.assets.resS",
+      "size": 19193152,
+      "sha256": "da5d8127711e9631c31468c347ac73d28f7ab0035860578f2acd618936693600"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets4.resource",
+      "size": 468128,
+      "sha256": "d75922df39e030119932c2653d3abbadcc734901a69eef935d2c3632c7bf4efb"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets5.assets",
+      "size": 1049,
+      "sha256": "ee9b9874763460d2175c09986625079eec35800c3807bffb58fd37dc07cc6447"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets6.assets",
+      "size": 37900,
+      "sha256": "91ba30c5a90aa1fa7ab02d902772597a9d17216fb63da39a56cd74ee0bcd98c9"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets6.assets.resS",
+      "size": 12141840,
+      "sha256": "6a46ffb89b48d9c6a10d6099e4f29e7549827948dc0985e3d436ca38ee2db573"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets6.resource",
+      "size": 383296,
+      "sha256": "6116a17d34bcaaedd4a5bd4474ee6de184f84eb78191c8b49b0b4dad7400fa96"
+    },
+    {
+      "path": "ArcCreate_Data/sharedassets7.assets",
+      "size": 573,
+      "sha256": "23fb43fb44ed41272c67e250715b2c193c6da289c8e6f89b6d7c52223a2440cc"
+    },
+    {
+      "path": "GameAssembly.dll",
+      "size": 43200512,
+      "sha256": "ecd8760af6018bdc20432117da0cb55c5e1a6055fc76af15cdba24c2c894c8b6"
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "size": 1185192,
+      "sha256": "a76ba1f83d325fd246b652395ce46b1f311e77e60cf4e23e9b16d0f24d24e94e"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size": 31006120,
+      "sha256": "15c7d26aaee4d0225bb40658f26a72f8251f5f049a8f304cd5159245247aafa3"
+    },
+    {
+      "path": "baselib.dll",
+      "size": 419760,
+      "sha256": "1e35be4c04d748071d98247c199eaa6ddfcbd297e3de96842c27576777a691fd"
+    }
+  ]
+}

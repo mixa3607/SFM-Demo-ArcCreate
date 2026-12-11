@@ -5,8 +5,8 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 0 — Baseline (Hard-Lock #1)
 
-- [ ] `original/files/` verified with `original/manifest.json` (`./original/check.sh`)
-- [ ] `game.yaml` configured (`game.name`, `game.version`, `game.exeName`, `game.dataDir`, `game.unityVersion`)
+- [x] `original/files/` verified with `original/manifest.json` (`./original/check.sh`)
+- [x] `game.yaml` configured (`game.name`, `game.version`, `game.exeName`, `game.dataDir`, `game.unityVersion`)
 - [ ] Local providers and secrets configured in gitignored `game.local.yaml`
 
 ## Stage 1 — Static Extraction (Soft-Lock)

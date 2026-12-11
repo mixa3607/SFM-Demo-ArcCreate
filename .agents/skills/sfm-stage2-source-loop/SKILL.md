@@ -135,6 +135,17 @@ assembly end-to-end before launching large batches:
 Process assemblies **bottom-up** in dependency order (leaf data/format/utility
 assemblies first, top-level gameplay/UI assemblies last) so cross-assembly
 references compile cleanly at every step:
+- **Size-tiered step caps (prevent quadratic token blowups)**: Do **not** leave
+  `classReconstruct.steps: 120` uncapped on bulk Pass 1. Because prompt context
+  grows every step, cumulative tokens scale quadratically (`p50=13` steps /
+  `~250k` tok, `p75=17` steps / `~520k` tok, while a worker fighting an
+  unconfigured ICF alias at `50–73` steps burns `7M–15M` tok).
+  - Split large assemblies by decompiled `.cs` size into separate `config/runs/`
+    batches: **`steps: 30`** for standard classes (`<15 KB`) and **`steps: 50`**
+    for large classes (`>=15 KB`).
+  - Let stuck tasks fail fast, inspect `notes.jsonl` and `check.json`, add any
+    verified `/OPT:ICF` aliases to `config/reconstruct.yaml`, then retry only
+    the failed tasks with a higher step cap (`steps: 60`).
 - **Concurrency & RAM sizing for `class-reconstruct`**: empirical footprint is
   **`~1.5 GiB` fixed** (`ida-nexus` `~1.23 GiB` + `deno` + `dotnet`) plus
   **`~350–380 MiB` per concurrent worker**:

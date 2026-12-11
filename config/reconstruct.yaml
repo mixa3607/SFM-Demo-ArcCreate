@@ -14,3 +14,7 @@ reconstruct:
       aliases:
         - Option.None
       reason: MSVC /OPT:ICF folds empty Option<T>.None() and Result<T>.Ok() at 0x180cf4950
+    - native: UnityWebRequestAsyncOperationAwaiter.get_IsCompleted
+      aliases:
+        - AsyncOperationAwaiter.get_IsCompleted
+      reason: MSVC /OPT:ICF folds AsyncOperationAwaiter.get_IsCompleted and UnityWebRequestAsyncOperationAwaiter.get_IsCompleted at 0x1819F3DE0

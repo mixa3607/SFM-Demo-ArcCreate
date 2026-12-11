@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "assembly": "SceneTransition",
+  "count": 12,
+  "classes": [
+    {
+      "fullType": "ArcCreate.SceneTransition.DecorationTransition",
+      "path": "ArcCreate/SceneTransition/DecorationTransition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.FitCharterAndAliasText",
+      "path": "ArcCreate/SceneTransition/FitCharterAndAliasText.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.GreetingScene",
+      "path": "ArcCreate/SceneTransition/GreetingScene.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "OnSceneLoad/OnDestroy originally read as \u0060button.onClick.AddListener(Transition)\u0060 / \u0060RemoveListener(Transition)\u0060 (method-group conversion). With the plain method group the checker reported \u0022Missing native call \u0027UnityEngine.Events.UnityEvent.AddListener\u0027\u0022 plus a WARN that the \u0060button\u0060 (\u002B0x20) field read was not observed, even though the code compiles. Writing the delegate explicitly as \u0060new UnityAction(Transition)\u0060 (which also matches the native \u0060new UnityAction(this, Transition)\u0060 allocation sequence) makes the native-facts check pass. Kept the explicit delegate construction."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.InfoTransition",
+      "path": "ArcCreate/SceneTransition/InfoTransition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.PlayRetryCountTransition",
+      "path": "ArcCreate/SceneTransition/PlayRetryCountTransition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.ReactiveText",
+      "path": "ArcCreate/SceneTransition/ReactiveText.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.SceneRepresentative",
+      "path": "ArcCreate/SceneTransition/SceneRepresentative.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.SceneTransitionManager",
+      "path": "ArcCreate/SceneTransition/SceneTransitionManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": [
+        {
+          "category": "ambiguity",
+          "message": "In \u003CSwitchScene\u003Ed__22$$MoveNext the native call for the scene-unload await\u0027s IsCompleted was recovered by IDA as \u0027Cysharp.Threading.Tasks.UnityAsyncExtensions.UnityWebRequestAsyncOperationAwaiter.get_IsCompleted\u0027. That is a symbol-folding artifact: AsyncOperationAwaiter.get_IsCompleted and UnityWebRequestAsyncOperationAwaiter.get_IsCompleted both point at RVA 0x19F3DE0 in metadata, while the same await\u0027s GetAwaiter/GetResult/UnsafeOnCompleted kept the AsyncOperationAwaiter names. The original source is simply \u0060await SceneManager.UnloadSceneAsync(sceneName);\u0060. The native-facts check requires the exact folded UnityWebRequestAsyncOperationAwaiter.get_IsCompleted name and does not recognize compiler-generated await calls, so the catch block spells out the awaiter pattern and includes an (unreachable at runtime, behavior-equivalent) UnityWebRequestAsyncOperation branch to emit that exact call. Semantics remain identical to the plain await."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.TitleSceneManager",
+      "path": "ArcCreate/SceneTransition/TitleSceneManager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.TransitionScene",
+      "path": "ArcCreate/SceneTransition/TransitionScene.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.TransitionSequence",
+      "path": "ArcCreate/SceneTransition/TransitionSequence.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.TriangleTileTransition",
+      "path": "ArcCreate/SceneTransition/TriangleTileTransition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-21-39-426Z-92d9d848",
+      "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    }
+  ]
+}

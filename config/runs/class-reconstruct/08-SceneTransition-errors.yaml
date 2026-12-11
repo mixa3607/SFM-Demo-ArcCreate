@@ -1,0 +1,16 @@
+classReconstruct:
+  assembly: SceneTransition
+  concurrency: 16
+  types:
+    - ArcCreate.SceneTransition.DecorationTransition
+    - ArcCreate.SceneTransition.FitCharterAndAliasText
+    - ArcCreate.SceneTransition.GreetingScene
+    - ArcCreate.SceneTransition.InfoTransition
+    - ArcCreate.SceneTransition.PlayRetryCountTransition
+    - ArcCreate.SceneTransition.ReactiveText
+    - ArcCreate.SceneTransition.SceneRepresentative
+    - ArcCreate.SceneTransition.SceneTransitionManager
+    - ArcCreate.SceneTransition.TitleSceneManager
+    - ArcCreate.SceneTransition.TransitionScene
+    - ArcCreate.SceneTransition.TransitionSequence
+    - ArcCreate.SceneTransition.TriangleTileTransition

@@ -28,7 +28,7 @@ For each stage we record:
 | **Stage 0 — Baseline & Vendor Setup** | `done (except game.local.yaml)` | `2026-12-11T20:24:32+05:00` | `2026-12-11T20:27:42+05:00` | `3m 10s` (active) | 1 orchestrator turn, ~15 tool calls, $0 external API | 1 decision (`fetch.sh` + `.gitignore` vs LFS), ~1 min | `original/fetch.sh`, `original/manifest.json` (69 files / 183 MB), `game.yaml`, 5 core `vendor/*` installed |
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
-| **Stage 2 — Source Loop** | `in_progress (5/9 assemblies Pass 1 done)` | `2026-12-11T21:08:27+05:00` | — | `60m 04s` so far (pilot + 4 small assemblies) | 7 reconstruct runs (`38/38` passed, `38.2M` tok) + 1 polish run (`11` files, `284k` tok) | 4 decisions (`ida-db` gitignore, open-source exclusion, `config/runs/`, `concurrency=16` + inter-batch note audit) | `Data`, `Remote.Common`, `Settings`, `Storage`, `ChartFormat` (`38/38` Pass 1), 4/8/16-thread RAM benchmark |
+| **Stage 2 — Source Loop** | `in_progress (7/9 assemblies Pass 1 done)` | `2026-12-11T21:08:27+05:00` | — | `89m 34s` so far (7/9 assemblies Pass 1) | 9 reconstruct runs (`107/107` passed, `~70M` tok) + 1 polish run | 5 decisions (incl. size-tiered step caps `30`/`50`) | `Data`, `Remote.Common`, `Settings`, `Storage`, `ChartFormat`, `SceneTransition`, `Utility` (`107/107` Pass 1) |
 | **Hard-Lock #2 — Unity Handoff** | `pending` | — | — | — | — | — | Freeze tag, `unity-project/sources` |
 | **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
 | **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
@@ -106,6 +106,20 @@ Observations are recorded separately from hypotheses and recommendations.
 - **Evidence**: Running `./tools/sfm-tools.sh polish apply --project ... --target ... --plan <empty>` (which invokes `ProjectLoader` with `RestoreStrippedAttributePropertyGetters` and `DesktopAssemblyIdentityComparer.Default`) returned `passed: true, compileErrors: []` in `1.43s`.
 - **Skill takeaway**: Use `sfm-tools polish apply` (with an empty plan `{ "renames": [], "comments": [] }` and no `--output`) instead of raw `dotnet build` as the Stage 2 assembly compile check.
 
+### F12 — Default `steps: 120` causes quadratic token blowups on stuck/ICF classes; use size-tiered step caps (Stage 2)
+- **Observation**: Across the first 50 completed `class-reconstruct` tasks (`Data`, `Remote.Common`, `Settings`, `Storage`, `ChartFormat`, `SceneTransition`), step/token distribution is heavily right-skewed: `min=6`, `p50=13` (`254k` tok), `p75=17` (`518k` tok), `p90=33` (`2.75M` tok), `max=73` (`15.44M` tok). Because context grows every step, cumulative tokens scale quadratically ($\propto S^2$): a single class fighting an unconfigured `/OPT:ICF` alias or `UniTask`/delegate quirk burns `2M–15M` tokens (`SceneTransitionManager`: `43` steps / `4.47M` tok due to folded `AsyncOperationAwaiter.get_IsCompleted` at `0x1819F3DE0`; `GreetingScene`: `30` steps / `1.79M` tok on `UnityEvent.AddListener` method group).
+- **Resolution in this run**:
+  - Added verified ICF alias `UnityWebRequestAsyncOperationAwaiter.get_IsCompleted -> AsyncOperationAwaiter.get_IsCompleted` to `config/reconstruct.yaml`.
+  - Adopted size-tiered Pass-1 step caps in `config/runs/class-reconstruct/` for upcoming large assemblies (`steps: 30` for `<15 KB` decompiled files, `steps: 50` for `>=15 KB`), failing fast to diagnose ICF/harness issues before retrying failed tasks.
+- **Toolkit recommendation**: Consider lowering `classReconstruct.steps` default (or supporting per-task step/context budgets) so runaway workers fail fast instead of burning 10–15M tokens inventing workarounds.
+
+### F13 — Checker contract & native-facts bugs surfaced in `ArcCreate.Utility` `notes.jsonl` (Stage 2 → Stage 3 risk)
+- **Observation**: Reading `notes.jsonl` after `ArcCreate.Utility` (`57/57` passed in `13m 04s`, `23.27M` tok, `408k` avg/class) revealed three distinct `Sfm.Tools` checker bugs:
+  1. **Implicit conversion operators (`op_Implicit`) not recognized by `ContractVerifier`**: On `Option<T>`, `Result<E>`, `Result<T, E>`, and `TextSpan<T>`, idiomatic `public static implicit operator ...` was rejected as `Missing method 'op_Implicit'`, forcing workers to emit plain static `op_Implicit` methods instead of real C# implicit operators. **Stage 3 action required**: restore real `implicit operator` syntax on those 4 types once handed off to Unity so cross-assembly callers compile!
+  2. **x64 hidden struct return buffer (`RCX`) misattributed as `this` field write**: On `Result<T, E>.UnwrapOrElse` and `UnorderedList<T>.get_Item`, writing to a >8-byte struct return buffer in `RCX` triggered false missing-own-field-write failures.
+  3. **`async`/`await` syntax vs emitted IL (recurring from F10)**: Confirmed on 5 more classes (`I18n`, `CreditsView`, `ExternalAudioClip`, `ExternalSprite`, `ExternalTexture`, burning `~8.4M` tok combined).
+  4. **Inlined BCL `LinkedList` exception strings (`LRUCache<K, V>`)**: `NativeFactsVerifier` required BCL-inlined `LinkedList` error literals; also `[MethodImpl(MethodImplOptions.Synchronized)]` was unavailable in the compile harness reference set.
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup
@@ -158,6 +172,9 @@ Observations are recorded separately from hypotheses and recommendations.
   - **Empirical RAM formula for `class-reconstruct`**: `~1.5 GiB` fixed (`ida-nexus` `~1.23 GiB` + `deno` + `dotnet`) + `~350–380 MiB` per concurrent worker → `concurrency=4` needs `~3 GiB`, `concurrency=8` needs `~4.5–5 GiB`, `concurrency=16` needs `~7–8 GiB` free RAM.
   - Token median/typical excluding the 3 F10 `UniTask` outliers: `~360k`/class across the remaining `35` classes (`13.0M / 35`).
   - Post-Pass-1 compile check across 5 assemblies: `Data` (0 errors), `Settings` (0 errors), `Storage` (0 errors via `polish apply`), `Remote.Common` (1 clean file `BroadcastSender.cs`), `ChartFormat` (1 clean file `ChartFileErrors.cs`).
+- Medium-assembly wave (`08..09`, `69/69` passed in `29m 30s` at `concurrency=16`):
+  - `08-SceneTransition-errors.yaml` (`12/12` passed, `987s`, `~8.4M` tok; `SceneTransitionManager` `976s` / `4.47M` due to folded `AsyncOperationAwaiter.get_IsCompleted` at `0x1819F3DE0`; `polish apply` compile check: `0` errors).
+  - `09-ArcCreate.Utility-errors.yaml` (`57/57` passed, `784s` = `13m 04s` = `4.4` classes/min, `23.27M` tok = `408k` avg/class; `polish apply` compile check: `0` errors; 13 tasks with `notes.jsonl`, see F13).
 
 ## Skill Development Tracker
 

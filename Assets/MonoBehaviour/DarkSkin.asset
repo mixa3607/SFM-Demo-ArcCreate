@@ -24,10 +24,10 @@ MonoBehaviour:
   m_windowResizeGizmoColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_headerButtonsColor: {r: 1, g: 1, b: 1, a: 1}
   m_windowResizeGizmo: {fileID: 21300000, guid: 1205706b813f42c4d929710b5755e744, type: 2}
-  m_headerBackButton: {fileID: 21300000, guid: 64016dacdad8ff245b021da511f6ad54, type: 2}
-  m_headerForwardButton: {fileID: 21300000, guid: 64016dacdad8ff245b021da511f6ad54, type: 2}
-  m_headerUpButton: {fileID: 21300000, guid: 64016dacdad8ff245b021da511f6ad54, type: 2}
-  m_headerContextMenuButton: {fileID: 21300000, guid: 5d575e88f32f00c4aa20236cbb7b58cd, type: 2}
+  m_headerBackButton: {fileID: 21300000, guid: af117fda3ee2fb449b6f37b6f52681b9, type: 3}
+  m_headerForwardButton: {fileID: 21300000, guid: af117fda3ee2fb449b6f37b6f52681b9, type: 3}
+  m_headerUpButton: {fileID: 21300000, guid: af117fda3ee2fb449b6f37b6f52681b9, type: 3}
+  m_headerContextMenuButton: {fileID: 21300000, guid: b41f95719608d674c8cff2b22435069f, type: 3}
   m_inputFieldNormalBackgroundColor: {r: 0.18039216, g: 0.18039216, b: 0.18039216, a: 1}
   m_inputFieldInvalidBackgroundColor: {r: 0.4392157, g: 0.12156863, b: 0.12156863, a: 1}
   m_inputFieldTextColor: {r: 1, g: 1, b: 1, a: 0.87058824}
@@ -43,13 +43,13 @@ MonoBehaviour:
   m_dropdownArrowColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_dropdownCheckmarkColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_dropdownBackground: {fileID: 21300000, guid: 61424fc16c75e9346a74703808fccf46, type: 2}
-  m_dropdownArrow: {fileID: 21300000, guid: 7b789904f1775df4fbac4c49514c598b, type: 2}
-  m_dropdownCheckmark: {fileID: 21300000, guid: 6ab2d5e76db6fe54f89c1833cf3c9051, type: 2}
+  m_dropdownArrow: {fileID: 21300000, guid: 15b57c64a20cea94a8694e22999e1891, type: 3}
+  m_dropdownCheckmark: {fileID: 21300000, guid: 882c5755258a0734394ec7e79cfa0b17, type: 3}
   m_toggleColor: {r: 0.18039216, g: 0.18039216, b: 0.18039216, a: 1}
   m_toggleTextColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_toggleCheckmarkColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_toggleBackground: {fileID: 21300000, guid: 7d22c4e9b0afa4d40b596a6aa249b0e0, type: 2}
-  m_toggleCheckmark: {fileID: 21300000, guid: 6ab2d5e76db6fe54f89c1833cf3c9051, type: 2}
+  m_toggleCheckmark: {fileID: 21300000, guid: 882c5755258a0734394ec7e79cfa0b17, type: 3}
   m_scrollbarBackgroundColor: {r: 0.07058824, g: 0.07058824, b: 0.07058824, a: 1}
   m_scrollbarColor: {r: 0.26666668, g: 0.26666668, b: 0.26666668, a: 1}
   m_fileHeight: 30
@@ -60,40 +60,40 @@ MonoBehaviour:
   m_fileSelectedBackgroundColor: {r: 0, g: 0.34117648, b: 0.5803922, a: 1}
   m_fileNormalTextColor: {r: 1, g: 1, b: 1, a: 0.87058824}
   m_fileSelectedTextColor: {r: 1, g: 1, b: 1, a: 0.87058824}
-  m_folderIcon: {fileID: 21300000, guid: 9966e554569e17f4193b47dc78cb0d80, type: 2}
+  m_folderIcon: {fileID: 21300000, guid: 3208f0d7dc78a1d44a708e6fe9307b3d, type: 3}
   m_driveIcon: {fileID: 21300000, guid: 47c7f8e2b044ec143a39c8837233e62c, type: 2}
-  m_defaultFileIcon: {fileID: 21300000, guid: 0e2f6b9efd054124fbdae139bb2ecca0, type: 2}
+  m_defaultFileIcon: {fileID: 21300000, guid: 3ca6355d0e109b54797ce0d38af55649, type: 3}
   m_filetypeIcons:
   - extension: .txt
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .doc
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .docx
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .xml
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .json
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .rtf
-    icon: {fileID: 21300000, guid: 99e1b75c32271624cb9272ad61743458, type: 2}
+    icon: {fileID: 21300000, guid: 142d7bad9183c65439981a49930e0660, type: 3}
   - extension: .pdf
-    icon: {fileID: 21300000, guid: 643375d516ce093498ec44ca15af172a, type: 2}
+    icon: {fileID: 21300000, guid: 8ca4ae0ae6babce46abe6aa708b5e086, type: 3}
   - extension: .jpg
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .jpeg
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .png
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .gif
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .bmp
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .psd
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .tif
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .tiff
-    icon: {fileID: 21300000, guid: 5b234b9bbd10d4e4b9f11edd26b3da07, type: 2}
+    icon: {fileID: 21300000, guid: 91c7fd37859e85d4f9d6672e141ed500, type: 3}
   - extension: .mp4
     icon: {fileID: 21300000, guid: 5dc1843d64b928e4d8cf8aeae49fd800, type: 2}
   - extension: .mkv
@@ -123,15 +123,15 @@ MonoBehaviour:
   - extension: .flac
     icon: {fileID: 21300000, guid: 763e2e5163b4bda4fa03e470f48929ff, type: 2}
   - extension: .zip
-    icon: {fileID: 21300000, guid: dde6d8e0203e83f46994972418618586, type: 2}
+    icon: {fileID: 21300000, guid: 9981cf7677404ca4286d827df5b570a7, type: 3}
   - extension: .rar
-    icon: {fileID: 21300000, guid: dde6d8e0203e83f46994972418618586, type: 2}
+    icon: {fileID: 21300000, guid: 9981cf7677404ca4286d827df5b570a7, type: 3}
   - extension: .7z
-    icon: {fileID: 21300000, guid: dde6d8e0203e83f46994972418618586, type: 2}
+    icon: {fileID: 21300000, guid: 9981cf7677404ca4286d827df5b570a7, type: 3}
   - extension: .gz
-    icon: {fileID: 21300000, guid: dde6d8e0203e83f46994972418618586, type: 2}
+    icon: {fileID: 21300000, guid: 9981cf7677404ca4286d827df5b570a7, type: 3}
   - extension: .exe
-    icon: {fileID: 21300000, guid: 8457a0603d60510429b99202e709fa1f, type: 2}
+    icon: {fileID: 21300000, guid: 355980f479988174eaaeebe077cda96d, type: 3}
   m_fileMultiSelectionToggleOffIcon: {fileID: 21300000, guid: 086e1246adb3da24e82a2477a6ac72b4, type: 2}
   m_fileMultiSelectionToggleOnIcon: {fileID: 21300000, guid: 34df01767b0703f40b720e22f1860550, type: 2}
   m_contextMenuBackgroundColor: {r: 0.11372549, g: 0.11372549, b: 0.11372549, a: 1}

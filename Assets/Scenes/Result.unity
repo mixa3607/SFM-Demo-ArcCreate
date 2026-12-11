@@ -6984,7 +6984,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 31de9d75390f9334ebad36d861c80dac, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 4d5471ea31828614483f5aea6fb142f4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7487,7 +7487,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: caf044c9d4ad32343a66f135310a4be2, type: 2}
+  m_Sprite: {fileID: 21300000, guid: badb09b0b08bc184fadab661ac77109b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7851,7 +7851,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ca553a0df118e6042a93b7298119ad03, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 19ba206545a6c0642ae7ac6dff5a7265, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7875,19 +7875,19 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   resultSprites:
   - Result: -1
-    Sprite: {fileID: 21300000, guid: 3a387235f76d8ae4481cc54fd411c7ae, type: 2}
+    Sprite: {fileID: 21300000, guid: 236113e2b88076448a37fe8fc2fd232a, type: 3}
   - Result: 0
-    Sprite: {fileID: 21300000, guid: 94afe27aba8911243b2f5073848238bb, type: 2}
+    Sprite: {fileID: 21300000, guid: 1b2839513700bfa4a83262a5d193becb, type: 3}
   - Result: 10
-    Sprite: {fileID: 21300000, guid: ca553a0df118e6042a93b7298119ad03, type: 2}
+    Sprite: {fileID: 21300000, guid: 19ba206545a6c0642ae7ac6dff5a7265, type: 3}
   - Result: 20
-    Sprite: {fileID: 21300000, guid: 236e9057815f02348a4003dc11c8c3bf, type: 2}
+    Sprite: {fileID: 21300000, guid: 1a6353d4e64a14248a11bf3af8c4bd99, type: 3}
   - Result: 21
-    Sprite: {fileID: 21300000, guid: aa730c683d8ab9a4995dba4f833626b5, type: 2}
+    Sprite: {fileID: 21300000, guid: 9d7b00c52c958904c87a21ced7d31b39, type: 3}
   - Result: 22
-    Sprite: {fileID: 21300000, guid: aaaec81cc6a512f49aaf8660c7ca60c3, type: 2}
+    Sprite: {fileID: 21300000, guid: dbab0d7e0083d424cbdea36307e99a82, type: 3}
   - Result: 23
-    Sprite: {fileID: 21300000, guid: 290a4b6ce64b8b146b815feb2a68d4cf, type: 2}
+    Sprite: {fileID: 21300000, guid: ccdd0931b14cd0245bd7995cbace38aa, type: 3}
 --- !u!114 &312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8393,7 +8393,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1fd95de461dbc924896ff19001ba0a84, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 59a75fb4af426044fa941a1f44b9e98a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8417,21 +8417,21 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   gradeSprites:
   - Grade: 0
-    Sprite: {fileID: 21300000, guid: d75d3390d21b57744b42a3d1e27ebb8d, type: 2}
+    Sprite: {fileID: 21300000, guid: ab5d58ae17e1da7459ba05a81b0d193e, type: 3}
   - Grade: 8600000
-    Sprite: {fileID: 21300000, guid: def1c474744bed7418f976a3b76c4902, type: 2}
+    Sprite: {fileID: 21300000, guid: 00096b2c4e9c1b34e9397e3d35512c1b, type: 3}
   - Grade: 8900000
-    Sprite: {fileID: 21300000, guid: 94b0497cb0055fe48a142ced2a9ae43b, type: 2}
+    Sprite: {fileID: 21300000, guid: c913499bc1fd4f044b0a38a21089281d, type: 3}
   - Grade: 9200000
-    Sprite: {fileID: 21300000, guid: f2dc00c2398e16443ae0eedf9ce4a7db, type: 2}
+    Sprite: {fileID: 21300000, guid: bdf26d9df7e3bf84ca6baad355921a27, type: 3}
   - Grade: 9500000
-    Sprite: {fileID: 21300000, guid: 5f1d7982ac0bfbf4585e3367216e9513, type: 2}
+    Sprite: {fileID: 21300000, guid: 5293bf6145c71a148972a109a9b76d72, type: 3}
   - Grade: 9800000
-    Sprite: {fileID: 21300000, guid: 7e94398394b43de469f31f15d9bf4589, type: 2}
+    Sprite: {fileID: 21300000, guid: aa5995f58165b25418545da1442897a6, type: 3}
   - Grade: 9900000
-    Sprite: {fileID: 21300000, guid: 1fd95de461dbc924896ff19001ba0a84, type: 2}
+    Sprite: {fileID: 21300000, guid: 59a75fb4af426044fa941a1f44b9e98a, type: 3}
   - Grade: -1
-    Sprite: {fileID: 21300000, guid: d75d3390d21b57744b42a3d1e27ebb8d, type: 2}
+    Sprite: {fileID: 21300000, guid: ab5d58ae17e1da7459ba05a81b0d193e, type: 3}
 --- !u!114 &337
 MonoBehaviour:
   m_ObjectHideFlags: 0

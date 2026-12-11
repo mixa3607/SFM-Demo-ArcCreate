@@ -1347,7 +1347,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1fd95de461dbc924896ff19001ba0a84, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 59a75fb4af426044fa941a1f44b9e98a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1371,21 +1371,21 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   gradeSprites:
   - Grade: 0
-    Sprite: {fileID: 21300000, guid: d75d3390d21b57744b42a3d1e27ebb8d, type: 2}
+    Sprite: {fileID: 21300000, guid: ab5d58ae17e1da7459ba05a81b0d193e, type: 3}
   - Grade: 8600000
-    Sprite: {fileID: 21300000, guid: def1c474744bed7418f976a3b76c4902, type: 2}
+    Sprite: {fileID: 21300000, guid: 00096b2c4e9c1b34e9397e3d35512c1b, type: 3}
   - Grade: 8900000
-    Sprite: {fileID: 21300000, guid: 94b0497cb0055fe48a142ced2a9ae43b, type: 2}
+    Sprite: {fileID: 21300000, guid: c913499bc1fd4f044b0a38a21089281d, type: 3}
   - Grade: 9200000
-    Sprite: {fileID: 21300000, guid: f2dc00c2398e16443ae0eedf9ce4a7db, type: 2}
+    Sprite: {fileID: 21300000, guid: bdf26d9df7e3bf84ca6baad355921a27, type: 3}
   - Grade: 9500000
-    Sprite: {fileID: 21300000, guid: 5f1d7982ac0bfbf4585e3367216e9513, type: 2}
+    Sprite: {fileID: 21300000, guid: 5293bf6145c71a148972a109a9b76d72, type: 3}
   - Grade: 9800000
-    Sprite: {fileID: 21300000, guid: 7e94398394b43de469f31f15d9bf4589, type: 2}
+    Sprite: {fileID: 21300000, guid: aa5995f58165b25418545da1442897a6, type: 3}
   - Grade: 9900000
-    Sprite: {fileID: 21300000, guid: 1fd95de461dbc924896ff19001ba0a84, type: 2}
+    Sprite: {fileID: 21300000, guid: 59a75fb4af426044fa941a1f44b9e98a, type: 3}
   - Grade: -1
-    Sprite: {fileID: 21300000, guid: 8241bbb73e0b4ff42afaae9417400701, type: 2}
+    Sprite: {fileID: 21300000, guid: 6279c9a89768122448f0a6951246a3b3, type: 3}
 --- !u!224 &224477046003934300
 RectTransform:
   serializedVersion: 2
@@ -1434,7 +1434,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7c8eaae36e3ca0640b115d3592daa389, type: 2}
+  m_Sprite: {fileID: 21300000, guid: e5dd6e9dbf045f142bf9eb0958bbff34, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1458,19 +1458,19 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   resultSprites:
   - Result: 0
-    Sprite: {fileID: 21300000, guid: 66ce120174576974bb04b51096c0190f, type: 2}
+    Sprite: {fileID: 21300000, guid: 24579c07244e72249959866479188acc, type: 3}
   - Result: 10
-    Sprite: {fileID: 21300000, guid: bfea3c1be725cb6498ad12191460232b, type: 2}
+    Sprite: {fileID: 21300000, guid: f37f36f669866a641aa8d03230a14bf2, type: 3}
   - Result: 20
-    Sprite: {fileID: 21300000, guid: c10230d1b913f5646bbf1ae7a8a89b56, type: 2}
+    Sprite: {fileID: 21300000, guid: 88943ff675fb5b148804f2daf0f2a2b8, type: 3}
   - Result: 21
-    Sprite: {fileID: 21300000, guid: da95d080897adcc4182c8fdc14429518, type: 2}
+    Sprite: {fileID: 21300000, guid: 697e0543fc468764fa59d8d6f7afee26, type: 3}
   - Result: 22
-    Sprite: {fileID: 21300000, guid: f4eb84ac04daafe4788e7f181d98c48e, type: 2}
+    Sprite: {fileID: 21300000, guid: 82700b6a7a03a394e9b86071f60f4652, type: 3}
   - Result: 23
-    Sprite: {fileID: 21300000, guid: 7c8eaae36e3ca0640b115d3592daa389, type: 2}
+    Sprite: {fileID: 21300000, guid: e5dd6e9dbf045f142bf9eb0958bbff34, type: 3}
   - Result: -1
-    Sprite: {fileID: 21300000, guid: 8241bbb73e0b4ff42afaae9417400701, type: 2}
+    Sprite: {fileID: 21300000, guid: 6279c9a89768122448f0a6951246a3b3, type: 3}
 --- !u!224 &224215879266689626
 RectTransform:
   serializedVersion: 2

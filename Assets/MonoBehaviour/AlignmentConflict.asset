@@ -20,4 +20,4 @@ MonoBehaviour:
   DefaultAccentOption: {fileID: 11400000, guid: 7dc901922c5496c4381d80d0492a49a3, type: 2}
   defaultBackground: {fileID: 21300000, guid: 8896cabc42240ca458cf39248840497c, type: 2}
   infoPanelSprite: {fileID: 21300000, guid: 7067dc525b636464ca65df723d857e00, type: 2}
-  pauseButtonSprite: {fileID: 21300000, guid: 4f65bc7dc2acd6744858f903701e6ab0, type: 2}
+  pauseButtonSprite: {fileID: 21300000, guid: 0e829ffcf4cc6e74990e415c61431cfa, type: 3}

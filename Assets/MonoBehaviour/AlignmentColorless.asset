@@ -19,5 +19,5 @@ MonoBehaviour:
   DefaultSingleLineOption: {fileID: 11400000, guid: de478155c4046344fb565d1d47445157, type: 2}
   DefaultAccentOption: {fileID: 11400000, guid: c1da992dc4390bf41aded685e640bbca, type: 2}
   defaultBackground: {fileID: 21300000, guid: 8bac5854daf1d2242bbf52657aad4c87, type: 2}
-  infoPanelSprite: {fileID: 21300000, guid: 79fa053889b808c4a92b135ebeec2453, type: 2}
-  pauseButtonSprite: {fileID: 21300000, guid: 73035ad2a2a191249a7adad5885723c8, type: 2}
+  infoPanelSprite: {fileID: 21300000, guid: 69bc85eaf3f1410408a9dc2d1df60529, type: 3}
+  pauseButtonSprite: {fileID: 21300000, guid: 77ed6cb9db64261438cbe4ac25c7a3f5, type: 3}

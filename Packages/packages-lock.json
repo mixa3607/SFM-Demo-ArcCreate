@@ -54,26 +54,12 @@
         "com.unity.modules.imgui": "1.0.0"
       }
     },
-    "com.yasirkula.dynamicpanels": {
-      "version": "https://github.com/yasirkula/UnityDynamicPanels.git#v1.3.3",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "2ce9731b3148fbfda6413d8b9d5bc03111baefae"
-    },
     "com.yasirkula.nativefilepicker": {
       "version": "https://github.com/yasirkula/UnityNativeFilePicker.git#v1.4.4",
       "depth": 0,
       "source": "git",
       "dependencies": {},
       "hash": "f2347e789ccfe35655d2955ca7b4b21123143efd"
-    },
-    "com.yasirkula.simplefilebrowser": {
-      "version": "https://github.com/yasirkula/UnitySimpleFileBrowser.git#v1.7.8",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "b9a2798fa5dbe92815dd6c9cb69e5c1ed69fff66"
     },
     "com.unity.modules.ai": {
       "version": "1.0.0",

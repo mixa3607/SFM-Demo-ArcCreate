@@ -187,7 +187,7 @@ namespace ArcCreate.Compose.Grid
 			Pools.Destroy<BeatlineBehaviour>("EditorBeatlinePool");
 			Values.EditingTimingGroup.OnValueChange -= OnEditingTimingGroupChanged;
 			gameplayData.OnChartFileLoad -= OnChartChange;
-			gameplayData.AudioClip.OnValueChange += OnAudioChange;
+			gameplayData.AudioClip.OnValueChange -= OnAudioChange;
 			gameplayData.OnChartTimingEdit -= OnChartChange;
 			gameplayData.OnGameplayUpdate -= UpdateBeatlines;
 		}

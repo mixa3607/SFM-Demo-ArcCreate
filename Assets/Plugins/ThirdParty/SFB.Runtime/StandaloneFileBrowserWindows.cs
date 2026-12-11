@@ -24,7 +24,7 @@ namespace SFB
             {
                 var exts = (ext.Extensions == null || ext.Extensions.Length == 0)
                     ? new[] { "*" }
-                    : ext.Extensions;
+                    : ext.Extensions.Select(e => string.IsNullOrWhiteSpace(e) ? "*" : e.TrimStart('.')).ToArray();
                 var name = string.IsNullOrEmpty(ext.Name) ? string.Join(", ", exts) : ext.Name;
                 list.Add(new Filter(name, exts));
             }
@@ -65,7 +65,17 @@ namespace SFB
         public string SaveFilePanel(string title, string directory, string defaultName, ExtensionFilter[] extensions)
         {
             var filters = ConvertFilters(extensions);
-            return FileSaveDialog.ShowDialog(GetActiveWindow(), title, directory, defaultName, filters, 0) ?? string.Empty;
+            var fileName = defaultName;
+            if (!string.IsNullOrEmpty(fileName) && extensions != null && extensions.Length > 0
+                && extensions[0].Extensions != null && extensions[0].Extensions.Length > 0)
+            {
+                var firstExt = extensions[0].Extensions[0]?.TrimStart('.');
+                if (!string.IsNullOrEmpty(firstExt) && firstExt != "*" && !fileName.EndsWith("." + firstExt, StringComparison.OrdinalIgnoreCase))
+                {
+                    fileName += "." + firstExt;
+                }
+            }
+            return FileSaveDialog.ShowDialog(GetActiveWindow(), title, directory, fileName, filters, 0) ?? string.Empty;
         }
 
         public void SaveFilePanelAsync(string title, string directory, string defaultName, ExtensionFilter[] extensions, Action<string> cb)

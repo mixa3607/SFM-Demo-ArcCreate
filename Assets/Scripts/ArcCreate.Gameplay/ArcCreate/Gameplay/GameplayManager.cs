@@ -100,15 +100,27 @@ namespace ArcCreate.Gameplay
 		/// <summary>Applies the same viewport rect to both gameplay cameras and records the resulting pixel size in Values.ScreenSize.</summary>
 		public void SetCameraViewportRect(Rect rect)
 		{
-			backgroundCamera.rect = rect;
-			overlayCamera.rect = rect;
-			Values.ScreenSize = new Vector2(backgroundCamera.pixelWidth, backgroundCamera.pixelHeight);
+			if (backgroundCamera != null)
+			{
+				backgroundCamera.rect = rect;
+				Values.ScreenSize = new Vector2(backgroundCamera.pixelWidth, backgroundCamera.pixelHeight);
+			}
+			if (overlayCamera != null)
+			{
+				overlayCamera.rect = rect;
+			}
 		}
 	
 		public void SetCameraEnabled(bool enable)
 		{
-			backgroundCamera.enabled = enable;
-			overlayCamera.enabled = enable;
+			if (backgroundCamera != null)
+			{
+				backgroundCamera.enabled = enable;
+			}
+			if (overlayCamera != null)
+			{
+				overlayCamera.enabled = enable;
+			}
 		}
 	
 		public void SetEnableArcDebug(bool enable)

@@ -25,7 +25,10 @@ namespace ArcCreate.Utility
 			return scaledDelta + start;
 		}
 	
-		public static extern float InConst(float start, float end, float x);
+		public static float InConst(float start, float end, float x)
+		{
+			return start;
+		}
 	
 		public static float OutConst(float start, float end, float x)
 		{

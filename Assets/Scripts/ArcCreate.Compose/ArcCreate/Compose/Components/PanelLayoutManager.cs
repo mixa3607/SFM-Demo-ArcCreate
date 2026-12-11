@@ -55,12 +55,14 @@ namespace ArcCreate.Compose.Components
 		private Dictionary<string, byte[]> customLayouts = new Dictionary<string, byte[]>();
 	
 		private byte[] defaultLayoutData;
+		private bool isQuitting;
 	
 		bool IItemNameDialogConsumer.IsValidName(string layoutName, out string reason)
 		{
 			if (customLayouts.ContainsKey(layoutName))
 			{
 				reason = I18n.S("Compose.Dialog.PanelLayout.DuplicateError");
+				return false;
 			}
 			reason = string.Empty;
 			return true;
@@ -124,16 +126,22 @@ namespace ArcCreate.Compose.Components
 	
 		private void OnDestroy()
 		{
-			defaultLayoutButton.onClick.RemoveListener(SetDefaultLayout);
-			saveLayoutButton.onClick.RemoveListener(OnSaveLayoutButton);
-			togglePickerButton.onClick.RemoveListener(TogglePicker);
+			if (defaultLayoutButton != null) defaultLayoutButton.onClick.RemoveListener(SetDefaultLayout);
+			if (saveLayoutButton != null) saveLayoutButton.onClick.RemoveListener(OnSaveLayoutButton);
+			if (togglePickerButton != null) togglePickerButton.onClick.RemoveListener(TogglePicker);
 			Application.quitting -= SaveLayoutForNextSession;
-			PanelSerialization.SerializeCanvas(canvas);
-			SaveCustomLayouts(customLayouts);
-			layoutLockToggle.onValueChanged.RemoveListener(ToggleLock);
+			if (!isQuitting && canvas != null && canvas.RectTransform != null)
+			{
+				PanelSerialization.SerializeCanvas(canvas);
+			}
+			if (customLayouts != null)
+			{
+				SaveCustomLayouts(customLayouts);
+			}
+			if (layoutLockToggle != null) layoutLockToggle.onValueChanged.RemoveListener(ToggleLock);
 			PanelNotificationCenter.OnStartedDraggingTab -= OnTabDragStarted;
 			Application.quitting -= SaveLayoutLockState;
-			SaveLayoutLockState();
+			if (layoutLockToggle != null) SaveLayoutLockState();
 		}
 	
 		/// <summary>Swaps the lock icon glyph and dims it to 75% shade when the layout lock is off.</summary>
@@ -184,7 +192,11 @@ namespace ArcCreate.Compose.Components
 	
 		private void SaveLayoutForNextSession()
 		{
-			PanelSerialization.SerializeCanvas(canvas);
+			isQuitting = true;
+			if (canvas != null && canvas.RectTransform != null)
+			{
+				PanelSerialization.SerializeCanvas(canvas);
+			}
 		}
 	
 		private void LoadLayoutFromLastSession()
@@ -195,12 +207,15 @@ namespace ArcCreate.Compose.Components
 		private Dictionary<string, byte[]> LoadCustomLayouts()
 		{
 			string json = PlayerPrefs.GetString(PlayerPrefKey, null);
-			if (json != null)
+			if (!string.IsNullOrEmpty(json))
 			{
 				Dictionary<string, string> serializedLayouts = JsonConvert.DeserializeObject<Dictionary<string, string>>(json);
-				return serializedLayouts.ToDictionary(pair => pair.Key, pair => Convert.FromBase64String(pair.Value));
+				if (serializedLayouts != null)
+				{
+					return serializedLayouts.ToDictionary(pair => pair.Key, pair => Convert.FromBase64String(pair.Value));
+				}
 			}
-			return null;
+			return new Dictionary<string, byte[]>();
 		}
 	
 		private void SaveCustomLayouts(Dictionary<string, byte[]> customLayouts)

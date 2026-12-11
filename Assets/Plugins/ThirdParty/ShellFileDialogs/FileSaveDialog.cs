@@ -19,7 +19,7 @@ namespace ShellFileDialogs
 			NativeFileSaveDialog nfod = new NativeFileSaveDialog();
 			try
 			{
-				return ShowDialogInner( nfod, parentHWnd, title, initialDirectory, defaultFileName, filters );
+				return ShowDialogInner( nfod, parentHWnd, title, initialDirectory, defaultFileName, filters, selectedFilterZeroBasedIndex );
 			}
 			finally
 			{

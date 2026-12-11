@@ -376,7 +376,7 @@ namespace ArcCreate.Storage
 			string tempPath = Path.Combine(FileStatics.TempPath, "importing.arcpkg");
 			try
 			{
-				using (UnityWebRequest req = new UnityWebRequest(uri))
+				using (UnityWebRequest req = UnityWebRequest.Get(uri))
 				{
 					UnityWebRequestAsyncOperation operation = req.SendWebRequest();
 					UnityAsyncExtensions.UnityWebRequestAsyncOperationAwaiter awaiter = UnityAsyncExtensions.GetAwaiter(operation);

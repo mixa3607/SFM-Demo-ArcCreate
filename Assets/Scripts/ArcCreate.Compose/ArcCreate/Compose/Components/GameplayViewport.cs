@@ -24,10 +24,13 @@ namespace ArcCreate.Compose.Components
 	
 		private readonly Vector3[] corners = new Vector3[4];
 	
+		private static bool HasLiveGameplay =>
+			Services.Gameplay != null && (!(Services.Gameplay is UnityEngine.Object unityObj) || unityObj != null);
+
 		/// <summary>Pushes the viewport rect and active state to the Gameplay service every frame while gameplay is loaded.</summary>
 		private void Update()
 		{
-			if (Services.Gameplay != null)
+			if (HasLiveGameplay)
 			{
 				viewport.GetWorldCorners(corners);
 				Vector3 bottomLeft = editorCamera.WorldToScreenPoint(corners[0]);
@@ -43,7 +46,7 @@ namespace ArcCreate.Compose.Components
 	
 		private void OnEnable()
 		{
-			if (Services.Gameplay != null)
+			if (HasLiveGameplay)
 			{
 				Services.Gameplay.SetCameraEnabled(true);
 			}
@@ -51,7 +54,7 @@ namespace ArcCreate.Compose.Components
 	
 		private void OnDisable()
 		{
-			if (Services.Gameplay != null)
+			if (HasLiveGameplay)
 			{
 				Services.Gameplay.SetCameraEnabled(false);
 			}

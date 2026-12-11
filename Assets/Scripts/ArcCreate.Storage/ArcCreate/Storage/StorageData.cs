@@ -306,10 +306,6 @@ namespace ArcCreate.Storage
 			{
 				(req.downloadHandler as DownloadHandlerAudioClip).streamAudio = true;
 				await new UnityWebRequestAwaiter(UnityAsyncExtensions.GetAwaiter(req.SendWebRequest()));
-				while (req.result == UnityWebRequest.Result.ConnectionError && req.downloadedBytes < 1024)
-				{
-					await UniTask.NextFrame();
-				}
 				if (!string.IsNullOrEmpty(req.error))
 				{
 					return null;

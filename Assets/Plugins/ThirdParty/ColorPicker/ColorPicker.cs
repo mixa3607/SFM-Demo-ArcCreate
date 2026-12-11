@@ -1,13 +1,11 @@
 using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.Serialization;
 using UnityEngine.UI;
-
 using static UnityEngine.Mathf;
 
 [ExecuteInEditMode, RequireComponent(typeof(Image))]
-public class ColorPicker : UIBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler, IMaterialModifier
+public class ColorPicker : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
     private const float Recip2Pi = 0.5f / PI;
     private const string ColorPickerShaderName = "UI/ColorPicker";
@@ -15,180 +13,167 @@ public class ColorPicker : UIBehaviour, IPointerDownHandler, IDragHandler, IPoin
     private static readonly int _HSV = Shader.PropertyToID(nameof(_HSV));
     private static readonly int _AspectRatio = Shader.PropertyToID(nameof(_AspectRatio));
     private static readonly int _HueCircleInner = Shader.PropertyToID(nameof(_HueCircleInner));
-    private static readonly int _HueSelectorInner = Shader.PropertyToID(nameof(_HueSelectorInner));
     private static readonly int _SVSquareSize = Shader.PropertyToID(nameof(_SVSquareSize));
 
-    [SerializeField, Range(0, 0.5f)] private float _hueCircleInnerRadius = 0.4f;
-    [SerializeField, Range(0, 1)] private float _hueSelectorInnerRadius = 0.8f;
-    [SerializeField, Range(0, 0.5f)] private float _saturationValueSquareSize = 0.25f;
-
-    [SerializeField, FormerlySerializedAs("colorPickerShader")] private Shader _colorPickerShader;
-    private Material _generatedMaterial;
+    [SerializeField, HideInInspector] private Shader colorPickerShader;
+    private Material generatedMaterial;
 
     private enum PointerDownLocation { HueCircle, SVSquare, Outside }
-    private PointerDownLocation _pointerDownLocation = PointerDownLocation.Outside;
+    private PointerDownLocation pointerDownLocation = PointerDownLocation.Outside;
 
-    private RectTransform _rectTransform => (RectTransform)transform;
+    private RectTransform rectTransform;
+    private Image image;
 
-    private float _h, _s, _v;
+    private float h, s, v;
 
     public Color color
     {
-        get => Color.HSVToRGB(_h, _s, _v);
+        get => Color.HSVToRGB(h, s, v, true);
         set
         {
-            Color.RGBToHSV(value, out _h, out _s, out _v);
+            Color.RGBToHSV(value, out h, out s, out v);
             ApplyColor();
         }
     }
 
     public event Action<Color> onColorChanged;
 
-    public void SetColorWithoutNotify(Color value)
+    public void SetColorWithoutNotify(Color c)
     {
-        Color.RGBToHSV(value, out _h, out _s, out _v);
-        if (_generatedMaterial != null)
+        Color.RGBToHSV(c, out h, out s, out v);
+        if (image != null && image.material != null)
         {
-            _generatedMaterial.SetVector(_HSV, new Vector3(_h, _s, _v));
+            image.material.SetVector(_HSV, new Vector4(h, s, v, 0f));
         }
     }
 
-#if UNITY_EDITOR
-    protected override void Reset()
+    private void Awake()
     {
-        base.Reset();
+        rectTransform = transform as RectTransform;
+        image = GetComponent<Image>();
+        h = 0f;
+        s = 0f;
 
-        _colorPickerShader = Shader.Find(ColorPickerShaderName);
-    }
-#endif
-
-    protected override void OnRectTransformDimensionsChange()
-    {
-        base.OnRectTransformDimensionsChange();
-        UpdateAspectRatio();
-    }
-
-    private void UpdateAspectRatio()
-    {
-        if (_generatedMaterial != null)
+        if (WrongShader())
         {
-            var rect = _rectTransform.rect;
-
-            _generatedMaterial.SetFloat(_AspectRatio, rect.width / rect.height);
+            Debug.LogWarning("Color picker requires image material with UI/ColorPicker shader.");
+            if (Application.isPlaying && colorPickerShader != null)
+            {
+                generatedMaterial = new Material(colorPickerShader);
+                generatedMaterial.hideFlags = HideFlags.HideAndDontSave;
+                image.material = generatedMaterial;
+            }
+        }
+        else
+        {
+            ApplyColor();
         }
     }
 
-    public Material GetModifiedMaterial(Material baseMaterial)
+    private void Reset()
     {
-        if (_generatedMaterial == null)
-        {
-            _generatedMaterial = new Material(_colorPickerShader);
-            _generatedMaterial.hideFlags = HideFlags.HideAndDontSave;
-        }
-
-        UpdateAspectRatio();
-        ApplyColor();
-        ApplySizesOfElements();
-
-        return _generatedMaterial;
+        colorPickerShader = Shader.Find(ColorPickerShaderName);
     }
 
-    public void ApplySizesOfElements()
+    private bool WrongShader()
     {
-        if (_generatedMaterial != null)
+        return image == null || image.material == null || image.material.shader == null
+            || image.material.shader.name != ColorPickerShaderName;
+    }
+
+    private void Update()
+    {
+        if (!WrongShader() && rectTransform != null)
         {
-            _generatedMaterial.SetFloat(_HueCircleInner, _hueCircleInnerRadius);
-            _generatedMaterial.SetFloat(_HueSelectorInner, _hueSelectorInnerRadius);
-            _generatedMaterial.SetFloat(_SVSquareSize, _saturationValueSquareSize);
+            var rect = rectTransform.rect;
+            if (rect.height > 0f)
+            {
+                image.material.SetFloat(_AspectRatio, rect.width / rect.height);
+            }
         }
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        var relativePosition = GetRelativePosition(eventData);
+        if (WrongShader())
+            return;
 
-        if (_pointerDownLocation == PointerDownLocation.HueCircle)
+        var pos = GetRelativePosition(eventData);
+
+        if (pointerDownLocation == PointerDownLocation.HueCircle)
         {
-            _h = (Atan2(relativePosition.y, relativePosition.x) * Recip2Pi + 1) % 1;
+            h = (Atan2(pos.y, pos.x) * Recip2Pi + 1f) % 1f;
             ApplyColor();
         }
 
-        if (_pointerDownLocation == PointerDownLocation.SVSquare)
+        if (pointerDownLocation == PointerDownLocation.SVSquare)
         {
-            var size = _generatedMaterial.GetFloat(_SVSquareSize);
-
-            _s = InverseLerp(-size, size, relativePosition.x);
-            _v = InverseLerp(-size, size, relativePosition.y);
+            var size = image.material.GetFloat(_SVSquareSize);
+            s = InverseLerp(-size, size, pos.x);
+            v = InverseLerp(-size, size, pos.y);
             ApplyColor();
         }
     }
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        var relativePosition = GetRelativePosition(eventData);
+        if (WrongShader())
+            return;
 
-        float r = relativePosition.magnitude;
+        var pos = GetRelativePosition(eventData);
+        var r = pos.magnitude;
 
-        if (r < 0.5f && r > _generatedMaterial.GetFloat(_HueCircleInner))
+        if (r < 0.5f && r > image.material.GetFloat(_HueCircleInner))
         {
-            _pointerDownLocation = PointerDownLocation.HueCircle;
-            _h = (Atan2(relativePosition.y, relativePosition.x) * Recip2Pi + 1) % 1;
+            pointerDownLocation = PointerDownLocation.HueCircle;
+            h = (Atan2(pos.y, pos.x) * Recip2Pi + 1f) % 1f;
             ApplyColor();
+            return;
         }
-        else
-        {
-            var size = _generatedMaterial.GetFloat(_SVSquareSize);
 
-            // s -> x, v -> y
-            if (relativePosition.x >= -size && relativePosition.x <= size && relativePosition.y >= -size && relativePosition.y <= size)
-            {
-                _pointerDownLocation = PointerDownLocation.SVSquare;
-                _s = InverseLerp(-size, size, relativePosition.x);
-                _v = InverseLerp(-size, size, relativePosition.y);
-                ApplyColor();
-            }
+        var size = image.material.GetFloat(_SVSquareSize);
+        if (pos.x >= -size && pos.x <= size && pos.y >= -size && pos.y <= size)
+        {
+            pointerDownLocation = PointerDownLocation.SVSquare;
+            s = InverseLerp(-size, size, pos.x);
+            v = InverseLerp(-size, size, pos.y);
+            ApplyColor();
         }
     }
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        _pointerDownLocation = PointerDownLocation.Outside;
+        pointerDownLocation = PointerDownLocation.Outside;
     }
 
     private void ApplyColor()
     {
-        _generatedMaterial.SetVector(_HSV, new Vector3(_h, _s, _v));
+        if (image != null && image.material != null)
+        {
+            image.material.SetVector(_HSV, new Vector4(h, s, v, 0f));
+        }
 
         onColorChanged?.Invoke(color);
     }
 
-    protected override void OnDestroy()
+    private void OnDestroy()
     {
-        base.OnDestroy();
-
-        if (_generatedMaterial != null)
+        if (generatedMaterial != null)
         {
-            DestroyImmediate(_generatedMaterial);
+            DestroyImmediate(generatedMaterial);
         }
     }
 
-    /// <summary>
-    /// Returns position in range -0.5..0.5 when it's inside color picker square area
-    /// </summary>
     public Vector2 GetRelativePosition(PointerEventData eventData)
     {
         var rect = GetSquaredRect();
-
-        Vector2 rtPos;
-
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(_rectTransform, eventData.position, eventData.pressEventCamera, out rtPos);
-
+        RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, eventData.position, eventData.pressEventCamera, out var rtPos);
         return new Vector2(InverseLerpUnclamped(rect.xMin, rect.xMax, rtPos.x), InverseLerpUnclamped(rect.yMin, rect.yMax, rtPos.y)) - Vector2.one * 0.5f;
     }
 
     public Rect GetSquaredRect()
     {
-        var rect = _rectTransform.rect;
+        var rect = rectTransform.rect;
         var smallestDimension = Min(rect.width, rect.height);
         return new Rect(rect.center - Vector2.one * smallestDimension * 0.5f, Vector2.one * smallestDimension);
     }

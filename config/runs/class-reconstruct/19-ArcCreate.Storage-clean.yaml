@@ -1,0 +1,9 @@
+classReconstruct:
+  assembly: ArcCreate.Storage
+  concurrency: 4
+  steps: 25
+  types:
+    - ArcCreate.Storage.FileStatics
+    - ArcCreate.Storage.ImportInformation
+    - ArcCreate.Storage.Data.FileReference
+    - ArcCreate.Storage.Data.LevelStorage

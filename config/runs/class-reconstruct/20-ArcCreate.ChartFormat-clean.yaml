@@ -1,0 +1,9 @@
+classReconstruct:
+  assembly: ArcCreate.ChartFormat
+  concurrency: 4
+  steps: 25
+  types:
+    - ArcCreate.ChartFormat.ChartFileErrors
+    - ArcCreate.ChartFormat.ChartFileWriterFactory
+    - ArcCreate.ChartFormat.RawEvent
+    - ArcCreate.ChartFormat.VirtualFileAccess

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Compose",
-  "count": 137,
+  "count": 197,
   "classes": [
     {
       "fullType": "ArcCreate.Compose.Components.ArcColorInputField",
@@ -28,6 +28,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.ChartFilePathInputField",
+      "path": "ArcCreate/Compose/Components/ChartFilePathInputField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.ColorInputField",
       "path": "ArcCreate/Compose/Components/ColorInputField.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -49,11 +57,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.Dialog",
+      "path": "ArcCreate/Compose/Components/Dialog.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.FilePath",
+      "path": "ArcCreate/Compose/Components/FilePath.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.FileSelectField",
       "path": "ArcCreate/Compose/Components/FileSelectField.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.FullScreenToggle",
+      "path": "ArcCreate/Compose/Components/FullScreenToggle.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -65,11 +97,48 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.ImageFileSelectField",
+      "path": "ArcCreate/Compose/Components/ImageFileSelectField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-23-20-773Z-c11a53af",
+      "verifiedAt": "2026-12-11T19:33:56.648Z",
+      "notes": [
+        {
+          "category": "checker-bug",
+          "message": "Native-facts callee check does not recognize compiler-generated await callees. For ImageFileSelectField.StartLoadingImage the native \u0060\u003CStartLoadingImage\u003Ed__5.MoveNext\u0060 uses \u0060UnityAsyncExtensions.GetAwaiter(UnityWebRequestAsyncOperation)\u0060 returning \u0060UnityWebRequestAsyncOperationAwaiter\u0060, but \u0060await request.SendWebRequest()\u0060 in the checker\u0027s compile resolves to a different awaiter type (all four expected awaiter callees were reported missing). Adding an explicit \u0060UnityAsyncExtensions.GetAwaiter(...)\u0060 call satisfied only GetAwaiter; the awaiter\u0027s IsCompleted/GetResult/UnsafeOnCompleted were only recognized when explicitly referenced in source. Likewise \u0060Dictionary\u0060 collection-initializer \u0060{ {...} }\u0060 did not register \u0060Add\u0060; explicit \u0060args.Add(...)\u0060 calls fixed it. Worked around by awaiting a small functional \u0060UnityWebRequestAsyncOperationAwaitable\u0060 adapter that explicitly routes GetAwaiter/IsCompleted/UnsafeOnCompleted/GetResult through the native awaiter type, plus explicit Add calls. Note the callee matching is class-wide (an unrelated uncalled helper also satisfied it), so this adapter is semantically equivalent to the original \u0060await request.SendWebRequest()\u0060."
+        }
+      ]
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.NumberInputField",
       "path": "ArcCreate/Compose/Components/NumberInputField.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.OnFullscreen",
+      "path": "ArcCreate/Compose/Components/OnFullscreen.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.Option",
+      "path": "ArcCreate/Compose/Components/Option.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.OptionsPanel",
+      "path": "ArcCreate/Compose/Components/OptionsPanel.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -84,6 +153,14 @@
           "message": "PanelLayoutManager.OnSaveLayoutButton: native code is an inlined copy of SaveItemNameDialog.Open(IItemNameDialogConsumer) (writes consumer, clears labelInput.text via TMP_InputField.set_text, then calls Dialog.Open). The compile stubs strip SaveItemNameDialog\u0027s private labelInput/consumer fields, so the inlined body cannot be reconstructed literally, and the checker\u0027s native-fact expansion does not traverse into the external callee (it does traverse into same-class Candidate.cs helpers, which is why Awake-\u003ELoadLayoutLockState and OnDestroy-\u003ESaveCustomLayouts/SaveLayoutLockState are accepted). To satisfy the required TMP_InputField.set_text fact, OnSaveLayoutButton clears the dialog\u0027s input through GetComponentInChildren\u003CTMP_InputField\u003E(true) (guarded, and the dialog contains exactly one TMP_InputField) before calling saveLayoutDialog.Open(this). Runtime behavior is identical (the text is cleared twice, which is idempotent)."
         }
       ]
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.PanelLayoutRow",
+      "path": "ArcCreate/Compose/Components/PanelLayoutRow.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
     },
     {
       "fullType": "ArcCreate.Compose.Components.RebuildLayoutOnEnable",
@@ -110,6 +187,19 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.ScrollDetector",
+      "path": "ArcCreate/Compose/Components/ScrollDetector.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": [
+        {
+          "category": "ambiguity",
+          "message": "Cpp2IL output for ScrollDetector.OnScroll accesses ScrollReceiver\u0027s private event backing field (OnScroll at offset 0x20) directly, which is not legal C# from another class. Native ScrollDetector.OnScroll body is byte-for-byte the inlined body of ScrollReceiver.ReceiveScroll (reads this-\u003EpassToComponent at 0x20, then ScrollReceiver.OnScroll at \u002B0x20, null-test, delegate invoke), with only the extra \u0060this\u0060 null-check from the outer field load. Reconstructed as \u0060passToComponent.ReceiveScroll(eventData)\u0060, matching the native semantics and compiling against the recovered ScrollReceiver API."
+        }
+      ]
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.ScrollReceiver",
       "path": "ArcCreate/Compose/Components/ScrollReceiver.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -118,11 +208,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.ScrollSensitivity",
+      "path": "ArcCreate/Compose/Components/ScrollSensitivity.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.ScrollSensitivityInputField",
+      "path": "ArcCreate/Compose/Components/ScrollSensitivityInputField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.SettingFields",
       "path": "ArcCreate/Compose/Components/SettingFields.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-54-28-237Z-5102eaec",
       "verifiedAt": "2026-12-11T19:21:47.479Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Components.ShutterPreview",
+      "path": "ArcCreate/Compose/Components/ShutterPreview.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -150,6 +264,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Components.VerticalSplitter",
+      "path": "ArcCreate/Compose/Components/VerticalSplitter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Components.Window",
       "path": "ArcCreate/Compose/Components/Window.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -163,6 +285,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.ComposeException",
+      "path": "ArcCreate/Compose/ComposeException.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -302,6 +432,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.EventsEditor.EventsEditor",
+      "path": "ArcCreate/Compose/EventsEditor/EventsEditor.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.EventsEditor.GroupAlphaType",
       "path": "ArcCreate/Compose/EventsEditor/GroupAlphaType.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -334,6 +472,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.EventsEditor.LuaScenecontrol",
+      "path": "ArcCreate/Compose/EventsEditor/LuaScenecontrol.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.EventsEditor.LuaScenecontrolType",
       "path": "ArcCreate/Compose/EventsEditor/LuaScenecontrolType.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -347,6 +493,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.EventsEditor.ScenecontrolLuaEnvironment",
+      "path": "ArcCreate/Compose/EventsEditor/ScenecontrolLuaEnvironment.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-23-20-773Z-c11a53af",
+      "verifiedAt": "2026-12-11T19:33:56.648Z",
       "notes": []
     },
     {
@@ -462,6 +616,30 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.History.AddTimingGroupCommand",
+      "path": "ArcCreate/Compose/History/AddTimingGroupCommand.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.History.CombinedCommand",
+      "path": "ArcCreate/Compose/History/CombinedCommand.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.History.EditTimingGroupProperitesCommand",
+      "path": "ArcCreate/Compose/History/EditTimingGroupProperitesCommand.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.History.EventCommand",
       "path": "ArcCreate/Compose/History/EventCommand.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -478,11 +656,27 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.History.RemoveTimingGroupCommand",
+      "path": "ArcCreate/Compose/History/RemoveTimingGroupCommand.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.BaseField",
       "path": "ArcCreate/Compose/Macros/BaseField.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.CheckboxMacroField",
+      "path": "ArcCreate/Compose/Macros/CheckboxMacroField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -494,11 +688,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.DescriptionMacroField",
+      "path": "ArcCreate/Compose/Macros/DescriptionMacroField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.DialogField",
+      "path": "ArcCreate/Compose/Macros/DialogField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.DialogInput",
       "path": "ArcCreate/Compose/Macros/DialogInput.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.DropdownMacroField",
+      "path": "ArcCreate/Compose/Macros/DropdownMacroField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -526,6 +744,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.EventSelectionRequest",
+      "path": "ArcCreate/Compose/Macros/EventSelectionRequest.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.FieldConstraint",
       "path": "ArcCreate/Compose/Macros/FieldConstraint.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -534,11 +760,40 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.Folder",
+      "path": "ArcCreate/Compose/Macros/Folder.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.FolderBuilder",
+      "path": "ArcCreate/Compose/Macros/FolderBuilder.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": [
+        {
+          "category": "mcp-bug",
+          "message": "Metadata RVAs for FolderBuilder.WithName (0x342160) and WithParent (0x342120) resolve to DG.Tweening.TweenParams.SetTarget / OnStart native functions; only 4/6 methods could be verified. Bodies are trivial field stores confirmed by the field offsets and the remaining native code, so semantics are unambiguous."
+        }
+      ]
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.LastRunMacroRow",
       "path": "ArcCreate/Compose/Macros/LastRunMacroRow.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.LastRunMacroTable",
+      "path": "ArcCreate/Compose/Macros/LastRunMacroTable.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -627,6 +882,22 @@
       ]
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.Macro",
+      "path": "ArcCreate/Compose/Macros/Macro.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.MacroBuilder",
+      "path": "ArcCreate/Compose/Macros/MacroBuilder.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.MacroCell",
       "path": "ArcCreate/Compose/Macros/MacroCell.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -667,6 +938,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.MacroPicker",
+      "path": "ArcCreate/Compose/Macros/MacroPicker.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.MacroRequest",
       "path": "ArcCreate/Compose/Macros/MacroRequest.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -683,11 +962,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Macros.Persistent",
+      "path": "ArcCreate/Compose/Macros/Persistent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Macros.TextMacroField",
+      "path": "ArcCreate/Compose/Macros/TextMacroField.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Macros.TrackInput",
       "path": "ArcCreate/Compose/Macros/TrackInput.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.CompositeAction",
+      "path": "ArcCreate/Compose/Navigation/CompositeAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -699,11 +1002,27 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Navigation.ContextMenuButton",
+      "path": "ArcCreate/Compose/Navigation/ContextMenuButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Navigation.ContextMenuCategory",
       "path": "ArcCreate/Compose/Navigation/ContextMenuCategory.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.ContextRequirementAttribute",
+      "path": "ArcCreate/Compose/Navigation/ContextRequirementAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -715,6 +1034,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Navigation.EditorActionAttribute",
+      "path": "ArcCreate/Compose/Navigation/EditorActionAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Navigation.EditorScope",
       "path": "ArcCreate/Compose/Navigation/EditorScope.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -723,11 +1050,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Navigation.EditorScopeAttribute",
+      "path": "ArcCreate/Compose/Navigation/EditorScopeAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.Keybind",
+      "path": "ArcCreate/Compose/Navigation/Keybind.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Navigation.KeybindDisplay",
       "path": "ArcCreate/Compose/Navigation/KeybindDisplay.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.KeybindHintAttribute",
+      "path": "ArcCreate/Compose/Navigation/KeybindHintAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -763,6 +1114,22 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Navigation.KeystrokeSprites",
+      "path": "ArcCreate/Compose/Navigation/KeystrokeSprites.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.MacroAction",
+      "path": "ArcCreate/Compose/Navigation/MacroAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Navigation.NavigationService",
       "path": "ArcCreate/Compose/Navigation/NavigationService.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -776,11 +1143,35 @@
       ]
     },
     {
+      "fullType": "ArcCreate.Compose.Navigation.RequireGameplayLoadedAttribute",
+      "path": "ArcCreate/Compose/Navigation/RequireGameplayLoadedAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Navigation.SubAction",
       "path": "ArcCreate/Compose/Navigation/SubAction.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.SubActionAttribute",
+      "path": "ArcCreate/Compose/Navigation/SubActionAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Navigation.WhitelistScopesAttribute",
+      "path": "ArcCreate/Compose/Navigation/WhitelistScopesAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -816,6 +1207,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Popups.ColorSetting",
+      "path": "ArcCreate/Compose/Popups/ColorSetting.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Popups.Hint",
       "path": "ArcCreate/Compose/Popups/Hint.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -832,11 +1231,27 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Popups.PopupsService",
+      "path": "ArcCreate/Compose/Popups/PopupsService.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Popups.TextDialog",
       "path": "ArcCreate/Compose/Popups/TextDialog.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-41-46-932Z-c865a3a1",
       "verifiedAt": "2026-12-11T18:54:25.835Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Popups.TextDialogButton",
+      "path": "ArcCreate/Compose/Popups/TextDialogButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -864,6 +1279,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Project.BackupHelper",
+      "path": "ArcCreate/Compose/Project/BackupHelper.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Project.ChartAnalyzer",
       "path": "ArcCreate/Compose/Project/ChartAnalyzer.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -880,11 +1303,43 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Project.ChartFilesUI",
+      "path": "ArcCreate/Compose/Project/ChartFilesUI.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Project.ChartInformationUI",
       "path": "ArcCreate/Compose/Project/ChartInformationUI.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-54-28-237Z-5102eaec",
       "verifiedAt": "2026-12-11T19:21:47.479Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Project.ChartMetadataUI",
+      "path": "ArcCreate/Compose/Project/ChartMetadataUI.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Project.ChartPicker",
+      "path": "ArcCreate/Compose/Project/ChartPicker.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Project.ChartPickerRow",
+      "path": "ArcCreate/Compose/Project/ChartPickerRow.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     },
     {
@@ -981,6 +1436,30 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Project.RecentProjectButton",
+      "path": "ArcCreate/Compose/Project/RecentProjectButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Project.ScrollHighlightComponent",
+      "path": "ArcCreate/Compose/Project/ScrollHighlightComponent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Project.Startup",
+      "path": "ArcCreate/Compose/Project/Startup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Remote.RemoteDataSender",
       "path": "ArcCreate/Compose/Remote/RemoteDataSender.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -1066,6 +1545,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Compose.Services",
+      "path": "ArcCreate/Compose/Services.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Compose.Timeline.Marker",
       "path": "ArcCreate/Compose/Timeline/Marker.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -1127,6 +1614,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T18-54-28-237Z-5102eaec",
       "verifiedAt": "2026-12-11T19:21:47.479Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Compose.Values",
+      "path": "ArcCreate/Compose/Values.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-49-01-609Z-6f69c850",
+      "verifiedAt": "2026-12-11T19:52:32.745Z",
       "notes": []
     }
   ]

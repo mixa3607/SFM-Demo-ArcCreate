@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "assembly": "SceneTransition",
-  "count": 12,
+  "count": 21,
   "classes": [
+    {
+      "fullType": "ArcCreate.ColorSO",
+      "path": "ArcCreate/ColorSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
     {
       "fullType": "ArcCreate.SceneTransition.DecorationTransition",
       "path": "ArcCreate/SceneTransition/DecorationTransition.cs",
@@ -17,6 +25,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-21-39-426Z-92d9d848",
       "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.FitToContentText",
+      "path": "ArcCreate/SceneTransition/FitToContentText.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
       "notes": []
     },
     {
@@ -49,11 +65,43 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.SceneTransition.ReactiveColor",
+      "path": "ArcCreate/SceneTransition/ReactiveColor.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.ReactiveImage",
+      "path": "ArcCreate/SceneTransition/ReactiveImage.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.SceneTransition.ReactiveText",
       "path": "ArcCreate/SceneTransition/ReactiveText.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-21-39-426Z-92d9d848",
       "verifiedAt": "2026-12-11T17:38:03.469Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.ReactiveTextWithTitle",
+      "path": "ArcCreate/SceneTransition/ReactiveTextWithTitle.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.SceneNames",
+      "path": "ArcCreate/SceneTransition/SceneNames.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
       "notes": []
     },
     {
@@ -76,6 +124,30 @@
           "message": "In \u003CSwitchScene\u003Ed__22$$MoveNext the native call for the scene-unload await\u0027s IsCompleted was recovered by IDA as \u0027Cysharp.Threading.Tasks.UnityAsyncExtensions.UnityWebRequestAsyncOperationAwaiter.get_IsCompleted\u0027. That is a symbol-folding artifact: AsyncOperationAwaiter.get_IsCompleted and UnityWebRequestAsyncOperationAwaiter.get_IsCompleted both point at RVA 0x19F3DE0 in metadata, while the same await\u0027s GetAwaiter/GetResult/UnsafeOnCompleted kept the AsyncOperationAwaiter names. The original source is simply \u0060await SceneManager.UnloadSceneAsync(sceneName);\u0060. The native-facts check requires the exact folded UnityWebRequestAsyncOperationAwaiter.get_IsCompleted name and does not recognize compiler-generated await calls, so the catch block spells out the awaiter pattern and includes an (unreachable at runtime, behavior-equivalent) UnityWebRequestAsyncOperation branch to emit that exact call. Semantics remain identical to the plain await."
         }
       ]
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.SoundTransition",
+      "path": "ArcCreate/SceneTransition/SoundTransition.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.SpriteSO",
+      "path": "ArcCreate/SceneTransition/SpriteSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SceneTransition.StringSO",
+      "path": "ArcCreate/SceneTransition/StringSO.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-37-03-113Z-d3ca2229",
+      "verifiedAt": "2026-12-11T19:38:09.040Z",
+      "notes": []
     },
     {
       "fullType": "ArcCreate.SceneTransition.TitleSceneManager",

@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Utility",
-  "count": 57,
+  "count": 91,
   "classes": [
+    {
+      "fullType": "ArcCreate.Selection.Interface.ClearResultDisplay",
+      "path": "ArcCreate/Selection/Interface/ClearResultDisplay.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
     {
       "fullType": "ArcCreate.Selection.Interface.CreditsView",
       "path": "ArcCreate/Selection/Interface/CreditsView.cs",
@@ -15,6 +23,14 @@
           "message": "The native-facts callee checker inspects the source-level async method body for \u0060\u003CStartReloading\u003Ed__4.MoveNext\u0060 callees, but C# \u0060await\u0060 sugar hides the generated awaiter calls. With idiomatic \u0060await req.SendWebRequest();\u0060, four blocking [NATIVE] \u0022missing call\u0022 errors appeared for UnityAsyncExtensions.GetAwaiter, UnityWebRequestAsyncOperationAwaiter.get_IsCompleted, .GetResult, and .UnsafeOnCompleted (the last is also inlined into MoveNext from AsyncUniTaskMethodBuilder.AwaitUnsafeOnCompleted, so it can never appear in candidate IL). To satisfy the checker while preserving the original semantics, StartReloading now obtains UnityAsyncExtensions.GetAwaiter(operation) explicitly, checks IsCompleted, registers UnsafeOnCompleted to complete a UniTaskCompletionSource, awaits that task, then calls GetResult() before the error check. This is behaviorally equivalent to \u0060await req.SendWebRequest()\u0060; it is only needed to make the awaiter callees textually visible to the checker."
         }
       ]
+    },
+    {
+      "fullType": "ArcCreate.Selection.Interface.GradeDisplay",
+      "path": "ArcCreate/Selection/Interface/GradeDisplay.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
     },
     {
       "fullType": "ArcCreate.SettingsDropdown",
@@ -46,6 +62,46 @@
       ]
     },
     {
+      "fullType": "ArcCreate.SettingsInputFieldInteger",
+      "path": "ArcCreate/SettingsInputFieldInteger.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SettingsInputFieldText",
+      "path": "ArcCreate/SettingsInputFieldText.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.SettingsToggle",
+      "path": "ArcCreate/SettingsToggle.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Animation.FadeAnimator",
+      "path": "ArcCreate/Utility/Animation/FadeAnimator.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Animation.FadeReverseAnimator",
+      "path": "ArcCreate/Utility/Animation/FadeReverseAnimator.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.Animation.PositionAnimator",
       "path": "ArcCreate/Utility/Animation/PositionAnimator.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -70,6 +126,38 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Utility.Animation.ScriptedAnimator",
+      "path": "ArcCreate/Utility/Animation/ScriptedAnimator.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Animation.ScriptedAnimatorComponent",
+      "path": "ArcCreate/Utility/Animation/ScriptedAnimatorComponent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Animation.ZAnimator",
+      "path": "ArcCreate/Utility/Animation/ZAnimator.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.AudioSourceFix",
+      "path": "ArcCreate/Utility/AudioSourceFix.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.Base62.BitStream",
       "path": "ArcCreate/Utility/Base62/BitStream.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -91,11 +179,27 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Utility.Extension.CameraExtension",
+      "path": "ArcCreate/Utility/Extension/CameraExtension.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.Extension.CollectionExtension",
       "path": "ArcCreate/Utility/Extension/CollectionExtension.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Extension.ColorExtension",
+      "path": "ArcCreate/Utility/Extension/ColorExtension.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -107,11 +211,48 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Utility.Extension.LineRendererExtension",
+      "path": "ArcCreate/Utility/Extension/LineRendererExtension.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Extension.MathfExtension",
+      "path": "ArcCreate/Utility/Extension/MathfExtension.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "The checker\u0027s compile reference set lacks System.Math.PI and UnityEngine.Mathf.Deg2Rad (CS0117), so \u0060degree * ((float)Math.PI / 180f)\u0060 / \u0060degree * Mathf.Deg2Rad\u0060 could not compile. Replaced with the equivalent literal 0.017453292f, which matches native constant 0x3c8efa35 exactly."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.Utility.Extension.TextFormat",
+      "path": "ArcCreate/Utility/Extension/TextFormat.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.Extension.VectorExtension",
       "path": "ArcCreate/Utility/Extension/VectorExtension.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.ExternalAssets.ExternalAssetsCommon",
+      "path": "ArcCreate/Utility/ExternalAssets/ExternalAssetsCommon.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -170,6 +311,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Utility.FpsCounterMenu",
+      "path": "ArcCreate/Utility/FpsCounterMenu.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.I18nSelector",
       "path": "ArcCreate/Utility/I18nSelector.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -191,6 +340,22 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.InfiniteScroll.CellData",
+      "path": "ArcCreate/Utility/InfiniteScroll/CellData.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.InfiniteScroll.HierarchyData",
+      "path": "ArcCreate/Utility/InfiniteScroll/HierarchyData.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -217,6 +382,22 @@
           "message": "The Cpp2IL output carries \u0060[MethodImpl((MethodImplOptions)32)]\u0060 on Get and Add, but \u0060System.Runtime.CompilerServices.MethodImplAttribute\u0060/\u0060MethodImplOptions\u0060 are not available in the compile harness reference set (CS0246), so the attribute was dropped. The IL2CPP contract check passes without it, indicating it is a Cpp2IL artifact rather than an enforced metadata attribute."
         }
       ]
+    },
+    {
+      "fullType": "ArcCreate.Utility.LRUCache.LRUCacheItem\u003CK, V\u003E",
+      "path": "ArcCreate/Utility/LRUCache/LRUCacheItem.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.LinkButton",
+      "path": "ArcCreate/Utility/LinkButton.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
     },
     {
       "fullType": "ArcCreate.Utility.Lua.Convert",
@@ -280,6 +461,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.Lua.XYZ",
+      "path": "ArcCreate/Utility/Lua/XYZ.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -360,6 +549,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Utility.RapidAction",
+      "path": "ArcCreate/Utility/RapidAction.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Utility.SeparatorText",
       "path": "ArcCreate/Utility/SeparatorText.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -373,6 +570,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Utility.ThemeColor",
+      "path": "ArcCreate/Utility/ThemeColor.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -429,6 +634,46 @@
       "notes": []
     },
     {
+      "fullType": "EmmySharp.EmmyAliasAttribute",
+      "path": "EmmySharp/EmmyAliasAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmyChoiceAttribute",
+      "path": "EmmySharp/EmmyChoiceAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmyDeprecatedAttribute",
+      "path": "EmmySharp/EmmyDeprecatedAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmyDocAttribute",
+      "path": "EmmySharp/EmmyDocAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmyGroupAttribute",
+      "path": "EmmySharp/EmmyGroupAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
       "fullType": "EmmySharp.EmmyHelpers",
       "path": "EmmySharp/EmmyHelpers.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -442,6 +687,30 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-38-05-550Z-bbd69f54",
       "verifiedAt": "2026-12-11T17:51:07.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmySharpValue",
+      "path": "EmmySharp/EmmySharpValue.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "EmmySharp.EmmySingletonAttribute",
+      "path": "EmmySharp/EmmySingletonAttribute.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
+    },
+    {
+      "fullType": "Error",
+      "path": "Error.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
       "notes": []
     },
     {
@@ -531,6 +800,14 @@
           "message": "The native check demanded a field write to Result.Error inside UnwrapOrElse (observed in Result\u003CTextSpan\u003Cfloat\u003E, object\u003E$$UnwrapOrElse). The real native body only reads Error/Value and writes the T return buffer; the reported write comes from the decompiler\u0027s return-buffer stores at \u002B0x0/\u002B0x8 being attributed to the generic struct\u0027s zero-offset fields. The method only passed after I changed the direct \u0060return Value / return default(T) / return errorHandler(Error)\u0060 form into an equivalent version that materializes a Result\u003CT,E\u003E local from those values and returns its Value."
         }
       ]
+    },
+    {
+      "fullType": "SplashWorkaround",
+      "path": "SplashWorkaround.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-38-10-813Z-b2ee5440",
+      "verifiedAt": "2026-12-11T19:40:16.509Z",
+      "notes": []
     }
   ]
 }

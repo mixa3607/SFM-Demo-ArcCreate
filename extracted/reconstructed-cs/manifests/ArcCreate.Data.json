@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Data",
-  "count": 4,
+  "count": 9,
   "classes": [
     {
       "fullType": "ArcCreate.Data.ChartSettings",
@@ -12,11 +12,35 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.Data.ClearResultUtility",
+      "path": "ArcCreate/Data/ClearResultUtility.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-33-58-899Z-dc02f354",
+      "verifiedAt": "2026-12-11T19:34:32.583Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Data.ColorSettings",
       "path": "ArcCreate/Data/ColorSettings.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T16-12-16-576Z-7999e325",
       "verifiedAt": "2026-12-11T16:13:24.736Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.Constants",
+      "path": "ArcCreate/Data/Constants.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-33-58-899Z-dc02f354",
+      "verifiedAt": "2026-12-11T19:34:32.583Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.EditorProjectSettings",
+      "path": "ArcCreate/Data/EditorProjectSettings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-33-58-899Z-dc02f354",
+      "verifiedAt": "2026-12-11T19:34:32.583Z",
       "notes": []
     },
     {
@@ -34,6 +58,27 @@
       "run": "2026-12-11T16-13-47-050Z-187004a5",
       "verifiedAt": "2026-12-11T16:14:30.664Z",
       "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.SkinSettings",
+      "path": "ArcCreate/Data/SkinSettings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-33-58-899Z-dc02f354",
+      "verifiedAt": "2026-12-11T19:34:32.583Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.Timestamp",
+      "path": "ArcCreate/Data/Timestamp.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-33-58-899Z-dc02f354",
+      "verifiedAt": "2026-12-11T19:34:32.583Z",
+      "notes": [
+        {
+          "category": "mcp-bug",
+          "message": "IL2CPP method RVAs for ArcCreate.Data.Timestamp (e.g. .ctor 0x2E6FA0, get_Timing 0x2E5090) do not resolve to Timestamp methods in IDA; they map to unrelated functions (UnitySourceGeneratedAssemblyMonoScriptTypes_v1$$.ctor at 0x1802e6fa0, ArcCreate.State\u003CInt32Enum\u003E$$get_Value at 0x1802e5090, etc.). Likely an RVA-\u003EVA base/offset mismatch in the native lookup, hence \u0022Native method addresses checked: 0/5\u0022. Candidate is verified against the recovered cpp2il reference source instead."
+        }
+      ]
     }
   ]
 }

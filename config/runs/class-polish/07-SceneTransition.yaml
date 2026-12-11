@@ -1,0 +1,5 @@
+classPolish:
+  assembly: SceneTransition
+  concurrency: 16
+  verifyConcurrency: 4
+  all: true

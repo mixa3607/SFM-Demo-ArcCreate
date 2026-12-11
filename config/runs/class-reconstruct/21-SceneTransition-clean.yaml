@@ -1,0 +1,14 @@
+classReconstruct:
+  assembly: SceneTransition
+  concurrency: 9
+  steps: 25
+  types:
+    - ArcCreate.ColorSO
+    - ArcCreate.SceneTransition.FitToContentText
+    - ArcCreate.SceneTransition.ReactiveColor
+    - ArcCreate.SceneTransition.ReactiveImage
+    - ArcCreate.SceneTransition.ReactiveTextWithTitle
+    - ArcCreate.SceneTransition.SceneNames
+    - ArcCreate.SceneTransition.SoundTransition
+    - ArcCreate.SceneTransition.SpriteSO
+    - ArcCreate.SceneTransition.StringSO

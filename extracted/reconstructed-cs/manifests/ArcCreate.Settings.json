@@ -1,14 +1,30 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Settings",
-  "count": 3,
+  "count": 6,
   "classes": [
+    {
+      "fullType": "ArcCreate.BoolSetting",
+      "path": "ArcCreate/BoolSetting.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-34-35-014Z-099ba3e7",
+      "verifiedAt": "2026-12-11T19:35:09.869Z",
+      "notes": []
+    },
     {
       "fullType": "ArcCreate.FloatSetting",
       "path": "ArcCreate/FloatSetting.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T16-39-35-483Z-78b913fe",
       "verifiedAt": "2026-12-11T16:41:44.622Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.IntSetting",
+      "path": "ArcCreate/IntSetting.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-34-35-014Z-099ba3e7",
+      "verifiedAt": "2026-12-11T19:35:09.869Z",
       "notes": []
     },
     {
@@ -25,6 +41,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T16-39-35-483Z-78b913fe",
       "verifiedAt": "2026-12-11T16:41:44.622Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.StringSetting",
+      "path": "ArcCreate/StringSetting.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-34-35-014Z-099ba3e7",
+      "verifiedAt": "2026-12-11T19:35:09.869Z",
       "notes": []
     }
   ]

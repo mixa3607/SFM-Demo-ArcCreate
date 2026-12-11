@@ -1,0 +1,7 @@
+classReconstruct:
+  assembly: ArcCreate.Compose
+  concurrency: 2
+  steps: 60
+  types:
+    - ArcCreate.Compose.Components.ImageFileSelectField
+    - ArcCreate.Compose.EventsEditor.ScenecontrolLuaEnvironment

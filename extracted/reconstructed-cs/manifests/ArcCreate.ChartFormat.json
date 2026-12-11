@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.ChartFormat",
-  "count": 17,
+  "count": 21,
   "classes": [
     {
       "fullType": "ArcCreate.ChartFormat.AffChartFileWriter",
@@ -31,6 +31,22 @@
           "message": "In ChartError.Format, native Option\u003Cint\u003E.None() calls at 0x180cf4950 are symbolicated as Result\u003Cobject\u003E.Ok (identical code folding / generic sharing). The native-facts checker therefore reports a missing \u0027Result.Ok\u0027 callee even when the C# correctly calls Option\u003Cint\u003E.None(). Worked around by keeping Option\u003Cint\u003E.None() for semantics and adding a discard \u0060_ = Result\u003Cobject\u003E.Ok();\u0060 so the folded native callee is represented; reconstruct_check_candidate now passes."
         }
       ]
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartFileErrors",
+      "path": "ArcCreate/ChartFormat/ChartFileErrors.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-50-478Z-917168a6",
+      "verifiedAt": "2026-12-11T19:37:01.280Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartFileWriterFactory",
+      "path": "ArcCreate/ChartFormat/ChartFileWriterFactory.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-50-478Z-917168a6",
+      "verifiedAt": "2026-12-11T19:37:01.280Z",
+      "notes": []
     },
     {
       "fullType": "ArcCreate.ChartFormat.ChartReader",
@@ -94,6 +110,14 @@
       "notes": []
     },
     {
+      "fullType": "ArcCreate.ChartFormat.RawEvent",
+      "path": "ArcCreate/ChartFormat/RawEvent.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-50-478Z-917168a6",
+      "verifiedAt": "2026-12-11T19:37:01.280Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.ChartFormat.RawFragment",
       "path": "ArcCreate/ChartFormat/RawFragment.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -147,6 +171,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-05-13-284Z-04581cd0",
       "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.VirtualFileAccess",
+      "path": "ArcCreate/ChartFormat/VirtualFileAccess.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-50-478Z-917168a6",
+      "verifiedAt": "2026-12-11T19:37:01.280Z",
       "notes": []
     }
   ]

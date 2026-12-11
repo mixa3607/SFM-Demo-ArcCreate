@@ -1,0 +1,8 @@
+classReconstruct:
+  assembly: ArcCreate.Settings
+  concurrency: 3
+  steps: 25
+  types:
+    - ArcCreate.BoolSetting
+    - ArcCreate.IntSetting
+    - ArcCreate.StringSetting

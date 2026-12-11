@@ -1,0 +1,36 @@
+classReconstruct:
+  assembly: ArcCreate.Gameplay
+  concurrency: 16
+  steps: 25
+  types:
+    - ArcCreate.Gameplay.Services
+    - ArcCreate.Gameplay.Values
+    - ArcCreate.Gameplay.Audio.DoubleClickPauseHandler
+    - ArcCreate.Gameplay.Audio.NoOpPauseHandler
+    - ArcCreate.Gameplay.Audio.SingleClickPauseHandler
+    - ArcCreate.Gameplay.Audio.Practice.PracticeTimingControl
+    - ArcCreate.Gameplay.Chart.Beatline
+    - ArcCreate.Gameplay.Chart.BeatlineBehaviour
+    - ArcCreate.Gameplay.Chart.HoldNoteGroup
+    - ArcCreate.Gameplay.Data.ArcEvent
+    - ArcCreate.Gameplay.Data.CameraTypeConvert
+    - ArcCreate.Gameplay.Hitsound.UnityHitsoundPlayer
+    - ArcCreate.Gameplay.InputFeedback.InputFeedbackService
+    - ArcCreate.Gameplay.Judgement.NoOpJudgementDebug
+    - ArcCreate.Gameplay.Judgement.Input.AutoControllerInputHandler
+    - ArcCreate.Gameplay.Judgement.Input.ControllerInputHandler
+    - ArcCreate.Gameplay.Judgement.Input.IdleInputHandler
+    - ArcCreate.Gameplay.Particle.Particle
+    - ArcCreate.Gameplay.Scenecontrol.CanvasController
+    - ArcCreate.Gameplay.Scenecontrol.GlowingSprite
+    - ArcCreate.Gameplay.Scenecontrol.HUDController
+    - ArcCreate.Gameplay.Scenecontrol.InfoPanelController
+    - ArcCreate.Gameplay.Scenecontrol.Key
+    - ArcCreate.Gameplay.Scenecontrol.StringChannel
+    - ArcCreate.Gameplay.Scenecontrol.StringChannelBuilder
+    - ArcCreate.Gameplay.Scenecontrol.StringKey
+    - ArcCreate.Gameplay.Scenecontrol.TextChannel
+    - ArcCreate.Gameplay.Score.ScoreElementsDisplay
+    - ArcCreate.Gameplay.Score.StatisticCalculator
+    - ArcCreate.Gameplay.Skin.SkinApplier
+    - ArcCreate.Utility.Easing

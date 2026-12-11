@@ -1,0 +1,39 @@
+classReconstruct:
+  assembly: ArcCreate.Utility
+  concurrency: 16
+  steps: 25
+  types:
+    - Error
+    - SplashWorkaround
+    - ArcCreate.SettingsInputFieldInteger
+    - ArcCreate.SettingsInputFieldText
+    - ArcCreate.SettingsToggle
+    - ArcCreate.Selection.Interface.ClearResultDisplay
+    - ArcCreate.Selection.Interface.GradeDisplay
+    - ArcCreate.Utility.AudioSourceFix
+    - ArcCreate.Utility.FpsCounterMenu
+    - ArcCreate.Utility.LinkButton
+    - ArcCreate.Utility.RapidAction
+    - ArcCreate.Utility.ThemeColor
+    - ArcCreate.Utility.Animation.FadeAnimator
+    - ArcCreate.Utility.Animation.FadeReverseAnimator
+    - ArcCreate.Utility.Animation.ScriptedAnimator
+    - ArcCreate.Utility.Animation.ScriptedAnimatorComponent
+    - ArcCreate.Utility.Animation.ZAnimator
+    - ArcCreate.Utility.Extension.CameraExtension
+    - ArcCreate.Utility.Extension.ColorExtension
+    - ArcCreate.Utility.Extension.LineRendererExtension
+    - ArcCreate.Utility.Extension.MathfExtension
+    - ArcCreate.Utility.Extension.TextFormat
+    - ArcCreate.Utility.ExternalAssets.ExternalAssetsCommon
+    - ArcCreate.Utility.InfiniteScroll.CellData
+    - ArcCreate.Utility.InfiniteScroll.HierarchyData
+    - ArcCreate.Utility.LRUCache.LRUCacheItem<K, V>
+    - ArcCreate.Utility.Lua.XYZ
+    - EmmySharp.EmmyAliasAttribute
+    - EmmySharp.EmmyChoiceAttribute
+    - EmmySharp.EmmyDeprecatedAttribute
+    - EmmySharp.EmmyDocAttribute
+    - EmmySharp.EmmyGroupAttribute
+    - EmmySharp.EmmySharpValue
+    - EmmySharp.EmmySingletonAttribute

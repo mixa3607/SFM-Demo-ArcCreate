@@ -1,0 +1,10 @@
+classReconstruct:
+  assembly: ArcCreate.Data
+  concurrency: 5
+  steps: 25
+  types:
+    - ArcCreate.Data.ClearResultUtility
+    - ArcCreate.Data.Constants
+    - ArcCreate.Data.EditorProjectSettings
+    - ArcCreate.Data.SkinSettings
+    - ArcCreate.Data.Timestamp

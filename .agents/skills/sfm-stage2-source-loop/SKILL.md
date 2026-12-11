@@ -36,6 +36,10 @@ Write the final target list into `config/reconstruct.yaml` under
    `goto_IL`, silent semantic corruption like `null_init_deref` / `discarded_out` /
    `ptr_deref_cast`, and Roslyn clean count).
 2. Scan each target assembly per file for Cpp2IL/ILSpy artifacts:
+   - Exclude pure `enum`, `interface`, and zero-method POD/const-only structs &
+     classes (types with zero non-empty `rva` rows in `il2cpp.sqlite`
+     `dump_methods`, which `class-reconstruct` rejects with `No native method
+     addresses`).
    - `NoteDecompilerIssue` / `Cpp2ILHelpers`
    - `goto IL_xxxx` / `//IL_xxxx` / `IL_xxxx:`
    - `_002Ector`

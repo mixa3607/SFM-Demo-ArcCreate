@@ -1,0 +1,6 @@
+classReconstruct:
+  assembly: ArcCreate.Remote.Common
+  concurrency: 1
+  steps: 25
+  types:
+    - ArcCreate.Remote.Common.BroadcastSender

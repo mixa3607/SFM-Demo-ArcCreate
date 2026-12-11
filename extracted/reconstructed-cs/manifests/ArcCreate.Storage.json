@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Storage",
-  "count": 10,
+  "count": 14,
   "classes": [
     {
       "fullType": "ArcCreate.Storage.Data.CharacterStorage",
@@ -9,6 +9,22 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T16-41-47-775Z-54071257",
       "verifiedAt": "2026-12-11T17:05:10.086Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Storage.Data.FileReference",
+      "path": "ArcCreate/Storage/Data/FileReference.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-11-628Z-37acabbe",
+      "verifiedAt": "2026-12-11T19:35:48.688Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Storage.Data.LevelStorage",
+      "path": "ArcCreate/Storage/Data/LevelStorage.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-11-628Z-37acabbe",
+      "verifiedAt": "2026-12-11T19:35:48.688Z",
       "notes": []
     },
     {
@@ -61,6 +77,14 @@
       ]
     },
     {
+      "fullType": "ArcCreate.Storage.FileStatics",
+      "path": "ArcCreate/Storage/FileStatics.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-11-628Z-37acabbe",
+      "verifiedAt": "2026-12-11T19:35:48.688Z",
+      "notes": []
+    },
+    {
       "fullType": "ArcCreate.Storage.FileStorage",
       "path": "ArcCreate/Storage/FileStorage.cs",
       "model": "opencode-go/deepseek-v4.1-flash#high",
@@ -74,6 +98,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T16-41-47-775Z-54071257",
       "verifiedAt": "2026-12-11T17:05:10.086Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Storage.ImportInformation",
+      "path": "ArcCreate/Storage/ImportInformation.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T19-35-11-628Z-37acabbe",
+      "verifiedAt": "2026-12-11T19:35:48.688Z",
       "notes": []
     },
     {

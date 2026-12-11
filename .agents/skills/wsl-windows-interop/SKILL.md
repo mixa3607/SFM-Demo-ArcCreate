@@ -58,19 +58,18 @@ a timeout.
 
 Pass `--raw` if the Windows binary emits binary data or you need untouched `\r`.
 
-## 2. Hard rules
+## 2. Rules
 
 - **Never use `cmd.exe` or `tasklist.exe`.** `cmd.exe` fails on UNC working
   directories and emits localized OEM CP866; `tasklist.exe` emits localized
   CP866 and can hang unpredictably over WSL interop/WMI. Use `./tools/win-ps.sh`
   (`Get-Process`, `Stop-Process`, etc.) instead.
-- **Keep filesystem operations on their native side.** Accessing `/mnt/c` or
-  `/mnt/d` from Linux tools goes through 9P/drvfs and is orders of magnitude
-  slower for large trees (e.g., Linux `git status` on NTFS can take ~30s vs
-  ~0.3s with Windows `git.exe`).
-  - ext4 (`/home/...`) → Linux tools (`git`, `rg`, `dotnet`, `deno`, `uv`).
-  - NTFS (`/mnt/c`, `/mnt/d`) → Windows tools via `./tools/win-exe.sh` or
-    `./tools/win-ps.sh`.
+- **Watch out for 9P/drvfs overhead on large `/mnt/<drive>` trees.** Prefer
+  Linux tools by default (including Python scripts and small/targeted reads or
+  greps). Only switch to Windows tools via `./tools/win-exe.sh` /
+  `./tools/win-ps.sh` for heavy tree-wide operations on NTFS (e.g., `git status`
+  across thousands of files, bulk unpacking, or builds), where 9P/drvfs can be
+  much slower (e.g., Linux `git status` ~30s vs Windows `git.exe` ~0.3s).
 - **Convert paths with `wslpath`.** Use `wslpath -w <wsl-path>` when passing
   WSL paths to Windows tools, and `wslpath -u <win-path>` in the reverse
   direction. Always quote paths containing spaces (`Program Files`).

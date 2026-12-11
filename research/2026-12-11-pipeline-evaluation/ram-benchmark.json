@@ -1,0 +1,74 @@
+[
+  {
+    "config": "04-ArcCreate.Remote.Common-errors.yaml",
+    "assembly": "ArcCreate.Remote.Common",
+    "concurrency": 4,
+    "exit_code": 0,
+    "elapsed_sec": 1014.0,
+    "base_mem_mib": 4284.6,
+    "peak": {
+      "mem_used_mib": 6853.1,
+      "opencode_cnt": 8,
+      "opencode_mib": 1629.2,
+      "dotnet_cnt": 1,
+      "dotnet_mib": 190.8,
+      "deno_mib": 391.6,
+      "combined_workers_mib": 2014.2,
+      "delta_mem_mib": 2568.5
+    }
+  },
+  {
+    "config": "05-ArcCreate.Settings-errors.yaml",
+    "assembly": "ArcCreate.Settings",
+    "concurrency": 3,
+    "exit_code": 0,
+    "elapsed_sec": 130.9,
+    "base_mem_mib": 4292.9,
+    "peak": {
+      "mem_used_mib": 6422.0,
+      "opencode_cnt": 6,
+      "opencode_mib": 1073.2,
+      "dotnet_cnt": 1,
+      "dotnet_mib": 163.0,
+      "deno_mib": 387.8,
+      "combined_workers_mib": 1494.2,
+      "delta_mem_mib": 2129.1
+    }
+  },
+  {
+    "config": "06-ArcCreate.Storage-errors.yaml",
+    "assembly": "ArcCreate.Storage",
+    "concurrency": 8,
+    "exit_code": 0,
+    "elapsed_sec": 1404.6,
+    "base_mem_mib": 4288.0,
+    "peak": {
+      "mem_used_mib": 7881.7,
+      "opencode_cnt": 16,
+      "opencode_mib": 3011.7,
+      "dotnet_cnt": 2,
+      "dotnet_mib": 311.3,
+      "deno_mib": 382.3,
+      "combined_workers_mib": 3396.7,
+      "delta_mem_mib": 3593.7
+    }
+  },
+  {
+    "config": "07-ArcCreate.ChartFormat-errors.yaml",
+    "assembly": "ArcCreate.ChartFormat",
+    "concurrency": 16,
+    "exit_code": 0,
+    "elapsed_sec": 578.7,
+    "base_mem_mib": 4496.9,
+    "peak": {
+      "mem_used_mib": 9690.8,
+      "opencode_cnt": 32,
+      "opencode_mib": 5699.5,
+      "dotnet_cnt": 2,
+      "dotnet_mib": 320.1,
+      "deno_mib": 382.3,
+      "combined_workers_mib": 6217.4,
+      "delta_mem_mib": 5193.9
+    }
+  }
+]

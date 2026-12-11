@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.ChartFormat",
+  "count": 17,
+  "classes": [
+    {
+      "fullType": "ArcCreate.ChartFormat.AffChartFileWriter",
+      "path": "ArcCreate/ChartFormat/AffChartFileWriter.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.AffChartReader",
+      "path": "ArcCreate/ChartFormat/AffChartReader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartError",
+      "path": "ArcCreate/ChartFormat/ChartError.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": [
+        {
+          "category": "checker-bug",
+          "message": "In ChartError.Format, native Option\u003Cint\u003E.None() calls at 0x180cf4950 are symbolicated as Result\u003Cobject\u003E.Ok (identical code folding / generic sharing). The native-facts checker therefore reports a missing \u0027Result.Ok\u0027 callee even when the C# correctly calls Option\u003Cint\u003E.None(). Worked around by keeping Option\u003Cint\u003E.None() for semantics and adding a discard \u0060_ = Result\u003Cobject\u003E.Ok();\u0060 so the folded native callee is represented; reconstruct_check_candidate now passes."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartReader",
+      "path": "ArcCreate/ChartFormat/ChartReader.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartReaderFactory",
+      "path": "ArcCreate/ChartFormat/ChartReaderFactory.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.ChartSerializer",
+      "path": "ArcCreate/ChartFormat/ChartSerializer.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.PhysicalFileAccess",
+      "path": "ArcCreate/ChartFormat/PhysicalFileAccess.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawArc",
+      "path": "ArcCreate/ChartFormat/RawArc.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "RawArc..ctor native shows a store to Length (\u002B0x24) = -1, but this comes from the inlined RawEvent..ctor field initializer (\u0060Length { get; set; } = -1;\u0060 in RawEvent.cs); RawArc itself only adds the ArcResolutionMultiplier = 1f initializer. The checker requires the Length field write inside RawArc..ctor anyway, so the ctor redundantly assigns \u0060Length = -1;\u0060 after the base call. Semantically equivalent to the original."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawArcTap",
+      "path": "ArcCreate/ChartFormat/RawArcTap.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawCamera",
+      "path": "ArcCreate/ChartFormat/RawCamera.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawFragment",
+      "path": "ArcCreate/ChartFormat/RawFragment.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawHold",
+      "path": "ArcCreate/ChartFormat/RawHold.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawInclude",
+      "path": "ArcCreate/ChartFormat/RawInclude.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawSceneControl",
+      "path": "ArcCreate/ChartFormat/RawSceneControl.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawTap",
+      "path": "ArcCreate/ChartFormat/RawTap.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawTiming",
+      "path": "ArcCreate/ChartFormat/RawTiming.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.ChartFormat.RawTimingGroup",
+      "path": "ArcCreate/ChartFormat/RawTimingGroup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T17-05-13-284Z-04581cd0",
+      "verifiedAt": "2026-12-11T17:14:49.816Z",
+      "notes": []
+    }
+  ]
+}

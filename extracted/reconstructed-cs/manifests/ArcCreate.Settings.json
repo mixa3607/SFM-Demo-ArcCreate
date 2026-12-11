@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Settings",
+  "count": 3,
+  "classes": [
+    {
+      "fullType": "ArcCreate.FloatSetting",
+      "path": "ArcCreate/FloatSetting.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-39-35-483Z-78b913fe",
+      "verifiedAt": "2026-12-11T16:41:44.622Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Settings",
+      "path": "ArcCreate/Settings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-39-35-483Z-78b913fe",
+      "verifiedAt": "2026-12-11T16:41:44.622Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.State\u003CT\u003E",
+      "path": "ArcCreate/State.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-39-35-483Z-78b913fe",
+      "verifiedAt": "2026-12-11T16:41:44.622Z",
+      "notes": []
+    }
+  ]
+}

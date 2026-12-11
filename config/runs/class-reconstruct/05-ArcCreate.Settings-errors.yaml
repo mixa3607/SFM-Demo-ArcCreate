@@ -1,0 +1,7 @@
+classReconstruct:
+  assembly: ArcCreate.Settings
+  concurrency: 3
+  types:
+    - ArcCreate.FloatSetting
+    - ArcCreate.Settings
+    - ArcCreate.State<T>

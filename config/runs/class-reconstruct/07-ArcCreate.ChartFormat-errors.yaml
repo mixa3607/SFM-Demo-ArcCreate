@@ -1,0 +1,21 @@
+classReconstruct:
+  assembly: ArcCreate.ChartFormat
+  concurrency: 16
+  types:
+    - ArcCreate.ChartFormat.AffChartFileWriter
+    - ArcCreate.ChartFormat.AffChartReader
+    - ArcCreate.ChartFormat.ChartError
+    - ArcCreate.ChartFormat.ChartReader
+    - ArcCreate.ChartFormat.ChartReaderFactory
+    - ArcCreate.ChartFormat.ChartSerializer
+    - ArcCreate.ChartFormat.PhysicalFileAccess
+    - ArcCreate.ChartFormat.RawArc
+    - ArcCreate.ChartFormat.RawArcTap
+    - ArcCreate.ChartFormat.RawCamera
+    - ArcCreate.ChartFormat.RawFragment
+    - ArcCreate.ChartFormat.RawHold
+    - ArcCreate.ChartFormat.RawInclude
+    - ArcCreate.ChartFormat.RawSceneControl
+    - ArcCreate.ChartFormat.RawTap
+    - ArcCreate.ChartFormat.RawTiming
+    - ArcCreate.ChartFormat.RawTimingGroup

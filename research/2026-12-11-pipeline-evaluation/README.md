@@ -28,7 +28,7 @@ For each stage we record:
 | **Stage 0 — Baseline & Vendor Setup** | `done (except game.local.yaml)` | `2026-12-11T20:24:32+05:00` | `2026-12-11T20:27:42+05:00` | `3m 10s` (active) | 1 orchestrator turn, ~15 tool calls, $0 external API | 1 decision (`fetch.sh` + `.gitignore` vs LFS), ~1 min | `original/fetch.sh`, `original/manifest.json` (69 files / 183 MB), `game.yaml`, 5 core `vendor/*` installed |
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
-| **Stage 2 — Source Loop** | `in_progress (pilot done)` | `2026-12-11T21:08:27+05:00` | — | `7m 53s` (pilot `ArcCreate.Data`) | 3 reconstruct runs (`4` classes, `571k` tok) + 1 polish run (`11` files, `284k` tok) + 1 `batch.ts` fix | 3 decisions (`ida-db` gitignore, open-source exclusion mode, `config/runs/` persistence + 300k/class budget rule) | `ArcCreate.Data` end-to-end (`reconstructed-cs` + `polished-cs` + `lowered-cs` 0 errors) |
+| **Stage 2 — Source Loop** | `in_progress (5/9 assemblies Pass 1 done)` | `2026-12-11T21:08:27+05:00` | — | `60m 04s` so far (pilot + 4 small assemblies) | 7 reconstruct runs (`38/38` passed, `38.2M` tok) + 1 polish run (`11` files, `284k` tok) | 4 decisions (`ida-db` gitignore, open-source exclusion, `config/runs/`, `concurrency=16` + inter-batch note audit) | `Data`, `Remote.Common`, `Settings`, `Storage`, `ChartFormat` (`38/38` Pass 1), 4/8/16-thread RAM benchmark |
 | **Hard-Lock #2 — Unity Handoff** | `pending` | — | — | — | — | — | Freeze tag, `unity-project/sources` |
 | **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
 | **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
@@ -91,6 +91,21 @@ Observations are recorded separately from hypotheses and recommendations.
 - **Observation**: `tools/deno/class-reconstruct/runs/` and `tools/deno/class-polish/runs/` are gitignored, so passing ad-hoc `--set` CLI flags loses batch history in Git.
 - **Resolution in this run**: Adopted `config/runs/class-reconstruct/*.yaml` and `config/runs/class-polish/*.yaml` passed via `--config <path>` and committed alongside `overrides/`, `plans/`, and `manifests/`.
 
+### F10 — Inter-batch worker `notes.jsonl` audit exposed 4 concrete checker/harness friction patterns (Stage 2)
+- **Observation**: Across 34 classes in `Remote.Common`, `Settings`, `Storage`, and `ChartFormat`, all 34 passed (`0` failures), but **3 classes burned `25.1M` tokens** (`66%` of the entire 38-class token spend!) fighting checker friction, documented by workers in `notes.jsonl`:
+  1. **`UniTask` async state-machine / awaiter attribution** (`MessageChannel` `33` steps / `2.75M` tok; `FileImportManager` `73` steps / `15.44M` tok; `StorageData` `51` steps / `6.93M` tok):
+     - `AsyncUniTaskMethodBuilder.get_Task` inlines `UniTask.FromException` into kickoff methods in IL2CPP, whereas idiomatic `async UniTask` with `throw` compiles to `builder.SetException`.
+     - `await req.SendWebRequest()` in `UniTask` binds to `GetAwaiter(AsyncOperation)` in Roslyn (or compiler-generated `MoveNext` calls aren't attributed), so `UnityWebRequestAsyncOperationAwaiter.{get_IsCompleted,UnsafeOnCompleted,GetResult}` are reported missing, forcing workers to write explicit forwarding awaiter wrappers.
+  2. **MSVC `/OPT:ICF` alias** (`ChartError` `26` steps / `1.14M` tok): `Option<int>.None()` at `0x180cf4950` was symbolicated as `Result<object>.Ok()`. Fixed via `config/reconstruct.yaml` (`icfAliases: Result.Ok -> Option.None`).
+  3. **`TrivialStubBody` false positive** (`StorageFileAccessWrapper`): genuine native 64-byte `throw new NotImplementedException();` was rejected as a stub, forcing a local variable split (`var ex = new NotImplementedException(); throw ex;`).
+  4. **Inlined base `.ctor` field initializer** (`RawArc`): base `RawEvent` field initializer `Length = -1` was inlined into `RawArc..ctor` by IL2CPP and required redundantly in `RawArc..ctor`.
+- **Toolkit takeaway**: Checking `runs/*/*/notes.jsonl` between batches is essential; fixing `UniTask` awaiter/builder attribution in `Sfm.Tools` (future toolkit improvement) would cut token spend dramatically on `UniTask`-heavy games.
+
+### F11 — Raw `dotnet build` produces false positives on `reconstructed-cs/output/`; use `sfm-tools polish apply` as the compile gate (Stage 2)
+- **Observation**: Running raw `dotnet build` on `extracted/reconstructed-cs/output/ArcCreate.Storage/ArcCreate.Storage.csproj` reported 3 errors (`CS0617` on `[CreateAssetMenu(fileName=..., menuName=...)]` due to stripped DummyDll setters, and `CS0012` on `System, Version=0.0.0.0` from `DummyDll/ArcCreate.ChartFormat.dll`).
+- **Evidence**: Running `./tools/sfm-tools.sh polish apply --project ... --target ... --plan <empty>` (which invokes `ProjectLoader` with `RestoreStrippedAttributePropertyGetters` and `DesktopAssemblyIdentityComparer.Default`) returned `passed: true, compileErrors: []` in `1.43s`.
+- **Skill takeaway**: Use `sfm-tools polish apply` (with an empty plan `{ "renames": [], "comments": [] }` and no `--output`) instead of raw `dotnet build` as the Stage 2 assembly compile check.
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup
@@ -135,6 +150,14 @@ Observations are recorded separately from hypotheses and recommendations.
   - `class-polish` (`#low`, `11/11` files, concurrency `4` / verify `2`): `74s`, `11/11 passed`, `15/15` renames, `33` XML comments, `284,023` total tokens (`~25.8k` avg/file — ~6–10x cheaper than `reconstruct`).
   - `polish export` + `polished-cs/extract.sh`: `passed: true`, `0` compile errors, `0` IL diffs (`14` types, `170` methods, `1,380` IL instructions in `1.9s`).
   - `lowered-cs/extract.sh`: `passed: true`, `12/12` files lowered to C# `9.0`, `0` syntax/semantic errors.
+- Small-assembly wave (`04..07`, `34/34` passed in `52m 11s`) & **RAM benchmark (`ram-benchmark.json`)**:
+  - `04-ArcCreate.Remote.Common` (`4` classes, `concurrency=4`): `1014.0s`, `3.53M` tok (skewed by `MessageChannel` `2.75M`), peak `opencode` `1.59 GiB`, WSL delta **`+2.51 GiB`**.
+  - `05-ArcCreate.Settings` (`3` classes, `concurrency=3`): `130.9s`, `0.77M` tok (`256k`/class), peak `opencode` `1.05 GiB`, WSL delta **`+2.08 GiB`**.
+  - `06-ArcCreate.Storage` (`10` classes, `concurrency=8`): `1404.6s`, `24.75M` tok (skewed by `FileImportManager` `15.44M` + `StorageData` `6.93M` due to F10 `UniTask` awaiter), peak `opencode` `2.94 GiB`, WSL delta **`+3.51 GiB`**.
+  - `07-ArcCreate.ChartFormat` (`17` classes, `concurrency=16`): `578.7s`, `8.54M` tok (`502k`/class), peak `opencode` `5.57 GiB` (`32` procs = 2/worker), `dotnet` `0.31 GiB`, `deno` `0.37 GiB`, WSL delta **`+5.07 GiB`** (total WSL used `9.46 / 31 GiB`).
+  - **Empirical RAM formula for `class-reconstruct`**: `~1.5 GiB` fixed (`ida-nexus` `~1.23 GiB` + `deno` + `dotnet`) + `~350–380 MiB` per concurrent worker → `concurrency=4` needs `~3 GiB`, `concurrency=8` needs `~4.5–5 GiB`, `concurrency=16` needs `~7–8 GiB` free RAM.
+  - Token median/typical excluding the 3 F10 `UniTask` outliers: `~360k`/class across the remaining `35` classes (`13.0M / 35`).
+  - Post-Pass-1 compile check across 5 assemblies: `Data` (0 errors), `Settings` (0 errors), `Storage` (0 errors via `polish apply`), `Remote.Common` (1 clean file `BroadcastSender.cs`), `ChartFormat` (1 clean file `ChartFileErrors.cs`).
 
 ## Skill Development Tracker
 

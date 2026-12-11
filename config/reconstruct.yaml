@@ -9,4 +9,8 @@ reconstruct:
     - SceneTransition
     - ArcCreate.Gameplay
     - ArcCreate.Compose
-  icfAliases: []
+  icfAliases:
+    - native: Result.Ok
+      aliases:
+        - Option.None
+      reason: MSVC /OPT:ICF folds empty Option<T>.None() and Result<T>.Ok() at 0x180cf4950

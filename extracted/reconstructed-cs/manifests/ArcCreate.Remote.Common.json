@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Remote.Common",
+  "count": 4,
+  "classes": [
+    {
+      "fullType": "ArcCreate.Remote.Common.BroadcastReceiver",
+      "path": "ArcCreate/Remote/Common/BroadcastReceiver.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-22-40-809Z-676748d3",
+      "verifiedAt": "2026-12-11T16:39:32.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Remote.Common.FileHoster",
+      "path": "ArcCreate/Remote/Common/FileHoster.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-22-40-809Z-676748d3",
+      "verifiedAt": "2026-12-11T16:39:32.816Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Remote.Common.MessageChannel",
+      "path": "ArcCreate/Remote/Common/MessageChannel.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-22-40-809Z-676748d3",
+      "verifiedAt": "2026-12-11T16:39:32.816Z",
+      "notes": [
+        {
+          "category": "workaround",
+          "message": "IL2CPP native facts require \u0060UniTask.FromException\u0060 to be referenced by the type (it was observed in \u0060MessageChannel$$SetupSender\u0060 because \u0060AsyncUniTaskMethodBuilder.get_Task\u0060 was inlined into the kickoff method). A normal \u0060async UniTask SetupSender\u0060 with \u0060throw new Exception(...)\u0060 compiles to \u0060builder.SetException\u0060, so no \u0060FromException\u0060 call survives in the candidate IL (and the reference source\u0027s manual kickoff code that accesses the builder\u0027s private \u0060runnerPromise\u0060/\u0060ex\u0060 fields cannot compile). Workaround: the failure path constructs the same Exception but propagates it via \u0060await UniTask.FromException(exception)\u0060, which faults the returned task with the identical exception \u2014 observably equivalent to the native throw. Also note the manual state-machine form (\u0060_003C...\u0060 identifiers) is rejected by the artifact check as MangledCompilerName and its private MoveNext is inaccessible from the containing type, so idiomatic \u0060async\u0060/\u0060await\u0060 is used."
+        }
+      ]
+    },
+    {
+      "fullType": "ArcCreate.Remote.Common.MessagePackager",
+      "path": "ArcCreate/Remote/Common/MessagePackager.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-22-40-809Z-676748d3",
+      "verifiedAt": "2026-12-11T16:39:32.816Z",
+      "notes": []
+    }
+  ]
+}

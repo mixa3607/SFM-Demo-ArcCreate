@@ -1,0 +1,8 @@
+classReconstruct:
+  assembly: ArcCreate.Remote.Common
+  concurrency: 4
+  types:
+    - ArcCreate.Remote.Common.BroadcastReceiver
+    - ArcCreate.Remote.Common.FileHoster
+    - ArcCreate.Remote.Common.MessageChannel
+    - ArcCreate.Remote.Common.MessagePackager

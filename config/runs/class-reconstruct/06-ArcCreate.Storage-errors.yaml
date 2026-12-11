@@ -1,0 +1,14 @@
+classReconstruct:
+  assembly: ArcCreate.Storage
+  concurrency: 8
+  types:
+    - ArcCreate.Storage.Database
+    - ArcCreate.Storage.FileImportManager
+    - ArcCreate.Storage.FileStorage
+    - ArcCreate.Storage.GameplayLoader
+    - ArcCreate.Storage.StorageData
+    - ArcCreate.Storage.StorageFileAccessWrapper
+    - ArcCreate.Storage.Data.CharacterStorage
+    - ArcCreate.Storage.Data.PackStorage
+    - ArcCreate.Storage.Data.PlayHistory
+    - ArcCreate.Storage.Data.StorageUnit<T>

@@ -77,6 +77,13 @@ assembly end-to-end before launching large batches:
    cd tools/deno/class-reconstruct
    deno task run --config ../../../config/runs/class-reconstruct/01-<asm>-errors.yaml
    ```
+   - **Between every batch, inspect worker notes** (`notes.json` /
+     `reconstruct_report_note` entries in `runs/<batch>/` and
+     `extracted/reconstructed-cs/manifests/<asm>.json`) as well as any
+     unusually slow or `check-failed` tasks (`stdout.jsonl` / `check.json`).
+     Workers report harness issues, missing `/OPT:ICF` aliases, or false
+     checker rejections via `reconstruct_report_note` — catch and fix these
+     before launching the next batch.
    - Review any `check-failed` classes: check for MSVC `/OPT:ICF` COMDAT
      callee aliases and declare verified aliases in `config/reconstruct.yaml`
      (`reconstruct.icfAliases`), or retry/surgically fix against Hex-Rays.
@@ -86,16 +93,27 @@ assembly end-to-end before launching large batches:
    rm -rf extracted/reconstructed-cs/output
    ./extracted/reconstructed-cs/extract.sh
    ```
-3. **Iterative `dotnet build` gate** (catches hidden Cpp2IL breakages):
+3. **Iterative assembly compile gate** (catches hidden Cpp2IL breakages):
+   Do **not** rely solely on raw `dotnet build` (which triggers false positives
+   like `CS0617` on `[CreateAssetMenu]` due to stripped `DummyDll` setters and
+   `CS0012` on `System, Version=0.0.0.0` across sibling `DummyDll` references).
+   Instead, validate whole-assembly compilation via `Sfm.Tools` `polish apply`
+   with an empty plan (`{"renames":[],"comments":[]}`) and no `--output` (which
+   applies `RestoreStrippedAttributePropertyGetters` and
+   `DesktopAssemblyIdentityComparer.Default` in ~1.5s):
    ```bash
-   dotnet build extracted/reconstructed-cs/output/<asm>/<asm>.csproj -nologo
+   echo '{"renames":[],"comments":[]}' > /tmp/empty-plan.json
+   ./tools/sfm-tools.sh polish apply \
+     --project extracted/reconstructed-cs/output/<asm>/<asm>.csproj \
+     --target extracted/reconstructed-cs/output/<asm>/<any-file.cs> \
+     --plan /tmp/empty-plan.json
    ```
-   - Even files with zero static markers can fail `dotnet build` due to private
-     BCL fields (`CS0122`, e.g. `List<T>.Enumerator._current`) or cross-class
-     `*__BackingField` references (`CS1061`) once a referenced class gets real
-     auto-properties.
+   - Even files with zero static markers can fail compilation due to private
+     BCL fields (`CS0122`, e.g. `List<T>.Enumerator._current`,
+     `UdpClient.m_ClientSocket`) or cross-class `*__BackingField` references
+     (`CS1061`) once a referenced class gets real auto-properties.
    - Add any failing classes to a follow-up `config/runs/class-reconstruct/`
-     batch, re-export, re-materialize, and rebuild until **`0 Error(s)`**.
+     batch, re-export, re-materialize, and re-check until `compileErrors: []`.
 4. **Polish** (`tools/deno/class-polish`):
    ```bash
    cd tools/deno/class-polish
@@ -117,9 +135,13 @@ assembly end-to-end before launching large batches:
 Process assemblies **bottom-up** in dependency order (leaf data/format/utility
 assemblies first, top-level gameplay/UI assemblies last) so cross-assembly
 references compile cleanly at every step:
-- Use `concurrency: 8` for `class-reconstruct` (workers share one private IDA
-  database copy) and `concurrency: 8–24` with `verifyConcurrency: 4` for
-  `class-polish`.
+- **Concurrency & RAM sizing for `class-reconstruct`**: empirical footprint is
+  **`~1.5 GiB` fixed** (`ida-nexus` `~1.23 GiB` + `deno` + `dotnet`) plus
+  **`~350–380 MiB` per concurrent worker**:
+  - `concurrency: 4` → `~3 GiB` free RAM
+  - `concurrency: 8` → `~4.5–5 GiB` free RAM
+  - `concurrency: 16` (recommended default on 16+ GiB hosts) → `~7–8 GiB` free RAM
+  For `class-polish`, use `concurrency: 16–24` with `verifyConcurrency: 4`.
 - Confirm with the operator before launching any single batch expected to run
   longer than 30 minutes.
 - Commit `config/runs/`, `extracted/reconstructed-cs/{overrides,manifests}/`,

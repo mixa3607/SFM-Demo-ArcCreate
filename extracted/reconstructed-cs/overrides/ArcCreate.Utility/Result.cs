@@ -1,15 +1,6 @@
 using System;
-using System.Runtime.CompilerServices;
 
-namespace System.Runtime.CompilerServices
-{
-	[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Field | AttributeTargets.Event)]
-	internal sealed class SpecialNameAttribute : Attribute
-	{
-	}
-}
-
-[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-11T17-38-05-550Z-bbd69f54", Notes = 2)]
+[Sfm.Reconstruction(Model = "audit-verified/surgical-fix", Run = "2026-12-11T17-38-05-550Z-bbd69f54", Notes = 2)]
 public readonly struct Result<T, E> where E : class
 {
 	public readonly T Value;
@@ -26,14 +17,12 @@ public readonly struct Result<T, E> where E : class
 		Error = error;
 	}
 
-	[SpecialName]
-	public static Result<T, E> op_Implicit(T value)
+	public static implicit operator Result<T, E>(T value)
 	{
 		return new Result<T, E>(value, null);
 	}
 
-	[SpecialName]
-	public static Result<T, E> op_Implicit(E error)
+	public static implicit operator Result<T, E>(E error)
 	{
 		return new Result<T, E>(default(T), error);
 	}
@@ -100,8 +89,7 @@ public readonly struct Result<E> where E : class
 		Error = error;
 	}
 
-	[SpecialName]
-	public static Result<E> op_Implicit(E error)
+	public static implicit operator Result<E>(E error)
 	{
 		return new Result<E>(error);
 	}

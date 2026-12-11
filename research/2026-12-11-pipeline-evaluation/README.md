@@ -120,6 +120,21 @@ Observations are recorded separately from hypotheses and recommendations.
   3. **`async`/`await` syntax vs emitted IL (recurring from F10)**: Confirmed on 5 more classes (`I18n`, `CreditsView`, `ExternalAudioClip`, `ExternalSprite`, `ExternalTexture`, burning `~8.4M` tok combined).
   4. **Inlined BCL `LinkedList` exception strings (`LRUCache<K, V>`)**: `NativeFactsVerifier` required BCL-inlined `LinkedList` error literals; also `[MethodImpl(MethodImplOptions.Synchronized)]` was unavailable in the compile harness reference set.
 
+### F14 — `class-polish` / `polish apply` skips baseline compilation on empty plans, causing silent token burn on broken baselines (Stage 2)
+- **Observation**: When a baseline assembly in `extracted/reconstructed-cs/output/<asm>/` has `[before]` compile errors, `sfm-tools polish apply` with an empty plan (`{"renames":[],"comments":[]}`) short-circuits to `passed: true, compileErrors: [], checkedTypes: 0` without compiling the project. Consequently, `class-polish` launches all workers without checking baseline compilability; every non-empty rename/comment proposal fails verification (`[before] CS0012/CS0029`), workers retry up to 5 times, and either fall back to empty plans (`0` renames, `0` comments!) or fail with `VERIFY-FAILED`.
+- **Evidence**: Across `ArcCreate.Storage` (`2.08M` tok), `ArcCreate.Utility` (`8.15M` tok), and `ArcCreate.Gameplay` (`30.92M` tok), `class-polish` burned **`41.15M` tokens** and `~23 min` producing **`0` renames and `0` comments** (`1,095` rejected attempts) before the bug was spotted and `ArcCreate.Compose` was cancelled mid-run. By contrast, the 5 assemblies without `[before]` errors (`Data`, `Remote.Common`, `Settings`, `ChartFormat`, `SceneTransition`) passed `83/83` cleanly in `221s` total (`3.09M` tok, `41` renames, `279` comments).
+- **Toolkit recommendation**: `class-polish` must run a 1-second baseline compile preflight at batch startup and abort with exit code `2` if `[before]` has any compile errors.
+
+### F15 — `DummyDll` `System, Version=0.0.0.0, PublicKeyToken=null` refs cause `CS0012` in both `Sfm.Tools polish` and `Sfm.Tools lower` (Stage 2 hard blocker)
+- **Observation**: `Il2CppDumper` emits `AssemblyRef` entries to `System` with `Version=0.0.0.0, PublicKeyToken=null`. Both `Polish/ProjectLoader.cs` and `Lower/CSharpLowerService.cs` load `.NET 10` strong-named BCL reference assemblies (`System, Version=4.0.0.0, PublicKeyToken=b77a5c561934e089`) while skipping `DummyDll/System.dll`. `DesktopAssemblyIdentityComparer.Default` does not unify `PublicKeyToken=null` with `b77a5c561934e089`, causing `CS0012` whenever any referenced `DummyDll` exposes `System.Uri` (`UnityWebRequestModule`, `ArcCreate.ChartFormat`) or `System.Net.IPAddress` (`ArcCreate.Remote.Common`).
+- **Evidence**:
+  - `ArcCreate.Storage`: 7 `[before]` errors (`CS0012` on `Uri` in `StorageFileAccessWrapper`, `GameplayLoader`, `StorageData`); `./tools/sfm-tools.sh lower` also failed with `passed: false, semanticErrors: 7` (same `CS0012`).
+  - `ArcCreate.Utility`: 3 `CS0012` on `Uri` + `CS0029` in `StringParser.cs` (from F13 `op_Implicit` bug).
+  - `ArcCreate.Gameplay`: 15 `CS0012`/`CS1503` on `Uri` (`HitsoundService`, `GameplayData`, `Scene`).
+  - `ArcCreate.Compose`: 5 `CS0012` on `Uri` / `IPAddress` (`RawEditorFileAccess`, `ImageFileSelectField`, `RemoteService`).
+- **Impact**: Hard-blocks both `class-polish` and `extracted/lowered-cs/extract.sh` on any Unity game using `System.Uri` or `System.Net.IPAddress` across assemblies or via `UnityWebRequest`. Requires normalizing `Version=0.0.0.0, PublicKeyToken=null` BCL refs (or a custom `AssemblyIdentityComparer`) in `Sfm.Tools`.
+- **Resolution in this run**: Added `CandidateCompiler.NormalizeBclAssemblyReferences(ModuleDefinition)` and wired it in both `Polish/ProjectLoader.cs` and `Lower/CSharpLowerService.cs` (plus skipped `DummyDll/System.dll` in `CSharpLowerService.cs`), and restored real `public static implicit operator` on `Option.cs`, `Result.cs`, and `TextSpan.cs` (`audit-verified/surgical-fix`).
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup

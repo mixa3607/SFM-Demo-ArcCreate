@@ -1,6 +1,6 @@
 using System;
 
-[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-11T17-38-05-550Z-bbd69f54", Notes = 1)]
+[Sfm.Reconstruction(Model = "audit-verified/surgical-fix", Run = "2026-12-11T17-38-05-550Z-bbd69f54", Notes = 1)]
 public readonly struct Option<T>
 {
 	public readonly bool HasValue;
@@ -13,7 +13,7 @@ public readonly struct Option<T>
 		HasValue = hasValue;
 	}
 
-	public static Option<T> op_Implicit(T value)
+	public static implicit operator Option<T>(T value)
 	{
 		return Some(value);
 	}

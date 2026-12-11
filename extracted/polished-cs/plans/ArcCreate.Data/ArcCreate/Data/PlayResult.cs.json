@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "PlayResult",
+      "method": "get_Score",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "pointsPerNote",
+      "line": 70
+    },
+    {
+      "type": "PlayResult",
+      "method": "get_Grade",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "score",
+      "line": 113
+    },
+    {
+      "type": "PlayResult",
+      "method": "get_Grade",
+      "parameterTypes": [],
+      "old": "num2",
+      "new": "pointsPerNote",
+      "line": 116
+    },
+    {
+      "type": "PlayResult",
+      "method": "get_FormattedScore",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "pointsPerNote",
+      "line": 142
+    },
+    {
+      "type": "PlayResult",
+      "method": "FormatScore",
+      "parameterTypes": [
+        "double"
+      ],
+      "old": "num",
+      "new": "roundedScore",
+      "line": 155
+    },
+    {
+      "type": "PlayResult",
+      "method": "FormatScore",
+      "parameterTypes": [
+        "double"
+      ],
+      "old": "text",
+      "new": "digits",
+      "line": 156
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayResult",
+      "name": "PlayResult",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persisted record of one play session, holding timing-judgement counts, gauge values, and derived Score/Grade/ClearResult."
+    },
+    {
+      "target": "method",
+      "type": "PlayResult",
+      "name": null,
+      "method": "FormatScore",
+      "parameterTypes": [
+        "double"
+      ],
+      "summary": "Rounds the score and formats it zero-padded to eight digits with apostrophe separators every three digits (e.g. 10\u0027000\u0027000)."
+    }
+  ]
+}

@@ -93,13 +93,17 @@ After extraction finishes, query both SQLite indexes (read-only):
    - Check `extracted/decompiled-cs/output/extract.log` for major decompilation
      error counts.
 
-## 4. Large-artifact commit gate & exit check
+## 4. Large-artifact storage choice & exit check
 
-1. Check sizes of tracked LFS artifacts (`extracted/ida-db/output/GameAssembly.dll.i64`
+1. Check sizes of heavy Stage 1 outputs (`extracted/ida-db/output/GameAssembly.dll.i64`
    can be 500 MB–1 GB+; `bepinex-libs/output.tar` via `sfm-tools lfs pack` can
-   be 50–100 MB). Per `AGENTS.md`, **ask the operator before committing >50 MB**
-   (or agree whether to gitignore locally reproducible heavy binaries like
-   `GameAssembly.dll.i64`).
+   be 50–100 MB). Choose one of two modes with the operator (per `AGENTS.md`,
+   always confirm before committing >50 MB):
+   - **Mode A (Git LFS)**: commit `.i64` / `output.tar` to Git LFS to save
+     ~15–25 min on fresh clones or recovery.
+   - **Mode B (Gitignore + local `.bak`)**: add `/output/` to
+     `extracted/ida-db/.gitignore` and rely on local `GameAssembly.dll.i64.bak`
+     (re-running `./extracted/ida-db/extract.sh` on a fresh clone).
 2. Mark all Stage 1a and Stage 1b items done in `STATUS.md`.
 3. Report exact per-step durations, assembly/type counts, shader counts, and
    proposed `config/reconstruct.yaml` `userAssemblies` to the operator before

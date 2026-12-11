@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClearResult",
+      "name": "ClearResult",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered outcome of a play, ranked from Fail upward through Clear, combo/all-hit milestones, to Max (all max judgements); the stored values are comparable ranks."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "Unknown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returned by PlayResult.ClearResult when the chart has no notes."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "Max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Every note judged Max (highest per-note judgement), ranking above AllPerfect."
+    }
+  ]
+}

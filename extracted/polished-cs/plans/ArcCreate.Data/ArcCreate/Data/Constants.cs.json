@@ -1,0 +1,30 @@
+{
+  "renames": [
+    {
+      "type": "Constants",
+      "method": "get_AndroidVersionCode",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "sdkInt",
+      "line": 31
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Constants",
+      "name": "Constants",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global gameplay tuning constants plus a lazily cached Android SDK version code."
+    },
+    {
+      "target": "property",
+      "type": "Constants",
+      "name": "AndroidVersionCode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reads android.os.Build$VERSION.SDK_INT on first access and caches it in androidVersionCode."
+    }
+  ]
+}

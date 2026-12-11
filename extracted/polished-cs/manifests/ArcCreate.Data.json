@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Data",
+  "count": 11,
+  "withEditsCount": 11,
+  "files": [
+    {
+      "relativePath": "ArcCreate/Data/ChartSettings.cs",
+      "primaryType": "ArcCreate.Data.ChartSettings",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/ChartSettings.cs.json",
+      "renames": 8,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:33.374Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/ClearResult.cs",
+      "primaryType": "ArcCreate.Data.ClearResult",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/ClearResult.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:10.858Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/ClearResultUtility.cs",
+      "primaryType": "ArcCreate.Data.ClearResultUtility",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/ClearResultUtility.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:12.095Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/ColorSettings.cs",
+      "primaryType": "ArcCreate.Data.ColorSettings",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/ColorSettings.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:22.125Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/Constants.cs",
+      "primaryType": "ArcCreate.Data.Constants",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/Constants.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:30.766Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/EditorProjectSettings.cs",
+      "primaryType": "ArcCreate.Data.EditorProjectSettings",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/EditorProjectSettings.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:40.583Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/Grade.cs",
+      "primaryType": "ArcCreate.Data.Grade",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/Grade.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:38.666Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/PlayResult.cs",
+      "primaryType": "ArcCreate.Data.PlayResult",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/PlayResult.cs.json",
+      "renames": 6,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:53.421Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/ProjectSettings.cs",
+      "primaryType": "ArcCreate.Data.ProjectSettings",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/ProjectSettings.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:16:06.907Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/SkinSettings.cs",
+      "primaryType": "ArcCreate.Data.SkinSettings",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/SkinSettings.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:59.582Z"
+    },
+    {
+      "relativePath": "ArcCreate/Data/Timestamp.cs",
+      "primaryType": "ArcCreate.Data.Timestamp",
+      "planPath": "plans/ArcCreate.Data/ArcCreate/Data/Timestamp.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T16-14-53-230Z-e9976dea",
+      "verifiedAt": "2026-12-11T16:15:57.715Z"
+    }
+  ]
+}

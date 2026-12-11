@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinSettings",
+      "name": "SkinSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-chart skin configuration naming the skin assets used for sides, notes, particles, tracks, accents, and single-line arcs; cloned together with its ChartSettings owner."
+    },
+    {
+      "target": "method",
+      "type": "SkinSettings",
+      "name": null,
+      "method": "Clone",
+      "parameterTypes": [],
+      "summary": "Creates a shallow copy so edited chart skin settings do not mutate the shared original instance."
+    }
+  ]
+}

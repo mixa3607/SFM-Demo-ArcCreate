@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorProjectSettings",
+      "name": "EditorProjectSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-only project state persisted alongside ProjectSettings, holding the last publish form values and timestamp markers."
+    },
+    {
+      "target": "property",
+      "type": "EditorProjectSettings",
+      "name": "Timestamps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timestamp markers grouped by chart, reused by the editor timeline."
+    }
+  ]
+}

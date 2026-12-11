@@ -1,0 +1,5 @@
+classPolish:
+  assembly: ArcCreate.Data
+  concurrency: 4
+  verifyConcurrency: 2
+  all: true

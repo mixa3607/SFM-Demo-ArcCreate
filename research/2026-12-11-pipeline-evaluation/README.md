@@ -28,7 +28,7 @@ For each stage we record:
 | **Stage 0 — Baseline & Vendor Setup** | `done (except game.local.yaml)` | `2026-12-11T20:24:32+05:00` | `2026-12-11T20:27:42+05:00` | `3m 10s` (active) | 1 orchestrator turn, ~15 tool calls, $0 external API | 1 decision (`fetch.sh` + `.gitignore` vs LFS), ~1 min | `original/fetch.sh`, `original/manifest.json` (69 files / 183 MB), `game.yaml`, 5 core `vendor/*` installed |
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
-| **Stage 2 — Source Loop** | `pending` | — | — | — | — | — | `reconstructed-cs`, `polished-cs`, `lowered-cs` |
+| **Stage 2 — Source Loop** | `in_progress (pilot done)` | `2026-12-11T21:08:27+05:00` | — | `7m 53s` (pilot `ArcCreate.Data`) | 3 reconstruct runs (`4` classes, `571k` tok) + 1 polish run (`11` files, `284k` tok) + 1 `batch.ts` fix | 3 decisions (`ida-db` gitignore, open-source exclusion mode, `config/runs/` persistence + 300k/class budget rule) | `ArcCreate.Data` end-to-end (`reconstructed-cs` + `polished-cs` + `lowered-cs` 0 errors) |
 | **Hard-Lock #2 — Unity Handoff** | `pending` | — | — | — | — | — | Freeze tag, `unity-project/sources` |
 | **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
 | **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
@@ -75,6 +75,22 @@ Observations are recorded separately from hypotheses and recommendations.
 - **Observation**: Leaving `game.local.yaml` as a manual "copy from example" instruction caused Stage 1b (`bepinex-libs`) to run before `profiles.localDir` was set, directly triggering F04.
 - **Resolution in this run**: Ran an interactive 4-question setup prompt (`ask_question`, `2m 17s` operator time) inspecting available NTFS drives (`df -h /mnt/[a-z]`), generating `game.local.yaml` with `sk-replace-me` secret placeholders, and immediately recorded this interview flow in `sfm-stage0-onboarding`.
 
+### F07 — `class-reconstruct` crashes on pure-`.asmdef` games even when `classReconstruct.assembly` is set (Stage 2)
+- **Observation**: Running `deno task run --set classReconstruct.assembly=ArcCreate.Data ...` exited with code `2`: `No such file or directory (os error 2): realpath '.../extracted/decompiled-cs/output/cpp2il/Assembly-CSharp'`.
+- **Evidence**: `tools/deno/class-reconstruct/batch.ts:159` called `readGameLayout()` with no overrides, which caused `tools/deno/mcp-reconstruct/config.ts:178` to run `Deno.realPath` on the default `mcpReconstruct.assembly` (`Assembly-CSharp`) before `batch.ts:161` substituted the configured `assembly`.
+- **Resolution in this run**: Passed `{ overrides: [["mcpReconstruct.assembly", assembly]] }` to `readGameLayout(...)` in `tools/deno/class-reconstruct/batch.ts`. Verified `deno task check` passed and `ArcCreate.Data` pilot started cleanly.
+
+### F08 — Triage for "errors-first" reconstruction requires both `measure.py` patterns and iterative `dotnet build` (Stage 2)
+- **Observation**: Grepping only for `IL_` labels missed `ArcCreate.Data.ColorSettings` (which had `Cpp2ILHelpers.NoteDecompilerIssue` + `_002Ector()` with zero `IL_` labels) and `ArcCreate.Data.ProjectSettings` (which had zero structural markers in `measure.py`, yet failed `dotnet build` on `net10.0` + `DummyDll` due to private `List<T>.Enumerator._current` (`CS0122`) and cross-class references to `ChartSettings.*__BackingField` (`CS1061`) once `ChartSettings` was reconstructed with real auto-properties).
+- **Evidence**:
+  - `vendor/cpp2il/sources/utils/measure.py --report-only` ran across all 9 first-party assemblies in ~10s and exposed `7,083` `NoteDecompilerIssue`, `2,036` `goto_IL`, and `699` silent corruptions (including `ArcCreate.Compose`: `232/233` Roslyn-clean against Cpp2IL DLLs despite `3,034` `NoteDecompilerIssue` and `268` silent corruptions!).
+  - `dotnet build` on materialized `extracted/reconstructed-cs/output/ArcCreate.Data/ArcCreate.Data.csproj` immediately caught `ColorSettings.cs` (1 error) and then `ProjectSettings.cs` (5 errors) in `1.7s`; after reconstructing those 4 classes out of 11, `dotnet build` succeeded with `0 Warning(s), 0 Error(s)`.
+- **Skill / Toolkit takeaway**: The authoritative Stage 2 errors-first loop is: (1) run `measure.py --report-only` for assembly-wide health + per-file scan of all 16 structural/semantic corruption patterns (`+ _002Ector`), (2) reconstruct dirty classes, (3) materialize `reconstructed-cs/extract.sh` and run `dotnet build` to catch hidden `CS0122`/`CS1061` (`Enumerator._current` / `*__BackingField`) files, repeating until 0 compile errors.
+
+### F09 — Run configs should be persisted under `config/runs/` (Stage 2 UX)
+- **Observation**: `tools/deno/class-reconstruct/runs/` and `tools/deno/class-polish/runs/` are gitignored, so passing ad-hoc `--set` CLI flags loses batch history in Git.
+- **Resolution in this run**: Adopted `config/runs/class-reconstruct/*.yaml` and `config/runs/class-polish/*.yaml` passed via `--config <path>` and committed alongside `overrides/`, `plans/`, and `manifests/`.
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup
@@ -101,13 +117,33 @@ Observations are recorded separately from hypotheses and recommendations.
   - `ArcCreate.Compose` (230 `.cs`, 120 w/ `IL_`), `ArcCreate.Gameplay` (234, 99), `ArcCreate.Utility` (92, 52), `ArcCreate.ChartFormat` (26, 6), `SceneTransition` (23, 12), `ArcCreate.Storage` (15, 10), `ArcCreate.Settings` (13, 1), `ArcCreate.Data` (11, 2), `ArcCreate.Remote.Common` (10, 4), `Assembly-CSharp-firstpass` (1 `Crystal/SafeArea.cs`, 1).
 - Post-Stage-1 `./tools/doctor.sh`: `0 failed, 2 warnings`.
 
+### Stage 2 — Source Loop (Pilot: `ArcCreate.Data`)
+- Started: `2026-12-11T21:08:27+05:00`, pilot completed: `2026-12-11T21:16:20+05:00` (`7m 53s` including F07 fix and triage).
+- Third-party vs first-party audit (`31` non-engine assemblies in `il2cpp.sqlite`):
+  - **9 primary game assemblies** (`config/reconstruct.yaml`): `ArcCreate.Data`, `ArcCreate.Remote.Common`, `ArcCreate.Settings`, `ArcCreate.Storage`, `ArcCreate.ChartFormat`, `SceneTransition`, `ArcCreate.Utility`, `ArcCreate.Gameplay`, `ArcCreate.Compose` (`654` `.cs` files = `389` static-dirty + `172` clean class/struct + `93` enum/interface).
+  - **22 third-party/open-source/UPM/NuGet assemblies** (excluded from Stage 2 under Mode 1; to be wired via UPM/NuGet/plugins at Stage 3): `Unity.TextMeshPro`, `Unity.Postprocessing.Runtime`, `Newtonsoft.Json`, `UniTask`, `DOTween` + `Demigiant.DOTween`, `NAudio` (`1.8.4.0`), `MoonSharp.Interpreter` (`2.0.0.0`), `YamlDotNet`, `UltraLiteDB` (`1.4.2.0`), `Jace` (`1.0.0.0`), `DynamicPanels.Runtime`, `SimpleFileBrowser.Runtime`, `NativeFilePicker.Runtime`, `SFB.Runtime`, `ShellFileDialogs`, `Tayx.Graphy`, `Kyub.EmojiSearch`, `UIGradient`, `MaterialIcon`, `ColorPicker`, `Assembly-CSharp-firstpass` (`Crystal/SafeArea.cs`).
+- `measure.py --report-only` baseline scorecard across all 9 primary assemblies (~10s total):
+  - `681` scored files (`632/681` Roslyn-clean against Cpp2IL DLLs), `7,083` `NoteDecompilerIssue`, `2,036` `goto_IL`, `434` Roslyn errors, `699` silent corruptions (`discarded_out`, `empty_if`, `null_init_deref`, `null_receiver_call`, `ptr_deref_cast`, `unsafe_as`, `const_cond_branch`, `missing_method_throw`).
+- `ArcCreate.Data` end-to-end pilot (`opencode-go/deepseek-v4.1-flash`):
+  - `class-reconstruct` (`#high`, 4/11 classes):
+    - `ChartSettings`: `119.3s`, `9` steps, `189,809` tokens (`144,896` cache_read)
+    - `PlayResult`: `112.0s`, `13` steps, `227,116` tokens (`192,768` cache_read)
+    - `ColorSettings`: `60.0s`, `9` steps, `96,901` tokens (`76,032` cache_read)
+    - `ProjectSettings`: `35.5s`, `6` steps, `57,407` tokens (`43,008` cache_read)
+    - **Subtotal reconstruct**: `4/4 passed`, `571,233` tokens (`~142.8k` avg/class; matches ~`300k` budget planning rule once larger classes are included).
+  - `reconstruct export` + `reconstructed-cs/extract.sh` + `dotnet build`: `0 Warning(s), 0 Error(s)` (`1.86s`).
+  - `class-polish` (`#low`, `11/11` files, concurrency `4` / verify `2`): `74s`, `11/11 passed`, `15/15` renames, `33` XML comments, `284,023` total tokens (`~25.8k` avg/file — ~6–10x cheaper than `reconstruct`).
+  - `polish export` + `polished-cs/extract.sh`: `passed: true`, `0` compile errors, `0` IL diffs (`14` types, `170` methods, `1,380` IL instructions in `1.9s`).
+  - `lowered-cs/extract.sh`: `passed: true`, `12/12` files lowered to C# `9.0`, `0` syntax/semantic errors.
+
 ## Skill Development Tracker
 
 | Skill | Target Stage | Status | Notes |
 | --- | --- | --- | --- |
 | `sfm-pipeline` | Entry point / orchestrator | `drafted` | `.agents/skills/sfm-pipeline/SKILL.md` |
 | `sfm-stage0-onboarding` | Stage 0 | `refined` | `.agents/skills/sfm-stage0-onboarding/SKILL.md` (added interactive `game.local.yaml` questionnaire + NTFS requirement) |
-| `sfm-stage1-extraction` | Stage 1a + 1b | `drafted` | `.agents/skills/sfm-stage1-extraction/SKILL.md` (4-wave schedule, IDA exclusivity, NTFS guard, LFS gate, `.asmdef` triage) |
+| `sfm-stage1-extraction` | Stage 1a + 1b | `refined` | `.agents/skills/sfm-stage1-extraction/SKILL.md` (4-wave schedule, IDA exclusivity, NTFS guard, LFS vs gitignore+`.bak`, `.asmdef` triage) |
+| `sfm-stage2-source-loop` | Stage 2 | `drafted` | `.agents/skills/sfm-stage2-source-loop/SKILL.md` (open-source exclusion vs full run, `300k`/class budget warning, `config/runs/`, `measure.py` + `dotnet build` errors-first loop) |
 | `sfm-stage2-source-loop` | Stage 2 | `planned` | `class-reconstruct`, `icfAliases`, `class-polish`, `lowered-cs` |
 | `sfm-unity-handoff` | Hard-Lock #2 | `planned` | Freeze tag, `unity-project-bootstrap`, submodule pin, first Unity compile |
 | `sfm-stage3-unity-recovery` | Stage 3a | `planned` | Shaders (`3dmigoto`), assets/scenes, parity audit, `StandaloneWindows64` build |

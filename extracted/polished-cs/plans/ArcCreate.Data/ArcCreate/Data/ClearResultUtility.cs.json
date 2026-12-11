@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClearResultUtility",
+      "name": "ClearResultUtility",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides display-label helpers for clear-result grades."
+    },
+    {
+      "target": "method",
+      "type": "ClearResultUtility",
+      "name": null,
+      "method": "GetText",
+      "parameterTypes": [
+        "Grade"
+      ],
+      "summary": "Returns the short display label for a grade, falling back to \u0022D\u0022 for any unrecognized value."
+    }
+  ]
+}

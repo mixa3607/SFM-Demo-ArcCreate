@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorSettings",
+      "name": "ColorSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-chart color overrides, deep-cloned by ChartSettings.Clone so callers can edit colors without mutating the source chart."
+    },
+    {
+      "target": "property",
+      "type": "ColorSettings",
+      "name": "Trace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color value used for trace rendering."
+    },
+    {
+      "target": "property",
+      "type": "ColorSettings",
+      "name": "Shadow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color value used for shadow rendering."
+    },
+    {
+      "target": "property",
+      "type": "ColorSettings",
+      "name": "Arc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered color values applied to normal arcs."
+    },
+    {
+      "target": "property",
+      "type": "ColorSettings",
+      "name": "ArcLow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered color values applied to low arcs."
+    }
+  ]
+}

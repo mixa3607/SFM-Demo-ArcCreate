@@ -1,0 +1,5 @@
+classReconstruct:
+  assembly: ArcCreate.Data
+  concurrency: 1
+  types:
+    - ArcCreate.Data.ProjectSettings

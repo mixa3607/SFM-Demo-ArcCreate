@@ -1,4 +1,12 @@
 reconstruct:
   userAssemblies:
-    - Assembly-CSharp
+    - ArcCreate.Data
+    - ArcCreate.ChartFormat
+    - ArcCreate.Remote.Common
+    - ArcCreate.Settings
+    - ArcCreate.Utility
+    - ArcCreate.Storage
+    - SceneTransition
+    - ArcCreate.Gameplay
+    - ArcCreate.Compose
   icfAliases: []

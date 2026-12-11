@@ -1,0 +1,6 @@
+classReconstruct:
+  assembly: ArcCreate.Data
+  concurrency: 2
+  types:
+    - ArcCreate.Data.ChartSettings
+    - ArcCreate.Data.PlayResult

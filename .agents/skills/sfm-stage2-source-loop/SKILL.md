@@ -1,0 +1,135 @@
+---
+name: sfm-stage2-source-loop
+description: >-
+  Execute Stage 2 (Source Loop: class-reconstruct, class-polish, and lowered-cs)
+  of the SFM pipeline. Covers assembly selection (open-source exclusion vs full
+  run), token/cost budgeting (~300k tokens/class), Cpp2IL measure.py + dotnet
+  build errors-first triage, persisted batch configs under config/runs/, and
+  verification gates.
+---
+
+# SFM Stage 2 — Source Loop (`reconstruct` → `polish` → `lower`)
+
+Recover compiling, IL2CPP-verified, clean C# sources targeting `game.langVersion`
+from Stage 1 decompiled outputs before **Hard-Lock #2 (Unity Handoff)**.
+
+## 1. Choose assembly scope with the operator
+
+Inspect all non-Unity/non-BCL assemblies in `extracted/il2cpp-metadata/output/il2cpp.sqlite`
+and their `Properties/AssemblyInfo.cs` versions, then agree on one of two modes:
+
+- **Mode 1 (Recommended — Exclude open-source / UPM / NuGet packages)**:
+  Identify third-party libraries (UPM packages, NuGet DLLs, known MIT Unity
+  plugins, Asset Store binaries) and record them for Stage 3
+  (`config/unity-project-bootstrap.yaml`). Reconstruct only first-party game
+  assemblies and proprietary/unidentified plugins.
+- **Mode 2 (Full run)**: Reconstruct all non-engine assemblies without hunting
+  down upstream packages.
+
+Write the final target list into `config/reconstruct.yaml` under
+`reconstruct.userAssemblies` so cross-assembly IL2CPP mangled types resolve.
+
+## 2. Quality triage & operator budget approval (mandatory)
+
+1. Run Cpp2IL's quality analyzer (`vendor/cpp2il/sources/utils/measure.py --report-only`)
+   per target assembly to obtain a macro scorecard (`NoteDecompilerIssue`,
+   `goto_IL`, silent semantic corruption like `null_init_deref` / `discarded_out` /
+   `ptr_deref_cast`, and Roslyn clean count).
+2. Scan each target assembly per file for Cpp2IL/ILSpy artifacts:
+   - `NoteDecompilerIssue` / `Cpp2ILHelpers`
+   - `goto IL_xxxx` / `//IL_xxxx` / `IL_xxxx:`
+   - `_002Ector`
+   - `DecompilerException` / `Error decompiling`
+   - Silent corruption patterns from `measure.py` (`discarded_out`,
+     `empty_if`, `null_init_deref`, `null_receiver_call`, `ptr_deref_cast`,
+     `unsafe_as`, `const_cond_branch`, `missing_method_throw`, `dead_nullref`,
+     `find_entry`)
+3. **Budget disclosure before calling paid APIs**:
+   - Warn the operator that `class-reconstruct` consumes on average **~300k
+     tokens per class** (combined input + cache read + reasoning + output;
+     smaller data classes ~60–230k, larger gameplay/UI classes 300k+).
+   - Quote `target_classes × 300k` total tokens for the planned pass and
+     **recommend setting a spend limit on the API key** in `game.local.yaml`.
+   - Recommend the **errors-first policy**: reconstruct classes with
+     errors/artifacts first (plus any compile-broken classes caught by
+     `dotnet build`), treating already-clean classes as an optional second pass.
+     Apply the same policy to `class-polish` (noting that `class-polish` uses
+     ~10x fewer tokens — ~25k tokens/file — so polishing whole assemblies is
+     usually cheap).
+
+## 3. Persist batch configs under `config/runs/`
+
+Because `tools/deno/class-*/runs/` is gitignored, **always save every batch
+configuration as a committed YAML file** under:
+- `config/runs/class-reconstruct/<NN>-<assembly>-<batch>.yaml`
+- `config/runs/class-polish/<NN>-<assembly>[-<batch>].yaml`
+
+Launch workers strictly with `--config <path>` instead of ad-hoc `--set` flags
+so the exact reconstruction history is preserved in Git.
+
+## 4. Run a single-assembly pilot first
+
+On a new game (especially modular `.asmdef` games), run the **smallest** target
+assembly end-to-end before launching large batches:
+
+1. **Reconstruct** (`tools/deno/class-reconstruct`):
+   ```bash
+   cd tools/deno/class-reconstruct
+   deno task run --config ../../../config/runs/class-reconstruct/01-<asm>-errors.yaml
+   ```
+   - Review any `check-failed` classes: check for MSVC `/OPT:ICF` COMDAT
+     callee aliases and declare verified aliases in `config/reconstruct.yaml`
+     (`reconstruct.icfAliases`), or retry/surgically fix against Hex-Rays.
+2. **Export & materialize `reconstructed-cs`**:
+   ```bash
+   ./tools/sfm-tools.sh reconstruct export --assembly <asm>
+   rm -rf extracted/reconstructed-cs/output
+   ./extracted/reconstructed-cs/extract.sh
+   ```
+3. **Iterative `dotnet build` gate** (catches hidden Cpp2IL breakages):
+   ```bash
+   dotnet build extracted/reconstructed-cs/output/<asm>/<asm>.csproj -nologo
+   ```
+   - Even files with zero static markers can fail `dotnet build` due to private
+     BCL fields (`CS0122`, e.g. `List<T>.Enumerator._current`) or cross-class
+     `*__BackingField` references (`CS1061`) once a referenced class gets real
+     auto-properties.
+   - Add any failing classes to a follow-up `config/runs/class-reconstruct/`
+     batch, re-export, re-materialize, and rebuild until **`0 Error(s)`**.
+4. **Polish** (`tools/deno/class-polish`):
+   ```bash
+   cd tools/deno/class-polish
+   deno task run --config ../../../config/runs/class-polish/01-<asm>.yaml
+   ./tools/sfm-tools.sh polish export --assembly <asm>
+   rm -rf extracted/polished-cs/output
+   ./extracted/polished-cs/extract.sh
+   ```
+   Confirm `passed: true`, `compileErrors: []`, and `ilDiffs: []`.
+5. **Lower to `game.langVersion`**:
+   ```bash
+   rm -rf extracted/lowered-cs/output
+   ./extracted/lowered-cs/extract.sh
+   ```
+   Confirm `passed: true`, `syntaxErrors: 0`, and `semanticErrors: 0`.
+
+## 5. Scale across remaining assemblies (dependency order)
+
+Process assemblies **bottom-up** in dependency order (leaf data/format/utility
+assemblies first, top-level gameplay/UI assemblies last) so cross-assembly
+references compile cleanly at every step:
+- Use `concurrency: 8` for `class-reconstruct` (workers share one private IDA
+  database copy) and `concurrency: 8–24` with `verifyConcurrency: 4` for
+  `class-polish`.
+- Confirm with the operator before launching any single batch expected to run
+  longer than 30 minutes.
+- Commit `config/runs/`, `extracted/reconstructed-cs/{overrides,manifests}/`,
+  and `extracted/polished-cs/{plans,manifests}/` incrementally per assembly.
+
+## 6. Stage 2 exit check
+
+1. All target assemblies compile cleanly in `extracted/reconstructed-cs/output/`,
+   pass IL-equivalent polishing in `extracted/polished-cs/output/`, and lower
+   with 0 errors to `game.langVersion` in `extracted/lowered-cs/output/`.
+2. Mark `reconstructed-cs`, `polished-cs`, and `lowered-cs` checked in
+   `STATUS.md`.
+3. Hand off to `sfm-unity-handoff` (**Hard-Lock #2**).

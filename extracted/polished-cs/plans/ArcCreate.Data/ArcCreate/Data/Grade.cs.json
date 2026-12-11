@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Grade",
+      "name": "Grade",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Score grade tiers where each member\u0027s numeric value is the minimum total score required to earn it (D=0, Unknown=-1 for unranked)."
+    }
+  ]
+}

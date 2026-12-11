@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Timestamp",
+      "name": "Timestamp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A timing/message entry persisted in EditorProjectSettings.Timestamps, keyed per package name."
+    }
+  ]
+}

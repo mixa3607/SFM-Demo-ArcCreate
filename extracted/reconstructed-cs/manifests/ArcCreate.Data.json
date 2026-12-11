@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Data",
+  "count": 4,
+  "classes": [
+    {
+      "fullType": "ArcCreate.Data.ChartSettings",
+      "path": "ArcCreate/Data/ChartSettings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-09-02-487Z-d42e9328",
+      "verifiedAt": "2026-12-11T16:11:10.238Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.ColorSettings",
+      "path": "ArcCreate/Data/ColorSettings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-12-16-576Z-7999e325",
+      "verifiedAt": "2026-12-11T16:13:24.736Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.PlayResult",
+      "path": "ArcCreate/Data/PlayResult.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-09-02-487Z-d42e9328",
+      "verifiedAt": "2026-12-11T16:11:10.238Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Data.ProjectSettings",
+      "path": "ArcCreate/Data/ProjectSettings.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T16-13-47-050Z-187004a5",
+      "verifiedAt": "2026-12-11T16:14:30.664Z",
+      "notes": []
+    }
+  ]
+}

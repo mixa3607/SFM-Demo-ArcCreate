@@ -37,5 +37,5 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 3 — Ongoing Work
 
-- [ ] **Unity project** (`unity-project/sources`) — active development in standalone Git LFS repository
-- [ ] **Runtime mods & profiles** (`mods/`, `profiles/`) — active development (independent of Unity handoff)
+- [x] **Unity project** (`unityProject.localDir`, orphan branch `unity-project`) — all 42 custom shaders recovered (`0` errors), 10 dynamic TMP fonts fixed, `StandaloneWindows64` built & smoke-tested (`0` startup errors)
+- [x] **Runtime mods & profiles** (`mods/`, `profiles/`) — `UnityExplorer` + `Sfm.Mods.ConfigReloader` + `Sfm.Mods.ComposeTweaks` verified live on `profiles/compose-tweaks` (NTFS)

@@ -4,6 +4,9 @@
     <File Path="Directory.Build.props" />
     <File Path="Directory.Build.targets" />
   </Folder>
+  <Folder Name="/Mods.ComposeTweaks/">
+    <Project Path="Mods.ComposeTweaks/Sfm.Mods.ComposeTweaks/Sfm.Mods.ComposeTweaks.csproj" />
+  </Folder>
   <Folder Name="/Mods.ConfigReloader/">
     <Project Path="Mods.ConfigReloader/Sfm.Mods.ConfigReloader/Sfm.Mods.ConfigReloader.csproj" />
   </Folder>

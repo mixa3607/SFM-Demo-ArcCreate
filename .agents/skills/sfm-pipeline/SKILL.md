@@ -28,15 +28,16 @@ Load and follow the skill matching the first incomplete gate in `STATUS.md`:
 
 | Pipeline Zone | Exit Gate in `STATUS.md` | Skill |
 | --- | --- | --- |
-| **Stage 0 — Baseline** | `original/files/` verified, `game.yaml` configured, `vendor/*` installed | `sfm-stage0-onboarding` |
+| **Stage 0 — Baseline** | `original/files/` verified, `game.yaml` & `game.local.yaml` configured, `vendor/*` installed | `sfm-stage0-onboarding` |
 | **Stage 1 — Static Extraction** | `il2cpp-metadata`, `ida-db`, `cpp2il`, `decompiled-cs`, `unity-assets`, `bepinex-libs` | `sfm-stage1-extraction` |
 | **Stage 2 — Source Loop** | `reconstructed-cs`, `polished-cs`, `lowered-cs` | `sfm-stage2-source-loop` |
-| **Hard-Lock #2 — Unity Handoff** | Freeze Git tag + bootstrapped `unity-project/sources` | `sfm-unity-handoff` |
-| **Stage 3a — Unity Recovery** | Compiling, visually verified `StandaloneWindows64` rebuild | `sfm-stage3-unity-recovery` |
-| **Stage 3b — Runtime Mods** | Working BepInEx mod in `mods/` + layered profile in `profiles/` | `sfm-stage3-mods` |
+| **Hard-Lock #2 — Unity Handoff** | Freeze Git tag + bootstrapped NTFS Unity repo (`0` compile errors) | `sfm-unity-handoff` |
+| **Stage 3a — Unity Recovery** | Custom shaders (`3dmigoto`), fonts/assets, `StandaloneWindows64` rebuild & smoke-test | `sfm-stage3-unity-recovery` |
+| **Stage 3b — Runtime Mods** | Working BepInEx IL2CPP mod in `mods/` + layered NTFS profile in `profiles/` | `sfm-stage3-mods` |
 
-> If a stage skill does not exist yet in `.agents/skills/`, follow
-> `docs/workflow.md` and the component `README.md` files directly.
+> All six stage skills are maintained under `.agents/skills/`. Always check
+> `wsl-windows-interop` whenever invoking Windows executables (`Unity.exe`,
+> `git.exe`, `cmd_Decompiler.exe`) or touching `/mnt/<drive>/...`.
 
 ## 3. Lock boundaries and operator gates
 

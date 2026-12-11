@@ -29,9 +29,9 @@ For each stage we record:
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
 | **Stage 2 — Source Loop** | `done` | `2026-12-11T21:08:27+05:00` | `2026-12-12T02:13:00+05:00` | `~5h 04m` (incl. F07/F10/F13/F14/F15 diagnosis & 25m wasted on F14) | 24 reconstruct batches (`540/540` classes: `538` auto + `2` surgical, `313.7M` tok) + 9 polish batches (`654/654` files, `27.0M` clean + `41.2M` wasted pre-F15) | 6 decisions/interventions (`ida-db` gitignore, open-source exclusion, `config/runs/`, `concurrency=16` + RAM bench, step-cap rule, F15 `Sfm.Tools` approval) | All `9/9` assemblies (`654` `.cs`), `0` IL diffs, `0` C# `9.0` syntax/semantic errors |
-| **Hard-Lock #2 — Unity Handoff** | `done (Unity initial commit awaiting >50 MB approval)` | `2026-12-12T02:14:00+05:00` | `2026-12-12T02:32:00+05:00` | `~18m` (incl. acquiring 13 third-party plugins, patching bootstrap for `primaryAssembly: null`, 2 compile fix iterations) | 2 orchestrator turns, 3 bootstrap/compile runs (`2m 51s` + `5s` + `37s`), $0 external API | 1 decision (orphan branch + Git LFS on NTFS + pull open-source plugins) | Tag `unity-baseline-v1.2.68`, `0` C# compile errors (`16` local + `9` UPM + `6` DLLs), `0` missing scripts in all 5 Windows scenes |
-| **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
-| **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
+| **Hard-Lock #2 — Unity Handoff** | `done` | `2026-12-12T02:14:00+05:00` | `2026-12-12T02:36:21+05:00` | `~22m` (incl. acquiring 13 third-party plugins, patching bootstrap for `primaryAssembly: null`, 2 compile fix iterations, initial 89 MiB LFS commit `448f954`) | 3 orchestrator turns, 3 bootstrap/compile runs (`2m 51s` + `5s` + `37s`), $0 external API | 2 decisions (orphan branch + Git LFS on NTFS + pull OSS plugins; >50 MB initial commit approval) | Tag `unity-baseline-v1.2.68`, `0` C# compile errors (`16` local + `9` UPM + `6` DLLs), `0` missing scripts in all 5 Windows scenes |
+| **Stage 3a — Unity Project Recovery** | `done` | `2026-12-12T02:36:21+05:00` | `2026-12-12T02:49:14+05:00` | `~13m` (ComputeShader rebind, 10 dynamic TMP font atlases, `3dmigoto` install + 122 DXBC decompile, 4 parallel subagents for 42 shaders `~4.5m`, 2 builds `37s` + `3.3s`, 2 launch smoke-tests) | 1 orchestrator + 4 parallel shader subagents (`42/42` custom shaders, `0` errors on first `verify-shaders`), $0 external API | 1 guidance (ask operator before spawning subagents for bulk shader decomp) | `0` dummy shaders, `56/56` shaders pass (`0` errors/warnings), `115 MiB` `StandaloneWindows64` `ArcCreate.exe` launches cleanly (`0` startup errors, `10,593` frames) |
+| **Stage 3b — Runtime Mods & Profiles** | `done` | `2026-12-12T02:49:14+05:00` | `2026-12-12T02:51:29+05:00` | `~2m 15s` (`UnityExplorer` build `2.6s`, `Sfm.Mods.ComposeTweaks` authored + built/tested/published `3.2s`, NTFS profile sync + live IL2CPP launch & verification `25s`) | 1 orchestrator turn, $0 external API | 0 interventions | `Sfm.Mods.ComposeTweaks` + `ConfigReloader` + `UnityExplorer` verified live in `BepInEx/LogOutput.log` (`ComposeManager.UseGameplay` Harmony postfix + native `Services.Popups.Notify` toast) |
 
 ## Observations & Toolkit Friction Log
 
@@ -156,6 +156,21 @@ Observations are recorded separately from hypotheses and recommendations.
   4. `Assembly-CSharp-firstpass/Crystal/SafeArea.cs` remained an empty AssetRipper stub → restored real `Crystal.SafeArea` logic.
   5. `audit` flagged 38 missing scripts across `Select` (33), `Remote` (4), and `Result` (1) — confirmed via `asset-ripper.log` and `DummyDll/` to be mobile-only assemblies (`ArcCreate.Selection`, `ArcCreate.Remote`) absent from the Windows desktop build; all 5 Windows Compose scenes (`Boot`, `Greeting`, `Storage`, `Compose`, `Gameplay`) have `0` missing scripts.
 
+### F20 — `sfm-tools unity extract-shaders` reads only Unity 2020.3 `m_SubPrograms` and extracts 0 DXBC on Unity 2022.3 (Stage 3a)
+- **Observation**: Running `./tools/sfm-tools.sh unity extract-shaders` against ArcCreate's Unity `2022.3.62f3` `primary-content` JSON dumps reported `Extracted 44 shaders (0 DXBC, decompiled=0/0)`.
+- **Evidence**: In Unity `2021.2+` (`2022.3`), AssetRipper emits an empty `m_SubPrograms: []` and stores compiled subprograms in tier-indexed `m_PlayerSubPrograms` (tier 3 for D3D11 desktop) with parameter layouts in `m_CommonParameters`. Furthermore, slicing DXBC to end-of-chunk includes trailing Unity parameter bytes that make 3Dmigoto fail with `Error: 80004005`; slicing using the DXBC header's exact `uint32` length at `dxbc_pos + 24` yielded `122/122` (`100%`) clean HLSL decompilations in `~4s`.
+- **Resolution in this run**: Extracted all 42 custom shaders (`122/122` DXBC subprograms) via a scratch script (`scratch/extract_shaders_2022.py`) and delegated reconstruction across 4 parallel subagents (`~4.5m` total; `56/56` shaders passed `./Tools/unity.sh verify-shaders` with `0` errors / `0` warnings on first run).
+- **Toolkit recommendation**: Update `UnityShaderExtractService.cs` + `UnityShaderBlobParser.cs` to fall back to `m_PlayerSubPrograms` + `m_CommonParameters` and trim DXBC using `header[24..28]`.
+
+### F21 — Dynamic `TMP_FontAsset` assets lose cleared 0x0 atlases on AssetRipper export (Stage 3a)
+- **Observation**: All 10 dynamic TMP fonts (`m_AtlasPopulationMode: 1`, `m_ClearDynamicDataOnBuild: 1`) referenced missing `m_AtlasTextures` GUIDs because AssetRipper cannot export cleared 0x0 runtime atlas textures as PNGs, causing `MissingReferenceException` spam in `audit-project.log`.
+- **Resolution in this run**: Added `Assets/Editor/SfmFixDynamicFonts.cs` in the Unity repo to create clean `Alpha8` sub-asset atlas textures (`1024x1024` / `512x512`) and bind `_MainTex` on each font's material (`fixed=10`, `MissingReferenceException` dropped to `0`).
+- **Toolkit recommendation**: Consider shipping `SfmFixDynamicFonts` (or an automatic check in `SfmProjectAudit`) inside `unity-project/template/Assets/Editor/`.
+
+### F22 — Unstripped `MoonSharp 2.0.0` triggers duplicate `op_UnaryPlus` registration in `LuaArithmetic.SetupForBaseType<ValueChannel>` (Stage 3a)
+- **Observation**: First launch smoke-test of rebuilt `StandaloneWindows64/ArcCreate.exe` ran `5,473` frames cleanly (`Shader warmup: 80 shaders 2012 combinations 0.215s`), but logged `ArgumentException: Multiple members named op_UnaryPlus are being added to type ArcCreate.Gameplay.Scenecontrol.AccumulatingTriggerChannel` during `ScenecontrolTable.Awake()`.
+- **Resolution in this run**: Guarded `dispatchingUserDataDescriptor.AddMember(...)` with `if (!dispatchingUserDataDescriptor.HasMember(operatorMember.Key))` in `ArcCreate.Utility/ArcCreate/Utility/Lua/LuaArithmetic.cs` (`f115f6e`); incremental rebuild took `3.3s` and re-launch ran `10,593` frames with `0` startup exceptions.
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup
@@ -239,14 +254,45 @@ Observations are recorded separately from hypotheses and recommendations.
   - `./Tools/unity.sh audit`: `99` materials (`0` broken shaders), `0` missing scripts in all 5 Windows scenes (`Boot`, `Greeting`, `Storage`, `Compose`, `Gameplay`), `38` expected missing scripts in mobile-only scenes (`Select`, `Result`, `Remote`), plus `TMP_FontAsset.m_AtlasTextures` `MissingReferenceException` logged for Stage 3a.
   - `./Tools/unity.sh verify-shaders`: `86` shaders compiled (`0` errors); `73` AssetRipper `DummyShader` stubs remain in `Assets/Shader/` (`30` package/built-in/OSS + `43` custom shaders) for Stage 3a recovery.
 
+### Stage 3a — Unity Project Recovery
+- Initial bootstrap commit on NTFS (`unity-project` orphan branch): `448f954` (`3,377` files, `~89 MiB`, `16s`).
+- Third-party shader/compute & font repair (`dc0fd70`):
+  - Remapped `12/12` `PostProcessing` ComputeShaders (`Assets/ComputeShader/*.asset` → `com.unity.postprocessing@3.4.0`), removed `30` zero-ref package dummy shaders + `12` dummy compute assets, replaced `UI_ColorPicker.shader` from upstream OSS.
+  - Fixed all `10` dynamic `TMP_FontAsset` atlases via `Assets/Editor/SfmFixDynamicFonts.cs` (`MissingReferenceException` in `audit-project.log`: `0`).
+- Custom shader recovery (`dc0fd70`):
+  - Installed `vendor/3dmigoto` (`cmd_Decompiler v1.4.10`); extracted and decompiled `122/122` DXBC subprograms across all `42` custom shaders (`0` failures).
+  - Spawned 4 parallel subagents (`Custom/BlendModes/*` 16, `Gameplay/*` core 7, `Gameplay/*` FX + `Compose/*` 8, `Sprites/*` + `UI/*` + `Particles/Grid` 11; `~4.5m` wall-clock).
+  - `./Tools/unity.sh verify-shaders`: **`56/56` shaders passed (`errorShaders=0, totalErrors=0, totalWarnings=0`)**, **`0` `DummyShader` files remaining**.
+- Build & smoke-test (`f115f6e`):
+  - `./Tools/unity.sh build`: `Result=Succeeded, Backend=Mono2x, Errors=0, Size=120,630,080 bytes` (`37s` initial, `3.3s` incremental).
+  - Live 12-second launch smoke-test (`player-smoke.log`): `ALIVE=True`, `TITLE=ArcCreate`, `Shader warmup: 80 shaders 2012 combinations 0.220s`, **`0` startup errors** across `10,593` frames after guarding duplicate MoonSharp operator registration in `LuaArithmetic.cs`.
+
+### Stage 3b — Runtime Mods & Profiles
+- Built `mods/mixa3607--UnityExplorer/build.sh` (`2.6s`, Docker Buildx cached).
+- Authored real ArcCreate IL2CPP mod `Sfm.Mods.ComposeTweaks` (`mods/mixa3607--SfmMods/src/Mods.ComposeTweaks/`) hooking `ArcCreate.Compose.ComposeManager.UseGameplay` via Harmony, reading `ArcCreate.Settings.Locale`, supporting live `TargetFrameRateOverride` (hot-reloadable via `ConfigReloader`), and displaying native in-game toasts via `Services.Popups.Notify`.
+- `dotnet build/test/publish src/Sfm.Mods.slnx -c Release`: `0 Warning(s), 0 Error(s)`, `2/2` tests passed (`3.2s`).
+- Wired `profiles/compose-tweaks/profile.yaml` and verified live on Windows NTFS via `./tools/sfm-tools.sh profile run/status/stop`:
+  - Synced `310` files + patched `2` BepInEx configs in `3s`.
+  - `BepInEx/LogOutput.log` confirmed all 3 plugins loaded cleanly (`UnityExplorer 4.13.6`, `Sfm.Mods.ConfigReloader 0.1.0`, `Sfm.Mods.ComposeTweaks 0.1.0`) and `ComposeManager.UseGameplay` Harmony postfix fired in-game (`Displayed startup toast: 'SFM ComposeTweaks active (ArcCreate 1.2.68)'`).
+
+## End-to-End Effort & Time Summary
+
+| Metric | Value | Notes |
+| --- | --- | --- |
+| **Total pipeline wall-clock** | **~6h 06m** | Stage 0 (`3m`) + Stage 1 (`21m`, IDA `18.5m`) + Stage 2 (`5h 04m`) + Hard-Lock #2 (`22m`) + Stage 3a (`13m`) + Stage 3b (`2m`) |
+| **Stage 2 LLM API spend (external)** | **381.9M tokens total** (`340.7M` clean + `41.2M` wasted pre-F15) | `class-reconstruct`: `313.7M` (`90.7%` cache read, `544` runs, `~250k` median / `577k` avg); `class-polish`: `27.0M` clean (`~41k`/file, `654/654` passed) |
+| **Stages 0, 1, Handoff, 3a, 3b external API** | **$0** | Orchestrator + 4 parallel shader subagents only |
+| **Total operator interventions** | **~13 decisions / ~10–15 min active human time** | Baseline storage mode, `Assembly-CSharp` fix, NTFS `profiles.localDir` alarm, interactive `game.local.yaml` (`2m 17s`), `ida-db` gitignore, OSS exclusion, `config/runs/`, `concurrency=16` + step caps, F15 fix approval, orphan+LFS handoff, >50 MB Unity commit approval, subagent delegation policy |
+| **Toolkit friction items logged** | **22 (`F01`–`F22`)** | Full evidence recorded above for the upcoming backport/regression pass |
+
 ## Skill Development Tracker
 
 | Skill | Target Stage | Status | Notes |
 | --- | --- | --- | --- |
-| `sfm-pipeline` | Entry point / orchestrator | `drafted` | `.agents/skills/sfm-pipeline/SKILL.md` |
-| `sfm-stage0-onboarding` | Stage 0 | `refined` | `.agents/skills/sfm-stage0-onboarding/SKILL.md` (added interactive `game.local.yaml` questionnaire + NTFS requirement) |
+| `sfm-pipeline` | Entry point / orchestrator | `refined` | `.agents/skills/sfm-pipeline/SKILL.md` (routes to all 6 stage skills + lock boundaries) |
+| `sfm-stage0-onboarding` | Stage 0 | `refined` | `.agents/skills/sfm-stage0-onboarding/SKILL.md` (interactive `game.local.yaml` interview + NTFS locality checks + Mode A/B baseline) |
 | `sfm-stage1-extraction` | Stage 1a + 1b | `refined` | `.agents/skills/sfm-stage1-extraction/SKILL.md` (4-wave schedule, IDA exclusivity, NTFS guard, LFS vs gitignore+`.bak`, `.asmdef` triage) |
-| `sfm-stage2-source-loop` | Stage 2 | `refined` | `.agents/skills/sfm-stage2-source-loop/SKILL.md` (open-source exclusion vs full run, `300k`/class budget, `config/runs/`, `measure.py`, RAM sizing, size-tiered step caps, `notes.jsonl` audit) |
-| `sfm-unity-handoff` | Hard-Lock #2 | `drafted` | `.agents/skills/sfm-unity-handoff/SKILL.md` (submodule vs orphan branch, LFS toggle, `primaryAssembly: null`, OSS plugin staging, compile + audit baseline) |
-| `sfm-stage3-unity-recovery` | Stage 3a | `planned` | Shaders (`3dmigoto`), `TMP_FontAsset`, assets/scenes, parity audit, `StandaloneWindows64` build |
-| `sfm-stage3-mods` | Stage 3b | `planned` | BepInEx mods (`mods/`) and layered `profiles/` |
+| `sfm-stage2-source-loop` | Stage 2 | `refined` | `.agents/skills/sfm-stage2-source-loop/SKILL.md` (OSS exclusion vs full run, `300k`/class budget, `config/runs/`, `measure.py`, RAM sizing, size-tiered step caps, `notes.jsonl` audit) |
+| `sfm-unity-handoff` | Hard-Lock #2 | `refined` | `.agents/skills/sfm-unity-handoff/SKILL.md` (submodule vs orphan branch, LFS toggle, `primaryAssembly: null`, OSS plugin staging, compile + audit baseline) |
+| `sfm-stage3-unity-recovery` | Stage 3a | `drafted` | `.agents/skills/sfm-stage3-unity-recovery/SKILL.md` (ComputeShader rebind, dynamic TMP font fixer, 3Dmigoto Unity 2022.3 extraction, operator delegation gate for parallel subagents, build + launch smoke-test) |
+| `sfm-stage3-mods` | Stage 3b | `drafted` | `.agents/skills/sfm-stage3-mods/SKILL.md` (BepInEx IL2CPP mod authoring, `SfmMods` targets/analyzers, UnityExplorer, NTFS layered profiles + `LogOutput.log` verification) |

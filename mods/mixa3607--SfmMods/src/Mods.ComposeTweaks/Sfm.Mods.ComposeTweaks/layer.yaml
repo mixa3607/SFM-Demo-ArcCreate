@@ -1,0 +1,5 @@
+name: compose-tweaks
+root: /mods/mixa3607--SfmMods/src/Mods.ComposeTweaks/Sfm.Mods.ComposeTweaks/bin/publish
+operations:
+  - mode: copy
+    path: /

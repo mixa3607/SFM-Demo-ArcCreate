@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IScoreService",
+      "name": "IScoreService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scoring contract implemented by ScoreService, exposing the live score/combo state, judgement intake, and the play result snapshot."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "GetJudgementsThisFrame",
+      "parameterTypes": [],
+      "summary": "Returns the judgements recorded since the last clear, which consumers drain each frame."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "ClearJudgementsThisFrame",
+      "parameterTypes": [],
+      "summary": "Clears the per-frame judgement buffer after consumers have processed it."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "ProcessJudgement",
+      "parameterTypes": [
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "summary": "Records a judgement, updates combo/judge counters, and queues its score contribution for delayed interpolation."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Rebuilds score state for a resume at the given hit count and note total, seeding the max judgement count accordingly."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Advances pending score events toward their final values based on the current chart timing."
+    },
+    {
+      "target": "method",
+      "type": "IScoreService",
+      "name": null,
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "summary": "Builds the end-of-play result payload from the accumulated judge counts, max combo, and offset statistics."
+    }
+  ]
+}

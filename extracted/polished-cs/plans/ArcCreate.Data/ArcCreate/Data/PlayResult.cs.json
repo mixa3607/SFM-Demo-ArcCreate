@@ -5,7 +5,7 @@
       "method": "get_Score",
       "parameterTypes": [],
       "old": "num",
-      "new": "pointsPerNote",
+      "new": "scorePerNote",
       "line": 70
     },
     {
@@ -21,7 +21,7 @@
       "method": "get_Grade",
       "parameterTypes": [],
       "old": "num2",
-      "new": "pointsPerNote",
+      "new": "scorePerNote",
       "line": 116
     },
     {
@@ -29,7 +29,7 @@
       "method": "get_FormattedScore",
       "parameterTypes": [],
       "old": "num",
-      "new": "pointsPerNote",
+      "new": "scorePerNote",
       "line": 142
     },
     {
@@ -60,7 +60,7 @@
       "name": "PlayResult",
       "method": null,
       "parameterTypes": null,
-      "summary": "Persisted record of one play session, holding timing-judgement counts, gauge values, and derived Score/Grade/ClearResult."
+      "summary": "Persisted per-play statistics (judgement counts, gauge, offsets) from which Score, ClearResult, and Grade are derived."
     },
     {
       "target": "method",
@@ -70,7 +70,7 @@
       "parameterTypes": [
         "double"
       ],
-      "summary": "Rounds the score and formats it zero-padded to eight digits with apostrophe separators every three digits (e.g. 10\u0027000\u0027000)."
+      "summary": "Renders the score as an 8-digit string with apostrophe thousands separators."
     }
   ]
 }

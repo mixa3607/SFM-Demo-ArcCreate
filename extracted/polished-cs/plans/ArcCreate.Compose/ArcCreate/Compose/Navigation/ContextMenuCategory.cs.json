@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContextMenuCategory",
+      "name": "ContextMenuCategory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A context-menu section that stacks its buttons vertically and grows its height as buttons are added by ContextMenu."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenuCategory",
+      "name": "text",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized header label showing the category name."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenuCategory",
+      "name": "baseHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Height of the category header before any buttons are attached; also the height restored by ResetSize."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenuCategory",
+      "name": "rect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RectTransform resized vertically to fit the header plus all stacked buttons."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenuCategory",
+      "name": null,
+      "method": "ResetSize",
+      "parameterTypes": [],
+      "summary": "Restores the category height to baseHeight with zero width before buttons are re-laid out."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenuCategory",
+      "name": null,
+      "method": "ConfigureButton",
+      "parameterTypes": [
+        "ContextMenuButton"
+      ],
+      "summary": "Positions the button just below the current content and expands the category rect to include it."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenuCategory",
+      "name": null,
+      "method": "SetText",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Sets the header text to the localized form of the given i18n key."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EncodingExtensions",
+      "name": "EncodingExtensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides Base62 extension methods that pack arbitrary bytes into a 6-bit alphabet string and back via BitStream."
+    },
+    {
+      "target": "field",
+      "type": "EncodingExtensions",
+      "name": "Base62CodingSpace",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Six-bit alphabet where indexes 60 and 61 (\u0027y\u0027 and \u0027z\u0027) act as escape markers for the reserved high-valued groups."
+    },
+    {
+      "target": "method",
+      "type": "EncodingExtensions",
+      "name": null,
+      "method": "ToBase62",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "summary": "Encodes the byte array into Base62, using \u0027y\u0027/\u0027z\u0027 escapes followed by a one-bit seek back for groups 30/31 and a partial final symbol for trailing bits."
+    },
+    {
+      "target": "method",
+      "type": "EncodingExtensions",
+      "name": null,
+      "method": "FromBase62",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Decodes a Base62 string into bytes, validating that the last symbol has no bits beyond the final partial group and throwing InvalidDataException otherwise."
+    }
+  ]
+}

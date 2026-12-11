@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DefaultVerticalGridSettings",
+      "name": "DefaultVerticalGridSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback vertical grid used by GridSettings when no custom Lua grid script loads; draws 0.125 arc-x and 0.25 arc-y guidelines over a fixed 17x5.5 world-unit panel."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "ColliderArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space rectangle from x -8.5 to 8.5 and y 0 to 5.5 used for grid pointer hit-testing."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "SnapTolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-unit distance within which a dragged object snaps to the nearest grid line."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "Lines",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rebuilds the guideline set on each access: vertical lines every 0.125 arc-x, horizontal lines every 0.25 arc-y, plus an extra baseline at arc-y 0."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "Areas",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Always empty; the default grid exposes no selectable solid areas."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "IncrementX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc-space spacing between vertical grid lines (1/8 unit)."
+    },
+    {
+      "target": "property",
+      "type": "DefaultVerticalGridSettings",
+      "name": "IncrementY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc-space spacing between horizontal grid lines (1/4 unit)."
+    }
+  ]
+}

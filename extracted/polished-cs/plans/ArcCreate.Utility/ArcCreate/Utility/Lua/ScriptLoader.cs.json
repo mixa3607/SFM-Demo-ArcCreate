@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "ScriptLoader",
+      "method": "ScriptFileExists",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "array",
+      "new": "searchPaths",
+      "line": 22
+    },
+    {
+      "type": "ScriptLoader",
+      "method": "ScriptFileExists",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "basePath",
+      "line": 25
+    },
+    {
+      "type": "ScriptLoader",
+      "method": "LoadFile",
+      "parameterTypes": [
+        "string",
+        "Table"
+      ],
+      "old": "array",
+      "new": "searchPaths",
+      "line": 38
+    },
+    {
+      "type": "ScriptLoader",
+      "method": "LoadFile",
+      "parameterTypes": [
+        "string",
+        "Table"
+      ],
+      "old": "text",
+      "new": "candidatePath",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScriptLoader",
+      "name": "ScriptLoader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp script loader that resolves Lua modules against a set of absolute search directories, rejecting paths that escape their base directory."
+    },
+    {
+      "target": "field",
+      "type": "ScriptLoader",
+      "name": "paths",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute search directories, resolved from the constructor arguments, used as module resolution roots."
+    },
+    {
+      "target": "method",
+      "type": "ScriptLoader",
+      "name": null,
+      "method": "ScriptFileExists",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Returns true only when the resolved script exists and stays within its search directory, preventing path traversal outside the load roots."
+    }
+  ]
+}

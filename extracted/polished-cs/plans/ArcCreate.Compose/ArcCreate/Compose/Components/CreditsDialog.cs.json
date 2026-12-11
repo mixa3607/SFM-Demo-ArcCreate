@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsDialog",
+      "name": "CreditsDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal credits dialog that scales and fades its content in via DOTween on Open, and reverses the tween before delegating to Dialog.Close on Close."
+    },
+    {
+      "target": "field",
+      "type": "CreditsDialog",
+      "name": "contentRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform of the content panel animated from animationStartScale to full scale when the dialog opens."
+    },
+    {
+      "target": "field",
+      "type": "CreditsDialog",
+      "name": "animationStartScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial local scale of the content panel during the open scale-in tween."
+    },
+    {
+      "target": "method",
+      "type": "CreditsDialog",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Wires the close button to Close; the listener is removed in OnDestroy."
+    }
+  ]
+}

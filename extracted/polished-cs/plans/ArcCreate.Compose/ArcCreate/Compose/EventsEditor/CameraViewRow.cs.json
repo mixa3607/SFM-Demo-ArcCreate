@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraViewRow",
+      "name": "CameraViewRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "List row for a single camera preset; forwards clicks to CameraViews.Select and mirrors the preset name with locale updates."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewRow",
+      "name": "data",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera preset applied when this row is clicked."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewRow",
+      "name": "manager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning picker that receives the selection from this row."
+    },
+    {
+      "target": "method",
+      "type": "CameraViewRow",
+      "name": null,
+      "method": "SetData",
+      "parameterTypes": [
+        "CameraViews",
+        "CameraViewProperty"
+      ],
+      "summary": "Binds this row to its owning manager and preset, displaying the localized preset name."
+    }
+  ]
+}

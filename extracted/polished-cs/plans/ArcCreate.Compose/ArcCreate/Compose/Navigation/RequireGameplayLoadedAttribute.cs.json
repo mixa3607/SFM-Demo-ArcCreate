@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RequireGameplayLoadedAttribute",
+      "name": "RequireGameplayLoadedAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Navigation requirement that marks a command as executable only when the gameplay service exists and has finished loading."
+    }
+  ]
+}

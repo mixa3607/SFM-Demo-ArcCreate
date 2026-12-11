@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "INote",
+      "name": "INote",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Common contract for every hittable chart object (tap, arc tap, hold, arc head), exposing timing, floor position, combo weight, and per-frame judgement/render lifecycle hooks."
+    },
+    {
+      "target": "method",
+      "type": "INote",
+      "name": null,
+      "method": "ResetJudgeTo",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Resets judge state as if playback had jumped to the given timing, restoring or clearing hit and judgement-request flags accordingly."
+    },
+    {
+      "target": "method",
+      "type": "INote",
+      "name": null,
+      "method": "ComboAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the portion of TotalCombo already accrued at the given timing, used when jumping mid-note without replaying judgements."
+    },
+    {
+      "target": "method",
+      "type": "INote",
+      "name": null,
+      "method": "UpdateJudgement",
+      "parameterTypes": [
+        "int",
+        "GroupProperties"
+      ],
+      "summary": "Called each frame before the note\u0027s timing to dispatch judgement requests and hitsounds, using the note\u0027s timing-group properties."
+    },
+    {
+      "target": "method",
+      "type": "INote",
+      "name": null,
+      "method": "UpdateRender",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Called each frame to draw the note relative to the current playback timing and camera floor position, honoring visibility flags in the group properties."
+    }
+  ]
+}

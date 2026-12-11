@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyAliasAttribute",
+      "name": "EmmyAliasAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overrides the reflected type or member name with Alias when EmmySharpBuilder emits EmmyLua stub classes and functions."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "PanelLayoutRow",
+      "method": "Remove",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "layoutName",
+      "line": 48
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PanelLayoutRow",
+      "name": "PanelLayoutRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI row in the custom panel-layout picker that selects or deletes a saved layout owned by PanelLayoutManager."
+    },
+    {
+      "target": "field",
+      "type": "PanelLayoutRow",
+      "name": "data",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized DynamicPanels canvas state restored when this row\u0027s main button is clicked."
+    },
+    {
+      "target": "method",
+      "type": "PanelLayoutRow",
+      "name": null,
+      "method": "Remove",
+      "parameterTypes": [],
+      "summary": "Asks the owning PanelLayoutManager to delete this row\u0027s layout by name and destroy the matching row."
+    }
+  ]
+}

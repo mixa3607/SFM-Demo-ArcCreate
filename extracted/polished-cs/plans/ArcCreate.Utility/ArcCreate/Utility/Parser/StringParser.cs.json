@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "StringParser",
+      "method": ".ctor",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "source",
+      "line": 18
+    },
+    {
+      "type": "StringParser",
+      "method": "ReadString",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "token",
+      "line": 73
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringParser",
+      "name": "StringParser",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cursor-based parser over a source string that reads terminator-delimited tokens and converts them into typed values tagged with their TextSpan ranges."
+    },
+    {
+      "target": "method",
+      "type": "StringParser",
+      "name": null,
+      "method": "ReadString",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Reads the token up to the next terminator (or the string end) and advances Pos past that terminator, returning a CharacterNotFound error when absent."
+    },
+    {
+      "target": "method",
+      "type": "StringParser",
+      "name": null,
+      "method": "PeekTerminator",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Reports whether the terminator occurs anywhere at or after the current position without advancing the cursor."
+    }
+  ]
+}

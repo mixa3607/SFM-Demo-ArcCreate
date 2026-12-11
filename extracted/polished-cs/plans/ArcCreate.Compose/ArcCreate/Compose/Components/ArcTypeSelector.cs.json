@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcTypeSelector",
+      "name": "ArcTypeSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector widget that previews the current ArcLineType and opens an ArcTypePickerWindow popup when clicked."
+    },
+    {
+      "target": "field",
+      "type": "ArcTypeSelector",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Currently displayed line type; ArcLineType.Unknown means the inspected arcs have mixed types."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypeSelector",
+      "name": null,
+      "method": "SetValueWithoutNotify",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "summary": "Updates the preview to the given type without raising OnTypeChanged."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypeSelector",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "summary": "Updates the preview and raises OnTypeChanged so listeners can persist the new type."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypeSelector",
+      "name": null,
+      "method": "OnPointerDown",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Opens the arc type picker at the pointer and routes its selections through OnWindow."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypeSelector",
+      "name": null,
+      "method": "OnWindow",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "summary": "Applies a type chosen in the picker and notifies OnTypeChanged listeners."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypeSelector",
+      "name": null,
+      "method": "SetPreview",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "summary": "Refreshes the icon/text preview and mirrors the type into the picker window owned by this selector."
+    }
+  ]
+}

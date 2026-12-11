@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindDisplay",
+      "name": "KeybindDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal hint row that lays out the keystroke displays for one Keybind followed by its localized action name; pooled and positioned by KeybindHintList."
+    },
+    {
+      "target": "field",
+      "type": "KeybindDisplay",
+      "name": "TotalPadding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fixed horizontal padding added to the measured text and keystroke widths when computing the row size."
+    },
+    {
+      "target": "field",
+      "type": "KeybindDisplay",
+      "name": "keyHint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent transform under which pooled keystroke displays are placed, so their widths can be measured."
+    },
+    {
+      "target": "field",
+      "type": "KeybindDisplay",
+      "name": "keystrokePool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pool of keystroke displays, resolved from Pools by name in Awake and shared with KeybindHintList\u0027s registration."
+    },
+    {
+      "target": "property",
+      "type": "KeybindDisplay",
+      "name": "Size",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Full row width (keystroke widths \u002B action text width \u002B TotalPadding) as measured by the last SetKeybind call."
+    },
+    {
+      "target": "property",
+      "type": "KeybindDisplay",
+      "name": "Position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current horizontal anchored position, read by KeybindHintList when shifting already-placed rows."
+    },
+    {
+      "target": "method",
+      "type": "KeybindDisplay",
+      "name": null,
+      "method": "SetPosition",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Moves the row horizontally while preserving its vertical anchored position."
+    },
+    {
+      "target": "method",
+      "type": "KeybindDisplay",
+      "name": null,
+      "method": "SetKeybind",
+      "parameterTypes": [
+        "ArcCreate.Compose.Navigation.Keybind"
+      ],
+      "summary": "Recycles previous keystroke displays, builds one display per keystroke laid out left to right, and resizes the row to fit the localized action name."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaveformGenerator",
+      "name": "WaveformGenerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds a point-filtered RGBA32 waveform texture by packing per-channel sample maxima into pixels, and converts seconds to sample indices for AudioClips."
+    },
+    {
+      "target": "field",
+      "type": "WaveformGenerator",
+      "name": "MaxTextureSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on waveform texture width; the width is clamped here and extra samples wrap into additional rows."
+    },
+    {
+      "target": "field",
+      "type": "WaveformGenerator",
+      "name": "MinTextureSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound used to validate the max texture size before allocating; failure to satisfy it throws instead of producing a texture."
+    },
+    {
+      "target": "method",
+      "type": "WaveformGenerator",
+      "name": null,
+      "method": "EncodeTexture",
+      "parameterTypes": [
+        "AudioClip",
+        "int"
+      ],
+      "summary": "Bins the clip samples into groups of averageSampleCount, writes four bins per pixel into the R/G/B/A channels (remapped from [-1,1] to [0,1]), and returns a non-readable point-sampled texture."
+    },
+    {
+      "target": "method",
+      "type": "WaveformGenerator",
+      "name": null,
+      "method": "SecondToSample",
+      "parameterTypes": [
+        "float",
+        "AudioClip"
+      ],
+      "summary": "Converts a time in seconds to a sample index using the clip\u0027s channel count and sample rate, returning 0 for null or zero-length clips."
+    }
+  ]
+}

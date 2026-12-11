@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Macro",
+      "name": "Macro",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed entry point registered as the \u0060Macro\u0060 global, creating MacroBuilder instances bound to the shared environment and script."
+    },
+    {
+      "target": "field",
+      "type": "Macro",
+      "name": "env",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Environment that owns the macro tree and receives every builder\u0027s node on Add()."
+    },
+    {
+      "target": "field",
+      "type": "Macro",
+      "name": "script",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua script state in which the macro definition functions are created and later executed."
+    }
+  ]
+}

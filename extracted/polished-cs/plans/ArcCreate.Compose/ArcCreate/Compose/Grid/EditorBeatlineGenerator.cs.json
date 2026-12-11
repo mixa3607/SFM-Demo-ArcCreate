@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "EditorBeatlineGenerator",
+      "method": ".ctor",
+      "parameterTypes": [
+        "List\u003CBeatlineColorSetting\u003E",
+        "Color",
+        "Color"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 21
+    },
+    {
+      "type": "EditorBeatlineGenerator",
+      "method": ".ctor",
+      "parameterTypes": [
+        "List\u003CBeatlineColorSetting\u003E",
+        "Color",
+        "Color"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 21
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorBeatlineGenerator",
+      "name": "EditorBeatlineGenerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generates beatlines for the editor timing grid, spacing them by timing-event BPM and global beatline density, and coloring them by density-tier settings."
+    },
+    {
+      "target": "method",
+      "type": "EditorBeatlineGenerator",
+      "name": null,
+      "method": "ResolveColor",
+      "parameterTypes": [
+        "int",
+        "float",
+        "float"
+      ],
+      "summary": "Picks the beatline color: bar color for bar-aligned counts, the matching density setting\u0027s color next, and the default color otherwise."
+    }
+  ]
+}

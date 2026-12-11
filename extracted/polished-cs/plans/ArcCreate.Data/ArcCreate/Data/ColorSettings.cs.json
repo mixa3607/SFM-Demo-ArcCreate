@@ -7,7 +7,7 @@
       "name": "ColorSettings",
       "method": null,
       "parameterTypes": null,
-      "summary": "Per-chart color overrides, deep-cloned by ChartSettings.Clone so callers can edit colors without mutating the source chart."
+      "summary": "Per-chart color palette exposed as ChartSettings.Colors and deep-cloned when chart settings are copied."
     },
     {
       "target": "property",
@@ -15,7 +15,7 @@
       "name": "Trace",
       "method": null,
       "parameterTypes": null,
-      "summary": "Color value used for trace rendering."
+      "summary": "Hex color string used for arc trace lines."
     },
     {
       "target": "property",
@@ -23,7 +23,7 @@
       "name": "Shadow",
       "method": null,
       "parameterTypes": null,
-      "summary": "Color value used for shadow rendering."
+      "summary": "Hex color string used for arc shadow rendering."
     },
     {
       "target": "property",
@@ -31,7 +31,7 @@
       "name": "Arc",
       "method": null,
       "parameterTypes": null,
-      "summary": "Ordered color values applied to normal arcs."
+      "summary": "Ordered list of hex color stops for normal arcs."
     },
     {
       "target": "property",
@@ -39,7 +39,7 @@
       "name": "ArcLow",
       "method": null,
       "parameterTypes": null,
-      "summary": "Ordered color values applied to low arcs."
+      "summary": "Ordered list of hex color stops for low arcs."
     }
   ]
 }

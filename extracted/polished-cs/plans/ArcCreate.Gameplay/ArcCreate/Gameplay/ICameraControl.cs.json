@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICameraControl",
+      "name": "ICameraControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera surface exposed through IGameplayControl.Camera; CameraService implements it to drive the gameplay and UI cameras and to persist editor-camera view settings."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "RenderingCameras",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cameras that render the gameplay scene; CameraService fills this with its gameplay and UI cameras in Awake for viewport and enable toggles."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "IsEditorCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true the gameplay camera follows EditorCameraPosition/EditorCameraRotation instead of chart camera events."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "IsOrthographic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Switches both the gameplay and UI cameras between orthographic and perspective projection."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "OrthographicSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orthographic half-height applied to both the gameplay and UI cameras when IsOrthographic is set."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "EditorCameraPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local position applied to the gameplay camera while IsEditorCamera is true."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "EditorCameraRotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Euler rotation applied to the gameplay camera while IsEditorCamera is true."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "GameplayCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The camera that renders the chart and gameplay objects; CameraService maps this to its background camera."
+    },
+    {
+      "target": "property",
+      "type": "ICameraControl",
+      "name": "UICamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The overlay camera that renders UI on top of GameplayCamera; CameraService maps this to its overlay camera."
+    }
+  ]
+}

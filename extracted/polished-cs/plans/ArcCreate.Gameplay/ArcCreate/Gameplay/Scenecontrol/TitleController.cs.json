@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TitleController",
+      "name": "TitleController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Persistent text controller for the HUD title, resetting its text to a constant channel built from GameplayData.Title."
+    },
+    {
+      "target": "field",
+      "type": "TitleController",
+      "name": "gameplayData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gameplay data whose Title value supplies the HUD title text on each reset."
+    }
+  ]
+}

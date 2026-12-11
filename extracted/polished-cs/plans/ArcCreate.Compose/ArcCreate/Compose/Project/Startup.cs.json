@@ -1,0 +1,132 @@
+{
+  "renames": [
+    {
+      "type": "Startup",
+      "method": "Awake",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "closeButtonList",
+      "line": 34
+    },
+    {
+      "type": "Startup",
+      "method": "OnDestroy",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "closeButtonList",
+      "line": 45
+    },
+    {
+      "type": "Startup",
+      "method": "OnProjectLoad",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "old": "list",
+      "new": "recentProjects",
+      "line": 57
+    },
+    {
+      "type": "Startup",
+      "method": "OnProjectLoad",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "old": "value2",
+      "new": "serializedProjects",
+      "line": 72
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "list",
+      "new": "recentProjects",
+      "line": 81
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "availableButtons",
+      "line": 83
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "array2",
+      "new": "activeButtons",
+      "line": 87
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "array3",
+      "new": "inactiveButtons",
+      "line": 92
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "value2",
+      "new": "serializedProjects",
+      "line": 96
+    },
+    {
+      "type": "Startup",
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "old": "array4",
+      "new": "allButtons",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Startup",
+      "name": "Startup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Startup overlay that lists recently opened projects and hides itself once a project is loaded."
+    },
+    {
+      "target": "field",
+      "type": "Startup",
+      "name": "PlayerPrefKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key storing the JSON-serialized list of recently opened project paths."
+    },
+    {
+      "target": "field",
+      "type": "Startup",
+      "name": "MaxProjectHistoryCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on how many recent project paths are kept in the history."
+    },
+    {
+      "target": "method",
+      "type": "Startup",
+      "name": null,
+      "method": "OnProjectLoad",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "summary": "Promotes the newly loaded project to the front of the history and trims entries whose files no longer exist."
+    },
+    {
+      "target": "method",
+      "type": "Startup",
+      "name": null,
+      "method": "AssignRecentProjects",
+      "parameterTypes": [],
+      "summary": "Binds saved history entries to the recent-project buttons and clears any surplus buttons."
+    }
+  ]
+}

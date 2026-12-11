@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RebuildLayoutOnEnable",
+      "name": "RebuildLayoutOnEnable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces a deferred layout rebuild of the assigned RectTransform one frame after the component is enabled."
+    },
+    {
+      "target": "field",
+      "type": "RebuildLayoutOnEnable",
+      "name": "layout",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RectTransform whose layout is force-rebuilt and given a one-pixel size nudge to trigger reflow."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticlePool",
+      "name": "ParticlePool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Recycles a fixed set of T components instantiated from a prefab, handing them out round-robin via Get()."
+    },
+    {
+      "target": "field",
+      "type": "ParticlePool",
+      "name": "prefab",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source GameObject cloned once per pooled instance during construction and growth."
+    },
+    {
+      "target": "field",
+      "type": "ParticlePool",
+      "name": "pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing instances; entries may be null after external destruction and are skipped when destroying."
+    },
+    {
+      "target": "field",
+      "type": "ParticlePool",
+      "name": "index",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Next round-robin slot returned by Get(), wrapping to zero at the end of the pool."
+    },
+    {
+      "target": "method",
+      "type": "ParticlePool",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [],
+      "summary": "Returns the next pooled instance in round-robin order without activating or resetting it."
+    },
+    {
+      "target": "method",
+      "type": "ParticlePool",
+      "name": null,
+      "method": "Destroy",
+      "parameterTypes": [],
+      "summary": "Destroys every live pooled GameObject and leaves the pool empty."
+    },
+    {
+      "target": "method",
+      "type": "ParticlePool",
+      "name": null,
+      "method": "Resize",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Grows or shrinks the pool by instantiating or destroying instances at the tail while preserving existing ones."
+    }
+  ]
+}

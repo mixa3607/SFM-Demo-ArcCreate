@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollHighlightComponent",
+      "name": "ScrollHighlightComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled scrollbar marker that RawEditor positions along the input field\u0027s vertical scroll bar to flag each chart fault\u0027s line."
+    },
+    {
+      "target": "field",
+      "type": "ScrollHighlightComponent",
+      "name": "image",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marker graphic whose color is set from the fault severity via SetSeverity."
+    },
+    {
+      "target": "field",
+      "type": "ScrollHighlightComponent",
+      "name": "colors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Severity color lookup indexed by the Severity enum value (Info, Warning, Error)."
+    },
+    {
+      "target": "method",
+      "type": "ScrollHighlightComponent",
+      "name": null,
+      "method": "SetPosition",
+      "parameterTypes": [
+        "TextGenerator",
+        "Option\u003Cint\u003E"
+      ],
+      "summary": "Anchors the marker at the vertical ratio of the given 1-based line (clamped to the generator\u0027s line count) and zeroes its offset."
+    },
+    {
+      "target": "method",
+      "type": "ScrollHighlightComponent",
+      "name": null,
+      "method": "SetSeverity",
+      "parameterTypes": [
+        "Severity"
+      ],
+      "summary": "Tints the marker image with the palette color matching the fault severity."
+    }
+  ]
+}

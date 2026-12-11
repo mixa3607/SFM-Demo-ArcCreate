@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "Values",
+      "method": "get_LaneScreenHitboxHorizontal",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "scaledHitboxWidth",
+      "line": 182
+    },
+    {
+      "type": "Values",
+      "method": "get_LaneScreenHitboxVertical",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "scaledHitboxHeight",
+      "line": 191
+    },
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "defaultColors",
+      "line": 204
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Values",
+      "name": "Values",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central static store of gameplay tuning constants, judgement windows, render alphas and shared runtime state consumed by the gameplay services."
+    },
+    {
+      "target": "property",
+      "type": "Values",
+      "name": "LaneScreenHitboxHorizontal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane hitbox width in screen pixels, obtained by scaling LaneScreenHitboxBase.x from ScreenSizeBase to the current ScreenSize."
+    },
+    {
+      "target": "property",
+      "type": "Values",
+      "name": "LaneScreenHitboxVertical",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane hitbox height in screen pixels, obtained by scaling LaneScreenHitboxBase.y from ScreenSizeBase to the current ScreenSize."
+    },
+    {
+      "target": "property",
+      "type": "Values",
+      "name": "ScreenSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current camera viewport size in pixels, assigned by GameplayManager.SetCameraViewportRect and used to rescale lane hitboxes."
+    }
+  ]
+}

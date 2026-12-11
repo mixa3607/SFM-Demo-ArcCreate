@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroCell",
+      "name": "MacroCell",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Infinite-scroll cell that displays a macro entry; clicking runs the macro, while entries without a callback act as collapsible folders."
+    },
+    {
+      "target": "field",
+      "type": "MacroCell",
+      "name": "folderIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback material icon unicode used for folder entries that do not define their own icon."
+    },
+    {
+      "target": "field",
+      "type": "MacroCell",
+      "name": "indentWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal indent applied per hierarchy depth level."
+    },
+    {
+      "target": "field",
+      "type": "MacroCell",
+      "name": "offsetMinWithIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left offset of the row rect when the icon is shown."
+    },
+    {
+      "target": "field",
+      "type": "MacroCell",
+      "name": "offsetMinWithoutIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left offset of the row rect when the icon is hidden."
+    },
+    {
+      "target": "method",
+      "type": "MacroCell",
+      "name": null,
+      "method": "SetCellData",
+      "parameterTypes": [
+        "CellData"
+      ],
+      "summary": "Populates the label and icon from the macro definition, then aligns the row by its hierarchy indentation."
+    }
+  ]
+}

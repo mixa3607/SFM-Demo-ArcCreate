@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContextRequirementAttribute",
+      "name": "ContextRequirementAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base attribute for decorating editor-action methods with a context predicate that NavigationService polls to enable or disable those actions."
+    },
+    {
+      "target": "method",
+      "type": "ContextRequirementAttribute",
+      "name": null,
+      "method": "CheckRequirement",
+      "parameterTypes": [],
+      "summary": "Evaluated by NavigationService on context changes; returning the new value rebuilds keybind hints when it differs from the cached state."
+    }
+  ]
+}

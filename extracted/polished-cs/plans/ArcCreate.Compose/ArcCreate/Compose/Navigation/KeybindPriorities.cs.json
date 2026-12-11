@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindPriorities",
+      "name": "KeybindPriorities",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered keybind priority tiers: when several navigation contexts can handle the same input, the handler with the higher value wins."
+    },
+    {
+      "target": "field",
+      "type": "KeybindPriorities",
+      "name": "SubConfirm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reserved top-priority value so sub-mode confirm handlers override every other context."
+    },
+    {
+      "target": "field",
+      "type": "KeybindPriorities",
+      "name": "SubCancel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reserved top-priority value for sub-mode cancel handlers, ranked just below SubConfirm."
+    }
+  ]
+}

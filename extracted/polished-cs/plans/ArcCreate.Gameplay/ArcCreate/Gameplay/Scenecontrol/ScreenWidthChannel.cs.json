@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScreenWidthChannel",
+      "name": "ScreenWidthChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol value channel that always evaluates to the gameplay camera\u0027s width in pixels (exposed as Context.ScreenWidth)."
+    },
+    {
+      "target": "method",
+      "type": "ScreenWidthChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Returns null because this channel is stateless and has no configurable properties to persist."
+    },
+    {
+      "target": "method",
+      "type": "ScreenWidthChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Ignores timing and returns the camera\u0027s current pixel width; pairs with ScreenHeightChannel to derive the screen aspect ratio."
+    }
+  ]
+}

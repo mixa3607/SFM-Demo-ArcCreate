@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FFTChannel",
+      "name": "FFTChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed value channel that samples live audio spectrum data and maps the average of a frequency band into a [min, max] output range."
+    },
+    {
+      "target": "property",
+      "type": "FFTChannel",
+      "name": "Spectrum",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared raw FFT buffer filled by the audio source on each timing change."
+    },
+    {
+      "target": "property",
+      "type": "FFTChannel",
+      "name": "SpectrumSmoothed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Low-pass filtered copy of Spectrum, used as the source for band averaging."
+    },
+    {
+      "target": "property",
+      "type": "FFTChannel",
+      "name": "Window",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "FFT windowing function applied when sampling the audio spectrum."
+    },
+    {
+      "target": "field",
+      "type": "FFTChannel",
+      "name": "freqBandMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inclusive lower FFT bin index, clamped to the spectrum buffer bounds."
+    },
+    {
+      "target": "field",
+      "type": "FFTChannel",
+      "name": "freqBandMax",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inclusive upper FFT bin index, clamped to the spectrum buffer bounds."
+    },
+    {
+      "target": "field",
+      "type": "FFTChannel",
+      "name": "smoothness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporal smoothing weight in [0, 1]: 0 tracks the raw spectrum, values toward 1 keep the previous smoothed frame."
+    },
+    {
+      "target": "field",
+      "type": "FFTChannel",
+      "name": "cachedTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing of the last spectrum sample; the spectrum is only re-read when ValueAt receives a different timing."
+    },
+    {
+      "target": "method",
+      "type": "FFTChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the smoothed average of the selected FFT bins, rescaled from [min, max] using the cached spectrum."
+    }
+  ]
+}

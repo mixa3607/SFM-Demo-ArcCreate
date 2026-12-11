@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "DepthOfFieldController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DepthOfFieldController",
+      "name": "DepthOfFieldController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the post-processing volume\u0027s depth-of-field focus distance and focal length from animatable ValueChannels."
+    },
+    {
+      "target": "method",
+      "type": "DepthOfFieldController",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Emits enabled/override flags followed by channel unit ids; the index order must match DeserializeProperties."
+    },
+    {
+      "target": "method",
+      "type": "DepthOfFieldController",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Restores each channel to its captured default and disables all depth-of-field overrides."
+    }
+  ]
+}

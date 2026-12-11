@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UnityHitsoundPlayer",
+      "name": "UnityHitsoundPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IHitsoundPlayer implementation that fires arc/tap hitsound clips as one-shots on a shared AudioSource owned by HitsoundService."
+    },
+    {
+      "target": "field",
+      "type": "UnityHitsoundPlayer",
+      "name": "arcClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc hitsound clip pushed in via LoadArc from HitsoundService\u0027s external arc clip loader."
+    },
+    {
+      "target": "field",
+      "type": "UnityHitsoundPlayer",
+      "name": "tapClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tap hitsound clip pushed in via LoadTap from HitsoundService\u0027s external tap clip loader."
+    },
+    {
+      "target": "field",
+      "type": "UnityHitsoundPlayer",
+      "name": "audioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared effect audio source supplied by HitsoundService; this player never creates or destroys it."
+    },
+    {
+      "target": "method",
+      "type": "UnityHitsoundPlayer",
+      "name": null,
+      "method": "Dispose",
+      "parameterTypes": [],
+      "summary": "Intentionally empty: the AudioSource lifetime belongs to HitsoundService, so nothing is released here."
+    }
+  ]
+}

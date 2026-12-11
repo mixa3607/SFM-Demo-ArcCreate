@@ -1,0 +1,78 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ISkinControl",
+      "name": "ISkinControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skin abstraction exposed via IGameplayControl.Skin for reading and overriding the active trace, arc, note, and track appearances."
+    },
+    {
+      "target": "property",
+      "type": "ISkinControl",
+      "name": "DefaultArcColors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default arc body color palette indexed by note color, used until SetArcColors overrides it."
+    },
+    {
+      "target": "property",
+      "type": "ISkinControl",
+      "name": "UnknownArcColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback arc body color used when a note\u0027s color index is outside the active palette."
+    },
+    {
+      "target": "property",
+      "type": "ISkinControl",
+      "name": "AlignmentSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the active alignment theme; assigning it re-applies the dependent note, particle, track, single-line, and accent skins."
+    },
+    {
+      "target": "method",
+      "type": "ISkinControl",
+      "name": null,
+      "method": "SetArcColors",
+      "parameterTypes": [
+        "List\u003CColor\u003E",
+        "List\u003CColor\u003E"
+      ],
+      "summary": "Overrides the arc body and low color palettes consumed when rendering arcs of each color index."
+    },
+    {
+      "target": "method",
+      "type": "ISkinControl",
+      "name": null,
+      "method": "GetArcSkin",
+      "parameterTypes": [
+        "Arc"
+      ],
+      "summary": "Returns the arc cap texture and body color for the given arc, selecting input-mode-specific sprites."
+    },
+    {
+      "target": "method",
+      "type": "ISkinControl",
+      "name": null,
+      "method": "GetRedArcValue",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the accumulated red-arc (judgement) progress value for a note color index."
+    },
+    {
+      "target": "method",
+      "type": "ISkinControl",
+      "name": null,
+      "method": "GetTapSkin",
+      "parameterTypes": [
+        "Tap"
+      ],
+      "summary": "Resolves the tap skin sprite, honoring the note\u0027s timing group skin override."
+    }
+  ]
+}

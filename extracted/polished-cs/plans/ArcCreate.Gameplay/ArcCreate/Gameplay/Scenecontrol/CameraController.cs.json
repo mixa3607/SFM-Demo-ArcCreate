@@ -1,0 +1,36 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraController",
+      "name": "CameraController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-scriptable scene controller whose camera channels are evaluated by Controller.UpdateController and pushed to Services.Camera through the external setters so scripted values never feed back into the gameplay camera\u0027s own events."
+    },
+    {
+      "target": "method",
+      "type": "CameraController",
+      "name": null,
+      "method": "UpdateCamera",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Applies the evaluated field-of-view offset and tilt multiplier to the gameplay camera via its external property setter."
+    },
+    {
+      "target": "method",
+      "type": "CameraController",
+      "name": null,
+      "method": "UpdatePosition",
+      "parameterTypes": [
+        "UnityEngine.Vector3",
+        "UnityEngine.Quaternion",
+        "UnityEngine.Vector3"
+      ],
+      "summary": "Applies the evaluated translation and rotation to the gameplay camera via its external transform setter; the scale argument is accepted for the shared IPositionController contract but intentionally ignored."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SubAction",
+      "name": "SubAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybind-addressable sub-action of an EditorAction, created from SubActionAttribute and tracked by NavigationService; records execution for one-shot polling via WasExecuted."
+    },
+    {
+      "target": "field",
+      "type": "SubAction",
+      "name": "executed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by Execute and consumed (reset to false) on each read of WasExecuted, so callers awaiting the action observe it exactly once."
+    },
+    {
+      "target": "field",
+      "type": "SubAction",
+      "name": "forceDisabled",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, NavigationService.ShouldExecute allows this sub-action outside its parent\u0027s active whitelist."
+    },
+    {
+      "target": "method",
+      "type": "SubAction",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Flags the sub-action as executed; callers polling WasExecuted consume the flag on read."
+    }
+  ]
+}

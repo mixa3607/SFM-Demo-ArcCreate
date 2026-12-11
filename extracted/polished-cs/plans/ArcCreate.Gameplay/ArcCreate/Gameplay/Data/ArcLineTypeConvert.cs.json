@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcLineTypeConvert",
+      "name": "ArcLineTypeConvert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts ArcLineType values to and from the lowercase line-type tokens used in chart files."
+    },
+    {
+      "target": "method",
+      "type": "ArcLineTypeConvert",
+      "name": null,
+      "method": "ToLineTypeString",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "summary": "Serializes an ArcLineType to its chart token, falling back to \u0022s\u0022 (arc/slide) for unknown values."
+    },
+    {
+      "target": "method",
+      "type": "ArcLineTypeConvert",
+      "name": null,
+      "method": "ToArcLineType",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses a chart line-type token into an ArcLineType, falling back to S for unrecognized input."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InfoPanelController",
+      "name": "InfoPanelController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HUD information panel controller bundling the score, predicted grade, jacket, title, composer, and difficulty sub-controllers, each exposed for scripting via referenced-controller registration."
+    }
+  ]
+}

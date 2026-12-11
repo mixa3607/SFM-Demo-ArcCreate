@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "RectSizeAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "sizeTween",
+      "line": 34
+    },
+    {
+      "type": "RectSizeAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 35
+    },
+    {
+      "type": "RectSizeAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "sizeTween",
+      "line": 43
+    },
+    {
+      "type": "RectSizeAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 44
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RectSizeAnimator",
+      "name": "RectSizeAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scripted animator that tweens a RectTransform\u0027s sizeDelta between its default size and a multiplied hidden size."
+    },
+    {
+      "target": "field",
+      "type": "RectSizeAnimator",
+      "name": "animationSizeMultiplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-axis factor applied to the default size to produce the hidden/start size."
+    },
+    {
+      "target": "field",
+      "type": "RectSizeAnimator",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds to wait before the size tween begins; included in AnimationLength."
+    }
+  ]
+}

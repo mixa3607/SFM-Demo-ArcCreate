@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyChoiceAttribute",
+      "name": "EmmyChoiceAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a string field, property, parameter, or return value with the allowed literal options that EmmySharpBuilder renders as a Lua union type annotation."
+    },
+    {
+      "target": "property",
+      "type": "EmmyChoiceAttribute",
+      "name": "Values",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Literal option strings emitted as the \u0027(... | ...)\u0027 type union, or null when no choices are declared."
+    }
+  ]
+}

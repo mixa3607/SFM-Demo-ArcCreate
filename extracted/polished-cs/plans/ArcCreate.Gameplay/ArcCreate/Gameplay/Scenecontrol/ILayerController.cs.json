@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ILayerController",
+      "name": "ILayerController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controller module that assigns a render layer, sorting order, and alpha to a scenecontrol element, driven by animation channels while the layer module is enabled."
+    },
+    {
+      "target": "property",
+      "type": "ILayerController",
+      "name": "EnableLayerModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, Controller applies Layer/Sort/Alpha each timing update; otherwise the defaults are used."
+    },
+    {
+      "target": "property",
+      "type": "ILayerController",
+      "name": "Sort",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animation channel whose evaluated value is truncated to an int sorting order."
+    },
+    {
+      "target": "property",
+      "type": "ILayerController",
+      "name": "Alpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Animation channel in 0-255 range; Controller divides by 255 before applying."
+    },
+    {
+      "target": "property",
+      "type": "ILayerController",
+      "name": "DefaultAlpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alpha in 0-1 range used when the layer module is disabled or on reset."
+    },
+    {
+      "target": "method",
+      "type": "ILayerController",
+      "name": null,
+      "method": "UpdateLayer",
+      "parameterTypes": [
+        "string",
+        "int",
+        "float"
+      ],
+      "summary": "Applies the effective layer name, sorting order, and 0-1 alpha to the underlying renderer."
+    }
+  ]
+}

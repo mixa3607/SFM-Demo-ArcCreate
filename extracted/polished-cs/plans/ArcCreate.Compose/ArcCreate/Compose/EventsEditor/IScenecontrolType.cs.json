@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IScenecontrolType",
+      "name": "IScenecontrolType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A named scenecontrol command handler invoked by ScenecontrolLuaEnvironment for each matching ScenecontrolEvent."
+    },
+    {
+      "target": "method",
+      "type": "IScenecontrolType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Applies the scenecontrol\u0027s effect by scheduling channel keys for the event\u0027s timing and arguments."
+    }
+  ]
+}

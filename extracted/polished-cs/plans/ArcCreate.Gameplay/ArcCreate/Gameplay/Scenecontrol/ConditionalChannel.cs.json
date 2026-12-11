@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConditionalChannel",
+      "name": "ConditionalChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel that picks one of three branch channels by comparing a control value against a threshold at the requested timing."
+    },
+    {
+      "target": "field",
+      "type": "ConditionalChannel",
+      "name": "control",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel whose value at the timing is compared against the threshold channel."
+    },
+    {
+      "target": "field",
+      "type": "ConditionalChannel",
+      "name": "threshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel supplying the comparison value for the control channel."
+    },
+    {
+      "target": "field",
+      "type": "ConditionalChannel",
+      "name": "ifAbove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Branch evaluated when the control value is strictly greater than the threshold."
+    },
+    {
+      "target": "field",
+      "type": "ConditionalChannel",
+      "name": "ifEqual",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Branch evaluated when the control value equals the threshold."
+    },
+    {
+      "target": "field",
+      "type": "ConditionalChannel",
+      "name": "ifBelow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Branch evaluated when the control value is strictly less than the threshold."
+    }
+  ]
+}

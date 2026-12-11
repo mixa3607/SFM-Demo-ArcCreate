@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ObserveTrigger",
+      "name": "ObserveTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger that polls a target ValueChannel and fires its dispatch when the target crosses either the upper or lower threshold."
+    },
+    {
+      "target": "field",
+      "type": "ObserveTrigger",
+      "name": "lastDiffToAbove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous poll\u0027s target-minus-upper-threshold difference, used to detect a rising zero crossing."
+    },
+    {
+      "target": "field",
+      "type": "ObserveTrigger",
+      "name": "lastDiffToBelow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Previous poll\u0027s target-minus-lower-threshold difference, used to detect a falling zero crossing."
+    },
+    {
+      "target": "method",
+      "type": "ObserveTrigger",
+      "name": null,
+      "method": "Poll",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Samples the target against both thresholds each poll and dispatches exactly once when either boundary is crossed."
+    }
+  ]
+}

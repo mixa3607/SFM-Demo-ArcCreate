@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "ParsingError",
+      "method": "get_Message",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "formatArgs",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParsingError",
+      "name": "ParsingError",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Error produced by StringParser when a token cannot be read or converted, carrying the failing span and localized message key."
+    },
+    {
+      "target": "property",
+      "type": "ParsingError",
+      "name": "Cause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The offending string or terminator that failed to parse."
+    },
+    {
+      "target": "property",
+      "type": "ParsingError",
+      "name": "StartCharPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based character index in the source string where the failing span begins."
+    }
+  ]
+}

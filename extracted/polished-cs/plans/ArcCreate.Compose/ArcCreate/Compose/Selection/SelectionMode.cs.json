@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SelectionMode",
+      "name": "SelectionMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Filters which note under the cursor a selection operation may pick, based on its current selection state."
+    },
+    {
+      "target": "field",
+      "type": "SelectionMode",
+      "name": "Any",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accepts any note under the cursor, preferring the next unselected hit after the last selected one."
+    },
+    {
+      "target": "field",
+      "type": "SelectionMode",
+      "name": "Selected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accepts only notes already in the current selection, used when removing notes."
+    },
+    {
+      "target": "field",
+      "type": "SelectionMode",
+      "name": "Deselected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accepts only notes not yet selected, used when adding notes."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartMetadataUI",
+      "name": "ChartMetadataUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for project panel sections that repopulate their controls from the current chart whenever a chart file is loaded."
+    },
+    {
+      "target": "property",
+      "type": "ChartMetadataUI",
+      "name": "Target",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The chart settings most recently loaded, which subclasses use as the target when writing UI edits back to the project."
+    },
+    {
+      "target": "method",
+      "type": "ChartMetadataUI",
+      "name": null,
+      "method": "ApplyChartSettings",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Populates the subclass\u0027s controls from the newly loaded chart settings without raising modification events."
+    },
+    {
+      "target": "method",
+      "type": "ChartMetadataUI",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Hooks into the chart file load event so the panel stays in sync when a new chart is opened."
+    }
+  ]
+}

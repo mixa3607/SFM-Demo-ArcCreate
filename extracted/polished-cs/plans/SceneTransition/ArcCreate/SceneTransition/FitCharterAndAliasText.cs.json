@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "FitCharterAndAliasText",
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "changedValue",
+      "line": 46
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FitCharterAndAliasText",
+      "name": "FitCharterAndAliasText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resizes a charter/alias label rect to fit the current StringSO values whenever either source changes."
+    },
+    {
+      "target": "field",
+      "type": "FitCharterAndAliasText",
+      "name": "maxSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper clamp bounds on the fitted rect\u0027s width and height."
+    },
+    {
+      "target": "field",
+      "type": "FitCharterAndAliasText",
+      "name": "minSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower clamp bounds on the fitted rect\u0027s width and height."
+    },
+    {
+      "target": "field",
+      "type": "FitCharterAndAliasText",
+      "name": "aliasLabelHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra vertical space reserved for the alias label above the charter text."
+    },
+    {
+      "target": "method",
+      "type": "FitCharterAndAliasText",
+      "name": "OnTextChange",
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Recomputes the rect size from the current charter and alias StringSO values; the callback argument is unused."
+    }
+  ]
+}

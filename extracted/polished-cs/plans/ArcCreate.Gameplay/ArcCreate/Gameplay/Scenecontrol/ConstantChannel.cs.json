@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "ConstantChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "val",
+      "new": "value",
+      "line": 17
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConstantChannel",
+      "name": "ConstantChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ValueChannel that returns the same constant value at every timing, also used as the zero/one constant channels of ValueChannel."
+    },
+    {
+      "target": "field",
+      "type": "ConstantChannel",
+      "name": "val",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Constant value returned by ValueAt and persisted by the scenecontrol serializer."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EnwidenCameraType",
+      "name": "EnwidenCameraType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in \u0060enwidencamera\u0060 scenecontrol that animates a 0..1 factor to widen the camera view and spread the sky input and lane guide lines."
+    },
+    {
+      "target": "field",
+      "type": "EnwidenCameraType",
+      "name": "setup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards one-time wiring of the factor channel into the scene objects, since channels persist across event executions."
+    },
+    {
+      "target": "field",
+      "type": "EnwidenCameraType",
+      "name": "enwidenCameraFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keyframed 0..1 factor; 0 is normal view, 1 is fully widened, and it drives all camera and line offsets in SetupData."
+    },
+    {
+      "target": "method",
+      "type": "EnwidenCameraType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Holds the factor at its value at the event timing, then eases it to the toggle target (0 or 1) over the given duration in milliseconds."
+    },
+    {
+      "target": "method",
+      "type": "EnwidenCameraType",
+      "name": null,
+      "method": "SetupData",
+      "parameterTypes": [],
+      "summary": "Adds the factor channel onto camera Y/Z translation, sky input line/label Y, and the left/right single lane lines\u0027 X offsets, scaling Z by aspect ratio."
+    }
+  ]
+}

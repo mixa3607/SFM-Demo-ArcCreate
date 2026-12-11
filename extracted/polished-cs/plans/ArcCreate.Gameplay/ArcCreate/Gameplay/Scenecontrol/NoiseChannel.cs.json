@@ -1,0 +1,92 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoiseChannel",
+      "name": "NoiseChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel that samples Perlin/Fbm noise, mapped into a [min, max] range and driven by frequency and offset channels."
+    },
+    {
+      "target": "field",
+      "type": "NoiseChannel",
+      "name": "octave",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fbm octave count; values at or below 1 select single-octave Perlin noise instead."
+    },
+    {
+      "target": "field",
+      "type": "NoiseChannel",
+      "name": "frequency",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scales the noise input coordinate, together with the timing-plus-offset value converted to seconds."
+    },
+    {
+      "target": "field",
+      "type": "NoiseChannel",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound of the output range the normalized noise is remapped into."
+    },
+    {
+      "target": "field",
+      "type": "NoiseChannel",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound of the output range the normalized noise is remapped into."
+    },
+    {
+      "target": "field",
+      "type": "NoiseChannel",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing offset in milliseconds added to the current timing before the /1000 seconds conversion."
+    },
+    {
+      "target": "method",
+      "type": "NoiseChannel",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Reads child channels in the fixed serialized order: octave, frequency, min, max, offset."
+    },
+    {
+      "target": "method",
+      "type": "NoiseChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Writes child channels in the fixed order octave, frequency, min, max, offset, matching DeserializeProperties."
+    },
+    {
+      "target": "method",
+      "type": "NoiseChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Evaluates the noise with octave-clamped Fbm and remaps the result from [-1, 1] into the [min, max] range at the given timing."
+    },
+    {
+      "target": "method",
+      "type": "NoiseChannel",
+      "name": null,
+      "method": "GetChildrenChannels",
+      "parameterTypes": [],
+      "summary": "Exposes all child channels so name lookup and recursive unit traversal reach them."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogFieldType",
+      "name": "DialogFieldType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Kinds of input widget a DialogField can represent; MacroDialog maps each kind to its matching field prefab."
+    },
+    {
+      "target": "field",
+      "type": "DialogFieldType",
+      "name": "TextField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Free-text input whose accepted values are validated against the field\u0027s FieldConstraint."
+    },
+    {
+      "target": "field",
+      "type": "DialogFieldType",
+      "name": "Dropdown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selection widget offering the field\u0027s DropdownOptions as choices."
+    },
+    {
+      "target": "field",
+      "type": "DialogFieldType",
+      "name": "Checkbox",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Boolean toggle field."
+    },
+    {
+      "target": "field",
+      "type": "DialogFieldType",
+      "name": "Description",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-interactive label that displays explanatory text instead of collecting input."
+    }
+  ]
+}

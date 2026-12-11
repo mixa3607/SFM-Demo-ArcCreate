@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "ScenecontrolVersioning",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedProperties",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolVersioning",
+      "name": "ScenecontrolVersioning",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable unit that persists the game\u0027s enabled feature flags as the first scenecontrol property."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolVersioning",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "EnabledFeatures",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Restores the feature flags from the first serialized property, ignoring the passed-in fallback features."
+    }
+  ]
+}

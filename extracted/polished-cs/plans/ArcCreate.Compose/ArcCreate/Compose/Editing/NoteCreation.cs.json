@@ -1,0 +1,216 @@
+{
+  "renames": [
+    {
+      "type": "NoteCreation",
+      "method": "CreateHold",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "newTiming",
+      "line": 153
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateHold",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "candidateTiming",
+      "line": 158
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateDecimalTap",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "p",
+      "new": "worldPosition",
+      "line": 186
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateDecimalHold",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "newTiming",
+      "line": 226
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateDecimalHold",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "candidateTiming",
+      "line": 231
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArc",
+      "parameterTypes": [
+        "bool",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "p",
+      "new": "worldPosition",
+      "line": 262
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArc",
+      "parameterTypes": [
+        "bool",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "newTiming",
+      "line": 277
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArc",
+      "parameterTypes": [
+        "bool",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "candidateTiming",
+      "line": 282
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArc",
+      "parameterTypes": [
+        "bool",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "p",
+      "new": "worldPosition",
+      "line": 290
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArcTap",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "a",
+      "new": "arcTap",
+      "line": 332
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArcTap",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "item",
+      "new": "traceArc",
+      "line": 343
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArcTap",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "p",
+      "new": "worldPosition",
+      "line": 375
+    },
+    {
+      "type": "NoteCreation",
+      "method": "CreateArcTap",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "p",
+      "new": "worldPosition",
+      "line": 429
+    },
+    {
+      "type": "NoteCreation",
+      "method": "AreOverlapping",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "v1",
+      "new": "firstPosition",
+      "line": 596
+    },
+    {
+      "type": "NoteCreation",
+      "method": "AreOverlapping",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "v2",
+      "new": "secondPosition",
+      "line": 596
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteCreation",
+      "name": "NoteCreation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives mouse-driven tap/hold/arc/arctap creation, showing per-mode preview objects and committing results through the history service."
+    },
+    {
+      "target": "method",
+      "type": "NoteCreation",
+      "name": null,
+      "method": "StartCreatingNote",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "summary": "Dispatches the creation flow for the current CreateNoteMode once the cursor is confirmed over a lane."
+    },
+    {
+      "target": "field",
+      "type": "NoteCreation",
+      "name": "selectedArcs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arcs contained in the current selection, used when attaching arc taps to existing arcs."
+    },
+    {
+      "target": "method",
+      "type": "NoteCreation",
+      "name": null,
+      "method": "AreOverlapping",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Returns whether two note positions are within the squared-distance overlap threshold of 2 units."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Cell",
+      "name": "Cell",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract pooled list entry that InfiniteScroll positions, collapses, and drives through its optional two-stage loading."
+    },
+    {
+      "target": "field",
+      "type": "Cell",
+      "name": "rectTransform",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached cell rect that InfiniteScroll resizes and positions inside the scroll content."
+    },
+    {
+      "target": "field",
+      "type": "Cell",
+      "name": "useTwoStagesLoad",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, SetCellDataFully performs a deferred detailed load via LoadCellFully after the initial SetCellData pass."
+    },
+    {
+      "target": "field",
+      "type": "Cell",
+      "name": "predictedLoadTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds of scroll look-ahead used by InfiniteScroll to start the second-stage load before the cell enters the viewport."
+    },
+    {
+      "target": "field",
+      "type": "Cell",
+      "name": "cts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Token source for the in-flight second-stage load; replaced on cancel so recycled cells get a fresh token."
+    },
+    {
+      "target": "method",
+      "type": "Cell",
+      "name": null,
+      "method": "ToggleCollapse",
+      "parameterTypes": [],
+      "summary": "Asks the owning InfiniteScroll to toggle this cell\u0027s collapse state using its flat hierarchy index."
+    },
+    {
+      "target": "method",
+      "type": "Cell",
+      "name": null,
+      "method": "SetCellDataFully",
+      "parameterTypes": [
+        "CellData"
+      ],
+      "summary": "Cancels any prior second-stage load, awaits the detailed load, then flags the hierarchy entry as fully loaded."
+    },
+    {
+      "target": "method",
+      "type": "Cell",
+      "name": null,
+      "method": "CancelLoadCellFully",
+      "parameterTypes": [],
+      "summary": "Cancels and disposes the current token source, then creates a new one for a subsequent load."
+    },
+    {
+      "target": "method",
+      "type": "Cell",
+      "name": null,
+      "method": "MarkFullyLoaded",
+      "parameterTypes": [],
+      "summary": "Flags the hierarchy entry as fully loaded without starting an async load, e.g. when content is populated synchronously."
+    }
+  ]
+}

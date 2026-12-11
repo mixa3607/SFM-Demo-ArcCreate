@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WindowDragHandler",
+      "name": "WindowDragHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forwards uGUI drag events as screen-space pointer positions, consumed by Window to reposition its RectTransform."
+    }
+  ]
+}

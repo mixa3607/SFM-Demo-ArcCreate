@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OptionsPanel",
+      "name": "OptionsPanel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Groups child Option toggles into a single-selection control, highlighting the chosen option and broadcasting its value through OnSelect."
+    },
+    {
+      "target": "field",
+      "type": "OptionsPanel",
+      "name": "options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All Option components collected from children in Awake; only one is highlighted at a time."
+    },
+    {
+      "target": "field",
+      "type": "OptionsPanel",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value of the currently selected Option, used so setting Value to an unknown value leaves selection unchanged."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioSourceFix",
+      "name": "AudioSourceFix",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reapplies a 512-sample DSP buffer and optionally restarts playback whenever Unity\u0027s audio device configuration changes, working around audio dropouts caused by device switching."
+    },
+    {
+      "target": "field",
+      "type": "AudioSourceFix",
+      "name": "lastResetAt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the realtime timestamp of the last configuration reset so multiple device-change events in the same frame don\u0027t reset the audio system repeatedly."
+    },
+    {
+      "target": "field",
+      "type": "AudioSourceFix",
+      "name": "reactivateAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When enabled, playback is restarted on the attached AudioSource after any audio configuration change."
+    },
+    {
+      "target": "method",
+      "type": "AudioSourceFix",
+      "name": null,
+      "method": "OnAudioConfig",
+      "parameterTypes": [
+        "Boolean"
+      ],
+      "summary": "Handles Unity\u0027s audio configuration change event, resetting the configuration (if the output device changed) and resuming playback to recover audio output."
+    }
+  ]
+}

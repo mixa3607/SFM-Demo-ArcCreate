@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IFileProvider",
+      "name": "IFileProvider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Opens a stream for a requested relative path and reports the file extension used by FileHoster to resolve the HTTP MIME type."
+    }
+  ]
+}

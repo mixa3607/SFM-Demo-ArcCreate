@@ -1,0 +1,94 @@
+{
+  "renames": [
+    {
+      "type": "ScenecontrolRow",
+      "method": "RegisterChange",
+      "parameterTypes": [
+        "int",
+        "string[]"
+      ],
+      "old": "arg",
+      "new": "rawArg",
+      "line": 171
+    },
+    {
+      "type": "ScenecontrolRow",
+      "method": "RegisterChange",
+      "parameterTypes": [
+        "int",
+        "string[]"
+      ],
+      "old": "item",
+      "new": "parsedArg",
+      "line": 173
+    },
+    {
+      "type": "ScenecontrolRow",
+      "method": "OnEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "editedText",
+      "line": 194
+    },
+    {
+      "type": "ScenecontrolRow",
+      "method": "OnFieldSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "selectedText",
+      "line": 203
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolRow",
+      "name": "ScenecontrolRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table row that edits a single scenecontrol event\u0027s timing and arguments, committing changes through the history service."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolRow",
+      "name": "timingFieldRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction of the row width reserved for the timing input when the event has arguments."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolRow",
+      "name": "scrollableLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Total horizontal overflow of the argument fields, used to translate them when the table\u0027s scrollbar moves."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolRow",
+      "name": null,
+      "method": "SetupFields",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Rebuilds one input field per event argument and sizes the timing field to share the row width."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolRow",
+      "name": null,
+      "method": "RegisterChange",
+      "parameterTypes": [
+        "int",
+        "string[]"
+      ],
+      "summary": "Parses edited timing/arguments and, if they differ from the reference, applies the edit as a history command."
+    }
+  ]
+}

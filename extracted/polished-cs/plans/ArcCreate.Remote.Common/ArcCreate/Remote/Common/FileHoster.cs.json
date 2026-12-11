@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileHoster",
+      "name": "FileHoster",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimal HTTP file server that streams files resolved by an IFileProvider on a background thread for a configured port."
+    },
+    {
+      "target": "field",
+      "type": "FileHoster",
+      "name": "MimeTypeMappings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps file extensions to HTTP Content-Type values, falling back to application/octet-stream for unknown types."
+    },
+    {
+      "target": "field",
+      "type": "FileHoster",
+      "name": "listener",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listener created and accessed only on the server thread once the thread starts."
+    },
+    {
+      "target": "field",
+      "type": "FileHoster",
+      "name": "bufferSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Size in bytes of the chunk buffer used when copying file contents into the response stream."
+    },
+    {
+      "target": "method",
+      "type": "FileHoster",
+      "name": null,
+      "method": "Dispose",
+      "parameterTypes": [],
+      "summary": "Aborts the background server thread, stops the listener, and marks the hoster as no longer running."
+    },
+    {
+      "target": "method",
+      "type": "FileHoster",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [
+        "HttpListenerContext"
+      ],
+      "summary": "Streams the requested file through the provider with its MIME type, returning 404 when the file is missing and 500 on other errors."
+    }
+  ]
+}

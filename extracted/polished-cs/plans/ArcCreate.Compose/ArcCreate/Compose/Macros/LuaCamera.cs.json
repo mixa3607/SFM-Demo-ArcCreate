@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaCamera",
+      "name": "LuaCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing camera event macro that produces a CameraEvent through CreateInstance."
+    },
+    {
+      "target": "property",
+      "type": "LuaCamera",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-visible string form of CameraType, mapped via the camera type string converters."
+    }
+  ]
+}

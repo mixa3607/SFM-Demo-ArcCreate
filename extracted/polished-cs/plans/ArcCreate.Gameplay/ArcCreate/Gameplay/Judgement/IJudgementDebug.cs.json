@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "IJudgementDebug",
+      "method": "ShowGrace",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "v",
+      "new": "graceValue",
+      "line": 18
+    },
+    {
+      "type": "IJudgementDebug",
+      "method": "ShowInputLock",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "old": "v",
+      "new": "lockValue",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IJudgementDebug",
+      "name": "IJudgementDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Debug visualization contract consumed by the judgement/input handlers to draw touch, arc, hit and miss state via JudgementDebug, with NoOpJudgementDebug as the disabled implementation."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementDebug",
+      "name": null,
+      "method": "ShowGrace",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Sets the grace indicator slider to graceValue and shows the grace object only while graceValue exceeds Mathf.Epsilon."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementDebug",
+      "name": null,
+      "method": "ShowInputLock",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Drives the per-color lock indicator slider and toggles the locked object based on lockValue exceeding Mathf.Epsilon."
+    }
+  ]
+}

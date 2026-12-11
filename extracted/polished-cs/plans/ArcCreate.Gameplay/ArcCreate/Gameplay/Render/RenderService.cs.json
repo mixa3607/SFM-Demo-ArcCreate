@@ -1,0 +1,85 @@
+{
+  "renames": [
+    {
+      "type": "RenderService",
+      "method": "SetTextures",
+      "parameterTypes": [
+        "Texture",
+        "Texture"
+      ],
+      "old": "material2",
+      "new": "shadowMaterial",
+      "line": 393
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RenderService",
+      "name": "RenderService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity render backend for IRenderService that batches notes, arcs, traces and shadows into per-texture InstancedRendererPools and flushes them each frame."
+    },
+    {
+      "target": "field",
+      "type": "RenderService",
+      "name": "layer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity layer assigned to every instanced draw rendered through the notes camera."
+    },
+    {
+      "target": "field",
+      "type": "RenderService",
+      "name": "arcDrawCallComparer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orders queued arc and trace draw calls by depth so far segments are registered before near ones."
+    },
+    {
+      "target": "method",
+      "type": "RenderService",
+      "name": null,
+      "method": "DrawArcSegment",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "Matrix4x4",
+        "Color",
+        "bool",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Queues an arc segment, blending the skin low/high colors by height y and tinting toward white by redValue."
+    },
+    {
+      "target": "method",
+      "type": "RenderService",
+      "name": null,
+      "method": "UpdateRenderers",
+      "parameterTypes": [],
+      "summary": "Flushes every instanced pool and depth-sorted queued batch; does nothing while the notes camera is disabled or inactive."
+    },
+    {
+      "target": "method",
+      "type": "RenderService",
+      "name": null,
+      "method": "UpdateLoadedState",
+      "parameterTypes": [],
+      "summary": "Marks the service loaded only once all internally managed material pools have been assigned."
+    },
+    {
+      "target": "method",
+      "type": "RenderService",
+      "name": null,
+      "method": "SetTextures",
+      "parameterTypes": [
+        "Texture",
+        "Texture"
+      ],
+      "summary": "Rebuilds the height-indicator and arc-tap shadow pools from the skin-supplied textures."
+    }
+  ]
+}

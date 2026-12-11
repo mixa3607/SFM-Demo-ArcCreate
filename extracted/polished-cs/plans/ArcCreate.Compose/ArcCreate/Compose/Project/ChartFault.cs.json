@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartFault",
+      "name": "ChartFault",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single chart validation diagnostic produced by ChartAnalyzer and surfaced through FaultNavigation."
+    },
+    {
+      "target": "field",
+      "type": "ChartFault",
+      "name": "LineNumber",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based line of the offending chart element, or None when the fault has no source location."
+    },
+    {
+      "target": "field",
+      "type": "ChartFault",
+      "name": "StartCharPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based column where the offending element begins within its line, when known."
+    },
+    {
+      "target": "field",
+      "type": "ChartFault",
+      "name": "Length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of characters spanned by the offending element in the source line, or None when unavailable."
+    },
+    {
+      "target": "field",
+      "type": "ChartFault",
+      "name": "Description",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized human-readable message explaining the diagnostic."
+    }
+  ]
+}

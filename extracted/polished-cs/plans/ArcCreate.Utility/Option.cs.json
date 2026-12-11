@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Option",
+      "name": "Option",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional-value container whose absence is represented by default(Option\u003CT\u003E); used by ThemeGroup to hold an optional theme override."
+    },
+    {
+      "target": "field",
+      "type": "Option",
+      "name": "HasValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "False for None(), which is the default-initialized struct."
+    },
+    {
+      "target": "method",
+      "type": "Option",
+      "name": null,
+      "method": "Map",
+      "parameterTypes": [
+        "System.Func\u003CT, R\u003E"
+      ],
+      "summary": "Projects the contained value through mapper, propagating None when HasValue is false."
+    }
+  ]
+}

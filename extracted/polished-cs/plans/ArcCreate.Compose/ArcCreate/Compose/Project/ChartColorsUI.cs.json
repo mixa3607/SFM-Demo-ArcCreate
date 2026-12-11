@@ -1,0 +1,51 @@
+{
+  "renames": [
+    {
+      "type": "ChartColorsUI",
+      "method": "Schedule",
+      "parameterTypes": [
+        "Color"
+      ],
+      "old": "obj",
+      "new": "changedColor",
+      "line": 176
+    },
+    {
+      "type": "ChartColorsUI",
+      "method": "NewArcColor",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "old": "obj",
+      "new": "fieldObject",
+      "line": 221
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartColorsUI",
+      "name": "ChartColorsUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Edits chart trace, shadow, and arc colors, debouncing writes back to the gameplay skin and chart settings."
+    },
+    {
+      "target": "field",
+      "type": "ChartColorsUI",
+      "name": "debounceSeconds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delay in seconds before pending color edits are applied."
+    },
+    {
+      "target": "field",
+      "type": "ChartColorsUI",
+      "name": "applyAfter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Realtime timestamp at which pending color edits are flushed; float.MaxValue disables the flush."
+    }
+  ]
+}

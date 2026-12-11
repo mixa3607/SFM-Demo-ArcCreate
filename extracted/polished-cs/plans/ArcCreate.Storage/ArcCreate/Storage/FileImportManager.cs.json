@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileImportManager",
+      "name": "FileImportManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives .arcpkg package import into FileStorage, resolving identifier conflicts and reporting progress, errors, and a summary through the loading/conflict/error/summary UI panels."
+    },
+    {
+      "target": "field",
+      "type": "FileImportManager",
+      "name": "InternalPackageVersion",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stored in PlayerPrefs as \u0022CurrentInternalPackageVersion\u0022; when the saved value is below this, the database is rebuilt and the default package is reimported."
+    },
+    {
+      "target": "method",
+      "type": "FileImportManager",
+      "name": null,
+      "method": "DisplayError",
+      "parameterTypes": [
+        "string",
+        "Exception"
+      ],
+      "summary": "Appends the import target and exception message to the error panel, hiding the loading panel if it is active."
+    },
+    {
+      "target": "method",
+      "type": "FileImportManager",
+      "name": null,
+      "method": "ImportLevelArchive",
+      "parameterTypes": [
+        "ZipArchive",
+        "bool"
+      ],
+      "summary": "Extracts archive entries to the temp import path, then imports the resulting directory; failures clear the temp path and are surfaced through DisplayError."
+    }
+  ]
+}

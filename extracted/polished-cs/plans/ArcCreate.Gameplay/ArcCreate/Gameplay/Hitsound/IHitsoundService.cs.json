@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IHitsoundService",
+      "name": "IHitsoundService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides tap/arc hitsound playback, custom SFX loading, and per-timing playback deduplication for a chart."
+    },
+    {
+      "target": "property",
+      "type": "IHitsoundService",
+      "name": "IsLoaded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True once both the built-in hitsound clips and any loaded custom SFX are ready to play."
+    },
+    {
+      "target": "property",
+      "type": "IHitsoundService",
+      "name": "SfxAudioClips",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loaded custom SFX clips keyed by the SFX name referenced from chart arc data."
+    },
+    {
+      "target": "method",
+      "type": "IHitsoundService",
+      "name": null,
+      "method": "PlayArcTapHitsound",
+      "parameterTypes": [
+        "Int32",
+        "String",
+        "Boolean"
+      ],
+      "summary": "Plays the custom SFX for the arc tap, or falls back to the arc hitsound when triggered by judgement rather than scrolling into view."
+    },
+    {
+      "target": "method",
+      "type": "IHitsoundService",
+      "name": null,
+      "method": "UpdateHitsoundHistory",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Prunes recorded playback timings older than the deduplication window relative to the current chart timing."
+    },
+    {
+      "target": "method",
+      "type": "IHitsoundService",
+      "name": null,
+      "method": "ResetHitsoundHistory",
+      "parameterTypes": [],
+      "summary": "Clears recorded playback timings, allowing hitsounds to sound again (e.g. after a seek or restart)."
+    }
+  ]
+}

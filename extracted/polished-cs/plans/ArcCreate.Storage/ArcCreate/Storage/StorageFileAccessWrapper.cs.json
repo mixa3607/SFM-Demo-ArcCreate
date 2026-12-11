@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StorageFileAccessWrapper",
+      "name": "StorageFileAccessWrapper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves chart-relative paths against a LevelStorage\u0027s installed directory and exposes them to ChartReader/Scenecontrol as read-only file access."
+    },
+    {
+      "target": "method",
+      "type": "StorageFileAccessWrapper",
+      "name": null,
+      "method": "GetFileUri",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Returns a file URI for path, or null when the resolved file does not exist in the level\u0027s storage directory."
+    },
+    {
+      "target": "method",
+      "type": "StorageFileAccessWrapper",
+      "name": null,
+      "method": "WriteFile",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Always throws NotImplementedException; this wrapper only supports reading installed level assets."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CellData",
+      "name": "CellData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "View model describing one entry in an InfiniteScroll list, carrying its cell pool, size, initial collapse state, and nested children."
+    },
+    {
+      "target": "property",
+      "type": "CellData",
+      "name": "Pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instance pool used by InfiniteScroll to spawn and recycle the Cell view for this entry."
+    },
+    {
+      "target": "property",
+      "type": "CellData",
+      "name": "Size",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extent of this cell along the scroll axis, forwarded to HierarchyData for layout."
+    },
+    {
+      "target": "property",
+      "type": "CellData",
+      "name": "CollapsedByDefault",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial collapsed state applied to the entry\u0027s HierarchyData when added."
+    },
+    {
+      "target": "property",
+      "type": "CellData",
+      "name": "Children",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Nested entries added as indented children of this cell; null when the entry has no sub-items."
+    }
+  ]
+}

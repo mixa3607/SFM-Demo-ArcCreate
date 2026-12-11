@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartAnalyzer",
+      "name": "ChartAnalyzer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parses a chart on a background thread and queues the detected format faults for the RawEditor UI to drain each frame."
+    },
+    {
+      "target": "field",
+      "type": "ChartAnalyzer",
+      "name": "faultQueue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Faults produced by the analysis thread; drained on the main thread through CheckQueue."
+    },
+    {
+      "target": "method",
+      "type": "ChartAnalyzer",
+      "name": null,
+      "method": "CheckQueue",
+      "parameterTypes": [
+        "ChartFault"
+      ],
+      "summary": "Dequeues the next pending fault, returning false when the queue is empty."
+    },
+    {
+      "target": "method",
+      "type": "ChartAnalyzer",
+      "name": null,
+      "method": "Stop",
+      "parameterTypes": [],
+      "summary": "Aborts the in-flight analysis thread without waiting for it to finish."
+    },
+    {
+      "target": "method",
+      "type": "ChartAnalyzer",
+      "name": null,
+      "method": "Analyze",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Parses the chart and enqueues warnings for holds shorter than one frame and for notes overlapping in world position at the same timing."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "renames": [
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnPicker",
+      "parameterTypes": [
+        "Color"
+      ],
+      "old": "color2",
+      "new": "newColor",
+      "line": 133
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnAlphaSlider",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "val",
+      "new": "alpha",
+      "line": 141
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnAlphaSlider",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "color2",
+      "new": "newColor",
+      "line": 144
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "value2",
+      "new": "green",
+      "line": 154
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "value3",
+      "new": "blue",
+      "line": 155
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "value4",
+      "new": "alpha",
+      "line": 156
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "clampedRed",
+      "line": 157
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "num2",
+      "new": "clampedGreen",
+      "line": 166
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "num3",
+      "new": "clampedBlue",
+      "line": 175
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromRGBField",
+      "parameterTypes": [],
+      "old": "num4",
+      "new": "clampedAlpha",
+      "line": 184
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "value2",
+      "new": "saturation",
+      "line": 199
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "value3",
+      "new": "valueInput",
+      "line": 200
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "value4",
+      "new": "alpha",
+      "line": 201
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "h",
+      "new": "hue",
+      "line": 202
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "s",
+      "new": "clampedSaturation",
+      "line": 211
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "v",
+      "new": "clampedValue",
+      "line": 220
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "ReadFromHSVField",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "clampedAlpha",
+      "line": 229
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnRGBFieldChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "text",
+      "line": 270
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnRGBFieldConfirm",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "text",
+      "line": 278
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnHSVFieldChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "text",
+      "line": 287
+    },
+    {
+      "type": "ColorPickerWindow",
+      "method": "OnHSVFieldConfirm",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "text",
+      "line": 299
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorPickerWindow",
+      "name": "ColorPickerWindow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color picker popup that keeps RGB, HSV, alpha and hex fields in sync and raises OnColorChanged for the owning PopupsService caller."
+    },
+    {
+      "target": "field",
+      "type": "ColorPickerWindow",
+      "name": "minDistanceFromBorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum gap kept between the popup and the canvas border when OpenAt clamps its anchored position."
+    }
+  ]
+}

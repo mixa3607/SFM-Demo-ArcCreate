@@ -1,0 +1,92 @@
+{
+  "renames": [
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "h",
+      "new": "hueOffset",
+      "line": 246
+    },
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "s",
+      "new": "saturationOffset",
+      "line": 247
+    },
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "v",
+      "new": "valueOffset",
+      "line": 248
+    },
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "text",
+      "new": "textBuffer",
+      "line": 301
+    },
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "w",
+      "new": "rectWidth",
+      "line": 360
+    },
+    {
+      "type": "Controller",
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "h",
+      "new": "rectHeight",
+      "line": 361
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Controller",
+      "name": "Controller",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base scenecontroller component that samples each enabled module\u0027s channels at chart timing and applies them via the module interfaces (position, color, layer, text, note group, camera, rect, texture, track)."
+    },
+    {
+      "target": "field",
+      "type": "Controller",
+      "name": "isPersistent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When false, CleanController destroys the GameObject; when true the controller is merely reset back to its defaults."
+    },
+    {
+      "target": "method",
+      "type": "Controller",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Invoked per frame by the scenecontrol service to evaluate all module channels at the given chart timing and push the results to the controller\u0027s modules."
+    }
+  ]
+}

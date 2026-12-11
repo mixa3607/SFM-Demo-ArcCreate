@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NewChartDialog",
+      "name": "NewChartDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialog that collects a chart file name and extension, then asks IProjectService to create the chart after rejecting empty, reserved (\u0022remote\u0022), or duplicate paths."
+    },
+    {
+      "target": "field",
+      "type": "NewChartDialog",
+      "name": "chartExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dropdown of chart file extensions appended to the entered name to form the chart path."
+    },
+    {
+      "target": "field",
+      "type": "NewChartDialog",
+      "name": "warningObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Validation warning panel toggled on when the entered name is invalid or already exists."
+    },
+    {
+      "target": "field",
+      "type": "NewChartDialog",
+      "name": "warningText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized message shown inside the warning panel."
+    },
+    {
+      "target": "method",
+      "type": "NewChartDialog",
+      "name": null,
+      "method": "OnConfirm",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Validates the entered name and selected extension against the current project\u0027s charts before closing and dispatching CreateNewChart."
+    },
+    {
+      "target": "method",
+      "type": "NewChartDialog",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Wires input/button listeners and clears the name field when the dialog loads."
+    },
+    {
+      "target": "method",
+      "type": "NewChartDialog",
+      "name": null,
+      "method": "OnDestroy",
+      "parameterTypes": [],
+      "summary": "Removes the listeners registered in Awake to avoid dangling callbacks."
+    }
+  ]
+}

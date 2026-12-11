@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Measurer",
+      "name": "Measurer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor tool in the \u0022Measure\u0022 scope that tracks the cursor timing, finds the single selected arc spanning it, and copies rounded timing/x/y values to the system clipboard."
+    },
+    {
+      "target": "field",
+      "type": "Measurer",
+      "name": "delta",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space offset applied to the window\u0027s anchored position so the panel follows the mouse without covering the cursor."
+    },
+    {
+      "target": "field",
+      "type": "Measurer",
+      "name": "selectedArcs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snapshot of the arc-type notes from the current selection, taken each time the measurer opens."
+    },
+    {
+      "target": "field",
+      "type": "Measurer",
+      "name": "actionButtonPressed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by any copy button so the outer interaction loop exits and hides the window."
+    },
+    {
+      "target": "method",
+      "type": "Measurer",
+      "name": null,
+      "method": "OpenMeasurer",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "summary": "Runs the measurer interaction loop, feeding cursor timing updates to the readout until a copy/confirm/close subaction ends the session."
+    },
+    {
+      "target": "method",
+      "type": "Measurer",
+      "name": null,
+      "method": "UpdateWindow",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Refreshes the readout for the given cursor timing, enabling the position buttons only when exactly one selected arc spans that timing."
+    }
+  ]
+}

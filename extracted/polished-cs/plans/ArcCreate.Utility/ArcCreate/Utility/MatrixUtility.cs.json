@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MatrixUtility",
+      "name": "MatrixUtility",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Provides a shear matrix builder for transforming vertices along an arbitrary direction."
+    },
+    {
+      "target": "method",
+      "type": "MatrixUtility",
+      "name": null,
+      "method": "Shear",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Builds a 4x4 shear matrix whose third column encodes the direction, leaving the homogeneous row unchanged."
+    }
+  ]
+}

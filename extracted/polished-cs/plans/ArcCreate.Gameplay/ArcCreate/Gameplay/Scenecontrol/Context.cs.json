@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Context",
+      "name": "Context",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed singleton exposing game-state value channels (score, combo, timing, screen, BPM) plus editable lane bounds to scenecontrol scripts."
+    },
+    {
+      "target": "field",
+      "type": "Context",
+      "name": "laneFrom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left lane bound channel; defaults to 1 and is consumed by lane rendering via Values.LaneFrom."
+    },
+    {
+      "target": "field",
+      "type": "Context",
+      "name": "laneTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Right lane bound channel; defaults to 4 and is consumed by lane rendering via Values.LaneTo."
+    },
+    {
+      "target": "method",
+      "type": "Context",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Samples the lane bound channels at the given timing and publishes the results to Values.LaneFrom/LaneTo."
+    },
+    {
+      "target": "method",
+      "type": "Context",
+      "name": null,
+      "method": "CleanController",
+      "parameterTypes": [],
+      "summary": "Restores lane bounds to their default 1..4 range when scenecontrol is cleared."
+    }
+  ]
+}

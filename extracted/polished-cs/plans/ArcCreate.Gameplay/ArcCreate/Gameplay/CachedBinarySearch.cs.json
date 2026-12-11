@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "CachedBinarySearch",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IEnumerable\u003CT\u003E",
+        "Func\u003CT, R\u003E",
+        "IComparer\u003CT\u003E"
+      ],
+      "old": "list",
+      "new": "sourceList",
+      "line": 40
+    },
+    {
+      "type": "CachedBinarySearch",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 57
+    },
+    {
+      "type": "CachedBinarySearch",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 57
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CachedBinarySearch",
+      "name": "CachedBinarySearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binary search over a list kept sorted by a projected property, caching the last index and neighbor checkpoints so repeated nearby queries avoid a full binary search."
+    },
+    {
+      "target": "field",
+      "type": "CachedBinarySearch",
+      "name": "nextIncrement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projected value at cachedIndex \u002B 1; a query at or above it advances the cached index by one."
+    },
+    {
+      "target": "field",
+      "type": "CachedBinarySearch",
+      "name": "prevDecrement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projected value at cachedIndex; a query below it moves the cached index back by one."
+    },
+    {
+      "target": "field",
+      "type": "CachedBinarySearch",
+      "name": "prevRebisect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projected value at cachedIndex - 1; a query above it falls outside the cached window and forces a fresh binary search."
+    },
+    {
+      "target": "field",
+      "type": "CachedBinarySearch",
+      "name": "nextRebisect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Projected value at cachedIndex \u002B 2; a query at or above it falls outside the cached window and forces a fresh binary search."
+    },
+    {
+      "target": "method",
+      "type": "CachedBinarySearch",
+      "name": null,
+      "method": "Search",
+      "parameterTypes": [
+        "R"
+      ],
+      "summary": "Returns the index of the nearest element to value, reusing the cached index when value stays inside the current checkpoint window."
+    }
+  ]
+}

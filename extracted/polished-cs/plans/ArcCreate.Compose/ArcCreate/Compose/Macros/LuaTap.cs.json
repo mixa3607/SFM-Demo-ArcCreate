@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaTap",
+      "name": "LuaTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing tap note wrapper, produced by Event.Tap() and convertible to a gameplay Tap event."
+    },
+    {
+      "target": "property",
+      "type": "LuaTap",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane position of the tap, kept as a float and defaulting to 1."
+    },
+    {
+      "target": "property",
+      "type": "LuaTap",
+      "name": "IsDecimal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Carried through Copy(); flags that the lane was authored as a decimal position instead of an integer lane index."
+    },
+    {
+      "target": "method",
+      "type": "LuaTap",
+      "name": null,
+      "method": "CreateInstance",
+      "parameterTypes": [],
+      "summary": "Builds the gameplay Tap, rounding Timing to an integer tick while preserving the fractional Lane."
+    }
+  ]
+}

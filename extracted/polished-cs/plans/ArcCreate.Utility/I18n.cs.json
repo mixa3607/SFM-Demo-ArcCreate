@@ -1,0 +1,61 @@
+{
+  "renames": [
+    {
+      "type": "I18n",
+      "method": "S",
+      "parameterTypes": [
+        "string",
+        "Dictionary\u003Cstring, object\u003E"
+      ],
+      "old": "m",
+      "new": "match",
+      "line": 153
+    },
+    {
+      "type": "I18n",
+      "method": "StartLoadingLocaleWithUnityWeb",
+      "parameterTypes": [
+        "string",
+        "Dictionary\u003Cstring, string\u003E",
+        "bool"
+      ],
+      "old": "text",
+      "new": "localeYaml",
+      "line": 272
+    },
+    {
+      "type": "I18n",
+      "method": "UpdateLocaleList",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "localeListYaml",
+      "line": 304
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "I18n",
+      "name": "I18n",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static localization service that loads YAML locale files from StreamingAssets and resolves keys through the S() overloads, raising OnLocaleChanged after a reload."
+    },
+    {
+      "target": "type",
+      "type": "LocaleEntry",
+      "name": "LocaleEntry",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deserialized entry from locale_list.yml describing one selectable locale."
+    },
+    {
+      "target": "field",
+      "type": "I18n",
+      "name": "DefaultLocale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback locale id used when the saved or system locale is unavailable."
+    }
+  ]
+}

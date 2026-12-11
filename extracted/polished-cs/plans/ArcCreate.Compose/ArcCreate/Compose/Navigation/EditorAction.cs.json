@@ -1,0 +1,39 @@
+{
+  "renames": [
+    {
+      "type": "EditorAction",
+      "method": ".ctor",
+      "parameterTypes": [
+        "string",
+        "bool",
+        "List\u003CIContextRequirement\u003E",
+        "List\u003CType\u003E",
+        "bool",
+        "EditorScope",
+        "MethodInfo",
+        "List\u003CSubAction\u003E"
+      ],
+      "old": "array",
+      "new": "methodArgs",
+      "line": 55
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorAction",
+      "name": "EditorAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybind-invokable action registered by NavigationService from an [EditorAction]-attributed method, carrying its scope, context requirements, and sub-actions."
+    },
+    {
+      "target": "property",
+      "type": "EditorAction",
+      "name": "ParamsToPass",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arguments forwarded to Method.Invoke: empty for parameterless methods, otherwise the action itself as the sole argument."
+    }
+  ]
+}

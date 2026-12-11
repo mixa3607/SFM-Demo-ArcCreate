@@ -1,0 +1,120 @@
+{
+  "renames": [
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "serialized",
+      "line": 21
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "firstComma",
+      "line": 23
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num2",
+      "new": "lastComma",
+      "line": 24
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num3",
+      "new": "secondLastComma",
+      "line": 25
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s",
+      "new": "timingText",
+      "line": 26
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "valueText",
+      "line": 27
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s2",
+      "new": "transitionText",
+      "line": 28
+    },
+    {
+      "type": "TextKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text2",
+      "new": "easingText",
+      "line": 29
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextKey",
+      "name": "TextKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single keyframe of a KeyTextChannel, holding the text to display, its timing, and the transition easing toward it."
+    },
+    {
+      "target": "property",
+      "type": "TextKey",
+      "name": "EasingString",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the easing curve; stored for serialization while Easing holds the resolved function."
+    },
+    {
+      "target": "method",
+      "type": "TextKey",
+      "name": null,
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses a comma-separated \u0022timing,value,transitionFrom,easing\u0022 string produced by Serialize."
+    },
+    {
+      "target": "method",
+      "type": "TextKey",
+      "name": null,
+      "method": "Serialize",
+      "parameterTypes": [],
+      "summary": "Formats this key as \u0022timing,value,transitionFrom,easing\u0022 for scenecontrol save data."
+    }
+  ]
+}

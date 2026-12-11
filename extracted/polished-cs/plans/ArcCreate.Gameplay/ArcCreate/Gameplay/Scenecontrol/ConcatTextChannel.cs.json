@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "ConcatTextChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "TextChannel",
+        "TextChannel"
+      ],
+      "old": "a",
+      "new": "firstChannel",
+      "line": 24
+    },
+    {
+      "type": "ConcatTextChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "TextChannel",
+        "TextChannel"
+      ],
+      "old": "b",
+      "new": "secondChannel",
+      "line": 24
+    },
+    {
+      "type": "ConcatTextChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedComponentIds",
+      "line": 60
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ConcatTextChannel",
+      "name": "ConcatTextChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Text channel whose value is the ordered concatenation of its child TextChannel values; Lua \u0060..\u0060 on channels builds one via the Concat metamethod overloads."
+    },
+    {
+      "target": "field",
+      "type": "ConcatTextChannel",
+      "name": "components",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Child channels concatenated in order; serialized as referenced unit ids so scenecontrol save data can relink them."
+    },
+    {
+      "target": "field",
+      "type": "ConcatTextChannel",
+      "name": "charArray",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused scratch buffer sized by EnsureArraySize to hold the concatenated output."
+    },
+    {
+      "target": "method",
+      "type": "ConcatTextChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Copies each child\u0027s value into the shared buffer, reporting the combined length and whether any child changed."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PostProcessingController",
+      "name": "PostProcessingController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base scene-control controller that binds a PostProcessVolume effect of type T and drives its parameters from timing-valued channels."
+    },
+    {
+      "target": "field",
+      "type": "PostProcessingController",
+      "name": "volume",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Volume whose profile is searched at startup for the effect settings instance of type T."
+    },
+    {
+      "target": "field",
+      "type": "PostProcessingController",
+      "name": "targetEffect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Effect settings resolved from the volume profile in Start; null before startup runs."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessingController",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Resolves the effect from the volume profile, disables it, then captures defaults and resets channels."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessingController",
+      "name": null,
+      "method": "TryUpdate",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Applies channel values at the given timing only while the effect\u0027s enabled override is active."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessingController",
+      "name": null,
+      "method": "CleanController",
+      "parameterTypes": [],
+      "summary": "Clears the enabled override and restores all channel values to their captured defaults."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessingController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Captures the effect\u0027s current parameter values as defaults for later resets."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessingController",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Rebuilds all channels as constants from the captured defaults and clears the effect\u0027s override states."
+    }
+  ]
+}

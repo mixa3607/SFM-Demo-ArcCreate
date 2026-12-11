@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "ExportUI",
+      "method": "OnInfoChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "newValue",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExportUI",
+      "name": "ExportUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Export dialog that validates publisher and package name fields, previews the package identifier, and starts an Exporter run."
+    },
+    {
+      "target": "method",
+      "type": "ExportUI",
+      "name": null,
+      "method": "OnInfoChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Re-evaluates the required-field indicator and identifier preview whenever the publisher or package name changes."
+    }
+  ]
+}

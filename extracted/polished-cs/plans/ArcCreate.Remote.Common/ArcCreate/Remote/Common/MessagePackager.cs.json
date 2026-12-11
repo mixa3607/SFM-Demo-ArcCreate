@@ -1,0 +1,79 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MessagePackager",
+      "name": "MessagePackager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Incrementally parses a byte stream of [control:2][length:4] headers plus payloads into queued (RemoteControl, message) pairs, and builds outgoing headers for MessageChannel."
+    },
+    {
+      "target": "field",
+      "type": "MessagePackager",
+      "name": "ControlBytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Size of the big-endian RemoteControl field at the start of every message header."
+    },
+    {
+      "target": "field",
+      "type": "MessagePackager",
+      "name": "LengthBytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Size of the little-endian uint payload-length field that follows the control field."
+    },
+    {
+      "target": "field",
+      "type": "MessagePackager",
+      "name": "headerBytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Staging buffer for the fixed-size header of the message currently being received."
+    },
+    {
+      "target": "field",
+      "type": "MessagePackager",
+      "name": "messageBytes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Payload buffer for the message currently being received, or null while awaiting a completed header."
+    },
+    {
+      "target": "method",
+      "type": "MessagePackager",
+      "name": null,
+      "method": "ProcessMessage",
+      "parameterTypes": [
+        "byte[]",
+        "int",
+        "int"
+      ],
+      "summary": "Consumes a chunk of the incoming stream, buffering partial headers/payloads and enqueueing each fully received message."
+    },
+    {
+      "target": "method",
+      "type": "MessagePackager",
+      "name": null,
+      "method": "HasQueuedMessage",
+      "parameterTypes": [
+        "RemoteControl",
+        "byte[]"
+      ],
+      "summary": "Dequeues the oldest received message, returning false and RemoteControl.Invalid when the queue is empty."
+    },
+    {
+      "target": "method",
+      "type": "MessagePackager",
+      "name": null,
+      "method": "CreateHeader",
+      "parameterTypes": [
+        "RemoteControl",
+        "int"
+      ],
+      "summary": "Serializes a control value and payload length into a header prefix for an outgoing message."
+    }
+  ]
+}

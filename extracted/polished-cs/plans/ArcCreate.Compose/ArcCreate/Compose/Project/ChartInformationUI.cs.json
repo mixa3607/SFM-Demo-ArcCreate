@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "ChartInformationUI",
+      "method": "OnGameplayDensityFactor",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "obj",
+      "new": "densityFactor",
+      "line": 176
+    },
+    {
+      "type": "ChartInformationUI",
+      "method": "OnBpmText",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "bpmTextValue",
+      "line": 354
+    },
+    {
+      "type": "ChartInformationUI",
+      "method": "OnPreviewRange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg0",
+      "new": "editedText",
+      "line": 360
+    },
+    {
+      "type": "ChartInformationUI",
+      "method": "OnGameplayAudioOffset",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "obj",
+      "new": "offsetMs",
+      "line": 395
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartInformationUI",
+      "name": "ChartInformationUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the chart information fields (metadata, BPM, preview range and timing offsets) and syncs edits between the UI and the project\u0027s chart settings."
+    },
+    {
+      "target": "method",
+      "type": "ChartInformationUI",
+      "name": null,
+      "method": "OnPreviewRange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Clamps the parsed preview boundaries to the audio clip length while preserving a minimum 5-second preview window."
+    }
+  ]
+}

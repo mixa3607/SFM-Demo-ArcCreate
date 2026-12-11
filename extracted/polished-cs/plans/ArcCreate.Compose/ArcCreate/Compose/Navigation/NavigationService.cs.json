@@ -1,0 +1,114 @@
+{
+  "renames": [
+    {
+      "type": "NavigationService",
+      "method": "RegisterMethods",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E"
+      ],
+      "old": "t",
+      "new": "scopeType",
+      "line": 264
+    },
+    {
+      "type": "NavigationService",
+      "method": "RegisterMethods",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E"
+      ],
+      "old": "h",
+      "new": "hint",
+      "line": 296
+    },
+    {
+      "type": "NavigationService",
+      "method": "RegisterMethods",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E"
+      ],
+      "old": "h",
+      "new": "hint",
+      "line": 304
+    },
+    {
+      "type": "NavigationService",
+      "method": "RegisterMethods",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 400
+    },
+    {
+      "type": "NavigationService",
+      "method": "RegisterMethods",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 400
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NavigationService",
+      "name": "NavigationService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Discovers [EditorScope]/[EditorAction] methods by reflection, loads keybind overrides from keybind.yaml, and dispatches matched keybinds each frame."
+    },
+    {
+      "target": "field",
+      "type": "NavigationService",
+      "name": "activatingKeybinds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybinds whose full keystroke sequence completed during the current frame."
+    },
+    {
+      "target": "field",
+      "type": "NavigationService",
+      "name": "inProgressKeybinds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybinds partially matched this frame that are awaiting further keystrokes."
+    },
+    {
+      "target": "field",
+      "type": "NavigationService",
+      "name": "keybindsToDisplayHint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybinds promoted to the on-screen hint list, re-sorted by descending priority."
+    },
+    {
+      "target": "field",
+      "type": "NavigationService",
+      "name": "contextRequirementStates",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last-known boolean state per context requirement, used to detect changes that trigger hint rebuilds."
+    },
+    {
+      "target": "method",
+      "type": "NavigationService",
+      "name": null,
+      "method": "ShouldExecute",
+      "parameterTypes": [
+        "IAction"
+      ],
+      "summary": "Blocks execution while a text input field or dialog has focus, and enforces the current action\u0027s scope whitelist."
+    },
+    {
+      "target": "method",
+      "type": "NavigationService",
+      "name": null,
+      "method": "CheckKeybind",
+      "parameterTypes": [],
+      "summary": "Matches keybinds against current input, suppressing keystrokes that are a prefix or modifier subset of a competing keybind."
+    }
+  ]
+}

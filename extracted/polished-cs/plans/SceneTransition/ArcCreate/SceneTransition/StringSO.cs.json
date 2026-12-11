@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringSO",
+      "name": "StringSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding a string value whose changes are broadcast so ReactiveText and FitCharterAndAliasText can refresh bound TMP labels."
+    },
+    {
+      "target": "field",
+      "type": "StringSO",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing store for Value; only mutated through the property to keep listeners notified."
+    },
+    {
+      "target": "property",
+      "type": "StringSO",
+      "name": "OnValueChange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Invoked with the new string after Value changes; consumers like ReactiveText subscribe in Awake and unsubscribe in OnDestroy."
+    },
+    {
+      "target": "property",
+      "type": "StringSO",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Setting the value updates the backing field before invoking OnValueChange so listeners can read the current value."
+    }
+  ]
+}

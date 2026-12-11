@@ -1,0 +1,81 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextDialog",
+      "name": "TextDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal dialog showing a title and content, spawning one colored action button per ButtonSetting and auto-fitting its box to the content height."
+    },
+    {
+      "target": "field",
+      "type": "TextDialog",
+      "name": "rect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached root RectTransform whose vertical size is adjusted to fit the dialog content."
+    },
+    {
+      "target": "field",
+      "type": "TextDialog",
+      "name": "contentRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Measured after a single frame so text layout is final before computing dialog height."
+    },
+    {
+      "target": "field",
+      "type": "TextDialog",
+      "name": "extraHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical padding added to the measured content height before clamping."
+    },
+    {
+      "target": "field",
+      "type": "TextDialog",
+      "name": "maxHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound applied to the auto-computed dialog height."
+    },
+    {
+      "target": "field",
+      "type": "TextDialog",
+      "name": "buttonColors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color palette indexed by ButtonSetting.ButtonColor when tinting each spawned button."
+    },
+    {
+      "target": "method",
+      "type": "TextDialog",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "String",
+        "String",
+        "ButtonSetting[]"
+      ],
+      "summary": "Opens the dialog, applies title/content, instantiates a TextDialogButton per setting, then schedules the height fit."
+    },
+    {
+      "target": "method",
+      "type": "TextDialog",
+      "name": null,
+      "method": "Close",
+      "parameterTypes": [],
+      "summary": "Closes via the base Dialog and then destroys this instantiated dialog GameObject."
+    },
+    {
+      "target": "method",
+      "type": "TextDialog",
+      "name": null,
+      "method": "SetBoxHeightCoroutine",
+      "parameterTypes": [],
+      "summary": "Waits one frame for text layout, then sets dialog height to the content height plus extraHeight clamped to maxHeight."
+    }
+  ]
+}

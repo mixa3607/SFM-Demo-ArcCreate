@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Services",
+      "name": "Services",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-level service locator that exposes the injected gameplay service components as static properties for cross-class access."
+    },
+    {
+      "target": "method",
+      "type": "Services",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Publishes each serialized service component to its static interface property on scene startup."
+    }
+  ]
+}

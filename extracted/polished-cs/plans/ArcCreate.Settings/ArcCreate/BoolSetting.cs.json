@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "BoolSetting",
+      "method": ".ctor",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "num",
+      "new": "storedValue",
+      "line": 36
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BoolSetting",
+      "name": "BoolSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A boolean option persisted to PlayerPrefs that raises OnValueChanged whenever its Value is assigned."
+    },
+    {
+      "target": "field",
+      "type": "BoolSetting",
+      "name": "settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key under which this boolean option is stored."
+    }
+  ]
+}

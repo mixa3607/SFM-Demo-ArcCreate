@@ -1,0 +1,105 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Tap",
+      "name": "Tap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A lane tap note that enqueues a lane-tap judgement near its timing and renders its skin plus connection lines to nearby arc taps."
+    },
+    {
+      "target": "field",
+      "type": "Tap",
+      "name": "judgementRequestSent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set once a LaneTapJudgementRequest has been enqueued so the note is never judged twice."
+    },
+    {
+      "target": "field",
+      "type": "Tap",
+      "name": "isHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set after the tap has been judged; suppresses rendering unless the timing group has NoClip enabled."
+    },
+    {
+      "target": "field",
+      "type": "Tap",
+      "name": "texture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached tap sprite from the skin service, refreshed by ReloadSkin."
+    },
+    {
+      "target": "field",
+      "type": "Tap",
+      "name": "connectionLineColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skin-provided tint multiplied with the group color when drawing lines to connected arc taps."
+    },
+    {
+      "target": "property",
+      "type": "Tap",
+      "name": "ConnectedArcTaps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc taps within one timing unit of this tap; maintained by TapNoteGroup and drawn as connection lines."
+    },
+    {
+      "target": "property",
+      "type": "Tap",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw lane coordinate, converted to world X through ArcFormula.LaneToWorldX."
+    },
+    {
+      "target": "method",
+      "type": "Tap",
+      "name": null,
+      "method": "ResetJudgeTo",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Restores the requested/hit flags to reflect whether the given replay timing is already past this note."
+    },
+    {
+      "target": "method",
+      "type": "Tap",
+      "name": null,
+      "method": "UpdateJudgement",
+      "parameterTypes": [
+        "int",
+        "GroupProperties"
+      ],
+      "summary": "Enqueues a lane-tap judgement expiring 120ms after the note timing, once per note."
+    },
+    {
+      "target": "method",
+      "type": "Tap",
+      "name": null,
+      "method": "ProcessLaneTapJudgement",
+      "parameterTypes": [
+        "int",
+        "GroupProperties"
+      ],
+      "summary": "Maps a timing offset to a judgement result, then spawns tap/text particles, updates score, and plays lane feedback and hitsound on non-miss results."
+    },
+    {
+      "target": "method",
+      "type": "Tap",
+      "name": null,
+      "method": "UpdateRender",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Draws the tap sprite and its arc-tap connection lines at the current floor position, applying fade-out and group transforms."
+    }
+  ]
+}

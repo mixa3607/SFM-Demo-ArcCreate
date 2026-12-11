@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "XY",
+      "method": ".ctor",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "old": "v",
+      "new": "vector",
+      "line": 26
+    },
+    {
+      "type": "XY",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "XY",
+        "float"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 52
+    },
+    {
+      "type": "XY",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "XY"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 57
+    },
+    {
+      "type": "XY",
+      "method": "op_Division",
+      "parameterTypes": [
+        "XY",
+        "float"
+      ],
+      "old": "num",
+      "new": "divisor",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XY",
+      "name": "XY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed 2D vector value type registered as the Lua \u0060xy\u0060 constructor by LuaRunner."
+    },
+    {
+      "target": "method",
+      "type": "XY",
+      "name": null,
+      "method": "MirrorX",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reflects X about the given axis coordinate while keeping Y unchanged."
+    },
+    {
+      "target": "method",
+      "type": "XY",
+      "name": null,
+      "method": "MirrorY",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reflects Y about the given axis coordinate while keeping X unchanged."
+    }
+  ]
+}

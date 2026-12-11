@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutoControllerInputHandler",
+      "name": "AutoControllerInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Judgement input handler selected for the auto-controller input mode (Settings.InputMode == 1); it inherits automatic request resolution from AutoInputHandler and adds no overrides."
+    }
+  ]
+}

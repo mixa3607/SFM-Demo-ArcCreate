@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WaveformDisplay",
+      "name": "WaveformDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draws the audio clip waveform in the timeline and pans/zooms its visible second range, sourcing the audio clip from GameplayData and reporting ViewFromTiming/ViewToTiming to TimelineService."
+    },
+    {
+      "target": "field",
+      "type": "WaveformDisplay",
+      "name": "minViewLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum visible view length in seconds, used as the per-clip zoom-in limit."
+    },
+    {
+      "target": "field",
+      "type": "WaveformDisplay",
+      "name": "minScrollDist",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum scroll step as a fraction of the view length, keeping scrolling responsive when zoomed in far."
+    },
+    {
+      "target": "field",
+      "type": "WaveformDisplay",
+      "name": "scrollDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-frame lerp factor easing the displayed range toward the target range for smooth pan/zoom."
+    },
+    {
+      "target": "field",
+      "type": "WaveformDisplay",
+      "name": "minViewLengthOfClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-clip zoom-in limit cached on audio load as the smaller of the clip length and minViewLength."
+    }
+  ]
+}

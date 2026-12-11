@@ -1,0 +1,105 @@
+{
+  "renames": [
+    {
+      "type": "NotePallete",
+      "method": "SwitchToArcAlt",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "flag",
+      "new": "shouldCreateArc",
+      "line": 129
+    },
+    {
+      "type": "NotePallete",
+      "method": "SwitchArcMode",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 221
+    },
+    {
+      "type": "NotePallete",
+      "method": "SwitchArcType",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 258
+    },
+    {
+      "type": "NotePallete",
+      "method": "CycleArcType",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 274
+    },
+    {
+      "type": "NotePallete",
+      "method": "CycleArcTypeReversed",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 290
+    },
+    {
+      "type": "NotePallete",
+      "method": "GetModifyTargetArcs",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 371
+    },
+    {
+      "type": "NotePallete",
+      "method": "ModifyTargetArcs",
+      "parameterTypes": [
+        "Action\u003CArc\u003E",
+        "Func\u003CArc, bool\u003E"
+      ],
+      "old": "text",
+      "new": "commandDescription",
+      "line": 390
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NotePallete",
+      "name": "NotePallete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Note-creation palette that switches Values.CreateNoteMode and applies arc color/type edits to the current modify-target arcs, recording them as a single history command."
+    },
+    {
+      "target": "field",
+      "type": "NotePallete",
+      "name": "creatingArc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remembers whether the Arc keybind toggles into Arc mode (true) or Trace mode (false) while no arcs are selected."
+    },
+    {
+      "target": "method",
+      "type": "NotePallete",
+      "name": null,
+      "method": "ArcAction",
+      "parameterTypes": [
+        "EditorAction",
+        "bool"
+      ],
+      "summary": "Enters Arc or Trace mode, then waits for the Blue/Red/Green color subactions until the ConfirmColor subaction is executed."
+    },
+    {
+      "target": "method",
+      "type": "NotePallete",
+      "name": null,
+      "method": "ModifyTargetArcs",
+      "parameterTypes": [
+        "Action\u003CArc\u003E",
+        "Func\u003CArc, bool\u003E"
+      ],
+      "summary": "Applies the modifier to clones of the target arcs that satisfy the optional requirement, then pushes the resulting pair updates as one EventCommand."
+    }
+  ]
+}

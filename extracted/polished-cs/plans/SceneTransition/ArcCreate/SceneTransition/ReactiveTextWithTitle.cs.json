@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "ReactiveTextWithTitle",
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "newText",
+      "line": 11
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReactiveTextWithTitle",
+      "name": "ReactiveTextWithTitle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ReactiveText variant that also shows its title GameObject only while the bound string is non-empty."
+    },
+    {
+      "target": "field",
+      "type": "ReactiveTextWithTitle",
+      "name": "title",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Title object toggled active based on whether the reactive text is non-empty."
+    }
+  ]
+}

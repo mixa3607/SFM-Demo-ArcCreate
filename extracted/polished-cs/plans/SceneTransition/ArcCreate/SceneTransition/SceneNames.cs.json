@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneNames",
+      "name": "SceneNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central catalog of Unity scene names loaded additively by SceneTransitionManager, including the always-required scenes and the fallback default scene."
+    },
+    {
+      "target": "field",
+      "type": "SceneNames",
+      "name": "DefaultScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene loaded as the initial content scene once the required scenes are up (currently the Compose scene)."
+    },
+    {
+      "target": "field",
+      "type": "SceneNames",
+      "name": "RequiredScenes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenes that must be loaded at startup before the default scene; empty in this build."
+    }
+  ]
+}

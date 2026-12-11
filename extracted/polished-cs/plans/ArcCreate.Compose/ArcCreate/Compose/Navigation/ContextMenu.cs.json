@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "ContextMenu",
+      "method": "OpenContextMenu",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "a",
+      "new": "navAction",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContextMenu",
+      "name": "ContextMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cursor-anchored popup that groups navigation actions by category, executes the clicked one, and pauses note creation while open."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenu",
+      "name": "minWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound for the popup\u0027s width, in canvas units."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenu",
+      "name": "padding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal padding added on each side of the widest button when sizing the popup."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenu",
+      "name": "minDistanceFromBorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum gap kept between the popup and each canvas edge when clamped to the cursor, in canvas units."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenu",
+      "name": null,
+      "method": "OpenContextMenu",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "summary": "Rebuilds the popup from the currently executable actions, awaits the Close sub-action, and restores the previous note-creation mode."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenu",
+      "name": null,
+      "method": "AlignToCursor",
+      "parameterTypes": [
+        "Single"
+      ],
+      "summary": "Converts the screen cursor position to canvas space and clamps it so the popup stays within the border margin."
+    }
+  ]
+}

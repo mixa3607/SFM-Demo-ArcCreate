@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "ValueToTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "ValueToTextChannel",
+        "TextChannel"
+      ],
+      "old": "a",
+      "new": "valueText",
+      "line": 36
+    },
+    {
+      "type": "ValueToTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "ValueToTextChannel",
+        "TextChannel"
+      ],
+      "old": "b",
+      "new": "textChannel",
+      "line": 36
+    },
+    {
+      "type": "ValueToTextChannel",
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "old": "tmp",
+      "new": "swapChar",
+      "line": 147
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ValueToTextChannel",
+      "name": "ValueToTextChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Text channel that renders a ValueChannel\u0027s numeric value as text using a fixed precision and a bounded character buffer."
+    },
+    {
+      "target": "field",
+      "type": "ValueToTextChannel",
+      "name": "charArray",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scratch buffer filled right-to-left then reversed in place; its length caps the rendered text size."
+    },
+    {
+      "target": "field",
+      "type": "ValueToTextChannel",
+      "name": "prevValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last source value used to skip re-formatting when the input is unchanged."
+    },
+    {
+      "target": "field",
+      "type": "ValueToTextChannel",
+      "name": "prevLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rendered length cached alongside prevValue so unchanged frames can return the previous result."
+    },
+    {
+      "target": "method",
+      "type": "ValueToTextChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Formats the source value into the buffer, trimming trailing fraction zeros, and reports the output length and whether it changed."
+    }
+  ]
+}

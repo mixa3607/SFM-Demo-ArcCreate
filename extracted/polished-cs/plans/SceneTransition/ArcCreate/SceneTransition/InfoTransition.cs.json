@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InfoTransition",
+      "name": "InfoTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ITransition adapter that shows and hides the info panel of the shared TransitionScene singleton."
+    },
+    {
+      "target": "property",
+      "type": "InfoTransition",
+      "name": "DurationMs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Length of the info panel animation in milliseconds, or zero when no TransitionScene instance exists."
+    },
+    {
+      "target": "method",
+      "type": "InfoTransition",
+      "name": null,
+      "method": "EnableGameObject",
+      "parameterTypes": [],
+      "summary": "Activates the info panel and refreshes the transition camera so it renders the panel."
+    },
+    {
+      "target": "method",
+      "type": "InfoTransition",
+      "name": null,
+      "method": "DisableGameObject",
+      "parameterTypes": [],
+      "summary": "Deactivates the info panel and refreshes the transition camera so it can be hidden when idle."
+    }
+  ]
+}

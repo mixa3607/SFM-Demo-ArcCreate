@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "RenderSetting",
+      "method": "get_DefaultSettings",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "presets",
+      "line": 22
+    },
+    {
+      "type": "RenderSetting",
+      "method": "LoadSettings",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "serializedSettings",
+      "line": 75
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RenderSetting",
+      "name": "RenderSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Video export configuration preset (CRF, FPS, resolution, music/effect volume) persisted in PlayerPrefs and consumed by the render service."
+    },
+    {
+      "target": "property",
+      "type": "RenderSetting",
+      "name": "DefaultSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in presets keyed by \u00224k\u0022, \u0022hd\u0022, and \u0022sd\u0022, used as fallback when no saved settings exist and as the reset source."
+    },
+    {
+      "target": "field",
+      "type": "RenderSetting",
+      "name": "currentSelected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key of the active preset within settings; falls back to \u0022hd\u0022 when the stored key is missing."
+    },
+    {
+      "target": "method",
+      "type": "RenderSetting",
+      "name": null,
+      "method": "LoadSettings",
+      "parameterTypes": [],
+      "summary": "Loads serialized presets and the last selected preset key from PlayerPrefs, seeding defaults when the data is absent or empty."
+    }
+  ]
+}

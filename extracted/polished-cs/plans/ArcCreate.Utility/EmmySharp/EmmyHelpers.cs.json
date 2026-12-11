@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "EmmyHelpers",
+      "method": "EmmyDoc",
+      "parameterTypes": [
+        "ICustomAttributeProvider"
+      ],
+      "old": "p",
+      "new": "provider",
+      "line": 37
+    },
+    {
+      "type": "EmmyHelpers",
+      "method": "EmmyChoice",
+      "parameterTypes": [
+        "ICustomAttributeProvider"
+      ],
+      "old": "p",
+      "new": "provider",
+      "line": 42
+    },
+    {
+      "type": "EmmyHelpers",
+      "method": "EmmyAlias",
+      "parameterTypes": [
+        "ICustomAttributeProvider"
+      ],
+      "old": "p",
+      "new": "provider",
+      "line": 47
+    },
+    {
+      "type": "EmmyHelpers",
+      "method": "EmmyDeprecated",
+      "parameterTypes": [
+        "ICustomAttributeProvider"
+      ],
+      "old": "p",
+      "new": "provider",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyHelpers",
+      "name": "EmmyHelpers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extension helpers that read the EmmySharp documentation attributes off reflection members via ICustomAttributeProvider, returning null when absent."
+    },
+    {
+      "target": "method",
+      "type": "EmmyHelpers",
+      "name": null,
+      "method": "GetAttrOr",
+      "parameterTypes": [
+        "ICustomAttributeProvider"
+      ],
+      "summary": "Returns the single attribute of type T on the provider, or null if the provider is null or the attribute is missing."
+    }
+  ]
+}

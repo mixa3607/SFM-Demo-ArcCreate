@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ISelectionService",
+      "name": "ISelectionService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposes the editor\u0027s current note selection and notifications, implemented by SelectionService."
+    },
+    {
+      "target": "property",
+      "type": "ISelectionService",
+      "name": "SelectedNotes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Live set of currently selected notes; callers must treat it as read-only."
+    },
+    {
+      "target": "method",
+      "type": "ISelectionService",
+      "name": null,
+      "method": "SetSelection",
+      "parameterTypes": [
+        "IEnumerable\u003CNote\u003E"
+      ],
+      "summary": "Replaces the entire selection with the given notes, filtering out non-editable ones."
+    },
+    {
+      "target": "method",
+      "type": "ISelectionService",
+      "name": null,
+      "method": "RemoveFromSelection",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "summary": "Drops any selected notes among the supplied events, used when chart events are removed or edited."
+    }
+  ]
+}

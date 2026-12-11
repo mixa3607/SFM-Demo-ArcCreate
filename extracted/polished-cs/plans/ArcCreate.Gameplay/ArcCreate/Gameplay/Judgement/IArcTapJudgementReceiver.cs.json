@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IArcTapJudgementReceiver",
+      "name": "IArcTapJudgementReceiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implemented by arc taps so TouchInputHandler can report a matched hit back to the owning note with its timing offset and group properties."
+    },
+    {
+      "target": "method",
+      "type": "IArcTapJudgementReceiver",
+      "name": null,
+      "method": "ProcessArcTapJudgement",
+      "parameterTypes": [
+        "Int32",
+        "GroupProperties"
+      ],
+      "summary": "Resolves the hit from the signed timing offset in milliseconds (negative = early, positive = late) and applies the resulting judgement, particles, score, and hitsound."
+    }
+  ]
+}

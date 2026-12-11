@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "ProductChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "factorA",
+      "line": 18
+    },
+    {
+      "type": "ProductChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "factorB",
+      "line": 18
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProductChannel",
+      "name": "ProductChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ValueChannel whose ValueAt timing result is the product of two child channel values; constructed by the ValueChannel multiplication operators."
+    }
+  ]
+}

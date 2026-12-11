@@ -1,0 +1,60 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "INavigationService",
+      "name": "INavigationService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-wide hotkey and action dispatcher that registers EditorAction/SubAction/CompositeAction instances and routes keybinds to them."
+    },
+    {
+      "target": "method",
+      "type": "INavigationService",
+      "name": null,
+      "method": "ReloadHotkeys",
+      "parameterTypes": [],
+      "summary": "Rebuilds all registered actions and keybinds from the keybind YAML config, reapplying user overrides."
+    },
+    {
+      "target": "method",
+      "type": "INavigationService",
+      "name": null,
+      "method": "StartActionsInSequence",
+      "parameterTypes": [
+        "List\u003CIAction\u003E"
+      ],
+      "summary": "Executes each action in order, skipping those failing ShouldExecute and awaiting nested EditorActions."
+    },
+    {
+      "target": "method",
+      "type": "INavigationService",
+      "name": null,
+      "method": "ShouldExecute",
+      "parameterTypes": [
+        "IAction"
+      ],
+      "summary": "Returns false while a text input or dialog has focus, and otherwise checks the action\u0027s scope whitelist and context requirements against the in-progress action."
+    },
+    {
+      "target": "method",
+      "type": "INavigationService",
+      "name": null,
+      "method": "GetExecutableActions",
+      "parameterTypes": [
+        "bool",
+        "Func\u003CIAction, bool\u003E"
+      ],
+      "summary": "Returns all actions passing the predicate and ShouldExecute; calledByAction temporarily pops the in-progress action to evaluate from the parent context."
+    },
+    {
+      "target": "method",
+      "type": "INavigationService",
+      "name": null,
+      "method": "GetKeybindsToDisplay",
+      "parameterTypes": [],
+      "summary": "Returns the hint-eligible keybinds whose actions currently pass ShouldExecute, ordered by descending priority."
+    }
+  ]
+}

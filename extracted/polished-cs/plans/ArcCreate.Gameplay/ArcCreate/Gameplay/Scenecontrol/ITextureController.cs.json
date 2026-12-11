@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ITextureController",
+      "name": "ITextureController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scene controllers that animate a sprite\u0027s texture UV offset and tiling through ValueChannels (implemented by SpriteController and driven by Controller.UpdateController)."
+    },
+    {
+      "target": "property",
+      "type": "ITextureController",
+      "name": "EnableTextureModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates per-frame evaluation of the texture channels; Controller sets it when a texture channel is assigned and clears it on Reset."
+    },
+    {
+      "target": "property",
+      "type": "ITextureController",
+      "name": "TextureOffsetX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel supplying the horizontal UV offset sampled at the current timing."
+    },
+    {
+      "target": "property",
+      "type": "ITextureController",
+      "name": "TextureScaleX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel supplying the horizontal UV tiling scale sampled at the current timing."
+    },
+    {
+      "target": "property",
+      "type": "ITextureController",
+      "name": "DefaultTextureOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offset captured from the shader\u0027s _Modify vector at SetupDefault, used when the texture module is reset."
+    },
+    {
+      "target": "method",
+      "type": "ITextureController",
+      "name": null,
+      "method": "UpdateTexture",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Writes the resolved UV offset and scale into the renderer\u0027s _Modify material property block."
+    }
+  ]
+}

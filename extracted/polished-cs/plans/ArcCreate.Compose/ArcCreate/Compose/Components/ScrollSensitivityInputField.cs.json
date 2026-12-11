@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollSensitivityInputField",
+      "name": "ScrollSensitivityInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the attached TMP_InputField\u0027s scrollSensitivity in sync with the ScrollSensitivityVertical setting, scaled down by a factor of 10."
+    }
+  ]
+}

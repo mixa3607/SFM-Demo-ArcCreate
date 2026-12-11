@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawHold",
+      "name": "RawHold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw hold (long note) event parsed from a hold(start,end,lane) chart line, carrying an end timing in addition to the inherited start Timing."
+    },
+    {
+      "target": "property",
+      "type": "RawHold",
+      "name": "EndTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hold release timing in milliseconds; adjusted by fragment offset shifts alongside the inherited Timing."
+    },
+    {
+      "target": "property",
+      "type": "RawHold",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane position where the hold is placed, parsed from the third hold() argument."
+    }
+  ]
+}

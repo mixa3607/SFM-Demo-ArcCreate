@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "HUDController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "w",
+      "new": "width",
+      "line": 38
+    },
+    {
+      "type": "HUDController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "h",
+      "new": "height",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HUDController",
+      "name": "HUDController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CanvasController for the HUD canvas that exposes the pause button and info panel controllers to Lua scripts."
+    },
+    {
+      "target": "method",
+      "type": "HUDController",
+      "name": null,
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Applies only anchor and pivot changes to the HUD canvas rect, ignoring the requested width and height."
+    }
+  ]
+}

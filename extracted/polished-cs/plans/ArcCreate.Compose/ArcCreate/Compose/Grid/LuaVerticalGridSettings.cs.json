@@ -1,0 +1,113 @@
+{
+  "renames": [
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawLine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "string"
+      ],
+      "old": "color2",
+      "new": "parsedColor",
+      "line": 112
+    },
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawLine",
+      "parameterTypes": [
+        "XY",
+        "XY",
+        "string"
+      ],
+      "old": "color2",
+      "new": "lineColor",
+      "line": 128
+    },
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawLineDecorative",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "string"
+      ],
+      "old": "color2",
+      "new": "parsedColor",
+      "line": 164
+    },
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawLineDecorative",
+      "parameterTypes": [
+        "XY",
+        "XY",
+        "string"
+      ],
+      "old": "color2",
+      "new": "lineColor",
+      "line": 180
+    },
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawArea",
+      "parameterTypes": [
+        "Color",
+        "XY[]"
+      ],
+      "old": "array",
+      "new": "worldPoints",
+      "line": 200
+    },
+    {
+      "type": "LuaVerticalGridSettings",
+      "method": "DrawArea",
+      "parameterTypes": [
+        "string",
+        "XY[]"
+      ],
+      "old": "color2",
+      "new": "parsedColor",
+      "line": 227
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaVerticalGridSettings",
+      "name": "LuaVerticalGridSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua user-data implementation of IVerticalGridSettings that lets scripts register lines/areas and the collider, converting arc coordinates to Unity world space."
+    },
+    {
+      "target": "method",
+      "type": "LuaVerticalGridSettings",
+      "name": null,
+      "method": "DrawLineDecorative",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "Color"
+      ],
+      "summary": "Adds a non-interactable decoration line, so it is drawn by the grid but cannot be hovered or edited."
+    },
+    {
+      "target": "method",
+      "type": "LuaVerticalGridSettings",
+      "name": null,
+      "method": "DrawArea",
+      "parameterTypes": [
+        "Color",
+        "XY[]"
+      ],
+      "summary": "Registers a filled polygon; fewer than three points are ignored to avoid degenerate areas."
+    }
+  ]
+}

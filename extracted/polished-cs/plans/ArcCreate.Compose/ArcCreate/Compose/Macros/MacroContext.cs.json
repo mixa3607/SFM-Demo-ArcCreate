@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroContext",
+      "name": "MacroContext",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Read-mostly facade exposing Compose chart, audio, and editor settings state to Lua macros as the global \u0060Context\u0060 object registered by MacroLuaEnvironment."
+    },
+    {
+      "target": "property",
+      "type": "MacroContext",
+      "name": "Side",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart accent side from the skin, defaulting to \u0022light\u0022 when the chart has no skin accent configured."
+    },
+    {
+      "target": "property",
+      "type": "MacroContext",
+      "name": "MaxArcColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Highest valid arc color index for the current chart, or 2 when the chart defines no color palette."
+    },
+    {
+      "target": "property",
+      "type": "MacroContext",
+      "name": "AllArcTypes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The eight arc shape identifiers (b, s, si, so, sisi, soso, siso, sosi) recognized by chart arc line types."
+    },
+    {
+      "target": "method",
+      "type": "MacroContext",
+      "name": null,
+      "method": "DropRate",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Drop rate of the given timing group, falling back to the editor\u0027s global drop rate setting when the group value is NaN."
+    },
+    {
+      "target": "method",
+      "type": "MacroContext",
+      "name": null,
+      "method": "BeatLengthAt",
+      "parameterTypes": [
+        "Int32",
+        "Int32"
+      ],
+      "summary": "Beat duration in milliseconds (60000 / BPM) at the given timing and timing group."
+    }
+  ]
+}

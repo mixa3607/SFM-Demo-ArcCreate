@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaHold",
+      "name": "LuaHold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing hold event exposed to macro scripts, materialized as a gameplay Hold by CreateInstance."
+    },
+    {
+      "target": "property",
+      "type": "LuaHold",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal lane index of the hold, kept as a float for script ergonomics."
+    },
+    {
+      "target": "property",
+      "type": "LuaHold",
+      "name": "EndTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "End timing of the hold in milliseconds, converted to an integer when the gameplay event is created."
+    },
+    {
+      "target": "method",
+      "type": "LuaHold",
+      "name": null,
+      "method": "CreateInstance",
+      "parameterTypes": [],
+      "summary": "Builds the corresponding gameplay Hold, rounding Timing and EndTiming to integer milliseconds."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "LensDistortionController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 80
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LensDistortionController",
+      "name": "LensDistortionController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the post-process LensDistortion effect from MoonSharp-exposed value channels and serializes their override states and channel IDs."
+    },
+    {
+      "target": "property",
+      "type": "LensDistortionController",
+      "name": "DefaultIntensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Effect intensity captured in SetupDefault and restored by Reset when no channel overrides are active."
+    }
+  ]
+}

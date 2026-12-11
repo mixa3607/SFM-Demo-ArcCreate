@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorInputField",
+      "name": "ColorInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI widget that previews a color, opens the shared color picker when clicked, and raises OnValueChange for edits (but not for programmatic syncs)."
+    },
+    {
+      "target": "field",
+      "type": "ColorInputField",
+      "name": "colorPreview",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swatch showing the color with alpha forced to fully opaque."
+    },
+    {
+      "target": "field",
+      "type": "ColorInputField",
+      "name": "colorWithAlphaPreview",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swatch showing the color including its alpha channel."
+    },
+    {
+      "target": "field",
+      "type": "ColorInputField",
+      "name": "currentColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected color exposed through Value and used to seed the color picker."
+    },
+    {
+      "target": "method",
+      "type": "ColorInputField",
+      "name": null,
+      "method": "OnPointerDown",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Opens the popups service color picker at the pointer position and wires its changes back into SetValue."
+    },
+    {
+      "target": "method",
+      "type": "ColorInputField",
+      "name": null,
+      "method": "SetValue",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Applies the color to the previews and notifies OnValueChange subscribers."
+    },
+    {
+      "target": "method",
+      "type": "ColorInputField",
+      "name": null,
+      "method": "SetValueWithoutNotify",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Applies the color and previews without raising OnValueChange, for syncing UI from chart data."
+    }
+  ]
+}

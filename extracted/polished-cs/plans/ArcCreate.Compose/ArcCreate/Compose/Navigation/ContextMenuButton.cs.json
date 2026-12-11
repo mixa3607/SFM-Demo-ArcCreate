@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ContextMenuButton",
+      "name": "ContextMenuButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled context-menu entry that displays a single IAction\u0027s localized name and executes it on click."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenuButton",
+      "name": "text",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Label showing the action\u0027s localized I18nName."
+    },
+    {
+      "target": "field",
+      "type": "ContextMenuButton",
+      "name": "menu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning context menu that is closed after the action executes."
+    },
+    {
+      "target": "property",
+      "type": "ContextMenuButton",
+      "name": "Width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preferred label width cached at setup; ContextMenu uses it to expand its horizontal size."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenuButton",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "IAction",
+        "ContextMenu"
+      ],
+      "summary": "Binds the button to an action and its owning menu, localizes the label, and caches its preferred width."
+    },
+    {
+      "target": "method",
+      "type": "ContextMenuButton",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Executes the bound action only when the navigation service allows it, then closes the context menu."
+    }
+  ]
+}

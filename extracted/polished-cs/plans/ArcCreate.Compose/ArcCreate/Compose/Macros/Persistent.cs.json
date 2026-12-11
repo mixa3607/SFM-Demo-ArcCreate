@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Persistent",
+      "name": "Persistent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed (\u0060Persistent\u0060 global) key/value store backed by the editor\u0027s UltraLiteDB database, where string keys are kept separate from serialized Lua DynValues."
+    },
+    {
+      "target": "field",
+      "type": "Persistent",
+      "name": "StringType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offset added to string-key hashes so GetString/SetString records never collide with DynValue Get/Set records."
+    },
+    {
+      "target": "type",
+      "type": "MacroPersistenceStorage",
+      "name": "MacroPersistenceStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single UltraLiteDB record mapping a hashed key id to its stored value."
+    }
+  ]
+}

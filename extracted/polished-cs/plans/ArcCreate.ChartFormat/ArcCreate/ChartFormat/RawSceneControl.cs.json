@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawSceneControl",
+      "name": "RawSceneControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw event representing a parsed AFF \u0060scenecontrol(...)\u0060 line, read by AffChartReader and written back by AffChartFileWriter."
+    },
+    {
+      "target": "property",
+      "type": "RawSceneControl",
+      "name": "SceneControlTypeName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the scene control handler to invoke (the first argument of the \u0060scenecontrol\u0060 line)."
+    },
+    {
+      "target": "property",
+      "type": "RawSceneControl",
+      "name": "Arguments",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered control arguments; AffChartReader emits floats for bare numbers and strings for quoted tokens."
+    }
+  ]
+}

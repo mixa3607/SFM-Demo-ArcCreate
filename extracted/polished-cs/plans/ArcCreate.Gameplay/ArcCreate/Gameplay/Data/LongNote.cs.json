@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "LongNote",
+      "method": "Assign",
+      "parameterTypes": [
+        "ArcEvent"
+      ],
+      "old": "num",
+      "new": "newTimingGroup",
+      "line": 41
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LongNote",
+      "name": "LongNote",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for Hold and Arc notes that spans an end timing, exposing per-combo judge timing and end floor position calculations."
+    },
+    {
+      "target": "property",
+      "type": "LongNote",
+      "name": "TimeIncrement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Millisecond interval between consecutive combo judgement points along the note."
+    },
+    {
+      "target": "property",
+      "type": "LongNote",
+      "name": "FirstJudgeTime",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing of the first combo judgement; set to double.MaxValue when the duration is zero or BPM is zero."
+    }
+  ]
+}

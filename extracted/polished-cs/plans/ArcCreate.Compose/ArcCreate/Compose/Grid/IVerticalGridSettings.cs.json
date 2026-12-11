@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IVerticalGridSettings",
+      "name": "IVerticalGridSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for the data a vertical grid slot exposes; implemented by the default grid and by Lua-scripted grids loaded via GridSettings.GetVerticalSettings."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "ColliderArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space rectangle the vertical grid\u0027s pointer interactions are restricted to."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "PanelColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color used to tint the grid\u0027s background panel."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "SnapTolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum world-space distance within which a point is snapped onto a grid line."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "IncrementX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal spacing between adjacent grid lines, in arc-formula coordinates."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "IncrementY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical spacing between adjacent grid lines, in arc-formula coordinates."
+    },
+    {
+      "target": "property",
+      "type": "IVerticalGridSettings",
+      "name": "Areas",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interactable grid regions, consumed alongside Lines when GridService loads a slot."
+    }
+  ]
+}

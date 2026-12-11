@@ -1,0 +1,126 @@
+{
+  "renames": [
+    {
+      "type": "RGBA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "RGBA",
+        "float"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 82
+    },
+    {
+      "type": "RGBA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "RGBA"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 92
+    },
+    {
+      "type": "RGBA",
+      "method": "op_Division",
+      "parameterTypes": [
+        "RGBA",
+        "float"
+      ],
+      "old": "num",
+      "new": "divisor",
+      "line": 102
+    },
+    {
+      "type": "RGBA",
+      "method": "op_UnaryPlus",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 62
+    },
+    {
+      "type": "RGBA",
+      "method": "op_UnaryNegation",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 72
+    },
+    {
+      "type": "RGBA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "RGBA",
+        "float"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 82
+    },
+    {
+      "type": "RGBA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "RGBA"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 92
+    },
+    {
+      "type": "RGBA",
+      "method": "op_Division",
+      "parameterTypes": [
+        "RGBA",
+        "float"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 102
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RGBA",
+      "name": "RGBA",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing RGBA color whose channels are stored in the 0-255 range rather than Unity\u0027s 0-1 range; convertible to and from UnityEngine.Color."
+    },
+    {
+      "target": "field",
+      "type": "RGBA",
+      "name": "R",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Red channel in the 0-255 range; ToColor normalizes it back to 0-1."
+    },
+    {
+      "target": "method",
+      "type": "RGBA",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Scales a Unity 0-1 color up to 0-255 channel values."
+    },
+    {
+      "target": "method",
+      "type": "RGBA",
+      "name": null,
+      "method": "ToColor",
+      "parameterTypes": [],
+      "summary": "Converts the 0-255 channels back into a normalized Unity color."
+    }
+  ]
+}

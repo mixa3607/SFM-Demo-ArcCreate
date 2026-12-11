@@ -1,0 +1,112 @@
+{
+  "renames": [
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "serialized",
+      "line": 14
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "commaIndex",
+      "line": 16
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s",
+      "new": "timingText",
+      "line": 17
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "value",
+      "line": 19
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num2",
+      "new": "parsedTiming",
+      "line": 20
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "timingAsDouble",
+      "line": 21
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num3",
+      "new": "roundedTiming",
+      "line": 22
+    },
+    {
+      "type": "StringKey",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num4",
+      "new": "timing",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringKey",
+      "name": "StringKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single string keyframe pairing a timing with a value, ordered by KeyStringChannel via Timing then OverrideIndex."
+    },
+    {
+      "target": "property",
+      "type": "StringKey",
+      "name": "OverrideIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tie-breaker for keys sharing the same timing; a key added at an existing timing gets a higher index so it sorts after and overrides it."
+    },
+    {
+      "target": "method",
+      "type": "StringKey",
+      "name": null,
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses a \u0022timing,value\u0022 pair from a scenecontrol property string, rounding the timing to the nearest integer."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HoldPauseHandler",
+      "name": "HoldPauseHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause button handler that fires the parent button\u0027s activation only after the pointer is held for at least minDuration, skipping activation if released early."
+    },
+    {
+      "target": "field",
+      "type": "HoldPauseHandler",
+      "name": "parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owning pause button whose OnActivation event is invoked once the hold duration elapses."
+    },
+    {
+      "target": "field",
+      "type": "HoldPauseHandler",
+      "name": "minDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Required hold time in seconds before the pause activates."
+    },
+    {
+      "target": "field",
+      "type": "HoldPauseHandler",
+      "name": "released",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set on pointer release so a pending hold timer does not activate the pause."
+    },
+    {
+      "target": "field",
+      "type": "HoldPauseHandler",
+      "name": "cts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cancels the pending hold delay when the pointer is released; recreated for each new press."
+    },
+    {
+      "target": "method",
+      "type": "HoldPauseHandler",
+      "name": null,
+      "method": "HoldTask",
+      "parameterTypes": [
+        "CancellationToken"
+      ],
+      "summary": "Waits minDuration in scaled Update time, then activates the parent button unless the press was released."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsInputFieldText",
+      "name": "SettingsInputFieldText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds a StringSetting to a TMP_InputField, keeping the setting and the field text synchronized in both directions."
+    },
+    {
+      "target": "method",
+      "type": "SettingsInputFieldText",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "StringSetting"
+      ],
+      "summary": "Wires the field to the given setting and displays its current value without raising the UI change callback."
+    },
+    {
+      "target": "method",
+      "type": "SettingsInputFieldText",
+      "name": null,
+      "method": "OnSettingChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Mirrors external setting updates into the input field without re-triggering OnUIChange."
+    },
+    {
+      "target": "method",
+      "type": "SettingsInputFieldText",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Propagates user edits from the input field back to the underlying setting."
+    }
+  ]
+}

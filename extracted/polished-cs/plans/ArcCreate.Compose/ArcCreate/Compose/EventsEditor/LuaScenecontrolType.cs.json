@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "LuaScenecontrolType",
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "old": "array",
+      "new": "paddedArgs",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaScenecontrolType",
+      "name": "LuaScenecontrolType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol type whose callback is a user-defined Lua function, invoked with a LuaScenecontrol payload built from each ScenecontrolEvent."
+    },
+    {
+      "target": "field",
+      "type": "LuaScenecontrolType",
+      "name": "argCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of argument names declared for the Lua scenecontrol; missing event arguments are padded with empty strings up to this count when dispatching."
+    },
+    {
+      "target": "method",
+      "type": "LuaScenecontrolType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Copies the event arguments into an array sized to the larger of the declared argument count and the actual arguments, padding missing entries with empty strings, then calls the Lua closure once."
+    }
+  ]
+}

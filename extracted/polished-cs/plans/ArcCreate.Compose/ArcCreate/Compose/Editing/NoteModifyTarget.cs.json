@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteModifyTarget",
+      "name": "NoteModifyTarget",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scoped editing session that pushes a set of notes onto a static stack so nested create/paste operations can expose the active target and record mirror/modification state. Dispose pops the session."
+    },
+    {
+      "target": "type",
+      "type": "NoteModifyTarget",
+      "name": "RequireTargetAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Context requirement that enables a note-editing action only when the current note target or the selection contains at least one note."
+    },
+    {
+      "target": "field",
+      "type": "NoteModifyTarget",
+      "name": "TargetStack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stack of active modify sessions; the top entry is the operation currently receiving user input."
+    },
+    {
+      "target": "field",
+      "type": "NoteModifyTarget",
+      "name": "modified",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when the session\u0027s notes are edited; consumed and cleared by WasModified."
+    },
+    {
+      "target": "method",
+      "type": "NoteModifyTarget",
+      "name": null,
+      "method": "MarkCurrentAsModified",
+      "parameterTypes": [],
+      "summary": "Flags the top-of-stack session as modified; no-op when no session is active."
+    }
+  ]
+}

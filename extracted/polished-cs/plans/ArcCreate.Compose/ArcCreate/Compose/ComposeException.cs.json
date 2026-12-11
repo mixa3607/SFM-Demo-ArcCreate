@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ComposeException",
+      "name": "ComposeException",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exception carrying a localized, user-facing error message that Compose code throws on invalid user input or operation failures."
+    }
+  ]
+}

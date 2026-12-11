@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "HitsoundService",
+      "method": "PurgeOldSoundPlayedTimings",
+      "parameterTypes": [
+        "int",
+        "UnorderedList\u003Cint\u003E",
+        "int"
+      ],
+      "old": "list",
+      "new": "playedTimings",
+      "line": 201
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HitsoundService",
+      "name": "HitsoundService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the hitsound player and custom SFX clips, deduplicating tap/arc hitsounds per timing and purging stale history as playback advances."
+    },
+    {
+      "target": "field",
+      "type": "HitsoundService",
+      "name": "playedTapHitsoundTimings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timings that already triggered a tap hitsound, used to avoid replaying the same note."
+    },
+    {
+      "target": "field",
+      "type": "HitsoundService",
+      "name": "playedArcHitsoundTimings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timings that already triggered an arc hitsound, used to avoid replaying the same note."
+    },
+    {
+      "target": "method",
+      "type": "HitsoundService",
+      "name": null,
+      "method": "PurgeOldSoundPlayedTimings",
+      "parameterTypes": [
+        "int",
+        "UnorderedList\u003Cint\u003E",
+        "int"
+      ],
+      "summary": "Removes played timings older than currentTiming - delay so the history lists stay bounded during playback."
+    },
+    {
+      "target": "method",
+      "type": "HitsoundService",
+      "name": null,
+      "method": "UpdateHitsoundHistory",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Prunes both tap and arc played-timing histories using a 240 ms retention window behind the current timing."
+    }
+  ]
+}

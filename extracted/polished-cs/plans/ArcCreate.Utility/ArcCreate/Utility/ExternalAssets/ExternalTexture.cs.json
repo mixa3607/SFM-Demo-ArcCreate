@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExternalTexture",
+      "name": "ExternalTexture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps a built-in texture and lazily swaps in an override image found under the external Skin folder, falling back to the original when none is loaded."
+    },
+    {
+      "target": "field",
+      "type": "ExternalTexture",
+      "name": "Extensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Candidate file extensions probed in order when searching the skin folder for an override image."
+    },
+    {
+      "target": "field",
+      "type": "ExternalTexture",
+      "name": "Cache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared path-to-texture cache so multiple wrappers referencing the same skin file reuse one downloaded texture."
+    },
+    {
+      "target": "method",
+      "type": "ExternalTexture",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Resolves the override image path under the skin folder (optionally in a subdirectory), loads it via UnityWebRequest, and stores it in the shared cache; leaves the original in place on failure."
+    },
+    {
+      "target": "method",
+      "type": "ExternalTexture",
+      "name": null,
+      "method": "Unload",
+      "parameterTypes": [],
+      "summary": "Destroys the loaded override texture and reverts the wrapper to the original texture."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "ChartFileErrors",
+      "method": "get_Message",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "formatArgs",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartFileErrors",
+      "name": "ChartFileErrors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aggregates all ChartError entries produced while parsing a single chart file and renders them as one localized message."
+    },
+    {
+      "target": "property",
+      "type": "ChartFileErrors",
+      "name": "File",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the chart file these errors were collected from, used as the File argument in the localized message."
+    },
+    {
+      "target": "property",
+      "type": "ChartFileErrors",
+      "name": "Errors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Individual parse errors gathered from the file; their messages are concatenated line by line in Message."
+    }
+  ]
+}

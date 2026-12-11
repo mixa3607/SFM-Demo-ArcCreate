@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReactiveText",
+      "name": "ReactiveText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds a StringSO value to the TMP_Text on this GameObject, refreshing the text whenever the scriptable object\u0027s OnValueChange event fires."
+    },
+    {
+      "target": "field",
+      "type": "ReactiveText",
+      "name": "stringSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scriptable-object source of the displayed string; its OnValueChange event drives text updates."
+    },
+    {
+      "target": "method",
+      "type": "ReactiveText",
+      "name": null,
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Applies the current string value to the cached TMP_Text; overridden by subclasses to add extra reactions."
+    }
+  ]
+}

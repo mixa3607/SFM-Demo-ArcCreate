@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollReceiver",
+      "name": "ScrollReceiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Relays scroll-wheel input forwarded by an ancestor ScrollDetector to subscribers such as Table."
+    },
+    {
+      "target": "method",
+      "type": "ScrollReceiver",
+      "name": null,
+      "method": "ReceiveScroll",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Entry point for ScrollDetector, which forwards its IScrollHandler callback here."
+    }
+  ]
+}

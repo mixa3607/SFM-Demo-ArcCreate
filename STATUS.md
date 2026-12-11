@@ -23,9 +23,9 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 2 — Source Loop (Replayable until Unity Handoff)
 
-- [ ] `extracted/reconstructed-cs`
-- [ ] `extracted/polished-cs`
-- [ ] `extracted/lowered-cs`
+- [x] `extracted/reconstructed-cs`
+- [x] `extracted/polished-cs`
+- [x] `extracted/lowered-cs`
 
 ## Hard-Lock #2 — Unity Handoff
 

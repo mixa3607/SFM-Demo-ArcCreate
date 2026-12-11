@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Theme",
+      "name": "Theme",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected appearance variant persisted and broadcast by ThemeGroup and resolved to colors by ThemeColor."
+    }
+  ]
+}

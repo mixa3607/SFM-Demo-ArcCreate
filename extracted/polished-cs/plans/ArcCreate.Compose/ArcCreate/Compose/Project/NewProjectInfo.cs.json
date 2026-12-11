@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NewProjectInfo",
+      "name": "NewProjectInfo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input payload built by NewProjectDialog and consumed by IProjectService.CreateNewProject to seed a new .arcproj project and its first chart."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "ProjectFile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chosen destination for the project file; a missing .arcproj extension is appended when created."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "StartingChartPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Relative path of the initial chart generated for the new project."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "BaseBPM",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial BPM written into the first chart\u0027s settings."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "AudioPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio file resolved relative to the project folder; external files are flagged ShouldCopy and copied in."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "JacketPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional jacket image; null when the user leaves the jacket field empty."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectInfo",
+      "name": "BackgroundPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional background image; null when the user leaves the background field empty."
+    }
+  ]
+}

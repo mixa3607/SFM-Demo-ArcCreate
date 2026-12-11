@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaTimingGroup",
+      "name": "LuaTimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed mirror of a RawTimingGroup, letting macros read, edit, and commit timing group properties through LuaChartCommand."
+    },
+    {
+      "target": "property",
+      "type": "LuaTimingGroup",
+      "name": "Num",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Group number of the attached gameplay timing group, or -1 when this instance is not yet committed to the chart."
+    },
+    {
+      "target": "property",
+      "type": "LuaTimingGroup",
+      "name": "Instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing gameplay timing group; null until the group is added to (or loaded from) the chart."
+    },
+    {
+      "target": "property",
+      "type": "LuaTimingGroup",
+      "name": "JudgementMaps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps aff judgement keys (e.g. \u0022perfect\u0022, \u0022goodearly\u0022) to their target judgement names."
+    },
+    {
+      "target": "method",
+      "type": "LuaTimingGroup",
+      "name": null,
+      "method": "SetProperties",
+      "parameterTypes": [
+        "RawTimingGroup"
+      ],
+      "summary": "Copies raw properties and collapses matching early/late judgement maps into a single combined entry."
+    },
+    {
+      "target": "method",
+      "type": "LuaTimingGroup",
+      "name": null,
+      "method": "Save",
+      "parameterTypes": [],
+      "summary": "Returns a command that edits the attached group, or adds this group if it is not yet attached."
+    }
+  ]
+}

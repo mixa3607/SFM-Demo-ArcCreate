@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraType",
+      "name": "CameraType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera interpolation mode of a CameraEvent, converted to/from camel-case strings by CameraTypeConvert and mapped to easing curves in CameraEvent.PercentAt."
+    },
+    {
+      "target": "field",
+      "type": "CameraType",
+      "name": "L",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Linear interpolation; also serialized as \u0022l\u0022."
+    },
+    {
+      "target": "field",
+      "type": "CameraType",
+      "name": "Qi",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quadratic ease-in curve, evaluated via ArcFormula.Qi; serialized as \u0022qi\u0022."
+    },
+    {
+      "target": "field",
+      "type": "CameraType",
+      "name": "Qo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Quadratic ease-out curve, evaluated via ArcFormula.Qo; serialized as \u0022qo\u0022."
+    },
+    {
+      "target": "field",
+      "type": "CameraType",
+      "name": "Reset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a camera reset event rather than an interpolation (see CameraEvent.IsReset); serialized as \u0022reset\u0022."
+    },
+    {
+      "target": "field",
+      "type": "CameraType",
+      "name": "S",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothstep interpolation, evaluated via ArcFormula.B; serialized as \u0022s\u0022."
+    }
+  ]
+}

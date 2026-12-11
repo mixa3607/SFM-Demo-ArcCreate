@@ -1,0 +1,29 @@
+{
+  "renames": [
+    {
+      "type": "EventSelectionRequest",
+      "method": "get_ResultCombined",
+      "parameterTypes": [],
+      "old": "list",
+      "new": "combinedEvents",
+      "line": 46
+    },
+    {
+      "type": "EventSelectionRequest",
+      "method": "get_ResultCombined",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "leftEvent",
+      "line": 52
+    },
+    {
+      "type": "EventSelectionRequest",
+      "method": "get_ResultCombined",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "rightEvent",
+      "line": 52
+    }
+  ],
+  "comments": []
+}

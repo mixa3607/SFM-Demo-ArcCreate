@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsInputFieldInteger",
+      "name": "SettingsInputFieldInteger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Two-way binding that keeps a TMP_InputField in sync with an IntSetting, parsing typed expressions through Evaluator.TryInt."
+    },
+    {
+      "target": "method",
+      "type": "SettingsInputFieldInteger",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the raw input as an integer expression, writes valid results to the setting, and rewrites the field to the setting\u0027s canonical value."
+    }
+  ]
+}

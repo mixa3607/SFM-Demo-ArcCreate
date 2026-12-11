@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "StackingTriggerChannel",
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "easedValueSum",
+      "line": 40
+    },
+    {
+      "type": "StackingTriggerChannel",
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num2",
+      "new": "progress",
+      "line": 51
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StackingTriggerChannel",
+      "name": "StackingTriggerChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger channel that sums the eased values of overlapping dispatching events, folding each event into a running value once it expires."
+    },
+    {
+      "target": "field",
+      "type": "StackingTriggerChannel",
+      "name": "currentValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated value of dispatch events that have already passed their end timing."
+    },
+    {
+      "target": "method",
+      "type": "StackingTriggerChannel",
+      "name": null,
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the base value plus finished-event contributions and the eased progress of still-active events at the given timing."
+    }
+  ]
+}

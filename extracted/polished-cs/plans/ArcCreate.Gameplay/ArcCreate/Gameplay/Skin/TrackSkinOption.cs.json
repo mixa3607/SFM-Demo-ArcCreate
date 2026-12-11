@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrackSkinOption",
+      "name": "TrackSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject skin option providing the main track sprite and the extra left/right edge sprites consumed by SkinService."
+    },
+    {
+      "target": "field",
+      "type": "TrackSkinOption",
+      "name": "trackSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized source sprite assigned to the track and track-extra-edge renderers."
+    },
+    {
+      "target": "field",
+      "type": "TrackSkinOption",
+      "name": "trackExtraSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized source sprite assigned to the left and right track extra renderers."
+    },
+    {
+      "target": "property",
+      "type": "TrackSkinOption",
+      "name": "TrackSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loaded external sprite for the main track surface and its edges."
+    },
+    {
+      "target": "property",
+      "type": "TrackSkinOption",
+      "name": "TrackExtraSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loaded external sprite for the decorative left and right track extras."
+    },
+    {
+      "target": "method",
+      "type": "TrackSkinOption",
+      "name": null,
+      "method": "RegisterExternalSkin",
+      "parameterTypes": [],
+      "summary": "Wraps the serialized sprites in ExternalSprite instances resolved from the skin\u0027s \u0027Track\u0027 asset subdirectory."
+    },
+    {
+      "target": "method",
+      "type": "TrackSkinOption",
+      "name": null,
+      "method": "LoadExternalSkin",
+      "parameterTypes": [],
+      "summary": "Asynchronously loads the registered track sprites before they are applied to the scene."
+    },
+    {
+      "target": "method",
+      "type": "TrackSkinOption",
+      "name": null,
+      "method": "UnloadExternalSkin",
+      "parameterTypes": [],
+      "summary": "Releases the loaded track sprites when the skin is torn down."
+    }
+  ]
+}

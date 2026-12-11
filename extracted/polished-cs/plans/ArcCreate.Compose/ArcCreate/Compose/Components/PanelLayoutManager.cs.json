@@ -1,0 +1,81 @@
+{
+  "renames": [
+    {
+      "type": "PanelLayoutManager",
+      "method": "ArcCreate.Compose.Components.IItemNameDialogConsumer.IsValidName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "text",
+      "new": "layoutName",
+      "line": 56
+    },
+    {
+      "type": "PanelLayoutManager",
+      "method": "ArcCreate.Compose.Components.IItemNameDialogConsumer.SaveItem",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "array",
+      "new": "serializedLayout",
+      "line": 68
+    },
+    {
+      "type": "PanelLayoutManager",
+      "method": "Remove",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "r",
+      "new": "layoutRow",
+      "line": 85
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PanelLayoutManager",
+      "name": "PanelLayoutManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the DynamicPanels custom-layout picker: persists named canvas layouts and the lock toggle in PlayerPrefs and spawns a PanelLayoutRow per saved layout."
+    },
+    {
+      "target": "field",
+      "type": "PanelLayoutManager",
+      "name": "PlayerPrefKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key holding the JSON map of layout name to base64-serialized canvas data."
+    },
+    {
+      "target": "field",
+      "type": "PanelLayoutManager",
+      "name": "PlayerPrefLayoutLockKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key holding the panel-layout lock flag as an int (0 or 1)."
+    },
+    {
+      "target": "method",
+      "type": "PanelLayoutManager",
+      "name": null,
+      "method": "Select",
+      "parameterTypes": [
+        "byte[]"
+      ],
+      "summary": "Applies the given serialized canvas layout, restoring the previous layout if deserialization throws."
+    },
+    {
+      "target": "method",
+      "type": "PanelLayoutManager",
+      "name": null,
+      "method": "ToggleLock",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Swaps the lock icon glyph and dims it to 75% shade when the layout lock is off."
+    }
+  ]
+}

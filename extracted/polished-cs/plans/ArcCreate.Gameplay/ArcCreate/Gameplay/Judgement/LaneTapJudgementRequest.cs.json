@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LaneTapJudgementRequest",
+      "name": "LaneTapJudgementRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending lane-tap judgement submitted to IJudgementService, which routes it to the autoplay or manual request queue based on Properties.Autoplay."
+    },
+    {
+      "target": "field",
+      "type": "LaneTapJudgementRequest",
+      "name": "ExpireAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing at which an unanswered request is pruned and forced through the receiver as a late miss (typically note timing \u002B 120ms)."
+    },
+    {
+      "target": "field",
+      "type": "LaneTapJudgementRequest",
+      "name": "AutoAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference note timing; the input handler reports the hit offset as currentTiming - AutoAtTiming."
+    },
+    {
+      "target": "field",
+      "type": "LaneTapJudgementRequest",
+      "name": "Receiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Note that receives ProcessLaneTapJudgement once the request is resolved or expires."
+    },
+    {
+      "target": "field",
+      "type": "LaneTapJudgementRequest",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group properties of the originating note, supplying autoplay routing and judgement mapping."
+    }
+  ]
+}

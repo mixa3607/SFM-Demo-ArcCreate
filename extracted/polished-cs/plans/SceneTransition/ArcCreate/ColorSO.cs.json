@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorSO",
+      "name": "ColorSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding a shared Color whose Value setter notifies OnValueChange listeners, letting consumers such as ReactiveColor recolor automatically."
+    },
+    {
+      "target": "property",
+      "type": "ColorSO",
+      "name": "OnValueChange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event invoked with the new Color whenever Value is assigned; ReactiveColor subscribes in Awake and unsubscribes in OnDestroy."
+    }
+  ]
+}

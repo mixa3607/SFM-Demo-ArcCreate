@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "SliderRange",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num",
+      "new": "normalizedPosition",
+      "line": 72
+    },
+    {
+      "type": "SliderRange",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num2",
+      "new": "anchorPosition",
+      "line": 74
+    },
+    {
+      "type": "SliderRange",
+      "method": "OnPointerDown",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num",
+      "new": "normalizedPosition",
+      "line": 101
+    },
+    {
+      "type": "SliderRange",
+      "method": "OnPointerDown",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num2",
+      "new": "anchorPosition",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SliderRange",
+      "name": "SliderRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Two-handle range slider that reports normalized [0,1] From/To values, used by WaveformDisplay to select the visible audio range."
+    },
+    {
+      "target": "field",
+      "type": "SliderRange",
+      "name": "val1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw normalized handle positions; From/To expose them in sorted order regardless of which handle was dragged."
+    }
+  ]
+}

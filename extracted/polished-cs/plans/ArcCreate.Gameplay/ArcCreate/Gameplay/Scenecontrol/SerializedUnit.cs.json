@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SerializedUnit",
+      "name": "SerializedUnit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flat serialized representation of one scenecontrol unit, produced by ScenecontrolSerialization and reconstructed by ScenecontrolDeserialization."
+    },
+    {
+      "target": "field",
+      "type": "SerializedUnit",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Discriminant string (e.g. \u0022channel.sum\u0022, \u0022trigger.observe\u0022) used to pick the concrete ISerializableUnit on deserialization."
+    },
+    {
+      "target": "field",
+      "type": "SerializedUnit",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Opaque property values consumed by ISerializableUnit.DeserializeProperties after the unit is instantiated from Type."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Settings",
+      "name": "Settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static registry of PlayerPrefs-backed gameplay, UI, audio, and editor settings; all instances are constructed with their persistence keys and defaults in the static constructor."
+    },
+    {
+      "target": "method",
+      "type": "Settings",
+      "name": null,
+      "method": "OnInitialize",
+      "parameterTypes": [],
+      "summary": "Applies framerate/vSync preferences at startup, using a mobile-specific targetFrameRate path (60 when LimitFrameRate is on) and wiring change listeners to push updates live."
+    },
+    {
+      "target": "method",
+      "type": "Settings",
+      "name": null,
+      "method": "OnApplicationQuit",
+      "parameterTypes": [],
+      "summary": "Flushes PlayerPrefs on quit outside the editor; setting writes during play are otherwise not guaranteed to persist."
+    },
+    {
+      "target": "field",
+      "type": "Settings",
+      "name": "FrPmIndicatorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "FR/PM indicator position index, defaulting to 2 on desktop and 0 on mobile."
+    },
+    {
+      "target": "field",
+      "type": "Settings",
+      "name": "Framerate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target framerate capped at 360, where the default -1 leaves the platform\u0027s native refresh rate in effect."
+    }
+  ]
+}

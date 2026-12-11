@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "GridService",
+      "method": "OnGridSlotDropdown",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "slotIndex",
+      "line": 254
+    },
+    {
+      "type": "GridService",
+      "method": "OnSettingsGridSlot",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "slotIndex",
+      "line": 259
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridService",
+      "name": "GridService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-scoped service that enables and drives the timing and vertical grids, persisting per-slot settings through GridSettings."
+    },
+    {
+      "target": "field",
+      "type": "GridService",
+      "name": "gridSlotDropdown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dropdown selecting one of the ten GridSettings slots whose values are loaded into the grid UI."
+    }
+  ]
+}

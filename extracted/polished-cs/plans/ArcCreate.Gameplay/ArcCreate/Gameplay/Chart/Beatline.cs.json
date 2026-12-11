@@ -1,0 +1,97 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Beatline",
+      "name": "Beatline",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playfield beatline marker at a fixed timing/floor position within a TimingGroup, rendered through a pooled BeatlineBehaviour managed by BeatlineDisplay."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled view behaviour currently bound to this beatline, or null while it is unrendered."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "timing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart time in milliseconds at which this beatline occurs."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "floorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Precomputed floor position along the chart, used to cull and scroll beatlines relative to the current view."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "thickness",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base sprite thickness scaled by ArcFormula.CalculateBeatlineSizeScalar when positioning the instance."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "color",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color forwarded to the bound behaviour\u0027s sprite renderer on every update."
+    },
+    {
+      "target": "field",
+      "type": "Beatline",
+      "name": "timingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group supplying BPM/floor-position data for Z conversion of this beatline."
+    },
+    {
+      "target": "property",
+      "type": "Beatline",
+      "name": "IsAssignedInstance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while a BeatlineBehaviour from the pool is currently bound to this beatline."
+    },
+    {
+      "target": "method",
+      "type": "Beatline",
+      "name": null,
+      "method": "AssignInstance",
+      "parameterTypes": [
+        "BeatlineBehaviour"
+      ],
+      "summary": "Binds a behaviour obtained from the shared beatline pool to this beatline."
+    },
+    {
+      "target": "method",
+      "type": "Beatline",
+      "name": null,
+      "method": "RevokeInstance",
+      "parameterTypes": [],
+      "summary": "Unbinds and returns the current behaviour so BeatlineDisplay can return it to the pool."
+    },
+    {
+      "target": "method",
+      "type": "Beatline",
+      "name": null,
+      "method": "UpdateInstance",
+      "parameterTypes": [
+        "double"
+      ],
+      "summary": "Repositions the bound behaviour along Z relative to the given camera floor position and rescales its height from chart thickness."
+    }
+  ]
+}

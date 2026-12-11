@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BaseField",
+      "name": "BaseField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract UI field spawned by MacroDialog for one DialogField; registers its key in the MacroRequest result and reports validity/value back on confirm."
+    },
+    {
+      "target": "field",
+      "type": "BaseField",
+      "name": "key",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Result-dictionary key taken from DialogField.Key; identifies this field\u0027s value in MacroRequest.Result."
+    },
+    {
+      "target": "field",
+      "type": "BaseField",
+      "name": "tooltipText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tooltip string copied from DialogField.Tooltip and shown in the shared Tooltip label while the pointer hovers this field."
+    },
+    {
+      "target": "method",
+      "type": "BaseField",
+      "name": null,
+      "method": "SetupField",
+      "parameterTypes": [
+        "DialogField",
+        "MacroRequest"
+      ],
+      "summary": "Initializes label and tooltip from the field definition, then adds the key to the request result with a Nil placeholder, throwing on duplicate keys."
+    },
+    {
+      "target": "method",
+      "type": "BaseField",
+      "name": null,
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "summary": "Writes the current UI value into MacroRequest.Result under Key; called after setup and on dialog confirm."
+    }
+  ]
+}

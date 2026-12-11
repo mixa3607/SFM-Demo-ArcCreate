@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IHistoryService",
+      "name": "IHistoryService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undo/redo command stack contract consumed by editor UI and keyboard shortcuts, tracking undo and redo depths for requirement checks."
+    },
+    {
+      "target": "method",
+      "type": "IHistoryService",
+      "name": null,
+      "method": "AddCommand",
+      "parameterTypes": [
+        "ICommand"
+      ],
+      "summary": "Pushes the command onto the undo stack, clears the redo stack, then executes it."
+    },
+    {
+      "target": "method",
+      "type": "IHistoryService",
+      "name": null,
+      "method": "AddCommandWithoutExecuting",
+      "parameterTypes": [
+        "ICommand"
+      ],
+      "summary": "Records an already-applied command for undo without executing it again, clearing the redo stack."
+    }
+  ]
+}

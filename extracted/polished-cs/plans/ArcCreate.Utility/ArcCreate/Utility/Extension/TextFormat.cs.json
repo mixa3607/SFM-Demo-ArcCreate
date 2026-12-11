@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextFormat",
+      "name": "TextFormat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Produces uppercase display strings for play/retry counters and English ordinal numbers used by result UI labels."
+    },
+    {
+      "target": "method",
+      "type": "TextFormat",
+      "name": null,
+      "method": "OrdinalNumber",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Clamps the number to a minimum of 1 and appends the uppercase ordinal suffix ST/ND/RD, falling back to TH for values whose last two digits are 10-19."
+    }
+  ]
+}

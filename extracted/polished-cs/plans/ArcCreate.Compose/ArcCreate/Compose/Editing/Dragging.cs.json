@@ -1,0 +1,184 @@
+{
+  "renames": [
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "a",
+      "new": "otherArcTap",
+      "line": 168
+    },
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "a",
+      "new": "otherArcTap",
+      "line": 213
+    },
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "t",
+      "new": "newTiming",
+      "line": 225
+    },
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 283
+    },
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 283
+    },
+    {
+      "type": "Dragging",
+      "method": "DragTiming",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "a",
+      "new": "arcTap",
+      "line": 336
+    },
+    {
+      "type": "Dragging",
+      "method": "DragArctaps",
+      "parameterTypes": [
+        "int",
+        "List\u003CArcTap\u003E",
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 653
+    },
+    {
+      "type": "Dragging",
+      "method": "DragArctaps",
+      "parameterTypes": [
+        "int",
+        "List\u003CArcTap\u003E",
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "a",
+      "new": "arcTap",
+      "line": 794
+    },
+    {
+      "type": "Dragging",
+      "method": "TryGetDistance",
+      "parameterTypes": [
+        "Note",
+        "Vector2",
+        "float"
+      ],
+      "old": "z1",
+      "new": "startZ",
+      "line": 871
+    },
+    {
+      "type": "Dragging",
+      "method": "TryGetDistance",
+      "parameterTypes": [
+        "Note",
+        "Vector2",
+        "float"
+      ],
+      "old": "z2",
+      "new": "endZ",
+      "line": 872
+    },
+    {
+      "type": "Dragging",
+      "method": "TryGetDistance",
+      "parameterTypes": [
+        "Note",
+        "Vector2",
+        "float"
+      ],
+      "old": "x1",
+      "new": "startX",
+      "line": 879
+    },
+    {
+      "type": "Dragging",
+      "method": "TryGetDistance",
+      "parameterTypes": [
+        "Note",
+        "Vector2",
+        "float"
+      ],
+      "old": "x2",
+      "new": "endX",
+      "line": 880
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Dragging",
+      "name": "Dragging",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor scope that drags the current selection along timing, position, or lane axes and commits the resulting chart edits to history."
+    },
+    {
+      "target": "field",
+      "type": "Dragging",
+      "name": "dragPosCombineThreshold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum squared screen-distance difference within which notes are grouped into a single position drag."
+    },
+    {
+      "target": "method",
+      "type": "Dragging",
+      "name": null,
+      "method": "TryGetDistance",
+      "parameterTypes": [
+        "Note",
+        "Vector2",
+        "float"
+      ],
+      "summary": "Computes the squared screen-space distance from the mouse to a note, returning false when the note lies off-screen."
+    },
+    {
+      "target": "method",
+      "type": "Dragging",
+      "name": null,
+      "method": "DragArctaps",
+      "parameterTypes": [
+        "int",
+        "List\u003CArcTap\u003E",
+        "SubAction",
+        "SubAction",
+        "SubAction"
+      ],
+      "summary": "Moves the given arc taps to a new vertical position under SnapToExisting, Free, or Connected parent-arc mode."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReactiveColor",
+      "name": "ReactiveColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps a required Graphic\u0027s color synced to a shared ColorSO asset, applying the current value on Awake and each subsequent OnValueChange event."
+    },
+    {
+      "target": "field",
+      "type": "ReactiveColor",
+      "name": "colorSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color source asset whose OnValueChange event drives the target Graphic; null leaves the Graphic color untouched."
+    },
+    {
+      "target": "field",
+      "type": "ReactiveColor",
+      "name": "cachedGraphic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graphic on the same GameObject, cached on Awake because RequireComponent guarantees its presence."
+    }
+  ]
+}

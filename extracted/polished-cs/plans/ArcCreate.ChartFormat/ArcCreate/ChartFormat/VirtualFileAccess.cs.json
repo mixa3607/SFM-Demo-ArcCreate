@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "VirtualFileAccess",
+      "method": ".ctor",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "array",
+      "new": "lines",
+      "line": 15
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VirtualFileAccess",
+      "name": "VirtualFileAccess",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "In-memory IFileAccessWrapper that serves pre-supplied chart text as lines instead of touching the real filesystem."
+    },
+    {
+      "target": "field",
+      "type": "VirtualFileAccess",
+      "name": "data",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart text split into lines, returned by ReadFileByLines regardless of the requested path."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ILongNote",
+      "name": "ILongNote",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for notes that span a duration, exposing their end timing and end chart position for judgement and rendering."
+    },
+    {
+      "target": "property",
+      "type": "ILongNote",
+      "name": "EndTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart timing at which the long note\u0027s tail ends."
+    },
+    {
+      "target": "property",
+      "type": "ILongNote",
+      "name": "EndFloorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Floor position of the long note\u0027s tail, used to compute the hold mesh and clipping."
+    }
+  ]
+}

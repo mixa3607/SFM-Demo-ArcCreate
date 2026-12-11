@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "state2",
+      "new": "beatlineDensityState",
+      "line": 89
+    },
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "state3",
+      "new": "fullScreenState",
+      "line": 91
+    },
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "state4",
+      "new": "createNoteModeState",
+      "line": 93
+    },
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "state5",
+      "new": "createArcTypeModeState",
+      "line": 95
+    },
+    {
+      "type": "Values",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "state6",
+      "new": "createArcColorModeState",
+      "line": 97
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Values",
+      "name": "Values",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Compose-wide shared constants and reactive state (editing timing group, note creation mode, lane bounds) consumed across editor panels."
+    }
+  ]
+}

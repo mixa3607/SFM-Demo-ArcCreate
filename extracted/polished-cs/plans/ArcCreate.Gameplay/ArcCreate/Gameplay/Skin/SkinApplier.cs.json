@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinApplier",
+      "name": "SkinApplier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mirrors GameplayData value channels (jacket, background, title/composer/illustrator/charter/alias, difficulty name and color) into skin StringSO/SpriteSO assets and UI views whenever they change."
+    },
+    {
+      "target": "field",
+      "type": "SkinApplier",
+      "name": "gameplayData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source of the metadata channels; each channel\u0027s OnValueChange is subscribed in Awake and unsubscribed in OnDestroy."
+    },
+    {
+      "target": "field",
+      "type": "SkinApplier",
+      "name": "videobackground",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renderer for the video-style background, kept in sync with the UI background sprite on every background change."
+    },
+    {
+      "target": "field",
+      "type": "SkinApplier",
+      "name": "difficultyColorSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposes the current difficulty color to scene controllers via an SO; the same color is also applied as the difficulty image\u0027s default."
+    },
+    {
+      "target": "field",
+      "type": "SkinApplier",
+      "name": "difficultyImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Difficulty label controller whose DefaultColor is overwritten by OnDifficultyColor so scripted color channels reset to the new difficulty color."
+    },
+    {
+      "target": "method",
+      "type": "SkinApplier",
+      "name": null,
+      "method": "OnDifficultyColor",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Writes the new color to the difficulty color SO and updates the label controller\u0027s DefaultColor, which is what scripted channels fall back to."
+    }
+  ]
+}

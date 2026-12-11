@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DropdownMacroField",
+      "name": "DropdownMacroField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Macro dialog field that presents a TMP dropdown of Lua-provided options and stores the selected option text in the macro request result."
+    },
+    {
+      "target": "field",
+      "type": "DropdownMacroField",
+      "name": "dropdown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dropdown control populated from DialogField.DropdownOptions during SetupField."
+    },
+    {
+      "target": "method",
+      "type": "DropdownMacroField",
+      "name": null,
+      "method": "SetupField",
+      "parameterTypes": [
+        "DialogField",
+        "MacroRequest"
+      ],
+      "summary": "Builds the dropdown options from the field definition and selects the configured default index (0 when no default is set)."
+    },
+    {
+      "target": "method",
+      "type": "DropdownMacroField",
+      "name": null,
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "summary": "Writes the currently selected option\u0027s display text to the request result under the field key."
+    },
+    {
+      "target": "method",
+      "type": "DropdownMacroField",
+      "name": null,
+      "method": "IsFieldValid",
+      "parameterTypes": [],
+      "summary": "Always returns true because a dropdown always holds a valid selection."
+    }
+  ]
+}

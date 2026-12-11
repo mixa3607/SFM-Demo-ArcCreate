@@ -1,0 +1,40 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartPicker",
+      "name": "ChartPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sidebar picker that spawns one ChartPickerRow per chart in the loaded project and lets the user switch charts or open the new-chart dialog."
+    },
+    {
+      "target": "field",
+      "type": "ChartPicker",
+      "name": "chartPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Panel whose visibility is toggled by togglePickerButton to collapse/expand the chart list."
+    },
+    {
+      "target": "field",
+      "type": "ChartPicker",
+      "name": "chartPickerRows",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rows currently spawned under rowsParent; destroyed and rebuilt on every SetOptions call."
+    },
+    {
+      "target": "method",
+      "type": "ChartPicker",
+      "name": null,
+      "method": "SetOptions",
+      "parameterTypes": [
+        "List\u003CChartSettings\u003E",
+        "ChartSettings"
+      ],
+      "summary": "Rebuilds the chart row list from the project\u0027s charts and marks the row matching currentChart as active."
+    }
+  ]
+}

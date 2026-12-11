@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "Dialog",
+      "method": "Open",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "newDialogCount",
+      "line": 30
+    },
+    {
+      "type": "Dialog",
+      "method": "Close",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "remainingDialogCount",
+      "line": 48
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Dialog",
+      "name": "Dialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for modal dialogs that maintains a global open count, the topmost dialog, and a doubly linked prev/next stack among open dialogs."
+    },
+    {
+      "target": "field",
+      "type": "Dialog",
+      "name": "topmostDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The frontmost open dialog, used for z-order restoration and CloseTopmost."
+    }
+  ]
+}

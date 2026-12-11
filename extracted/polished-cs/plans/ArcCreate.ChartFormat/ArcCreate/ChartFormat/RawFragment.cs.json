@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawFragment",
+      "name": "RawFragment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "AFF event that inlines the events of another chart file starting at Timing, identified by the relative File path."
+    },
+    {
+      "target": "property",
+      "type": "RawFragment",
+      "name": "File",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path to the fragment chart file, relative to the directory of the file that references it."
+    },
+    {
+      "target": "method",
+      "type": "RawFragment",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [],
+      "summary": "Resets Length to -1 because a fragment directive occupies no character span of its own in the source line."
+    }
+  ]
+}

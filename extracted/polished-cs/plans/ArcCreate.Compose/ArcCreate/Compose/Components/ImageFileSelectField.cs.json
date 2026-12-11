@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ImageFileSelectField",
+      "name": "ImageFileSelectField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "File select field that loads the selected image into a RawImage preview, showing a hint and hiding the preview when the path is invalid."
+    },
+    {
+      "target": "field",
+      "type": "ImageFileSelectField",
+      "name": "previewImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RawImage that renders the texture downloaded from the currently selected image file."
+    },
+    {
+      "target": "field",
+      "type": "ImageFileSelectField",
+      "name": "hint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Placeholder object shown while no valid image is selected or the selected path is invalid."
+    }
+  ]
+}

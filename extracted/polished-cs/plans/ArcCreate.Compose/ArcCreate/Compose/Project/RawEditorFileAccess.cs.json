@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawEditorFileAccess",
+      "name": "RawEditorFileAccess",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IFileAccessWrapper that serves the raw-editor\u0027s in-memory chart text for the main chart path while delegating all other paths to physical disk access."
+    },
+    {
+      "target": "field",
+      "type": "RawEditorFileAccess",
+      "name": "chartPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path of the main chart whose contents should be read from the virtual (in-memory) source instead of disk."
+    },
+    {
+      "target": "field",
+      "type": "RawEditorFileAccess",
+      "name": "virt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "In-memory file access over the unsaved raw chart text currently shown in the editor."
+    },
+    {
+      "target": "method",
+      "type": "RawEditorFileAccess",
+      "name": null,
+      "method": "ReadFileByLines",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Returns the in-memory lines for the main chart path, falling back to reading the given path from disk."
+    },
+    {
+      "target": "method",
+      "type": "RawEditorFileAccess",
+      "name": null,
+      "method": "WriteFile",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Always throws, since raw-editor file access is read-only and never persists changes directly."
+    }
+  ]
+}

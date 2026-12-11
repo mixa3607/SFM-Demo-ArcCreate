@@ -9,7 +9,7 @@
         "bool"
       ],
       "old": "num",
-      "new": "chartPathDotIndex",
+      "new": "localDotIndex",
       "line": 133
     },
     {
@@ -21,7 +21,7 @@
         "bool"
       ],
       "old": "num2",
-      "new": "otherPathDotIndex",
+      "new": "otherDotIndex",
       "line": 134
     },
     {
@@ -33,7 +33,7 @@
         "bool"
       ],
       "old": "flag",
-      "new": "samePathPrefix",
+      "new": "sameBasePath",
       "line": 137
     },
     {
@@ -45,7 +45,7 @@
         "bool"
       ],
       "old": "num3",
-      "new": "difficultySpaceIndex",
+      "new": "localSpaceIndex",
       "line": 153
     },
     {
@@ -57,7 +57,7 @@
         "bool"
       ],
       "old": "num4",
-      "new": "otherDifficultySpaceIndex",
+      "new": "otherSpaceIndex",
       "line": 154
     },
     {
@@ -65,7 +65,7 @@
       "method": "ParseChartConstant",
       "parameterTypes": [],
       "old": "num",
-      "new": "integerPart",
+      "new": "integerConstant",
       "line": 172
     },
     {
@@ -73,7 +73,7 @@
       "method": "ParseChartConstant",
       "parameterTypes": [],
       "old": "item",
-      "new": "isPlus",
+      "new": "isPlusTier",
       "line": 173
     },
     {
@@ -94,23 +94,7 @@
       "name": "ChartSettings",
       "method": null,
       "parameterTypes": null,
-      "summary": "Per-chart metadata (paths, difficulty, skin/color overrides) stored in a project\u0027s chart list."
-    },
-    {
-      "target": "property",
-      "type": "ChartSettings",
-      "name": "ChartConstant",
-      "method": null,
-      "parameterTypes": null,
-      "summary": "Difficulty constant (e.g. 9.7) used by ProjectSettings for closest-difficulty matching."
-    },
-    {
-      "target": "property",
-      "type": "ChartSettings",
-      "name": "Difficulty",
-      "method": null,
-      "parameterTypes": null,
-      "summary": "Difficulty label in \u0027\u003Cname\u003E \u003Cnumber\u003E\u0027 form, split by ParseDifficultyName."
+      "summary": "Serialized metadata for a single chart entry in a project\u0027s chart list, including paths, difficulty, and skin/color overrides."
     },
     {
       "target": "method",
@@ -122,7 +106,7 @@
         "string",
         "bool"
       ],
-      "summary": "Matches charts by path prefix before the extension and, optionally, by difficulty name before its trailing number."
+      "summary": "Compares charts by path ignoring the file extension, falling back to the difficulty name with its trailing numeric suffix ignored."
     },
     {
       "target": "method",
@@ -130,17 +114,7 @@
       "name": null,
       "method": "ParseChartConstant",
       "parameterTypes": [],
-      "summary": "Returns the integer part of ChartConstant and whether the fraction (\u003E= 0.7 on levels 7\u002B) displays as a plus level."
-    },
-    {
-      "target": "method",
-      "type": "ChartSettings",
-      "name": null,
-      "method": "ParseDifficultyName",
-      "parameterTypes": [
-        "int"
-      ],
-      "summary": "Splits Difficulty into name and trailing number, treating a bare value longer than maxNumberLength as the name."
+      "summary": "Returns the integer part of the chart constant and whether its fractional part reaches the 0.7 threshold that marks the \u0022plus\u0022 tier."
     }
   ]
 }

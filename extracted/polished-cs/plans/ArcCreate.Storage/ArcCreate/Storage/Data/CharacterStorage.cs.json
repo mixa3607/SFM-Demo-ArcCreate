@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CharacterStorage",
+      "name": "CharacterStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Storage asset for a selectable character, carrying localized display names plus the icon, image, and render-placement data used to draw the character."
+    },
+    {
+      "target": "property",
+      "type": "CharacterStorage",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized character names keyed by locale code; ValidateSelf requires a non-empty \u0022default\u0022 entry."
+    },
+    {
+      "target": "property",
+      "type": "CharacterStorage",
+      "name": "IconPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path, relative to the asset\u0027s storage directory, to the small selection-icon sprite."
+    },
+    {
+      "target": "property",
+      "type": "CharacterStorage",
+      "name": "ImagePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path, relative to the asset\u0027s storage directory, to the full character image."
+    },
+    {
+      "target": "property",
+      "type": "CharacterStorage",
+      "name": "Scale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Render scale for the character image; import treats a value of 0 as 1."
+    },
+    {
+      "target": "method",
+      "type": "CharacterStorage",
+      "name": null,
+      "method": "ValidateSelf",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Rejects the asset unless a default name, image path, and icon path are all defined."
+    },
+    {
+      "target": "method",
+      "type": "CharacterStorage",
+      "name": null,
+      "method": "GetDisplayName",
+      "parameterTypes": [],
+      "summary": "Returns the name for the current locale, falling back to the \u0022default\u0022 entry."
+    },
+    {
+      "target": "method",
+      "type": "CharacterStorage",
+      "name": null,
+      "method": "Insert",
+      "parameterTypes": [],
+      "summary": "Stores the character and records it in PlayerPrefs as the last selected character."
+    }
+  ]
+}

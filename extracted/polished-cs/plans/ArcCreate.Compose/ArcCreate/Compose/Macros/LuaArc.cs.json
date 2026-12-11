@@ -1,0 +1,46 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaArc",
+      "name": "LuaArc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing arc event proxy exposing the gameplay Arc\u0027s start/end XY, line type, trace flag, and effect parameters to macro scripts."
+    },
+    {
+      "target": "method",
+      "type": "LuaArc",
+      "name": null,
+      "method": "PositionAt",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "summary": "Evaluates the arc\u0027s XY position at the given timing; when clamp is set, the normalized progress is limited to [0, 1] so the result stays within the arc\u0027s span."
+    },
+    {
+      "target": "method",
+      "type": "LuaArc",
+      "name": null,
+      "method": "XAt",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "summary": "Evaluates only the arc\u0027s X coordinate at the given timing, clamping normalized progress to [0, 1] when clamp is set."
+    },
+    {
+      "target": "method",
+      "type": "LuaArc",
+      "name": null,
+      "method": "YAt",
+      "parameterTypes": [
+        "int",
+        "bool"
+      ],
+      "summary": "Evaluates only the arc\u0027s Y coordinate at the given timing, clamping normalized progress to [0, 1] when clamp is set."
+    }
+  ]
+}

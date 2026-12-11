@@ -1,0 +1,64 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroDialog",
+      "name": "MacroDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal dialog that instantiates widgets for a macro\u0027s declared DialogFields and completes the pending MacroRequest once the user confirms with all fields valid."
+    },
+    {
+      "target": "field",
+      "type": "MacroDialog",
+      "name": "maxHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum dialog height in pixels; the rebuilt layout is clamped to this value so long field lists scroll within the container."
+    },
+    {
+      "target": "field",
+      "type": "MacroDialog",
+      "name": "fieldPaddingTotal",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra vertical padding in pixels added to the field container height when sizing the dialog."
+    },
+    {
+      "target": "field",
+      "type": "MacroDialog",
+      "name": "currentRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Request awaiting completion; marked complete on confirm so MacroService\u0027s waiting caller can resume the Lua macro."
+    },
+    {
+      "target": "method",
+      "type": "MacroDialog",
+      "name": null,
+      "method": "CreateFields",
+      "parameterTypes": [
+        "IEnumerable\u003CDialogField\u003E",
+        "MacroRequest"
+      ],
+      "summary": "Destroys existing widgets and instantiates the matching prefab for each declared DialogField, wiring it to the shared tooltip and request."
+    },
+    {
+      "target": "method",
+      "type": "MacroDialog",
+      "name": null,
+      "method": "OnConfirm",
+      "parameterTypes": [],
+      "summary": "Re-validates every field and, only if all are valid, marks the request complete and closes the dialog."
+    },
+    {
+      "target": "method",
+      "type": "MacroDialog",
+      "name": null,
+      "method": "RebuildLayout",
+      "parameterTypes": [],
+      "summary": "Recomputes the field container height from layout spacing and padding, then clamps the dialog to maxHeight."
+    }
+  ]
+}

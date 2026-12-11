@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IChartControl",
+      "name": "IChartControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart query and mutation contract exposed to gameplay systems (via GameplayManager.Chart) and implemented by ChartService."
+    },
+    {
+      "target": "property",
+      "type": "IChartControl",
+      "name": "EnableArcRebuildSegment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toggles segment-by-segment arc rebuilding; backed by the global Values.EnableArcRebuildSegment setting."
+    },
+    {
+      "target": "method",
+      "type": "IChartControl",
+      "name": null,
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "summary": "Inserts events into their owning timing group (or camera/scenecontrol service) as an incremental chart edit."
+    },
+    {
+      "target": "method",
+      "type": "IChartControl",
+      "name": null,
+      "method": "FindEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Enumerates events of type T touching [from, to); when overlapCompletely is true only events fully inside the range are returned, otherwise partial overlaps are included."
+    },
+    {
+      "target": "method",
+      "type": "IChartControl",
+      "name": null,
+      "method": "GetRenderingNotes",
+      "parameterTypes": [],
+      "summary": "Yields notes belonging only to visible timing groups, for use by the render pass."
+    }
+  ]
+}

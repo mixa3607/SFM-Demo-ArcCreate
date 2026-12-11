@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartFileWriterFactory",
+      "name": "ChartFileWriterFactory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the chart writer implementation used by ChartSerializer to persist timing groups; only the AFF format is currently supported."
+    },
+    {
+      "target": "method",
+      "type": "ChartFileWriterFactory",
+      "name": null,
+      "method": "GetWriterFromFilename",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Maps a chart file path to its writer, always returning AffChartFileWriter because no other format is implemented."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IContextRequirement",
+      "name": "IContextRequirement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Context gate for editor actions that NavigationService polls every frame, rebuilding keybind hints whenever a requirement\u0027s state flips."
+    },
+    {
+      "target": "method",
+      "type": "IContextRequirement",
+      "name": null,
+      "method": "CheckRequirement",
+      "parameterTypes": [],
+      "summary": "Returns whether the current editor context satisfies this requirement; NavigationService caches and compares the result each frame."
+    }
+  ]
+}

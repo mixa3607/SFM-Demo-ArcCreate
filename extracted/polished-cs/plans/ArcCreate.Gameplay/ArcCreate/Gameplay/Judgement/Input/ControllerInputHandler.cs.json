@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ControllerInputHandler",
+      "name": "ControllerInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Placeholder input handler selected for controller input mode (InputMode == 3) that performs no judgement handling, leaving all request queues untouched."
+    }
+  ]
+}

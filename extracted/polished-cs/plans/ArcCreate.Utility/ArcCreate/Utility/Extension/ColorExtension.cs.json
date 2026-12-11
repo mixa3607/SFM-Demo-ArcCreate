@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "ColorExtension",
+      "method": "ConvertHexToColor",
+      "parameterTypes": [
+        "string",
+        "Color"
+      ],
+      "old": "str",
+      "new": "hexString",
+      "line": 8
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorExtension",
+      "name": "ColorExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extension helpers that parse Unity colors from HTML hex strings and format them back to \u0022#RRGGBBAA\u0022."
+    },
+    {
+      "target": "method",
+      "type": "ColorExtension",
+      "name": null,
+      "method": "ConvertHexToColor",
+      "parameterTypes": [
+        "string",
+        "Color"
+      ],
+      "summary": "Parses an HTML hex color, writing opaque black to the output when the string is invalid."
+    },
+    {
+      "target": "method",
+      "type": "ColorExtension",
+      "name": null,
+      "method": "ConvertToHexCode",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Formats the color as a \u0022#RRGGBBAA\u0022 hex string."
+    }
+  ]
+}

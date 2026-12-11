@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "TimingTable",
+      "method": "OnAddButton",
+      "parameterTypes": [],
+      "old": "item",
+      "new": "existingTiming",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingTable",
+      "name": "TimingTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table of timing events for the currently edited timing group, applying add/remove/edit operations through history commands and mirroring the selection on the timeline marker."
+    },
+    {
+      "target": "field",
+      "type": "TimingTable",
+      "name": "marker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timeline marker kept in sync with the selected timing event\u0027s position."
+    },
+    {
+      "target": "method",
+      "type": "TimingTable",
+      "name": null,
+      "method": "OnAddButton",
+      "parameterTypes": [],
+      "summary": "Inserts a new timing event one tick after the selection (or after the last event), advancing past already occupied timings."
+    }
+  ]
+}

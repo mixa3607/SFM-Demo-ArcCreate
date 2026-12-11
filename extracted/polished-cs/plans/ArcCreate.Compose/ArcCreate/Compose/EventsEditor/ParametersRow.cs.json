@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "ParametersRow",
+      "method": "SetupFields",
+      "parameterTypes": [
+        "string[]",
+        "int"
+      ],
+      "old": "text",
+      "new": "nameLabel",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParametersRow",
+      "name": "ParametersRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Header row that builds and lays out one label per scenecontrol argument, sharing its horizontal scroll offset with ScenecontrolTable\u0027s rows."
+    },
+    {
+      "target": "field",
+      "type": "ParametersRow",
+      "name": "scrollableLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Total width in normalized anchor units of the argument labels, used to map the horizontal scrollbar value to an offset."
+    },
+    {
+      "target": "method",
+      "type": "ParametersRow",
+      "name": null,
+      "method": "SetupFields",
+      "parameterTypes": [
+        "string[]",
+        "int"
+      ],
+      "summary": "Rebuilds the argument labels for the given names, sizing each field so at most maxNumVisibleFields are visible before scrolling."
+    }
+  ]
+}

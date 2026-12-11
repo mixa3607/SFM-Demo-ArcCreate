@@ -1,0 +1,98 @@
+{
+  "renames": [
+    {
+      "type": "VerticalGrid",
+      "method": "SnapToVerticalGrid",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "old": "vector",
+      "new": "snappedPoint",
+      "line": 100
+    },
+    {
+      "type": "VerticalGrid",
+      "method": "Setup",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "prefabName",
+      "line": 110
+    },
+    {
+      "type": "VerticalGrid",
+      "method": "DrawLines",
+      "parameterTypes": [],
+      "old": "line2",
+      "new": "decorativeLine",
+      "line": 151
+    },
+    {
+      "type": "VerticalGrid",
+      "method": "GenerateAreas",
+      "parameterTypes": [
+        "List\u003CArea\u003E"
+      ],
+      "old": "component2",
+      "new": "areaMeshFilter",
+      "line": 176
+    },
+    {
+      "type": "VerticalGrid",
+      "method": "Update",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "skyInputY",
+      "line": 207
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VerticalGrid",
+      "name": "VerticalGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders the vertical grid panel, its lines and decorative areas, and snaps input points onto the grid."
+    },
+    {
+      "target": "field",
+      "type": "VerticalGrid",
+      "name": "DefaultArea",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default collider area used when no vertical grid settings are supplied."
+    },
+    {
+      "target": "field",
+      "type": "VerticalGrid",
+      "name": "DefaultSnapTolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum world-space distance at which a point snaps to a grid line or intersection."
+    },
+    {
+      "target": "field",
+      "type": "VerticalGrid",
+      "name": "snapTolerance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Snap distance in world units, supplied by the active vertical grid settings."
+    },
+    {
+      "target": "field",
+      "type": "VerticalGrid",
+      "name": "verticalScale",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical panel scale derived from the sky input height divided by 5.5 when sky-input scaling is enabled."
+    },
+    {
+      "target": "field",
+      "type": "VerticalGrid",
+      "name": "scaleGridToSkyInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the panel and snap coordinates are rescaled to match the current sky input height."
+    }
+  ]
+}

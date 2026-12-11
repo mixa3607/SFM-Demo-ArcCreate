@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AddTimingGroupCommand",
+      "name": "AddTimingGroupCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undoable chart-history command that inserts a timing group on execute and removes it on undo."
+    },
+    {
+      "target": "method",
+      "type": "AddTimingGroupCommand",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Inserts the timing group into the gameplay chart."
+    },
+    {
+      "target": "method",
+      "type": "AddTimingGroupCommand",
+      "name": null,
+      "method": "Undo",
+      "parameterTypes": [],
+      "summary": "Removes the inserted timing group from the gameplay chart."
+    }
+  ]
+}

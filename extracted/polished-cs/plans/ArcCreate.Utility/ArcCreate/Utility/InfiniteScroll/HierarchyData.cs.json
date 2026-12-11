@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "HierarchyData",
+      "method": "get_ValueToCenterCell",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "halfSize",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HierarchyData",
+      "name": "HierarchyData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-cell layout and visibility state used by InfiniteScroll to build its flat hierarchy grid."
+    },
+    {
+      "target": "property",
+      "type": "HierarchyData",
+      "name": "IndexFlat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of this cell in InfiniteScroll\u0027s flattened data/hierarchy lists."
+    },
+    {
+      "target": "property",
+      "type": "HierarchyData",
+      "name": "ParentIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flat index of the parent cell, or -1 for a root cell."
+    },
+    {
+      "target": "property",
+      "type": "HierarchyData",
+      "name": "PositionInRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offset along the scroll axis, accumulated from margins, spacing, and visible cell sizes."
+    },
+    {
+      "target": "property",
+      "type": "HierarchyData",
+      "name": "SecondStageStarted",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the two-stage async load for this cell has been scheduled."
+    },
+    {
+      "target": "property",
+      "type": "HierarchyData",
+      "name": "ValueToCenterCell",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scroll-axis coordinate of the cell\u0027s center, used to test whether the cell lies in the viewport."
+    }
+  ]
+}

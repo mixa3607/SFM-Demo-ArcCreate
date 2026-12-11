@@ -1,0 +1,49 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AccumulatingTriggerChannel",
+      "name": "AccumulatingTriggerChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger channel that banks the accumulative total of past dispatches, halting any in-progress dispatch when a new one arrives."
+    },
+    {
+      "target": "field",
+      "type": "AccumulatingTriggerChannel",
+      "name": "currentValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sum of the fully-applied values of all dispatches that have already completed."
+    },
+    {
+      "target": "field",
+      "type": "AccumulatingTriggerChannel",
+      "name": "isDispatchComplete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while no dispatch is easing in; Reset also clears the banked total and returns the channel to this state."
+    },
+    {
+      "target": "method",
+      "type": "AccumulatingTriggerChannel",
+      "name": null,
+      "method": "Dispatch",
+      "parameterTypes": [
+        "TriggerValueDispatchEvent"
+      ],
+      "summary": "Banks the eased partial value of the ongoing dispatch (if any), then makes the incoming event the active dispatch."
+    },
+    {
+      "target": "method",
+      "type": "AccumulatingTriggerChannel",
+      "name": null,
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the base value plus the banked total plus the eased contribution of the active dispatch at the given timing."
+    }
+  ]
+}

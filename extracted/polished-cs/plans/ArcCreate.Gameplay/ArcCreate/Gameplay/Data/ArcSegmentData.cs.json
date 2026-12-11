@@ -1,0 +1,58 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcSegmentData",
+      "name": "ArcSegmentData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Precomputed render segment produced by Arc.RebuildSegments, holding start/end positions, floor positions and clip progress for one slice of an arc."
+    },
+    {
+      "target": "field",
+      "type": "ArcSegmentData",
+      "name": "FloorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart-wide floor position of the segment start, used to project depth-corrected Z when rendering."
+    },
+    {
+      "target": "field",
+      "type": "ArcSegmentData",
+      "name": "From",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clip progress written by Arc.UpdateSegmentsAndArcCap: 0 = unclipped, 1 = fully passed, in-between values position the visible segment midpoint."
+    },
+    {
+      "target": "method",
+      "type": "ArcSegmentData",
+      "name": null,
+      "method": "GetMatrices",
+      "parameterTypes": [
+        "double",
+        "Vector3",
+        "float",
+        "float"
+      ],
+      "summary": "Builds the segment transform and zeroed shadow matrix for a normal arc slice, interpolating the midpoint by From."
+    },
+    {
+      "target": "method",
+      "type": "ArcSegmentData",
+      "name": null,
+      "method": "GetMatricesSlam",
+      "parameterTypes": [
+        "double",
+        "Vector3",
+        "float",
+        "Vector3",
+        "TimingGroup",
+        "Arc",
+        "float"
+      ],
+      "summary": "Builds the flat, timing-shrunk \u0022slam\u0022 transform used when an arc ends at a single timing point, accounting for the next arc\u0027s slope and corner offsets."
+    }
+  ]
+}

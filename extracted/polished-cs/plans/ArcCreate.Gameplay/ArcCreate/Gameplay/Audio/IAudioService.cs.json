@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IAudioService",
+      "name": "IAudioService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Concrete audio service contract registered as Services.Audio, extending IAudioControl with the backing AudioSource, clip load state, and per-frame timing synchronization."
+    },
+    {
+      "target": "property",
+      "type": "IAudioService",
+      "name": "AudioSource",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The AudioSource whose clip and timeline drive audio timing for the chart."
+    },
+    {
+      "target": "property",
+      "type": "IAudioService",
+      "name": "IsLoaded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True once an AudioClip has been assigned to the underlying AudioSource."
+    },
+    {
+      "target": "method",
+      "type": "IAudioService",
+      "name": null,
+      "method": "UpdateTime",
+      "parameterTypes": [],
+      "summary": "Called each frame to recompute audio timing from DSP or AudioSource time, update the timing slider, and report audio end near the clip\u0027s end."
+    }
+  ]
+}

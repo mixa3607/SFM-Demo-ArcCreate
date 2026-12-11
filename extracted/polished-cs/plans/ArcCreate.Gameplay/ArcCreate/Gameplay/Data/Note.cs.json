@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Note",
+      "name": "Note",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for all chart notes; caches its floor position in the owning timing group and defines how much combo it yields, overridden by LongNote."
+    },
+    {
+      "target": "property",
+      "type": "Note",
+      "name": "IsSelected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the editor currently has this note selected, used by renderers to draw the selection highlight."
+    },
+    {
+      "target": "property",
+      "type": "Note",
+      "name": "FloorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached floor position of Timing within its timing group, computed once via RecalculateFloorPosition and used for z ordering."
+    },
+    {
+      "target": "property",
+      "type": "Note",
+      "name": "TotalCombo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum combo this note contributes; defaults to 1 for taps and is raised for long notes."
+    },
+    {
+      "target": "method",
+      "type": "Note",
+      "name": null,
+      "method": "ComboAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the combo already counted for this note at the given timing (0 before it, 1 at or after it for plain notes)."
+    },
+    {
+      "target": "method",
+      "type": "Note",
+      "name": null,
+      "method": "RecalculateFloorPosition",
+      "parameterTypes": [],
+      "summary": "Refreshes the cached FloorPosition from the owning timing group after the note\u0027s timing or timing group changes."
+    },
+    {
+      "target": "method",
+      "type": "Note",
+      "name": null,
+      "method": "ZPos",
+      "parameterTypes": [
+        "double"
+      ],
+      "summary": "Converts the floor-position offset from the given (camera) floor position into a world Z coordinate, honoring the timing group\u0027s fall behavior."
+    },
+    {
+      "target": "method",
+      "type": "Note",
+      "name": null,
+      "method": "GenerateColliderTriangles",
+      "parameterTypes": [
+        "int",
+        "List\u003CVector3\u003E",
+        "List\u003Cint\u003E"
+      ],
+      "summary": "Fills the given buffers with the note\u0027s editor hit-test mesh triangles positioned relative to the given timing."
+    }
+  ]
+}

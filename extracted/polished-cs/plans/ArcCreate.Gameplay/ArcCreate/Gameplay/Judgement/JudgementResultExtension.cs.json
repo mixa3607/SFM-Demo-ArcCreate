@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsEarly",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 67
+    },
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsLate",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 72
+    },
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsMiss",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 77
+    },
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsGood",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 84
+    },
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsPerfect",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 91
+    },
+    {
+      "type": "JudgementResultExtension",
+      "method": "IsMax",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "res",
+      "new": "result",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JudgementResultExtension",
+      "name": "JudgementResultExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Classifies hit timing offsets into JudgementResult tiers and provides category predicates (early, late, miss, good, perfect, max) consumed by gameplay and scoring."
+    }
+  ]
+}

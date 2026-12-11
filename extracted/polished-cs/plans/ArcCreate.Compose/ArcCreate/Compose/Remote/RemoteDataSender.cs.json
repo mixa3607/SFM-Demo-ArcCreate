@@ -1,0 +1,83 @@
+{
+  "renames": [
+    {
+      "type": "RemoteDataSender",
+      "method": "SendShowLog",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "val",
+      "new": "isEnabled",
+      "line": 275
+    },
+    {
+      "type": "RemoteDataSender",
+      "method": "SendShowDebug",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "val",
+      "new": "isEnabled",
+      "line": 283
+    },
+    {
+      "type": "RemoteDataSender",
+      "method": "FromInt",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "value",
+      "line": 339
+    },
+    {
+      "type": "RemoteDataSender",
+      "method": "FromBool",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "val",
+      "new": "value",
+      "line": 344
+    },
+    {
+      "type": "RemoteDataSender",
+      "method": "FromStringASCII",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "text",
+      "line": 349
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RemoteDataSender",
+      "name": "RemoteDataSender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pushes chart files, timing, and UI toggle state to the connected remote client and serves its file requests."
+    },
+    {
+      "target": "method",
+      "type": "RemoteDataSender",
+      "name": null,
+      "method": "RespondToFileRequest",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Resolves a remote file key to a stream, generating remote.sc.json and remote.aff files on demand for scenecontrol and chart requests."
+    },
+    {
+      "target": "method",
+      "type": "RemoteDataSender",
+      "name": null,
+      "method": "SendAll",
+      "parameterTypes": [],
+      "summary": "Sends the comma-separated audio extension, jacket/background missing flags, and chart path via ReloadAllFiles."
+    }
+  ]
+}

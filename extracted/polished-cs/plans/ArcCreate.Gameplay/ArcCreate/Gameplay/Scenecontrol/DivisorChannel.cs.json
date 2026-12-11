@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DivisorChannel",
+      "name": "DivisorChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Read-only scenecontrol value channel that samples a timing group\u0027s note divisor, constructed via Context.Divisor(timingGroup)."
+    },
+    {
+      "target": "field",
+      "type": "DivisorChannel",
+      "name": "group",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group whose divisor is sampled at the requested timing; also the value persisted on serialization."
+    },
+    {
+      "target": "method",
+      "type": "DivisorChannel",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Restores the channel from the stored timing group number at property index 0."
+    }
+  ]
+}

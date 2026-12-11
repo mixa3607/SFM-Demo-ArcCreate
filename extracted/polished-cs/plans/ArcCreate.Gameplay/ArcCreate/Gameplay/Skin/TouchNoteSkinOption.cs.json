@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TouchNoteSkinOption",
+      "name": "TouchNoteSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gamemode note skin option for Touch mode, loading its sprites from the \u0022Note/Touch\u0022 external-asset subdirectory."
+    },
+    {
+      "target": "method",
+      "type": "TouchNoteSkinOption",
+      "name": null,
+      "method": "GetArcTapSkin",
+      "parameterTypes": [
+        "ArcTap"
+      ],
+      "summary": "Uses the dedicated ArcTap SFX texture when the note has a non-empty SFX other than \u0022none\u0022, otherwise falls back to the regular arc-tap skin."
+    },
+    {
+      "target": "method",
+      "type": "TouchNoteSkinOption",
+      "name": null,
+      "method": "RegisterExternalSkin",
+      "parameterTypes": [],
+      "summary": "Wraps the serialized textures in ExternalTexture instances rooted at the shared \u0022Note/Touch\u0022 subdirectory."
+    }
+  ]
+}

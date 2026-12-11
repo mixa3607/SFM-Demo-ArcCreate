@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneRepresentative",
+      "name": "SceneRepresentative",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-scene MonoBehaviour whose lifecycle hooks are driven by SceneTransitionManager during additive scene loads, switches, and unloads."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "PassData",
+      "parameterTypes": [
+        "object[]"
+      ],
+      "summary": "Override to consume the payload passed to SceneTransitionManager.SwitchScene before the outgoing scene is unloaded."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "OnUnloadScene",
+      "parameterTypes": [],
+      "summary": "Called by SceneTransitionManager just before this scene is unloaded; release or persist scene state here."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "OnNoBootScene",
+      "parameterTypes": [],
+      "summary": "Called when this scene awakens without a Boot scene present, before the manager additively loads Boot."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "OnTransitionComplete",
+      "parameterTypes": [],
+      "summary": "Invoked once when the active transition finishes, after this representative is registered with the manager."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "OnSceneLoad",
+      "parameterTypes": [],
+      "summary": "Invoked one frame after Awake so scene initialization can run after all Awake calls in the scene have completed."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "NotifyManager",
+      "parameterTypes": [],
+      "summary": "Reports this scene as the loaded representative and subscribes to the transition-end callback."
+    },
+    {
+      "target": "method",
+      "type": "SceneRepresentative",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Ensures a SceneTransitionManager and a Boot scene exist, then registers this scene with the manager."
+    }
+  ]
+}

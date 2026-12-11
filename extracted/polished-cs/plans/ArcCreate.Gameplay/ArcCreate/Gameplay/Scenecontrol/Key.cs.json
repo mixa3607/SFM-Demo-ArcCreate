@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "Key",
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "serialized",
+      "line": 23
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Key",
+      "name": "Key",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single keyframe consumed by KeyChannel, holding a timing, value, and easing used for interpolation."
+    },
+    {
+      "target": "property",
+      "type": "Key",
+      "name": "Easing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interpolation function taking (lower value, upper value, normalized time)."
+    },
+    {
+      "target": "property",
+      "type": "Key",
+      "name": "EasingString",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Easing name persisted in keyframe serialization, resolved back into Easing on deserialize."
+    },
+    {
+      "target": "property",
+      "type": "Key",
+      "name": "OverrideIndex",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tie-breaker ordering keys sharing the same timing; later-added keys win (1 beats 0)."
+    },
+    {
+      "target": "method",
+      "type": "Key",
+      "name": null,
+      "method": "Deserialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses a comma-separated \u0022timing,value,easing\u0022 keyframe string; timing is rounded to the nearest millisecond."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IItemNameDialogConsumer",
+      "name": "IItemNameDialogConsumer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for objects that receive a user-entered item name from SaveItemNameDialog, validating it and persisting the saved item."
+    }
+  ]
+}

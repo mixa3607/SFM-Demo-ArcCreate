@@ -1,0 +1,151 @@
+{
+  "renames": [
+    {
+      "type": "CollectionExtension",
+      "method": "BisectLeft",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "old": "list",
+      "new": "sortedList",
+      "line": 27
+    },
+    {
+      "type": "CollectionExtension",
+      "method": "BisectLeft",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "T"
+      ],
+      "old": "list",
+      "new": "sortedList",
+      "line": 64
+    },
+    {
+      "type": "CollectionExtension",
+      "method": "BisectRight",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "old": "list",
+      "new": "sortedList",
+      "line": 101
+    },
+    {
+      "type": "CollectionExtension",
+      "method": "BisectRight",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "T"
+      ],
+      "old": "list",
+      "new": "sortedList",
+      "line": 120
+    },
+    {
+      "type": "CollectionExtension",
+      "method": "BinarySearchNearest",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "old": "list",
+      "new": "sortedList",
+      "line": 139
+    },
+    {
+      "type": "CollectionExtension",
+      "method": "SetNumberDigitsToArray",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "old": "array",
+      "new": "digits",
+      "line": 204
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CollectionExtension",
+      "name": "CollectionExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collection helpers providing clamped bisect/binary search over sorted lists and reflection-based HashSet capacity pre-sizing."
+    },
+    {
+      "target": "type",
+      "type": "HashSetDelegateHolder",
+      "name": "HashSetDelegateHolder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches the non-public HashSet\u003CT\u003E.Initialize(int) method so capacity can be set without growing the set."
+    },
+    {
+      "target": "method",
+      "type": "CollectionExtension",
+      "name": null,
+      "method": "BisectLeft",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "summary": "Returns the leftmost insertion point of value in the sorted list, clamped to [0, Count - 1]."
+    },
+    {
+      "target": "method",
+      "type": "CollectionExtension",
+      "name": null,
+      "method": "BisectRight",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "summary": "Returns the upper-bound insertion point of value in the sorted list, clamped to [0, Count]."
+    },
+    {
+      "target": "method",
+      "type": "CollectionExtension",
+      "name": null,
+      "method": "BinarySearchNearest",
+      "parameterTypes": [
+        "IList\u003CT\u003E",
+        "R",
+        "Func\u003CT, R\u003E"
+      ],
+      "summary": "Returns the index of the element whose projected property is closest to value, clamped to the list bounds."
+    },
+    {
+      "target": "method",
+      "type": "CollectionExtension",
+      "name": null,
+      "method": "SetCapacity",
+      "parameterTypes": [
+        "HashSet\u003CT\u003E",
+        "int"
+      ],
+      "summary": "Pre-allocates the underlying HashSet buckets via reflection to avoid rehashing during bulk inserts."
+    },
+    {
+      "target": "method",
+      "type": "CollectionExtension",
+      "name": null,
+      "method": "SetNumberDigitsToArray",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "summary": "Writes number right-aligned into digits (with a leading minus if negative) and reports how many characters were used."
+    }
+  ]
+}

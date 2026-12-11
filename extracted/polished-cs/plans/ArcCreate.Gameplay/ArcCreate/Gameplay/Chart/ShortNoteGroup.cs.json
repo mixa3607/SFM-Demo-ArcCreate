@@ -1,0 +1,73 @@
+{
+  "renames": [
+    {
+      "type": "ShortNoteGroup",
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "n",
+      "new": "candidateNote",
+      "line": 84
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShortNoteGroup",
+      "name": "ShortNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base group for short notes (taps and arc taps) that keeps parallel indexes by timing and by floor position for fast judgement and render queries."
+    },
+    {
+      "target": "field",
+      "type": "ShortNoteGroup",
+      "name": "timingSearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Notes ordered by Timing, used for combo counting, judgement window scans, and timing-range lookups."
+    },
+    {
+      "target": "field",
+      "type": "ShortNoteGroup",
+      "name": "floorPositionSearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Notes ordered by FloorPosition, used to cull notes outside the visible render range."
+    },
+    {
+      "target": "field",
+      "type": "ShortNoteGroup",
+      "name": "lastRenderingNotes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Notes marked visible during the most recent UpdateRender call."
+    },
+    {
+      "target": "method",
+      "type": "ShortNoteGroup",
+      "name": null,
+      "method": "UpdateJudgement",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Judges all notes whose Timing falls within 120 ms of the current timing."
+    },
+    {
+      "target": "method",
+      "type": "ShortNoteGroup",
+      "name": null,
+      "method": "UpdateRender",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Marks notes between the lower and upper floor-position cutoffs (derived from z 53.5 and z 100) as rendering, extending the lower bound when NoInput or NoClip applies."
+    }
+  ]
+}

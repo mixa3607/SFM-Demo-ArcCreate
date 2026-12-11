@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FolderBuilder",
+      "name": "FolderBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fluent builder exposed to Lua macros that stages a folder\u0027s id, name, icon, and parent before registering it via MacroLuaEnvironment.AddNode."
+    }
+  ]
+}

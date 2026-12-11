@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolSerialization",
+      "name": "ScenecontrolSerialization",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Assigns stable index ids to scene-control units and serializes each into a SerializedUnit list that ScenecontrolService.Export writes to JSON."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolSerialization",
+      "name": "units",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Units in serialization order; a unit\u0027s index in this list is the id used by cross-referencing channel properties."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolSerialization",
+      "name": "serializedUnits",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized output kept parallel to units; exposed through Result for JSON export."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolSerialization",
+      "name": "idLookup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps already-registered units to their id so shared unit references are serialized only once."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolSerialization",
+      "name": null,
+      "method": "AddUnitAndGetId",
+      "parameterTypes": [
+        "ISerializableUnit"
+      ],
+      "summary": "Registers unit if unseen, appends its serialized entry, and returns its id, or null when unit is null."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolSerialization",
+      "name": null,
+      "method": "GetTypeFromUnit",
+      "parameterTypes": [
+        "ISerializableUnit"
+      ],
+      "summary": "Resolves the string type key (e.g. \u0027channel.sine\u0027) for a unit, falling back to ISceneController.SerializedType and throwing on unknown types."
+    }
+  ]
+}

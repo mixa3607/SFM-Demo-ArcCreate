@@ -1,0 +1,173 @@
+{
+  "renames": [
+    {
+      "type": "TimingGroup",
+      "method": "SplitInput",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "e",
+      "new": "events",
+      "line": 364
+    },
+    {
+      "type": "TimingGroup",
+      "method": "RemoveTimings",
+      "parameterTypes": [
+        "IEnumerable\u003CTimingEvent\u003E"
+      ],
+      "old": "t",
+      "new": "timingEvent",
+      "line": 474
+    },
+    {
+      "type": "TimingGroup",
+      "method": "OnTimingListChange",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 485
+    },
+    {
+      "type": "TimingGroup",
+      "method": "OnTimingListChange",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 485
+    },
+    {
+      "type": "TimingGroup",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 504
+    },
+    {
+      "type": "TimingGroup",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 504
+    },
+    {
+      "type": "TimingGroup",
+      "method": "RecalculateNoteFloorPosition",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "tap",
+      "line": 522
+    },
+    {
+      "type": "TimingGroup",
+      "method": "RecalculateNoteFloorPosition",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "arcTap",
+      "line": 524
+    },
+    {
+      "type": "TimingGroup",
+      "method": "RecalculateNoteFloorPosition",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "hold",
+      "line": 526
+    },
+    {
+      "type": "TimingGroup",
+      "method": "RecalculateNoteFloorPosition",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "arc",
+      "line": 528
+    },
+    {
+      "type": "TimingGroup",
+      "method": "FindTimingEventsByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "n",
+      "new": "timingEvent",
+      "line": 534
+    },
+    {
+      "type": "TimingGroup",
+      "method": "FindTimingEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "n",
+      "new": "timingEvent",
+      "line": 542
+    },
+    {
+      "type": "TimingGroup",
+      "method": "FindTimingEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "n",
+      "new": "timingEvent",
+      "line": 543
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingGroup",
+      "name": "TimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single timing group owning its own note collections and timing events, each group carrying independent BPM, divisor, and floor-position data."
+    },
+    {
+      "target": "property",
+      "type": "TimingGroup",
+      "name": "GroupNumber",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of this timing group within the chart; group 0 is the default group that drives the beatline."
+    },
+    {
+      "target": "property",
+      "type": "TimingGroup",
+      "name": "ReferenceEvents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Events from other groups whose timing-group assignment points back to this group."
+    },
+    {
+      "target": "property",
+      "type": "TimingGroup",
+      "name": "Timings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing events ordered by timing; cumulative floor positions are recomputed whenever the list changes."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroup",
+      "name": null,
+      "method": "OnTimingListChange",
+      "parameterTypes": [],
+      "summary": "Sorts the timing events, recomputes each event\u0027s cumulative floor position, rebuilds note positions, and reloads the beatline when this is group 0."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroup",
+      "name": null,
+      "method": "GetTimingFromFloorPosition",
+      "parameterTypes": [
+        "double"
+      ],
+      "summary": "Converts a floor position into the nearest chart timing, clamped to the range [0, audio length]."
+    }
+  ]
+}

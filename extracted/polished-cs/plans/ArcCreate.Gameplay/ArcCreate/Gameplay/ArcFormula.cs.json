@@ -1,0 +1,1181 @@
+{
+  "renames": [
+    {
+      "type": "ArcFormula",
+      "method": "ArcXToLane",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "centeredX",
+      "line": 60
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "old": "num",
+      "new": "scaledZ",
+      "line": 79
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "old": "num2",
+      "new": "floorPosition",
+      "line": 80
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "GroupProperties"
+      ],
+      "old": "num",
+      "new": "scaledZ",
+      "line": 91
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "GroupProperties"
+      ],
+      "old": "num2",
+      "new": "floorPosition",
+      "line": 92
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "scaledZ",
+      "line": 98
+    },
+    {
+      "type": "ArcFormula",
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "floorPosition",
+      "line": 99
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "GroupProperties"
+      ],
+      "old": "num",
+      "new": "dropRateDouble",
+      "line": 121
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "GroupProperties"
+      ],
+      "old": "num2",
+      "new": "baseBpm",
+      "line": 122
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "GroupProperties"
+      ],
+      "old": "num3",
+      "new": "beatCount",
+      "line": 123
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "GroupProperties"
+      ],
+      "old": "num4",
+      "new": "zMilli",
+      "line": 124
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "GroupProperties"
+      ],
+      "old": "num5",
+      "new": "z",
+      "line": 125
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "float"
+      ],
+      "old": "num",
+      "new": "dropRateDouble",
+      "line": 131
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "float"
+      ],
+      "old": "num2",
+      "new": "baseBpm",
+      "line": 132
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "float"
+      ],
+      "old": "num3",
+      "new": "beatCount",
+      "line": 133
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "float"
+      ],
+      "old": "num4",
+      "new": "zMilli",
+      "line": 134
+    },
+    {
+      "type": "ArcFormula",
+      "method": "FloorPositionToZ",
+      "parameterTypes": [
+        "double",
+        "float"
+      ],
+      "old": "num5",
+      "new": "z",
+      "line": 135
+    },
+    {
+      "type": "ArcFormula",
+      "method": "S",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "startWeight",
+      "line": 141
+    },
+    {
+      "type": "ArcFormula",
+      "method": "S",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "endContribution",
+      "line": 142
+    },
+    {
+      "type": "ArcFormula",
+      "method": "S",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "startContribution",
+      "line": 143
+    },
+    {
+      "type": "ArcFormula",
+      "method": "O",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "angle",
+      "line": 149
+    },
+    {
+      "type": "ArcFormula",
+      "method": "O",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "cosine",
+      "line": 150
+    },
+    {
+      "type": "ArcFormula",
+      "method": "O",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 151
+    },
+    {
+      "type": "ArcFormula",
+      "method": "O",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "oneMinusCosine",
+      "line": 152
+    },
+    {
+      "type": "ArcFormula",
+      "method": "O",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 153
+    },
+    {
+      "type": "ArcFormula",
+      "method": "I",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "angle",
+      "line": 159
+    },
+    {
+      "type": "ArcFormula",
+      "method": "I",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "sine",
+      "line": 160
+    },
+    {
+      "type": "ArcFormula",
+      "method": "I",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 161
+    },
+    {
+      "type": "ArcFormula",
+      "method": "I",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "offset",
+      "line": 162
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "oneMinusT",
+      "line": 168
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "oneMinusTSq",
+      "line": 169
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "threeOneMinusTSq",
+      "line": 170
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "threeOneMinusTSqT",
+      "line": 171
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "startQuadTerm",
+      "line": 172
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "oneMinusTCubed",
+      "line": 173
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num7",
+      "new": "startCubicTerm",
+      "line": 174
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num8",
+      "new": "startTerms",
+      "line": 175
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num9",
+      "new": "tSquared",
+      "line": 176
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num10",
+      "new": "threeOneMinusT",
+      "line": 177
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num11",
+      "new": "threeOneMinusTT2",
+      "line": 178
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num12",
+      "new": "endQuadTerm",
+      "line": 179
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num13",
+      "new": "partialSum",
+      "line": 180
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num14",
+      "new": "tCubed",
+      "line": 181
+    },
+    {
+      "type": "ArcFormula",
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num15",
+      "new": "endCubicTerm",
+      "line": 182
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "f2",
+      "new": "angle",
+      "line": 196
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num8",
+      "new": "sine",
+      "line": 197
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num9",
+      "new": "delta",
+      "line": 198
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num10",
+      "new": "offset",
+      "line": 199
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "f",
+      "new": "angle",
+      "line": 206
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num4",
+      "new": "cosine",
+      "line": 207
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num5",
+      "new": "delta",
+      "line": 208
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num6",
+      "new": "oneMinusCosine",
+      "line": 209
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num7",
+      "new": "offset",
+      "line": 210
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num",
+      "new": "startWeight",
+      "line": 215
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num2",
+      "new": "endContribution",
+      "line": 216
+    },
+    {
+      "type": "ArcFormula",
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num3",
+      "new": "startContribution",
+      "line": 217
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "f2",
+      "new": "angle",
+      "line": 232
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num8",
+      "new": "sine",
+      "line": 233
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num9",
+      "new": "delta",
+      "line": 234
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num10",
+      "new": "offset",
+      "line": 235
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "f",
+      "new": "angle",
+      "line": 241
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num4",
+      "new": "cosine",
+      "line": 242
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num5",
+      "new": "delta",
+      "line": 243
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num6",
+      "new": "oneMinusCosine",
+      "line": 244
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num7",
+      "new": "offset",
+      "line": 245
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num",
+      "new": "startWeight",
+      "line": 250
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num2",
+      "new": "endContribution",
+      "line": 251
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "old": "num3",
+      "new": "startContribution",
+      "line": 252
+    },
+    {
+      "type": "ArcFormula",
+      "method": "Qo",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "shiftedValue",
+      "line": 265
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateLongNoteJudgeTimings",
+      "parameterTypes": [
+        "int",
+        "int",
+        "float"
+      ],
+      "old": "num",
+      "new": "beatMsPerDivisor",
+      "line": 275
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num3",
+      "new": "absZ",
+      "line": 300
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num4",
+      "new": "scaledAbsZ",
+      "line": 301
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num5",
+      "new": "normalizedAbsZ",
+      "line": 302
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "f2",
+      "new": "negativeSizeScalar",
+      "line": 303
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "scaledZ",
+      "line": 306
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num2",
+      "new": "normalizedZ",
+      "line": 307
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateTapSizeScalar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "f",
+      "new": "sizeScalar",
+      "line": 308
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "scaledThickness",
+      "line": 314
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "absZ",
+      "line": 317
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "scaledAbsZ",
+      "line": 318
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "normalizedAbsZ",
+      "line": 319
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "f2",
+      "new": "negativeSizeScalar",
+      "line": 320
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "scaledZ",
+      "line": 323
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "normalizedZ",
+      "line": 324
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateBeatlineSizeScalar",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "sizeScalar",
+      "line": 325
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateFadeOutAlpha",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num3",
+      "new": "distanceFromNearPlane",
+      "line": 333
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateFadeOutAlpha",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num4",
+      "new": "nearAlpha",
+      "line": 334
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateFadeOutAlpha",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "distanceToFarPlane",
+      "line": 345
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateFadeOutAlpha",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num2",
+      "new": "farAlpha",
+      "line": 346
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateArcLockDuration",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "lockDurationMs",
+      "line": 360
+    },
+    {
+      "type": "ArcFormula",
+      "method": "CalculateArcSegmentLength",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "old": "num",
+      "new": "baseSegmentLength",
+      "line": 374
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcFormula",
+      "name": "ArcFormula",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static math helpers shared across gameplay: arc/lane/world coordinate conversion, floor position and Z conversion, arc line easing, and note/beatline/fade scaling."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "ZToFloorPosition",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "summary": "Converts arc Z to floor position, using the timing group\u0027s drop rate (falling back to the global setting when unset) and BaseBpm."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "S",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Straight-line interpolation between start and end by t."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "B",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Cubic Bezier easing between start and end, used by ArcLineType.B."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "X",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "summary": "Horizontal arc easing dispatcher: Si/SiSi/SiSo use sine, So/SoSi/SoSo use cosine quarter-wave easing, and other types fall back to linear."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "Y",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "ArcLineType"
+      ],
+      "summary": "Vertical arc easing dispatcher: SiSi/SoSi use sine, SiSo/SoSo use cosine, and other types fall back to linear."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "CalculateLongNoteJudgeTimings",
+      "parameterTypes": [
+        "int",
+        "int",
+        "float"
+      ],
+      "summary": "Splits a long note span into judged timing points at TimingPointDensity, halving the density for extreme BPM; returns a single midpoint when the span is too short."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "CalculateFadeOutAlpha",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Returns clip alpha based on the distance to the nearest render-range edge, fading over a 20-unit band and clamping to [0, 1]."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "CalculateArcLockDuration",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Converts an arc judge interval into a lock duration in milliseconds, capped at 1000."
+    },
+    {
+      "target": "method",
+      "type": "ArcFormula",
+      "name": null,
+      "method": "CalculateArcSegmentLength",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Returns the arc segment length for a resolution, doubling it for durations of 1000 ms or more; returns the duration itself when resolution is zero."
+    }
+  ]
+}

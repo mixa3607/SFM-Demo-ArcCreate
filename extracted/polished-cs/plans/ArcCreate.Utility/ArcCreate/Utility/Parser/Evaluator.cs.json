@@ -1,0 +1,162 @@
+{
+  "renames": [
+    {
+      "type": "Evaluator",
+      "method": "TryCalculate",
+      "parameterTypes": [
+        "string",
+        "IDictionary\u003Cstring, double\u003E",
+        "float"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 14
+    },
+    {
+      "type": "Evaluator",
+      "method": "Calculate",
+      "parameterTypes": [
+        "string",
+        "IDictionary\u003Cstring, double\u003E"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 28
+    },
+    {
+      "type": "Evaluator",
+      "method": "Calculate",
+      "parameterTypes": [
+        "string",
+        "IDictionary\u003Cstring, double\u003E"
+      ],
+      "old": "num",
+      "new": "result",
+      "line": 30
+    },
+    {
+      "type": "Evaluator",
+      "method": "TryDouble",
+      "parameterTypes": [
+        "string",
+        "double"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 34
+    },
+    {
+      "type": "Evaluator",
+      "method": "TryFloat",
+      "parameterTypes": [
+        "string",
+        "float"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 47
+    },
+    {
+      "type": "Evaluator",
+      "method": "TryInt",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 60
+    },
+    {
+      "type": "Evaluator",
+      "method": "Float",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 73
+    },
+    {
+      "type": "Evaluator",
+      "method": "Float",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "result",
+      "line": 75
+    },
+    {
+      "type": "Evaluator",
+      "method": "Double",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 79
+    },
+    {
+      "type": "Evaluator",
+      "method": "Int",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 84
+    },
+    {
+      "type": "Evaluator",
+      "method": "Int",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "result",
+      "line": 86
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Evaluator",
+      "name": "Evaluator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static facade over a shared Jace calculation engine that evaluates math expressions with optional variables and falls back to plain numeric parsing."
+    },
+    {
+      "target": "field",
+      "type": "Evaluator",
+      "name": "Engine",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared Jace engine built from the current culture in interpreted execution mode for expression evaluation."
+    },
+    {
+      "target": "method",
+      "type": "Evaluator",
+      "name": null,
+      "method": "TryCalculate",
+      "parameterTypes": [
+        "string",
+        "IDictionary\u003Cstring, double\u003E",
+        "float"
+      ],
+      "summary": "Evaluates an expression against named variables, returning false and zero on any parse or evaluation failure."
+    },
+    {
+      "target": "method",
+      "type": "Evaluator",
+      "name": null,
+      "method": "TryInt",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "summary": "Evaluates an expression and rounds it to the nearest integer, falling back to direct integer parsing."
+    }
+  ]
+}

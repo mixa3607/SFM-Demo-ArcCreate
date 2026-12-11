@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TitleSceneManager",
+      "name": "TitleSceneManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Title-screen menu entry points that unload the title scene (build index 1) and additively load the scene for the chosen play mode via SceneTransitionManager."
+    },
+    {
+      "target": "method",
+      "type": "TitleSceneManager",
+      "name": null,
+      "method": "LoadPlayer",
+      "parameterTypes": [],
+      "summary": "Unloads the title scene (index 1) and additively loads the \u0022Select\u0022 scene so the player can pick a chart."
+    },
+    {
+      "target": "method",
+      "type": "TitleSceneManager",
+      "name": null,
+      "method": "LoadRemote",
+      "parameterTypes": [],
+      "summary": "Unloads the title scene (index 1) and additively loads the \u0022Remote\u0022 scene for remote-play mode."
+    }
+  ]
+}

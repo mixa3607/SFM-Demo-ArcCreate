@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolTable",
+      "name": "ScenecontrolTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor table listing ScenecontrolEvents of the editing timing group, filtered by the scenecontrol type selected in the dropdown, with a shared Lua environment for argument evaluation."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolTable",
+      "name": "maxNumVisibleFields",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of argument columns shown at once before the horizontal scrollbar activates."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolTable",
+      "name": "argNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Argument name lists keyed by scenecontrol type, populated from the Lua environment and used to build the type dropdown."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolTable",
+      "name": "currentTypename",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol type currently displayed, or null when no type is available."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolTable",
+      "name": "luaEnvironment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua environment that evaluates scenecontrol scripts and generates the EmmyLua annotations."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolTable",
+      "name": null,
+      "method": "UpdateHorizontalScrollbar",
+      "parameterTypes": [],
+      "summary": "Sizes the horizontal scrollbar to visibleFields divided by argument count and hides it when all fields fit."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolTable",
+      "name": null,
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Repopulates the table with events of the current type in the editing timing group and re-applies field offsets to every row."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolTable",
+      "name": null,
+      "method": "OnAddButton",
+      "parameterTypes": [],
+      "summary": "Clones the selected event (shifting timing to avoid collisions) or creates a zero-filled event of the current type, then records it in history."
+    }
+  ]
+}

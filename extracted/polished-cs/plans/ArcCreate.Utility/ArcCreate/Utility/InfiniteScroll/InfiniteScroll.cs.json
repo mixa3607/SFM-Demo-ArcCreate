@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "InfiniteScroll",
+      "method": "OnScroll",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "old": "val",
+      "new": "scrollPosition",
+      "line": 203
+    },
+    {
+      "type": "InfiniteScroll",
+      "method": "Rebuild",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "l",
+      "new": "nextIndex",
+      "line": 349
+    },
+    {
+      "type": "InfiniteScroll",
+      "method": "Rebuild",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "m",
+      "new": "index",
+      "line": 370
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InfiniteScroll",
+      "name": "InfiniteScroll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Virtualizes a ScrollRect by pooling Cells for only the hierarchy entries currently inside the viewport, optionally preloading them ahead of the scroll velocity."
+    },
+    {
+      "target": "field",
+      "type": "InfiniteScroll",
+      "name": "maxVelocityForSecondStage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper velocity bound below which second-stage cell loading is allowed to start."
+    },
+    {
+      "target": "field",
+      "type": "InfiniteScroll",
+      "name": "useTwoStageLoading",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, Update predicts scroll drift and triggers the expensive full cell load before it enters view."
+    }
+  ]
+}

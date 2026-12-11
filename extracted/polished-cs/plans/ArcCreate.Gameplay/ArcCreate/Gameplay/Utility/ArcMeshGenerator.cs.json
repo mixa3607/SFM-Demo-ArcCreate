@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcMeshGenerator",
+      "name": "ArcMeshGenerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds and caches the Unity meshes (segment strip, shadow, and head cap) and collider triangle lists used to render Arc and Trace notes."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GetSegmentMesh",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Returns the cached segment mesh, using width 0.9 for arcs and 0.15 for traces."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GetShadowMesh",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Returns the cached flat shadow mesh, using width 0.9 for arcs and 0.15 for traces."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GetHeadMesh",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Returns the cached head-cap mesh, using width 0.9 for arcs and 0.15 for traces."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GenerateMesh",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Builds a six-vertex quad-strip segment mesh whose total width is the given offset."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GenerateHeadMesh",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Builds the four-vertex diamond-shaped head cap placed at the arc endpoint."
+    },
+    {
+      "target": "method",
+      "type": "ArcMeshGenerator",
+      "name": null,
+      "method": "GenerateColliderTriangles",
+      "parameterTypes": [
+        "Arc",
+        "List\u003CVector3\u003E",
+        "List\u003Cint\u003E",
+        "Vector3",
+        "Vector3"
+      ],
+      "summary": "Rebuilds vertices and triangles as a world-space triangle strip following the arc path, transformed by scl and offset by pos."
+    }
+  ]
+}

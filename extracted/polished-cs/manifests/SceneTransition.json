@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "assembly": "SceneTransition",
+  "count": 23,
+  "withEditsCount": 23,
+  "files": [
+    {
+      "relativePath": "ArcCreate/ColorSO.cs",
+      "primaryType": "ArcCreate.ColorSO",
+      "planPath": "plans/SceneTransition/ArcCreate/ColorSO.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:03.901Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/DecorationTransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.DecorationTransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/DecorationTransition.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:02.533Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/FitCharterAndAliasText.cs",
+      "primaryType": "ArcCreate.SceneTransition.FitCharterAndAliasText",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/FitCharterAndAliasText.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:50.114Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/FitToContentText.cs",
+      "primaryType": "ArcCreate.SceneTransition.FitToContentText",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/FitToContentText.cs.json",
+      "renames": 1,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:54.516Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/GreetingScene.cs",
+      "primaryType": "ArcCreate.SceneTransition.GreetingScene",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/GreetingScene.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:54.859Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/ITransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.ITransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/ITransition.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:58.599Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/InfoTransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.InfoTransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/InfoTransition.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:05.097Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/PlayRetryCountTransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.PlayRetryCountTransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/PlayRetryCountTransition.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:02.782Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/ReactiveColor.cs",
+      "primaryType": "ArcCreate.SceneTransition.ReactiveColor",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/ReactiveColor.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:52.202Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/ReactiveImage.cs",
+      "primaryType": "ArcCreate.SceneTransition.ReactiveImage",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/ReactiveImage.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:58.390Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/ReactiveText.cs",
+      "primaryType": "ArcCreate.SceneTransition.ReactiveText",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/ReactiveText.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:58.356Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/ReactiveTextWithTitle.cs",
+      "primaryType": "ArcCreate.SceneTransition.ReactiveTextWithTitle",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/ReactiveTextWithTitle.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:50.002Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/SceneNames.cs",
+      "primaryType": "ArcCreate.SceneTransition.SceneNames",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/SceneNames.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:58:52.620Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/SceneRepresentative.cs",
+      "primaryType": "ArcCreate.SceneTransition.SceneRepresentative",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/SceneRepresentative.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:04.849Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/SceneTransitionManager.cs",
+      "primaryType": "ArcCreate.SceneTransition.SceneTransitionManager",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/SceneTransitionManager.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:00.929Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/SoundTransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.SoundTransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/SoundTransition.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:12.503Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/SpriteSO.cs",
+      "primaryType": "ArcCreate.SceneTransition.SpriteSO",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/SpriteSO.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:14.707Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/StringSO.cs",
+      "primaryType": "ArcCreate.SceneTransition.StringSO",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/StringSO.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:15.648Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/TitleSceneManager.cs",
+      "primaryType": "ArcCreate.SceneTransition.TitleSceneManager",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/TitleSceneManager.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:11.605Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/TransitionScene.cs",
+      "primaryType": "ArcCreate.SceneTransition.TransitionScene",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/TransitionScene.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:24.175Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/TransitionSequence.cs",
+      "primaryType": "ArcCreate.SceneTransition.TransitionSequence",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/TransitionSequence.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:21.591Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/TransitionState.cs",
+      "primaryType": "ArcCreate.SceneTransition.TransitionState",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/TransitionState.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:13.800Z"
+    },
+    {
+      "relativePath": "ArcCreate/SceneTransition/TriangleTileTransition.cs",
+      "primaryType": "ArcCreate.SceneTransition.TriangleTileTransition",
+      "planPath": "plans/SceneTransition/ArcCreate/SceneTransition/TriangleTileTransition.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-58-28-834Z-c7f75267",
+      "verifiedAt": "2026-12-11T19:59:30.384Z"
+    }
+  ]
+}

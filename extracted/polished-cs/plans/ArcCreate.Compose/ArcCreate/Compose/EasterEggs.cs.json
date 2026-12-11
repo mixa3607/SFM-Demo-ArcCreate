@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "EasterEggs",
+      "method": "TryTrigger",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "triggerKey",
+      "line": 39
+    },
+    {
+      "type": "EasterEggs",
+      "method": "TryTrigger",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "list",
+      "new": "keys",
+      "line": 43
+    },
+    {
+      "type": "EasterEggs",
+      "method": "ShowRandom",
+      "parameterTypes": [],
+      "old": "list",
+      "new": "keys",
+      "line": 66
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EasterEggs",
+      "name": "EasterEggs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dispatches hidden keyword-triggered notifications and applies their optional visual or audio effects."
+    },
+    {
+      "target": "field",
+      "type": "EasterEggs",
+      "name": "AffectedByColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graphics registered by UI components whose colors are animated by the \u0022pentachrome\u0022 effect."
+    },
+    {
+      "target": "field",
+      "type": "EasterEggs",
+      "name": "Strings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each trigger keyword to the notification text shown when it is entered."
+    },
+    {
+      "target": "method",
+      "type": "EasterEggs",
+      "name": null,
+      "method": "TryTrigger",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Shows the Easter egg for the given keyword and returns whether a matching entry existed; \u0022triggeron\u0022/\u0022triggeroff\u0022 toggle the global setting and \u0022random\u0022 picks any entry."
+    },
+    {
+      "target": "method",
+      "type": "EasterEggs",
+      "name": null,
+      "method": "ShowRandom",
+      "parameterTypes": [],
+      "summary": "Shows a randomly chosen Easter egg notification."
+    },
+    {
+      "target": "method",
+      "type": "EasterEggs",
+      "name": null,
+      "method": "Display",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Shows the notification for the keyword and runs its special effect: a rainbow color cycle for \u0022pentachrome\u0022 and a sound for \u0022vineboom\u0022."
+    }
+  ]
+}

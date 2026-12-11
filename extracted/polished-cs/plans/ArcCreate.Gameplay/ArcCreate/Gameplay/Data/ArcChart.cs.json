@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcChart",
+      "name": "ArcChart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parsed chart produced from a ChartReader: holds per-timing-group events plus global camera and scenecontrol events, with mirror-note transformation applied during construction."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "AudioOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio-to-chart offset in milliseconds, copied into GameplayData on load."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "TimingPointDensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Density factor controlling how many beatline timing points are displayed."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "TotalTimingGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of timing groups declared in the source chart."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "TimingGroups",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-timing-group note, timing, and reference events, indexed by group number."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "Cameras",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera events shared across all timing groups."
+    },
+    {
+      "target": "property",
+      "type": "ArcChart",
+      "name": "SceneControls",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol events shared across all timing groups."
+    },
+    {
+      "target": "method",
+      "type": "ArcChart",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "ChartReader"
+      ],
+      "summary": "Converts raw chart events into structured event objects and mirrors notes and cameras when the MirrorNotes setting is enabled, skipping groups marked IgnoreMirror."
+    }
+  ]
+}

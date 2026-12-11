@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "YamlExtractor",
+      "method": "ExtractTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, string\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "old": "text",
+      "new": "fullKey",
+      "line": 32
+    },
+    {
+      "type": "YamlExtractor",
+      "method": "ExtractListsTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "old": "text",
+      "new": "fullKey",
+      "line": 55
+    },
+    {
+      "type": "YamlExtractor",
+      "method": "ExtractListsTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "old": "list",
+      "new": "sequenceValues",
+      "line": 64
+    },
+    {
+      "type": "YamlExtractor",
+      "method": "ExtractListsTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "old": "item",
+      "new": "sequenceItem",
+      "line": 65
+    },
+    {
+      "type": "YamlExtractor",
+      "method": "ExtractListsTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "old": "list2",
+      "new": "scalarValueList",
+      "line": 78
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "YamlExtractor",
+      "name": "YamlExtractor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flattens nested YAML mappings into dictionaries keyed by dot-joined paths, used by I18n to load locale files."
+    },
+    {
+      "target": "method",
+      "type": "YamlExtractor",
+      "name": null,
+      "method": "ExtractListsTo",
+      "parameterTypes": [
+        "Dictionary\u003Cstring, List\u003Cstring\u003E\u003E",
+        "YamlMappingNode",
+        "string"
+      ],
+      "summary": "Stores sequence nodes as their string items and scalar nodes as single-element lists, recursing into nested mappings."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Window",
+      "name": "Window",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draggable, toggleable in-app window that clamps its anchored position within the parent rect\u0027s border margins."
+    },
+    {
+      "target": "field",
+      "type": "Window",
+      "name": "minDistanceFromBorderX",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal margin kept from the parent\u0027s left/right edges when clamping while dragging."
+    },
+    {
+      "target": "field",
+      "type": "Window",
+      "name": "minDistanceFromBorderY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical margin kept from the parent\u0027s top/bottom edges; larger than the X margin to keep the title bar onscreen."
+    },
+    {
+      "target": "field",
+      "type": "Window",
+      "name": "isVisible",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the window content is shown; toggled by the visibility button."
+    },
+    {
+      "target": "method",
+      "type": "Window",
+      "name": null,
+      "method": "AlignPivotDependingOnYPos",
+      "parameterTypes": [],
+      "summary": "Switches the rect pivot to the top or bottom edge depending on whether the window sits above or below the anchor point, so later height changes grow away from that border."
+    },
+    {
+      "target": "method",
+      "type": "Window",
+      "name": null,
+      "method": "AlignSelfToScreen",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "summary": "Clamps the requested anchored position so the window stays within the configured border margins of the parent rect."
+    }
+  ]
+}

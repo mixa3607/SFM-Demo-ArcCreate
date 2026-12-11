@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsDropdown",
+      "name": "SettingsDropdown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds an enum-typed IntSetting to a TMP_Dropdown, labelling each option with the I18n key \u0022i18nKey.\u003Clowercase enum name\u003E\u0022."
+    },
+    {
+      "target": "field",
+      "type": "SettingsDropdown",
+      "name": "enumValues",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enum values cached in declaration order; dropdown option indices index directly into this array."
+    },
+    {
+      "target": "method",
+      "type": "SettingsDropdown",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "IntSetting",
+        "Type",
+        "string"
+      ],
+      "summary": "Populates the dropdown from the enum\u0027s localized names and selects the index matching the setting\u0027s current value."
+    },
+    {
+      "target": "method",
+      "type": "SettingsDropdown",
+      "name": null,
+      "method": "OnSettingChange",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Mirrors an external setting change into the dropdown without re-triggering its change callbacks."
+    },
+    {
+      "target": "method",
+      "type": "SettingsDropdown",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Writes the enum value at the selected dropdown index back to the setting."
+    }
+  ]
+}

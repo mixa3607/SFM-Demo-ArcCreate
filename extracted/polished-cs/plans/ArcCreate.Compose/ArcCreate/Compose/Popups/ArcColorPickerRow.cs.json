@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcColorPickerRow",
+      "name": "ArcColorPickerRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table row in the color picker that displays a preset or custom color gradient and selects it in the owning Table when clicked."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerRow",
+      "name": "highlight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "GameObject toggled to show the row\u0027s current highlighted/selected state."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerRow",
+      "name": "label",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized label showing the preset color name or, for custom colors, the color id."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerRow",
+      "name": "gradient",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gradient rendered with the color\u0027s high and low colors as a preview swatch."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerRow",
+      "name": null,
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Selects this row\u0027s reference in the owning Table when clicked, provided the row is interactable."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerRow",
+      "name": null,
+      "method": "RemoveReference",
+      "parameterTypes": [],
+      "summary": "Clears the reference to an invalid id and hides the label, gradient, and highlight widgets."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerRow",
+      "name": null,
+      "method": "SetReference",
+      "parameterTypes": [
+        "ColorSetting"
+      ],
+      "summary": "Binds the row to a color setting, updating the gradient preview and resolving the preset label from translation keys."
+    }
+  ]
+}

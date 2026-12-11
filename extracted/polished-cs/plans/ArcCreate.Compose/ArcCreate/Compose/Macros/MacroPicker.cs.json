@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroPicker",
+      "name": "MacroPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the macro list and recent-macro panel, tracking the currently selected macro for the Lua macro runner."
+    },
+    {
+      "target": "field",
+      "type": "MacroPicker",
+      "name": "scroll",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Infinite-scroll view that renders the full macro tree hierarchy."
+    },
+    {
+      "target": "field",
+      "type": "MacroPicker",
+      "name": "recentTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table bound to the most-recently-run macros, ordered newest first."
+    },
+    {
+      "target": "field",
+      "type": "MacroPicker",
+      "name": "lastRunMacros",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "In-memory run history, deduplicated by macro Id and capped by insertion order."
+    },
+    {
+      "target": "property",
+      "type": "MacroPicker",
+      "name": "Selected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Macro currently chosen in the picker; consumed by the macro runner."
+    },
+    {
+      "target": "method",
+      "type": "MacroPicker",
+      "name": null,
+      "method": "SetData",
+      "parameterTypes": [
+        "List\u003CMacroDefinition\u003E"
+      ],
+      "summary": "Rebuilds the scroll view from the macro tree, treating each definition as a cell."
+    },
+    {
+      "target": "method",
+      "type": "MacroPicker",
+      "name": null,
+      "method": "SetLastRunMacro",
+      "parameterTypes": [
+        "MacroDefinition"
+      ],
+      "summary": "Moves the macro to the front of the recent history, removing any prior entry with the same Id, and refreshes the recent table."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Storage",
+  "count": 15,
+  "withEditsCount": 15,
+  "files": [
+    {
+      "relativePath": "ArcCreate/Storage/Data/CharacterStorage.cs",
+      "primaryType": "ArcCreate.Storage.Data.CharacterStorage",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/CharacterStorage.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:20.503Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/FileReference.cs",
+      "primaryType": "ArcCreate.Storage.Data.FileReference",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/FileReference.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:01.809Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/IStorageUnit.cs",
+      "primaryType": "ArcCreate.Storage.Data.IStorageUnit",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/IStorageUnit.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:30.772Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/LevelStorage.cs",
+      "primaryType": "ArcCreate.Storage.Data.LevelStorage",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/LevelStorage.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:09.487Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/PackStorage.cs",
+      "primaryType": "ArcCreate.Storage.Data.PackStorage",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/PackStorage.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:24.292Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/PlayHistory.cs",
+      "primaryType": "ArcCreate.Storage.Data.PlayHistory",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/PlayHistory.cs.json",
+      "renames": 4,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:22.785Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Data/StorageUnit.cs",
+      "primaryType": "ArcCreate.Storage.Data.StorageUnit",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Data/StorageUnit.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:19.835Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/Database.cs",
+      "primaryType": "ArcCreate.Storage.Database",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/Database.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:02.945Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/FileImportManager.cs",
+      "primaryType": "ArcCreate.Storage.FileImportManager",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/FileImportManager.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:13.486Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/FileStatics.cs",
+      "primaryType": "ArcCreate.Storage.FileStatics",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/FileStatics.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:10.673Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/FileStorage.cs",
+      "primaryType": "ArcCreate.Storage.FileStorage",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/FileStorage.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:15.881Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/GameplayLoader.cs",
+      "primaryType": "ArcCreate.Storage.GameplayLoader",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/GameplayLoader.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:01.740Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/ImportInformation.cs",
+      "primaryType": "ArcCreate.Storage.ImportInformation",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/ImportInformation.cs.json",
+      "renames": 0,
+      "comments": 10,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:26.309Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/StorageData.cs",
+      "primaryType": "ArcCreate.Storage.StorageData",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/StorageData.cs.json",
+      "renames": 5,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:23.183Z"
+    },
+    {
+      "relativePath": "ArcCreate/Storage/StorageFileAccessWrapper.cs",
+      "primaryType": "ArcCreate.Storage.StorageFileAccessWrapper",
+      "planPath": "plans/ArcCreate.Storage/ArcCreate/Storage/StorageFileAccessWrapper.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-32-24-603Z-7e2f9a22",
+      "verifiedAt": "2026-12-11T20:33:07.656Z"
+    }
+  ]
+}

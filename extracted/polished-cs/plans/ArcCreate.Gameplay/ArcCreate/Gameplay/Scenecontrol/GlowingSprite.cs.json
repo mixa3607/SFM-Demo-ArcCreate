@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GlowingSprite",
+      "name": "GlowingSprite",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sprite renderer wrapper whose base color is set by GlowingSpriteController and whose output alpha is scaled per-frame by a glow factor."
+    },
+    {
+      "target": "method",
+      "type": "GlowingSprite",
+      "name": null,
+      "method": "ApplyGlow",
+      "parameterTypes": [
+        "Single"
+      ],
+      "summary": "Applies the glow by multiplying the base color\u0027s alpha with the given factor while preserving RGB."
+    }
+  ]
+}

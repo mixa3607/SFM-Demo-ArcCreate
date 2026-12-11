@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Remote.Common",
+  "count": 10,
+  "withEditsCount": 9,
+  "files": [
+    {
+      "relativePath": "ArcCreate/Remote/Common/BroadcastReceiver.cs",
+      "primaryType": "ArcCreate.Remote.Common.BroadcastReceiver",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/BroadcastReceiver.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:37.215Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/BroadcastSender.cs",
+      "primaryType": "ArcCreate.Remote.Common.BroadcastSender",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/BroadcastSender.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:33.848Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/Constants.cs",
+      "primaryType": "ArcCreate.Remote.Common.Constants",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:24.846Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/FileHoster.cs",
+      "primaryType": "ArcCreate.Remote.Common.FileHoster",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/FileHoster.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:29.975Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/IFileProvider.cs",
+      "primaryType": "ArcCreate.Remote.Common.IFileProvider",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/IFileProvider.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:43.742Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/IProtocol.cs",
+      "primaryType": "ArcCreate.Remote.Common.IProtocol",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/IProtocol.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:35.369Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/MessageChannel.cs",
+      "primaryType": "ArcCreate.Remote.Common.MessageChannel",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/MessageChannel.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:35.870Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/MessagePackager.cs",
+      "primaryType": "ArcCreate.Remote.Common.MessagePackager",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/MessagePackager.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:42.116Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/Ports.cs",
+      "primaryType": "ArcCreate.Remote.Common.Ports",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/Ports.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:46.615Z"
+    },
+    {
+      "relativePath": "ArcCreate/Remote/Common/RemoteControl.cs",
+      "primaryType": "ArcCreate.Remote.Common.RemoteControl",
+      "planPath": "plans/ArcCreate.Remote.Common/ArcCreate/Remote/Common/RemoteControl.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-55-08-632Z-16eb0d44",
+      "verifiedAt": "2026-12-11T19:55:33.786Z"
+    }
+  ]
+}

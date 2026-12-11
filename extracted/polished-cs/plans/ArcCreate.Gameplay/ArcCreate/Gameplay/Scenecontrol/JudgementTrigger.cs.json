@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JudgementTrigger",
+      "name": "JudgementTrigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol trigger that dispatches its bound channel once per matching judgement result (Max, Perfect/Good/Miss early or late) recorded during the current frame."
+    },
+    {
+      "target": "method",
+      "type": "JudgementTrigger",
+      "name": null,
+      "method": "Poll",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Scans this frame\u0027s judgements from IScoreService and dispatches once for each result whose early/late flag is enabled."
+    },
+    {
+      "target": "method",
+      "type": "JudgementTrigger",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Serializes the seven early/late flags followed by the dispatch value id, duration id and easing string; DeserializeProperties expects this exact order."
+    }
+  ]
+}

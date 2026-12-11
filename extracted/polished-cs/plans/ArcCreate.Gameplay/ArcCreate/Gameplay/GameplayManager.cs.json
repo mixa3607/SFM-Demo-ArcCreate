@@ -1,0 +1,81 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameplayManager",
+      "name": "GameplayManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene representative that exposes the serialized chart/skin/audio/camera/scenecontrol services via IGameplayControl and drives the gameplay frame loop once every service is loaded."
+    },
+    {
+      "target": "field",
+      "type": "GameplayManager",
+      "name": "testAudio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Audio clip substituted into GameplayData when loading the bundled test chart."
+    },
+    {
+      "target": "field",
+      "type": "GameplayManager",
+      "name": "backgroundCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background rendering camera; its viewport rect and enabled state are toggled together with the overlay camera."
+    },
+    {
+      "target": "field",
+      "type": "GameplayManager",
+      "name": "overlayCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Foreground overlay camera; its viewport rect and enabled state mirror the background camera."
+    },
+    {
+      "target": "field",
+      "type": "GameplayManager",
+      "name": "testPlayChartFileName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Filename in StreamingAssets of the fallback chart loaded when the gameplay scene boots without a preceding scene."
+    },
+    {
+      "target": "method",
+      "type": "GameplayManager",
+      "name": null,
+      "method": "SetCameraViewportRect",
+      "parameterTypes": [
+        "Rect"
+      ],
+      "summary": "Applies the same viewport rect to both gameplay cameras and records the resulting pixel size in Values.ScreenSize."
+    },
+    {
+      "target": "method",
+      "type": "GameplayManager",
+      "name": null,
+      "method": "OnNoBootScene",
+      "parameterTypes": [],
+      "summary": "Direct-boot path that imports the bundled test chart (streaming download on Android), forces keyboard input mode, and waits for the scene to load."
+    },
+    {
+      "target": "method",
+      "type": "GameplayManager",
+      "name": null,
+      "method": "ImportTestChartAndroid",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Downloads the test chart from StreamingAssets via UnityWebRequest since Android cannot read streaming assets directly."
+    },
+    {
+      "target": "method",
+      "type": "GameplayManager",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Master gameplay frame loop that advances audio time and dispatches per-frame updates to every service, gated on all services reporting loaded."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "renames": [
+    {
+      "type": "VideoRenderService",
+      "method": "OnFFmpegPath",
+      "parameterTypes": [
+        "FilePath"
+      ],
+      "old": "text",
+      "new": "ffmpegPath",
+      "line": 317
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnTimingFields",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 325
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnTimingFields",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "value2",
+      "new": "toMs",
+      "line": 329
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnTimingFields",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "clipLengthSeconds",
+      "line": 334
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnFpsField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 358
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnWidthField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 367
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnHeightField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 376
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnMusicVolumeField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 385
+    },
+    {
+      "type": "VideoRenderService",
+      "method": "OnEffectVolumeField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 394
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VideoRenderService",
+      "name": "VideoRenderService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Render-tab controller that binds the export settings UI to RenderSetting and drives AudioRenderer/FrameRenderer to produce a video file."
+    },
+    {
+      "target": "field",
+      "type": "VideoRenderService",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Render range start in milliseconds, kept in sync with the timing fields and marker range."
+    },
+    {
+      "target": "field",
+      "type": "VideoRenderService",
+      "name": "to",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Render range end in milliseconds, clamped to the loaded audio clip\u0027s length."
+    },
+    {
+      "target": "method",
+      "type": "VideoRenderService",
+      "name": null,
+      "method": "OnClipChange",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "summary": "Resets the render range to the whole clip, starting 2000 ms before the first visible frame."
+    }
+  ]
+}

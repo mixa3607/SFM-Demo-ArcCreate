@@ -1,0 +1,46 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameplayLoader",
+      "name": "GameplayLoader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Streams a selected level\u0027s chart, audio, background, scenecontrol and skin metadata into IGameplayControl/GameplayData while the Gameplay scene is being entered."
+    },
+    {
+      "target": "method",
+      "type": "GameplayLoader",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [
+        "LevelStorage",
+        "ChartSettings"
+      ],
+      "summary": "Runs the full load sequence after a 5-frame delay, loading audio and background concurrently and finishing once the gameplay control reports IsLoaded."
+    },
+    {
+      "target": "method",
+      "type": "GameplayLoader",
+      "name": null,
+      "method": "LoadBackground",
+      "parameterTypes": [
+        "LevelStorage",
+        "ChartSettings"
+      ],
+      "summary": "Falls back to the default background when the chart has no resolvable background file."
+    },
+    {
+      "target": "method",
+      "type": "GameplayLoader",
+      "name": null,
+      "method": "LoadMetadata",
+      "parameterTypes": [
+        "LevelStorage",
+        "ChartSettings"
+      ],
+      "summary": "Applies chart skin names, arc/trace/shadow colors, difficulty color and optional video background, extending the chart\u0027s arc colors with the skin defaults up to the default count."
+    }
+  ]
+}

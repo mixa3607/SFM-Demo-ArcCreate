@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmySingletonAttribute",
+      "name": "EmmySingletonAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a class as a singleton so EmmySharpBuilder omits the generated \u0060__inst\u0060 Lua table for it."
+    }
+  ]
+}

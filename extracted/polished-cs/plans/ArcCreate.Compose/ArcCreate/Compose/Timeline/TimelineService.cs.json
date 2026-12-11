@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "TimelineService",
+      "method": "StartPlayReturn",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "ret",
+      "new": "returnSubAction",
+      "line": 100
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimelineService",
+      "name": "TimelineService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor playback scope that wires the timeline UI to audio play/pause/return/stop, timing navigation, and playback-speed controls."
+    },
+    {
+      "target": "field",
+      "type": "TimelineService",
+      "name": "rapidStartingCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial frame delay before a held timing-navigation key starts auto-repeating."
+    },
+    {
+      "target": "field",
+      "type": "TimelineService",
+      "name": "rapidDecreaseRate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Frames removed from the auto-repeat interval after each repeated navigation step."
+    },
+    {
+      "target": "field",
+      "type": "TimelineService",
+      "name": "shouldFocusWaveformView",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the waveform keeps following playback; cleared when the user drags or scrolls the waveform."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BeatlinesController",
+      "name": "BeatlinesController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position controller for the beatlines sprite, exposing translation/rotation/scale channels that are consumed by Controller.UpdateController and mirrored on the X/Z axes when applied."
+    },
+    {
+      "target": "method",
+      "type": "BeatlinesController",
+      "name": null,
+      "method": "UpdatePosition",
+      "parameterTypes": [
+        "Vector3",
+        "Quaternion",
+        "Vector3"
+      ],
+      "summary": "Applies the sampled transform to the local transform, negating the X/Z translation and rotation components so beatlines mirror the playfield perspective."
+    },
+    {
+      "target": "property",
+      "type": "BeatlinesController",
+      "name": "EnablePositionModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set whenever any position channel is assigned, causing Controller to evaluate and apply the position channels each update."
+    }
+  ]
+}

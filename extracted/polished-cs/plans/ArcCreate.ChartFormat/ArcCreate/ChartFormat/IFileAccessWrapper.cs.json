@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IFileAccessWrapper",
+      "name": "IFileAccessWrapper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstraction over file storage used by chart readers and serializers, implemented for on-disk files by PhysicalFileAccess and for in-memory data by VirtualFileAccess."
+    },
+    {
+      "target": "method",
+      "type": "IFileAccessWrapper",
+      "name": null,
+      "method": "GetFileUri",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves the given chart-relative path into a URI for loading referenced assets."
+    },
+    {
+      "target": "method",
+      "type": "IFileAccessWrapper",
+      "name": null,
+      "method": "ReadFileByLines",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Reads the file as lines, returning None when the underlying file does not exist."
+    },
+    {
+      "target": "method",
+      "type": "IFileAccessWrapper",
+      "name": null,
+      "method": "WriteFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Opens the path for writing (creating or truncating it) and returns the writer owned by the implementation."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Row",
+      "name": "Row",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for a pooled, virtualized list row owned by a Table\u003CT\u003E; each instance is bound to at most one datum of type T at a time."
+    },
+    {
+      "target": "field",
+      "type": "Row",
+      "name": "rect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached RectTransform component, resolved lazily on first access to RectTransform."
+    },
+    {
+      "target": "property",
+      "type": "Row",
+      "name": "Reference",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The datum currently displayed by this row, or null when the row is unused."
+    },
+    {
+      "target": "property",
+      "type": "Row",
+      "name": "Table",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The owning table that pools this row and drives its binding and highlight state."
+    },
+    {
+      "target": "method",
+      "type": "Row",
+      "name": null,
+      "method": "SetReference",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Binds the row to the given datum and refreshes its displayed fields."
+    },
+    {
+      "target": "method",
+      "type": "Row",
+      "name": null,
+      "method": "RemoveReference",
+      "parameterTypes": [],
+      "summary": "Clears the bound datum and resets the row\u0027s visual fields for reuse by the pool."
+    },
+    {
+      "target": "method",
+      "type": "Row",
+      "name": null,
+      "method": "SetInteractable",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Enables or disables all editable controls of the row when it is bound to a visible datum."
+    }
+  ]
+}

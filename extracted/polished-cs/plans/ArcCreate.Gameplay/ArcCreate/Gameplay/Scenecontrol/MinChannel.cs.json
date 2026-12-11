@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "MinChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "firstChannel",
+      "line": 19
+    },
+    {
+      "type": "MinChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "secondChannel",
+      "line": 19
+    },
+    {
+      "type": "MinChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 34
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MinChannel",
+      "name": "MinChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel that evaluates to the smaller of two child channels at a given timing, exposed through the Channel.Min builder."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "ImageController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "w",
+      "new": "rectWidth",
+      "line": 395
+    },
+    {
+      "type": "ImageController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "h",
+      "new": "rectHeight",
+      "line": 395
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ImageController",
+      "name": "ImageController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Image scenecontrol controller that drives a UI Image\u0027s color and its RectTransform translation, rotation, scale, size, anchors, and pivot from ValueChannels."
+    },
+    {
+      "target": "property",
+      "type": "ImageController",
+      "name": "EnablePositionModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the position/rotation/scale module; set automatically when any translation, rotation, or scale channel is assigned."
+    },
+    {
+      "target": "property",
+      "type": "ImageController",
+      "name": "EnableColorModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the color module; set automatically when any RGB, HSV, or alpha channel is assigned."
+    },
+    {
+      "target": "property",
+      "type": "ImageController",
+      "name": "EnableRectModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the rect module; set automatically when any size, anchor, or pivot channel is assigned."
+    },
+    {
+      "target": "method",
+      "type": "ImageController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Captures the current image color and RectTransform state as the defaults that channels fall back to."
+    },
+    {
+      "target": "method",
+      "type": "ImageController",
+      "name": null,
+      "method": "Copy",
+      "parameterTypes": [],
+      "summary": "Instantiates a non-persistent clone under the same parent and copies channel state from this controller and its children, registering the clone with the scenecontrol service."
+    }
+  ]
+}

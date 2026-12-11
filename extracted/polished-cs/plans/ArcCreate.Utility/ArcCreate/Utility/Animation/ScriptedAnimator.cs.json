@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScriptedAnimator",
+      "name": "ScriptedAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives a set of ScriptedAnimatorComponent children in parallel, exposing combined show/hide tweens and a shared maximum animation length."
+    },
+    {
+      "target": "field",
+      "type": "ScriptedAnimator",
+      "name": "disableGameObject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the owning GameObject is activated on Show and deactivated once the Hide sequence completes."
+    },
+    {
+      "target": "field",
+      "type": "ScriptedAnimator",
+      "name": "length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Longest AnimationLength across all components, cached during setup and reported as the tween duration."
+    },
+    {
+      "target": "field",
+      "type": "ScriptedAnimator",
+      "name": "isSetup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against re-running SetupComponents, which accumulates the maximum component animation length."
+    },
+    {
+      "target": "property",
+      "type": "ScriptedAnimator",
+      "name": "IsShown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks the intended visibility state; set true on Show and false when the Hide sequence finishes."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimator",
+      "name": null,
+      "method": "SetupComponents",
+      "parameterTypes": [],
+      "summary": "Initializes every child component and computes the maximum animation length across them."
+    }
+  ]
+}

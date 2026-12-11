@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RecentProjectButton",
+      "name": "RecentProjectButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entry in the startup recent-project list that opens the stored project on click and shows its path as a hint on hover."
+    },
+    {
+      "target": "method",
+      "type": "RecentProjectButton",
+      "name": null,
+      "method": "SetProjectPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Assigns the project path and reparents the label to the project folder name, hiding the button when the path is null."
+    },
+    {
+      "target": "method",
+      "type": "RecentProjectButton",
+      "name": null,
+      "method": "OnPointerEnter",
+      "parameterTypes": [
+        "UnityEngine.EventSystems.PointerEventData"
+      ],
+      "summary": "Shows the project path as an info hint anchored to this button while the pointer hovers it."
+    },
+    {
+      "target": "method",
+      "type": "RecentProjectButton",
+      "name": null,
+      "method": "OpenProject",
+      "parameterTypes": [],
+      "summary": "Opens the project at the currently assigned path via the project service."
+    }
+  ]
+}

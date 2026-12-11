@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "ArcColorInputField",
+      "method": "OnChange",
+      "parameterTypes": [
+        "Color"
+      ],
+      "old": "obj",
+      "new": "color",
+      "line": 93
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcColorInputField",
+      "name": "ArcColorInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Composite color widget pairing a high and low ColorInputField for one arc color entry, used by ChartColorsUI."
+    },
+    {
+      "target": "property",
+      "type": "ArcColorInputField",
+      "name": "DefaultColorHigh",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "High color restored by the reset button; assigned by ChartColorsUI from the skin\u0027s default arc colors."
+    },
+    {
+      "target": "property",
+      "type": "ArcColorInputField",
+      "name": "DefaultColorLow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Low color restored by the reset button; assigned by ChartColorsUI from the skin\u0027s default arc low colors."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorInputField",
+      "name": null,
+      "method": "OnChange",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Re-broadcasts the combined high/low pair whenever either underlying ColorInputField changes."
+    }
+  ]
+}

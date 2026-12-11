@@ -1,0 +1,47 @@
+{
+  "renames": [
+    {
+      "type": "Particle",
+      "method": "ApplyColor",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "old": "color1",
+      "new": "colorMin",
+      "line": 52
+    },
+    {
+      "type": "Particle",
+      "method": "ApplyColor",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "old": "color2",
+      "new": "colorMax",
+      "line": 52
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Particle",
+      "name": "Particle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled particle-system wrapper that also toggles an optional sprite overlay, driven by ParticleService for notes and judgement effects."
+    },
+    {
+      "target": "method",
+      "type": "Particle",
+      "name": null,
+      "method": "ApplyColor",
+      "parameterTypes": [
+        "Color",
+        "Color"
+      ],
+      "summary": "Sets the particle start-color range and tints the sprite with colorMax at full alpha."
+    }
+  ]
+}

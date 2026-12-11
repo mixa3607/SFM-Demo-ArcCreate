@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameplayBeatlineGenerator",
+      "name": "GameplayBeatlineGenerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Produces the beatlines of a timing group by spacing them according to each timing event\u0027s BPM and divisor, covering the pre-chart region, every timing interval, and the tail after the last event."
+    },
+    {
+      "target": "field",
+      "type": "GameplayBeatlineGenerator",
+      "name": "beatlineColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color passed to every generated Beatline instance."
+    },
+    {
+      "target": "method",
+      "type": "GameplayBeatlineGenerator",
+      "name": null,
+      "method": "Generate",
+      "parameterTypes": [
+        "TimingGroup",
+        "int"
+      ],
+      "summary": "Yields beatlines from roughly 3 seconds before the chart through the audio length, skipping intervals whose BPM exceeds 10000 or whose spacing collapses to zero."
+    }
+  ]
+}

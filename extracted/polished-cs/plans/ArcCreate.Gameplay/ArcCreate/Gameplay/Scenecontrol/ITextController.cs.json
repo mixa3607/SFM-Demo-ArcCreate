@@ -1,0 +1,38 @@
+{
+  "renames": [
+    {
+      "type": "ITextController",
+      "method": "UpdateText",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "old": "array",
+      "new": "charBuffer",
+      "line": 25
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ITextController",
+      "name": "ITextController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scene text controllers, driving TMP text channels for content, font size, and line spacing plus their captured defaults."
+    },
+    {
+      "target": "method",
+      "type": "ITextController",
+      "name": null,
+      "method": "UpdateText",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "summary": "Replaces the displayed text with the given character buffer slice, called by the controller update loop when the text channel changes."
+    }
+  ]
+}

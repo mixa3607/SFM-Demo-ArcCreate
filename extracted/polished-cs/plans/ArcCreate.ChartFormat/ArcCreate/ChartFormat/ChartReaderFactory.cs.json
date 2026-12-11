@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartReaderFactory",
+      "name": "ChartReaderFactory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chooses the ChartReader implementation for a chart file; it currently supports only AFF charts for any extension."
+    },
+    {
+      "target": "method",
+      "type": "ChartReaderFactory",
+      "name": null,
+      "method": "GetReader",
+      "parameterTypes": [
+        "IFileAccessWrapper",
+        "string"
+      ],
+      "summary": "Creates a reader for a chart addressed by its full path, treating the file name as both the base path and include name."
+    },
+    {
+      "target": "method",
+      "type": "ChartReaderFactory",
+      "name": null,
+      "method": "GetReader",
+      "parameterTypes": [
+        "IFileAccessWrapper",
+        "string",
+        "string"
+      ],
+      "summary": "Creates a reader for an included file, resolving its full path against the directory of currentPath while passing the include\u0027s own relative directory."
+    },
+    {
+      "target": "method",
+      "type": "ChartReaderFactory",
+      "name": null,
+      "method": "GetReaderFromExtension",
+      "parameterTypes": [
+        "IFileAccessWrapper",
+        "string",
+        "string",
+        "string",
+        "string"
+      ],
+      "summary": "Dispatches on the extension when choosing a reader; only AFF is implemented, so non-aff inputs also receive an AffChartReader."
+    }
+  ]
+}

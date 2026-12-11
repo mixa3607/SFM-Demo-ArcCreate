@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BeatlineBehaviour",
+      "name": "BeatlineBehaviour",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pooled MonoBehaviour wrapper that renders a single beatline sprite and exposes its color for BeatlineDisplay to drive each frame."
+    }
+  ]
+}

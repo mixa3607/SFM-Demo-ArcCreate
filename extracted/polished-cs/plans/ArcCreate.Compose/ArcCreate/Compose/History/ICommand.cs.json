@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICommand",
+      "name": "ICommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undoable editor action owned by HistoryService, which pushes it onto the undo/redo stacks and invokes Execute and Undo."
+    },
+    {
+      "target": "property",
+      "type": "ICommand",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Display name surfaced in history undo/redo notification messages."
+    },
+    {
+      "target": "method",
+      "type": "ICommand",
+      "name": null,
+      "method": "Undo",
+      "parameterTypes": [],
+      "summary": "Reverts the change previously applied by Execute when the command is popped from the undo stack."
+    },
+    {
+      "target": "method",
+      "type": "ICommand",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Applies the command\u0027s change when it is added to the undo stack or redone."
+    }
+  ]
+}

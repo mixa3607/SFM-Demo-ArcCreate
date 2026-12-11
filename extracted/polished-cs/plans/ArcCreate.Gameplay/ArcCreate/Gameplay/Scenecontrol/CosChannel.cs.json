@@ -1,0 +1,34 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CosChannel",
+      "name": "CosChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Periodic cosine value channel that oscillates between its min and max channels, driven by the given period and phase offset."
+    },
+    {
+      "target": "method",
+      "type": "CosChannel",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Reads child channel ids in wire order: period, offset, min, max (note this differs from the constructor\u0027s argument order)."
+    },
+    {
+      "target": "method",
+      "type": "CosChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Writes child channel ids in wire order: period, offset, min, max, matching DeserializeProperties."
+    }
+  ]
+}

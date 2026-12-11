@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "ScenecontrolLuaEnvironment",
+      "method": "AddScenecontrol",
+      "parameterTypes": [
+        "string",
+        "DynValue",
+        "DynValue"
+      ],
+      "old": "array",
+      "new": "argumentNames",
+      "line": 87
+    },
+    {
+      "type": "ScenecontrolLuaEnvironment",
+      "method": "AddScenecontrol",
+      "parameterTypes": [
+        "string",
+        "DynValue",
+        "DynValue"
+      ],
+      "old": "val",
+      "new": "argNameValue",
+      "line": 87
+    },
+    {
+      "type": "ScenecontrolLuaEnvironment",
+      "method": "ShowError",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "e",
+      "new": "errorMessage",
+      "line": 133
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolLuaEnvironment",
+      "name": "ScenecontrolLuaEnvironment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registers built-in and Lua-defined scenecontrol types, runs the project\u0027s init/chart scripts, and replays chart scenecontrol events in order."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolLuaEnvironment",
+      "name": "scenecontrolTypes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol implementations keyed by the Lua-visible type name they are registered under."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolLuaEnvironment",
+      "name": null,
+      "method": "AddScenecontrol",
+      "parameterTypes": [
+        "string",
+        "DynValue",
+        "DynValue"
+      ],
+      "summary": "Lua entry point exposed as addScenecontrol, creating a LuaScenecontrolType and publishing its argument names to the editor table."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolLuaEnvironment",
+      "name": null,
+      "method": "ExecuteEvents",
+      "parameterTypes": [],
+      "summary": "Executes each chart scenecontrol event whose registered type matches, aborting and reporting the offending type name on the first error."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolLuaEnvironment",
+      "name": null,
+      "method": "RunScript",
+      "parameterTypes": [],
+      "summary": "Runs init.lua then the chart-named lua file from the scenecontrol folder, logging the failing script path on error."
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "renames": [
+    {
+      "type": "ChartService",
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "e",
+      "new": "scenecontrol",
+      "line": 85
+    },
+    {
+      "type": "ChartService",
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "e",
+      "new": "cameraEvent",
+      "line": 92
+    },
+    {
+      "type": "ChartService",
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "e",
+      "new": "arcEvent",
+      "line": 99
+    },
+    {
+      "type": "ChartService",
+      "method": "FindByEndTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "e",
+      "new": "arcEvent",
+      "line": 110
+    },
+    {
+      "type": "ChartService",
+      "method": "FindEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "old": "e",
+      "new": "scenecontrol",
+      "line": 121
+    },
+    {
+      "type": "ChartService",
+      "method": "FindEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "old": "e",
+      "new": "cameraEvent",
+      "line": 128
+    },
+    {
+      "type": "ChartService",
+      "method": "FindEventsWithinRange",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "old": "e",
+      "new": "arcEvent",
+      "line": 135
+    },
+    {
+      "type": "ChartService",
+      "method": "GetAll",
+      "parameterTypes": [],
+      "old": "e",
+      "new": "scenecontrol",
+      "line": 146
+    },
+    {
+      "type": "ChartService",
+      "method": "GetAll",
+      "parameterTypes": [],
+      "old": "e",
+      "new": "cameraEvent",
+      "line": 153
+    },
+    {
+      "type": "ChartService",
+      "method": "GetAll",
+      "parameterTypes": [],
+      "old": "e",
+      "new": "arcEvent",
+      "line": 160
+    },
+    {
+      "type": "ChartService",
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "e",
+      "new": "events",
+      "line": 232
+    },
+    {
+      "type": "ChartService",
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 242
+    },
+    {
+      "type": "ChartService",
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 243
+    },
+    {
+      "type": "ChartService",
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 258
+    },
+    {
+      "type": "ChartService",
+      "method": "AddEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 261
+    },
+    {
+      "type": "ChartService",
+      "method": "RemoveEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "e",
+      "new": "events",
+      "line": 268
+    },
+    {
+      "type": "ChartService",
+      "method": "RemoveEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 270
+    },
+    {
+      "type": "ChartService",
+      "method": "RemoveEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 271
+    },
+    {
+      "type": "ChartService",
+      "method": "RemoveEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 286
+    },
+    {
+      "type": "ChartService",
+      "method": "RemoveEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 289
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "e",
+      "new": "events",
+      "line": 296
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 298
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 299
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 311
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 314
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 314
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "item",
+      "new": "pendingEvent",
+      "line": 321
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 353
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 357
+    },
+    {
+      "type": "ChartService",
+      "method": "UpdateEvents",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 360
+    },
+    {
+      "type": "ChartService",
+      "method": "OnAudioClipChange",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "old": "obj",
+      "new": "clip",
+      "line": 479
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartService",
+      "name": "ChartService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the chart\u0027s timing groups, aggregates camera and scenecontrol events from their services, and drives the shared beatline display."
+    },
+    {
+      "target": "field",
+      "type": "ChartService",
+      "name": "beatlineCapacity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of pooled beatline behaviours created for the beatline display."
+    },
+    {
+      "target": "method",
+      "type": "ChartService",
+      "name": null,
+      "method": "ResetJudge",
+      "parameterTypes": [],
+      "summary": "Rewinds every timing group\u0027s judgement to the current audio chart timing, then recomputes score, judgement, scenecontrol, camera, and hitsound state."
+    },
+    {
+      "target": "method",
+      "type": "ChartService",
+      "name": null,
+      "method": "GetTimingGroup",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the timing group at the given index, lazily appending empty groups and inheriting the first group\u0027s file name until the index exists."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "FadeReverseAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "fadeTween",
+      "line": 31
+    },
+    {
+      "type": "FadeReverseAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 32
+    },
+    {
+      "type": "FadeReverseAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "fadeTween",
+      "line": 39
+    },
+    {
+      "type": "FadeReverseAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FadeReverseAnimator",
+      "name": "FadeReverseAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CanvasGroup animator whose \u0022show\u0022 tween fades alpha from fully opaque down to transparent, while \u0022hide\u0022 fades back up to the alpha captured at registration time."
+    },
+    {
+      "target": "field",
+      "type": "FadeReverseAnimator",
+      "name": "defaultAlpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alpha captured by RegisterDefaultValues and restored as the end state of the hide tween and by HideImmediate."
+    },
+    {
+      "target": "method",
+      "type": "FadeReverseAnimator",
+      "name": null,
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "summary": "Starts fully opaque and fades to transparent, then delays before completion."
+    },
+    {
+      "target": "method",
+      "type": "FadeReverseAnimator",
+      "name": null,
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "summary": "Starts transparent and fades to the captured default alpha, then delays before completion."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Tick",
+      "name": "Tick",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A pooled timeline tick label that renders a timing value in milliseconds and is horizontally positioned by TicksDisplay."
+    },
+    {
+      "target": "field",
+      "type": "Tick",
+      "name": "currentTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Last timing value rendered, used to skip redundant digit updates on every layout pass."
+    },
+    {
+      "target": "field",
+      "type": "Tick",
+      "name": "ArrayChar",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared 16-char buffer that receives the right-aligned decimal digits of the timing value."
+    },
+    {
+      "target": "field",
+      "type": "Tick",
+      "name": "rect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached RectTransform used to set the tick\u0027s anchored horizontal position."
+    },
+    {
+      "target": "field",
+      "type": "Tick",
+      "name": "text",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TMP label that displays the timing value\u0027s digits."
+    },
+    {
+      "target": "method",
+      "type": "Tick",
+      "name": null,
+      "method": "SetTick",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "summary": "Places the tick at the given x position and re-renders its digits only when the timing value changes."
+    }
+  ]
+}

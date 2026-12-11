@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FloorPositionChannel",
+      "name": "FloorPositionChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ValueChannel that samples a timing group\u0027s cumulative floor position at a given timing, exposed to scenecontrol scripts via Context.FloorPosition."
+    },
+    {
+      "target": "field",
+      "type": "FloorPositionChannel",
+      "name": "group",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group resolved from Services.Chart; its GroupNumber is the sole serialized property."
+    },
+    {
+      "target": "method",
+      "type": "FloorPositionChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the timing group\u0027s floor position at the given timing, truncated from double to float."
+    }
+  ]
+}

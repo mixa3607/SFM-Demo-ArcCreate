@@ -1,0 +1,64 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BitStream",
+      "name": "BitStream",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bit-granular Stream over a byte array that transfers bits most-significant-bit first, used by Base62 encoding to read and write 6-bit groups."
+    },
+    {
+      "target": "property",
+      "type": "BitStream",
+      "name": "Source",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backing byte array holding the bits; the stream capacity is fixed at construction and cannot be resized."
+    },
+    {
+      "target": "property",
+      "type": "BitStream",
+      "name": "Position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute cursor expressed in bits rather than bytes, so Length is Source.Length \u003C\u003C 3."
+    },
+    {
+      "target": "method",
+      "type": "BitStream",
+      "name": null,
+      "method": "Read",
+      "parameterTypes": [
+        "byte[]",
+        "int",
+        "int"
+      ],
+      "summary": "Reads count bits from the current bit cursor shifted by the bit offset, packing them MSB-first into buffer and returning the number of bits actually read."
+    },
+    {
+      "target": "method",
+      "type": "BitStream",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "byte[]",
+        "int",
+        "int"
+      ],
+      "summary": "Copies count bits from buffer starting at the bit offset into the backing array at the current bit cursor, MSB-first."
+    },
+    {
+      "target": "method",
+      "type": "BitStream",
+      "name": null,
+      "method": "Seek",
+      "parameterTypes": [
+        "long",
+        "SeekOrigin"
+      ],
+      "summary": "Adjusts the cursor using bit offsets for every SeekOrigin and returns the resulting bit position."
+    }
+  ]
+}

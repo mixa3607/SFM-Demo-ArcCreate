@@ -1,0 +1,91 @@
+{
+  "renames": [
+    {
+      "type": "AffChartFileWriter",
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "old": "text",
+      "new": "arcText",
+      "line": 110
+    },
+    {
+      "type": "AffChartFileWriter",
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "old": "text",
+      "new": "cameraText",
+      "line": 149
+    },
+    {
+      "type": "AffChartFileWriter",
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "old": "text",
+      "new": "argumentsText",
+      "line": 161
+    },
+    {
+      "type": "AffChartFileWriter",
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "old": "str",
+      "new": "stringArgument",
+      "line": 168
+    },
+    {
+      "type": "AffChartFileWriter",
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "old": "num",
+      "new": "floatArgument",
+      "line": 172
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AffChartFileWriter",
+      "name": "AffChartFileWriter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializes chart timing groups and their events into Arcaea .aff text format for export."
+    },
+    {
+      "target": "method",
+      "type": "AffChartFileWriter",
+      "name": null,
+      "method": "WriteEvent",
+      "parameterTypes": [
+        "RawEvent",
+        "bool"
+      ],
+      "summary": "Writes a single AFF event line, dispatching on RawEvent.Type and indenting events inside timing groups."
+    },
+    {
+      "target": "method",
+      "type": "AffChartFileWriter",
+      "name": null,
+      "method": "HasDecimal",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Determines whether a lane or timing value has a fractional part, choosing between fixed-decimal and integer AFF formatting."
+    }
+  ]
+}

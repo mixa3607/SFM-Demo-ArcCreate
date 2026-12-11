@@ -1,0 +1,94 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RemoteService",
+      "name": "RemoteService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Compose-side controller for the remote-control session: broadcasts discovery codes, connects to the remote app, and drives state-dependent UI."
+    },
+    {
+      "target": "field",
+      "type": "RemoteService",
+      "name": "code",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Six-digit pairing code broadcast to discovery that must match the code returned by the remote client."
+    },
+    {
+      "target": "field",
+      "type": "RemoteService",
+      "name": "broadcastSender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UDP broadcaster that advertises pairing codes on port 16161."
+    },
+    {
+      "target": "field",
+      "type": "RemoteService",
+      "name": "channel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active message channel to the remote app; also receives inbound abort and timing messages handled by Process."
+    },
+    {
+      "target": "field",
+      "type": "RemoteService",
+      "name": "fileHoster",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HTTP host serving chart, audio, and jacket files to the remote app on port 34743."
+    },
+    {
+      "target": "method",
+      "type": "RemoteService",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [
+        "RemoteControl",
+        "byte[]"
+      ],
+      "summary": "Dispatches inbound remote-control messages, resetting the session on abort and syncing the shared marker on timing updates."
+    },
+    {
+      "target": "method",
+      "type": "RemoteService",
+      "name": null,
+      "method": "SetState",
+      "parameterTypes": [
+        "RemoteState"
+      ],
+      "summary": "Applies a session state to indicator icons, button availability, and the localized description text."
+    },
+    {
+      "target": "method",
+      "type": "RemoteService",
+      "name": null,
+      "method": "StartManualIPField",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Connects to a user-entered IP address, notifying an error popup when the address fails to parse."
+    },
+    {
+      "target": "method",
+      "type": "RemoteService",
+      "name": null,
+      "method": "StartBroadcast",
+      "parameterTypes": [],
+      "summary": "Generates and broadcasts a new pairing code, then listens for a remote client on port 61616."
+    },
+    {
+      "target": "method",
+      "type": "RemoteService",
+      "name": null,
+      "method": "SetRemoteMarkerTiming",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Moves the shared remote timing marker unless the user is currently dragging it."
+    }
+  ]
+}

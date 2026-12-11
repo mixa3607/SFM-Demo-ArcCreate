@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IJudgementService",
+      "name": "IJudgementService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Judgement subsystem contract that queues tap/hold/arc requests and dispatches them to the active input handler each frame."
+    },
+    {
+      "target": "property",
+      "type": "IJudgementService",
+      "name": "SkyInputY",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space Y of the sky input line, used to map screen touches onto the judgement plane."
+    },
+    {
+      "target": "property",
+      "type": "IJudgementService",
+      "name": "Debug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active debug overlay receiver; a no-op implementation is used while the overlay is hidden."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementService",
+      "name": null,
+      "method": "SetDebugDisplayMode",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles the on-screen judgement debug overlay and rebinds Debug to either the real view or a no-op."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementService",
+      "name": null,
+      "method": "ProcessInput",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Polls the active input handler and evaluates all queued requests at the given chart timing; no-op while audio is paused or stopped."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementService",
+      "name": null,
+      "method": "ResetJudge",
+      "parameterTypes": [],
+      "summary": "Clears every queued request and resets both the active and autoplay input handlers."
+    },
+    {
+      "target": "method",
+      "type": "IJudgementService",
+      "name": null,
+      "method": "RefreshInputHandler",
+      "parameterTypes": [],
+      "summary": "Rebuilds the input handler from the current Settings.InputMode value."
+    }
+  ]
+}

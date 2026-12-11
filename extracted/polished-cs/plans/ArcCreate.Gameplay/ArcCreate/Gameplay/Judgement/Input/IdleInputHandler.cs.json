@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IdleInputHandler",
+      "name": "IdleInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No-op IInputHandler assigned by JudgementService for unrecognized input modes, so no player input is ever judged."
+    }
+  ]
+}

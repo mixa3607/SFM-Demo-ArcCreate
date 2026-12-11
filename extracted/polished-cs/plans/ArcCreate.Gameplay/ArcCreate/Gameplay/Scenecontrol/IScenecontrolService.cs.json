@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "IScenecontrolService",
+      "method": "AddReferencedController",
+      "parameterTypes": [
+        "ISceneController"
+      ],
+      "old": "c",
+      "new": "controller",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IScenecontrolService",
+      "name": "IScenecontrolService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the chart\u0027s scenecontrol events, dispatches per-frame updates to the referenced scene controllers, and exposes font/scene lookups used by scenecontrol expressions."
+    },
+    {
+      "target": "method",
+      "type": "IScenecontrolService",
+      "name": null,
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Returns events whose timing lies in the inclusive [from, to] range via a binary search for the lower bound."
+    },
+    {
+      "target": "method",
+      "type": "IScenecontrolService",
+      "name": null,
+      "method": "FindWithinRange",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Returns events whose timing lies in the inclusive [from, to] range by scanning the event list linearly."
+    },
+    {
+      "target": "method",
+      "type": "IScenecontrolService",
+      "name": null,
+      "method": "AddReferencedController",
+      "parameterTypes": [
+        "ISceneController"
+      ],
+      "summary": "Registers a controller so its UpdateController/CleanController is driven by the service, ignoring duplicates."
+    },
+    {
+      "target": "method",
+      "type": "IScenecontrolService",
+      "name": null,
+      "method": "GetFont",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a TMP font by display name or asset name, falling back to the service\u0027s default font when unmatched."
+    }
+  ]
+}

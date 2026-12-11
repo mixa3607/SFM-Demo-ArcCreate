@@ -1,0 +1,110 @@
+{
+  "renames": [
+    {
+      "type": "GroupRow",
+      "method": "OnNameSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "selectedText",
+      "line": 135
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnName",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "sanitizedName",
+      "line": 147
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnName",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "dictionary",
+      "new": "formatArgs",
+      "line": 161
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnName",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text2",
+      "new": "commandName",
+      "line": 163
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnProperties",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "e",
+      "new": "error",
+      "line": 172
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnProperties",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "dictionary",
+      "new": "errorArgs",
+      "line": 175
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnProperties",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "dictionary2",
+      "new": "formatArgs",
+      "line": 182
+    },
+    {
+      "type": "GroupRow",
+      "method": "OnProperties",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "commandName",
+      "line": 184
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroupRow",
+      "name": "GroupRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table row that edits a timing group\u0027s name and raw properties, committing each change as a history command."
+    },
+    {
+      "target": "field",
+      "type": "GroupRow",
+      "name": "previousNameDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name text currently displayed, used to skip edits when the onEndEdit value is unchanged."
+    },
+    {
+      "target": "field",
+      "type": "GroupRow",
+      "name": "propertiesField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input field holding the human-readable raw group properties (excluding name) for parsing on edit."
+    }
+  ]
+}

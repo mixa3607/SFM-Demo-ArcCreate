@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPauseButtonHandler",
+      "name": "IPauseButtonHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Strategy interface for pause-button input modes; PauseButton selects an implementation (single click, double click, hold, or no-op) from Settings.PauseButtonMode and forwards pointer down/up events to it."
+    },
+    {
+      "target": "method",
+      "type": "IPauseButtonHandler",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Called by PauseButton.OnPointerDown when the pause button is pressed."
+    },
+    {
+      "target": "method",
+      "type": "IPauseButtonHandler",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "Called by PauseButton.OnPointerUp when the press ends, letting the handler detect taps versus holds."
+    }
+  ]
+}

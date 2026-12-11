@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IChartService",
+      "name": "IChartService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart-loading and gameplay-tick service that fans out to every TimingGroup and signals chart edits, extending IChartControl with lifecycle and query operations."
+    },
+    {
+      "target": "property",
+      "type": "IChartService",
+      "name": "IsLoaded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True once LoadChart has built the timing groups and reset audio timing to zero."
+    }
+  ]
+}

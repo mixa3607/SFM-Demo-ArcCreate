@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SideOverride",
+      "name": "SideOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Specifies which side a timing group\u0027s arcs and notes are forced onto, overriding the default side assignment."
+    },
+    {
+      "target": "field",
+      "type": "SideOverride",
+      "name": "None",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No override; the timing group keeps the side determined by normal chart rules."
+    },
+    {
+      "target": "field",
+      "type": "SideOverride",
+      "name": "Light",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces the timing group onto the light side (serialized as the \u0027light\u0027 timing group flag)."
+    },
+    {
+      "target": "field",
+      "type": "SideOverride",
+      "name": "Conflict",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces the timing group onto the conflict side (serialized as the \u0027conflict\u0027 timing group flag)."
+    }
+  ]
+}

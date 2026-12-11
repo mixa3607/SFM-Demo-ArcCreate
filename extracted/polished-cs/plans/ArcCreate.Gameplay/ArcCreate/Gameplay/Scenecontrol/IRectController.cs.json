@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "IRectController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "w",
+      "new": "width",
+      "line": 35
+    },
+    {
+      "type": "IRectController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "h",
+      "new": "height",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IRectController",
+      "name": "IRectController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controller contract for RectTransform-based scene objects, exposing size, anchor and pivot channels consumed by Controller.UpdateController when EnableRectModule is set."
+    },
+    {
+      "target": "method",
+      "type": "IRectController",
+      "name": null,
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Applies the resolved rect state to the RectTransform: anchors, pivot, and explicit width/height."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Exporter",
+      "name": "Exporter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Packages a project into an .arcpkg zip containing index.yml, the serialized project settings, and all referenced chart and scenecontrol files."
+    },
+    {
+      "target": "method",
+      "type": "Exporter",
+      "name": null,
+      "method": "Export",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Writes the export package to outputPath, deleting any partial archive and logging the error if packaging fails."
+    },
+    {
+      "target": "method",
+      "type": "Exporter",
+      "name": null,
+      "method": "AddAllFilesInDirectory",
+      "parameterTypes": [
+        "string",
+        "string",
+        "HashSet\u003Cstring\u003E"
+      ],
+      "summary": "Recursively adds every file under includeDir to referencedFiles as a path relative to the project root."
+    }
+  ]
+}

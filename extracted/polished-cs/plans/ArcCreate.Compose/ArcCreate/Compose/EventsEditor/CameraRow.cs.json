@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "CameraRow",
+      "method": "OnFieldSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "selectedText",
+      "line": 154
+    },
+    {
+      "type": "CameraRow",
+      "method": "OnField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "editedText",
+      "line": 159
+    },
+    {
+      "type": "CameraRow",
+      "method": "OnDropdown",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "arg",
+      "new": "optionIndex",
+      "line": 164
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraRow",
+      "name": "CameraRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table row that edits one camera event\u0027s timing, duration, move/rotate values and easing, committing changes to the history service and rebuilding its CameraTable."
+    },
+    {
+      "target": "method",
+      "type": "CameraRow",
+      "name": null,
+      "method": "OnFieldSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Selects this row\u0027s camera event in the table when any input field gains focus."
+    },
+    {
+      "target": "method",
+      "type": "CameraRow",
+      "name": null,
+      "method": "OnChange",
+      "parameterTypes": [],
+      "summary": "Parses all fields; if any value differs it pushes an EditCamera EventCommand, rebuilds the table, then refreshes the fields from Reference."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoOpPauseHandler",
+      "name": "NoOpPauseHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inert IPauseButtonHandler assigned by PauseButton when PauseButtonMode is Disable, so pause-button input is ignored."
+    }
+  ]
+}

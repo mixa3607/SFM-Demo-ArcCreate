@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "MathfExtension",
+      "method": "EvaluateEllipse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "a",
+      "new": "semiMajorAxis",
+      "line": 8
+    },
+    {
+      "type": "MathfExtension",
+      "method": "EvaluateEllipse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "b",
+      "new": "semiMinorAxis",
+      "line": 8
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MathfExtension",
+      "name": "MathfExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Math helpers; EvaluateEllipse returns the polar radius of an axis-aligned ellipse at a given angle."
+    },
+    {
+      "target": "method",
+      "type": "MathfExtension",
+      "name": null,
+      "method": "EvaluateEllipse",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Evaluates the ellipse radius r = ab / sqrt(b^2 cos^2(t) \u002B a^2 sin^2(t)) at the given angle in degrees."
+    }
+  ]
+}

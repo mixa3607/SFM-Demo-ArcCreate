@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticleSchedule",
+      "name": "ParticleSchedule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs a pooled particle instance with the time it should be recycled; ParticleService keeps these in its playing-particle dictionaries and prunes expired entries each update."
+    },
+    {
+      "target": "field",
+      "type": "ParticleSchedule",
+      "name": "Particle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The pooled particle currently playing on behalf of this schedule entry."
+    },
+    {
+      "target": "field",
+      "type": "ParticleSchedule",
+      "name": "ExpireAt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time.time value at which ParticleService stops the particle and returns it to its pool; refreshed on every replay of a persistent arc/hold note."
+    }
+  ]
+}

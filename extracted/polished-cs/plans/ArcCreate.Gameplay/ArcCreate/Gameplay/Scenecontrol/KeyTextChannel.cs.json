@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "KeyTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "KeyTextChannel",
+        "TextChannel"
+      ],
+      "old": "a",
+      "new": "keyChannel",
+      "line": 43
+    },
+    {
+      "type": "KeyTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "KeyTextChannel",
+        "TextChannel"
+      ],
+      "old": "b",
+      "new": "otherChannel",
+      "line": 43
+    },
+    {
+      "type": "KeyTextChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedKeys",
+      "line": 241
+    },
+    {
+      "type": "KeyTextChannel",
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "old": "text",
+      "new": "serializedKey",
+      "line": 255
+    }
+  ],
+  "comments": [
+    {
+      "target": "field",
+      "type": "KeyTextChannel",
+      "name": "transitionFromFirstDifference",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, a newly added key only blends the characters that differ from the previous key\u0027s value."
+    },
+    {
+      "target": "field",
+      "type": "KeyTextChannel",
+      "name": "prevStringBlend",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Blend amount produced by the last ValueAt call, used to report whether the rendered text actually changed."
+    },
+    {
+      "target": "method",
+      "type": "KeyTextChannel",
+      "name": null,
+      "method": "Concat",
+      "parameterTypes": [
+        "KeyTextChannel",
+        "TextChannel"
+      ],
+      "summary": "Lua \u0060..\u0060 metamethod that wraps this key channel and another text channel into a single concatenated channel."
+    }
+  ]
+}

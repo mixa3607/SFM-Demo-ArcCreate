@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringSetting",
+      "name": "StringSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "String-valued settings entry persisted under a PlayerPrefs key, initialized from a default and notifying listeners on every assignment."
+    },
+    {
+      "target": "field",
+      "type": "StringSetting",
+      "name": "settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key this setting is stored under; remains fixed for the lifetime of the instance."
+    },
+    {
+      "target": "property",
+      "type": "StringSetting",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current value; setting it writes to PlayerPrefs and raises OnValueChanged."
+    },
+    {
+      "target": "property",
+      "type": "StringSetting",
+      "name": "OnValueChanged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the new string value after each successful assignment to Value."
+    }
+  ]
+}

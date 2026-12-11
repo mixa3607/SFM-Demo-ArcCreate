@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExternalAudioClip",
+      "name": "ExternalAudioClip",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps an original AudioClip and lazily substitutes a WAV override loaded from the external Skin folder."
+    },
+    {
+      "target": "field",
+      "type": "ExternalAudioClip",
+      "name": "Cache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loaded override clips keyed by full file path, shared across instances to avoid re-decoding."
+    },
+    {
+      "target": "field",
+      "type": "ExternalAudioClip",
+      "name": "subDirectory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional subfolder under SkinFolderPath where this clip\u0027s override is searched for."
+    },
+    {
+      "target": "property",
+      "type": "ExternalAudioClip",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returns the loaded external override, falling back to the original clip when none is available."
+    },
+    {
+      "target": "method",
+      "type": "ExternalAudioClip",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Looks up a .wav override in the Skin folder (using the cache when possible) and loads it asynchronously, logging a warning on failure."
+    },
+    {
+      "target": "method",
+      "type": "ExternalAudioClip",
+      "name": null,
+      "method": "Unload",
+      "parameterTypes": [],
+      "summary": "Destroys the loaded external clip (if any) and reverts Value to the original clip."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RemoteControl",
+      "name": "RemoteControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Opcodes exchanged over the remote-control channel; MessagePackager packs each value into a 16-bit header field."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "Invalid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel returned by MessagePackager.HasQueuedMessage when the queue is empty."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "Abort",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Negative control code signalling the remote side to stop the current operation."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "StartConnection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Handshake opcode whose payload is the ASCII pairing code validated in MessageChannel.ListenForData."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "CurrentTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reports the current chart timing position to the remote peer."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "ReloadAllFiles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Requests that the receiver reload all asset types (chart, audio, jacket art, background)."
+    },
+    {
+      "target": "field",
+      "type": "RemoteControl",
+      "name": "Scenecontrol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-control command relayed to the receiver\u0027s scene controller."
+    }
+  ]
+}

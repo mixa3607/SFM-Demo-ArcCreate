@@ -1,0 +1,25 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IMacroService",
+      "name": "IMacroService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for the macro service that opens macro dialogs and resolves LUA macro track/selection requests through editor navigation actions."
+    },
+    {
+      "target": "method",
+      "type": "IMacroService",
+      "name": null,
+      "method": "RequestSelection",
+      "parameterTypes": [
+        "EventSelectionConstraint",
+        "EventSelectionRequest",
+        "bool"
+      ],
+      "summary": "Requests an event selection matching the constraint; the trailing bool indicates whether a single valid selection should complete the request immediately."
+    }
+  ]
+}

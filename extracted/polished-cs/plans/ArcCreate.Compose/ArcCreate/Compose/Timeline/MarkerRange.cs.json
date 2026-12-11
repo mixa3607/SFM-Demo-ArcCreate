@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "MarkerRange",
+      "method": "OnMarker",
+      "parameterTypes": [
+        "Marker",
+        "int"
+      ],
+      "old": "arg1",
+      "new": "sourceMarker",
+      "line": 76
+    },
+    {
+      "type": "MarkerRange",
+      "method": "OnMarker",
+      "parameterTypes": [
+        "Marker",
+        "int"
+      ],
+      "old": "arg2",
+      "new": "sourceTiming",
+      "line": 76
+    },
+    {
+      "type": "MarkerRange",
+      "method": "OnMarkerDebounced",
+      "parameterTypes": [
+        "Marker",
+        "int"
+      ],
+      "old": "arg1",
+      "new": "sourceMarker",
+      "line": 87
+    },
+    {
+      "type": "MarkerRange",
+      "method": "OnMarkerDebounced",
+      "parameterTypes": [
+        "Marker",
+        "int"
+      ],
+      "old": "arg2",
+      "new": "sourceTiming",
+      "line": 87
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MarkerRange",
+      "name": "MarkerRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Two-handle timeline range selector that forwards the ordered min/max timing of its markers as OnValueChanged/OnEndEdit events."
+    },
+    {
+      "target": "method",
+      "type": "MarkerRange",
+      "name": null,
+      "method": "SetTiming",
+      "parameterTypes": [
+        "Int32",
+        "Int32"
+      ],
+      "summary": "Places both markers at the given timings and syncs the highlight area between them when the range is visible."
+    },
+    {
+      "target": "method",
+      "type": "MarkerRange",
+      "name": null,
+      "method": "OnMarkerDebounced",
+      "parameterTypes": [
+        "Marker",
+        "Int32"
+      ],
+      "summary": "Fires OnEndEdit once a marker drag/edit finishes, so consumers only react to settled range values."
+    }
+  ]
+}

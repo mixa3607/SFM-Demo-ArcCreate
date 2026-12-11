@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Projection",
+      "name": "Projection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts camera rays into playfield coordinates for touch and mouse input handlers."
+    },
+    {
+      "target": "method",
+      "type": "Projection",
+      "name": null,
+      "method": "CastRayOntoPlayfield",
+      "parameterTypes": [
+        "Ray"
+      ],
+      "summary": "Intersects the ray with the playfield plane (z = 0) and the ground plane (y = 0), then derives the lane from the ground X position; lane is Values.InvalidLane when the ground hit falls outside the input region."
+    }
+  ]
+}

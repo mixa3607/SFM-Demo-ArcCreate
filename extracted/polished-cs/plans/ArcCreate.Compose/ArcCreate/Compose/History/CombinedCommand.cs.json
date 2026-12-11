@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CombinedCommand",
+      "name": "CombinedCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Composite ICommand that groups several commands so they are executed and undone together as a single history entry."
+    },
+    {
+      "target": "method",
+      "type": "CombinedCommand",
+      "name": null,
+      "method": "Undo",
+      "parameterTypes": [],
+      "summary": "Undoes the contained commands in their original execution order (not reversed), mirroring Execute."
+    }
+  ]
+}

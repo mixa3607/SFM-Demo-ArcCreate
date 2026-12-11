@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ILaneTapJudgementReceiver",
+      "name": "ILaneTapJudgementReceiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Implementor that resolves a lane tap judgement request when a touch input collides with its lane hitbox."
+    },
+    {
+      "target": "method",
+      "type": "ILaneTapJudgementReceiver",
+      "name": null,
+      "method": "ProcessLaneTapJudgement",
+      "parameterTypes": [
+        "int",
+        "GroupProperties"
+      ],
+      "summary": "Applies the judgement using the timing offset from the request\u0027s expiry timing and the owning group\u0027s properties."
+    }
+  ]
+}

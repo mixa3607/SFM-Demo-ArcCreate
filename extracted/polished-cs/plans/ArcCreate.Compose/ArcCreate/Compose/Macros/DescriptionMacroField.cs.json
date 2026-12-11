@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DescriptionMacroField",
+      "name": "DescriptionMacroField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Non-interactive macro dialog field that displays only its label and shrinks to the label\u0027s preferred height, used for annotation text in macro dialogs."
+    },
+    {
+      "target": "method",
+      "type": "DescriptionMacroField",
+      "name": null,
+      "method": "SetupField",
+      "parameterTypes": [
+        "DialogField",
+        "MacroRequest"
+      ],
+      "summary": "Registers the field through the base setup, then resizes the RectTransform vertically to fit the label so the description occupies no extra space."
+    },
+    {
+      "target": "method",
+      "type": "DescriptionMacroField",
+      "name": null,
+      "method": "IsFieldValid",
+      "parameterTypes": [],
+      "summary": "Descriptions hold no input value and therefore never block dialog submission."
+    },
+    {
+      "target": "method",
+      "type": "DescriptionMacroField",
+      "name": null,
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "summary": "Intentionally a no-op because a description contributes no value to the macro request result."
+    },
+    {
+      "target": "method",
+      "type": "DescriptionMacroField",
+      "name": null,
+      "method": "OnPointerEnter",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Suppresses the base tooltip so hovering a description field shows nothing."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcLineType",
+      "name": "ArcLineType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Easing curve of an arc, encoded per axis: the first token drives X and the second (when present) drives Y, with si = sine-in and so = sine-out."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "Unknown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel for an unrecognized line type string."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "B",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cubic Bezier easing applied to both the X and Y interpolation."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "S",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Straight (linear) easing on both axes; also the fallback for unknown type strings."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "Si",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-in easing on X with linear Y."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "So",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-out easing on X with linear Y."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "SiSi",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-in easing on both X and Y."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "SiSo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-in easing on X and sine-out easing on Y."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "SoSi",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-out easing on X and sine-in easing on Y."
+    },
+    {
+      "target": "field",
+      "type": "ArcLineType",
+      "name": "SoSo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sine-out easing on both X and Y."
+    }
+  ]
+}

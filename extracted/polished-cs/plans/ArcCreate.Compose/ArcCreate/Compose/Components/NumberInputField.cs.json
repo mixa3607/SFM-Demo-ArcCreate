@@ -1,0 +1,65 @@
+{
+  "renames": [
+    {
+      "type": "NumberInputField",
+      "method": "Increment",
+      "parameterTypes": [],
+      "old": "str",
+      "new": "newText",
+      "line": 48
+    },
+    {
+      "type": "NumberInputField",
+      "method": "Decrement",
+      "parameterTypes": [],
+      "old": "str",
+      "new": "newText",
+      "line": 62
+    },
+    {
+      "type": "NumberInputField",
+      "method": "StartNotifying",
+      "parameterTypes": [
+        "CancellationToken",
+        "string"
+      ],
+      "old": "str",
+      "new": "pendingText",
+      "line": 71
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NumberInputField",
+      "name": "NumberInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TMP_InputField wrapper that shows \u002B/- buttons on hover and fires onEndEdit with the stepped value after a debounce."
+    },
+    {
+      "target": "field",
+      "type": "NumberInputField",
+      "name": "increment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Amount added or subtracted from the current field value per button click."
+    },
+    {
+      "target": "field",
+      "type": "NumberInputField",
+      "name": "debounceMs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Delay in milliseconds before the stepped value is committed via onEndEdit."
+    },
+    {
+      "target": "field",
+      "type": "NumberInputField",
+      "name": "cts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cancels the pending debounced notification whenever a new step is applied."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "ExternalSpriteLoaderComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MonoBehaviour that replaces the attached SpriteRenderer or Image sprite with an external skin-folder override and restores the original on destroy."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "subdirectories",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path segments combined into the subfolder under the skin folder where the override image is looked up."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "loadFullRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Passed to ExternalSprite; when true the loaded override sprite is created with a FullRect mesh."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "spriteRenderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional world-space sprite renderer cached in Awake and updated when loading completes."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "image",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional UI image cached in Awake and updated when loading completes."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSpriteLoaderComponent",
+      "name": "externalSprite",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wrapper holding the original sprite and its lazily loaded external override."
+    }
+  ]
+}

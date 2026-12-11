@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "CursorService",
+      "method": "ForceUpdateLaneCursor",
+      "parameterTypes": [],
+      "old": "flag",
+      "new": "laneHit",
+      "line": 117
+    },
+    {
+      "type": "CursorService",
+      "method": "RaycastToLanePlane",
+      "parameterTypes": [
+        "Ray",
+        "Vector3"
+      ],
+      "old": "t",
+      "new": "distanceAlongRay",
+      "line": 301
+    },
+    {
+      "type": "CursorService",
+      "method": "RaycastToVerticalPlane",
+      "parameterTypes": [
+        "Ray",
+        "Vector3"
+      ],
+      "old": "t",
+      "new": "distanceAlongRay",
+      "line": 313
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CursorService",
+      "name": "CursorService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cursor service that raycasts the lane and vertical planes each frame and exposes timing, lane, and vertical-point selection loops to editor tools."
+    },
+    {
+      "target": "method",
+      "type": "CursorService",
+      "name": null,
+      "method": "ForceUpdateLaneCursor",
+      "parameterTypes": [],
+      "summary": "Immediately re-evaluates the lane cursor from the current mouse position, ignoring the viewport and dialog gating applied in Update."
+    },
+    {
+      "target": "method",
+      "type": "CursorService",
+      "name": null,
+      "method": "CheckScroll",
+      "parameterTypes": [],
+      "summary": "Scrolls the chart timing forward or backward by the mouse wheel, clamped to Settings.TrackScrollMaxMovement around the current timing."
+    },
+    {
+      "target": "field",
+      "type": "CursorService",
+      "name": "showVerticalAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing used to place the vertical selection plane\u0027s Z position while a vertical selection is active."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Error",
+      "name": "Error",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base type for errors whose Message is resolved to a localized, user-facing description."
+    }
+  ]
+}

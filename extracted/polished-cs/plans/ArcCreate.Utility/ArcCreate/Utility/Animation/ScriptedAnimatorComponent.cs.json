@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScriptedAnimatorComponent",
+      "name": "ScriptedAnimatorComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract base for a single tween-driven UI transition; ScriptedAnimator composites its subclasses\u0027 show/hide tweens into one sequence and takes the longest AnimationLength as the overall duration."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimatorComponent",
+      "name": null,
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "summary": "Builds a fresh DOTween tween that animates this component into its shown state; the caller plays it as part of a combined sequence."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimatorComponent",
+      "name": null,
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "summary": "Builds a fresh DOTween tween that animates this component into its hidden state; the caller plays it as part of a combined sequence."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimatorComponent",
+      "name": null,
+      "method": "SetupComponents",
+      "parameterTypes": [],
+      "summary": "Caches component references required by the tweens; ScriptedAnimator invokes this once lazily before any animation call."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimatorComponent",
+      "name": null,
+      "method": "RegisterDefaultValues",
+      "parameterTypes": [],
+      "summary": "Snapshots the current visual state as the value restored by Reset and ShowImmediate."
+    },
+    {
+      "target": "method",
+      "type": "ScriptedAnimatorComponent",
+      "name": null,
+      "method": "HideImmediate",
+      "parameterTypes": [],
+      "summary": "Applies the hidden state instantly with no tween, used when ScriptedAnimator is shown/hidden without animation."
+    }
+  ]
+}

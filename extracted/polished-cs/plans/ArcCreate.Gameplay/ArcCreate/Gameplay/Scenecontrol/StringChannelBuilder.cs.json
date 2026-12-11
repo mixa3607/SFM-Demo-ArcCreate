@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StringChannelBuilder",
+      "name": "StringChannelBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed singleton factory (aliased as \u0022StringChannel\u0022) used by Scenecontrol controllers to instantiate empty or constant KeyStringChannel instances."
+    }
+  ]
+}

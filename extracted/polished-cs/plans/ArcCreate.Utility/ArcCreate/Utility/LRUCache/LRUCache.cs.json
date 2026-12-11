@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "LRUCache",
+      "method": "Add",
+      "parameterTypes": [
+        "K",
+        "V"
+      ],
+      "old": "val",
+      "new": "value",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LRUCache",
+      "name": "LRUCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bounded key-value cache that evicts the least recently used entry when the entry count exceeds its capacity."
+    },
+    {
+      "target": "field",
+      "type": "LRUCache",
+      "name": "capacity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of entries retained before the least recently used one is evicted."
+    },
+    {
+      "target": "field",
+      "type": "LRUCache",
+      "name": "onRemove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional callback invoked with the evicted value whenever an entry leaves the cache."
+    },
+    {
+      "target": "method",
+      "type": "LRUCache",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [
+        "K"
+      ],
+      "summary": "Returns the cached value for key and marks it most recently used, or default when the key is absent."
+    },
+    {
+      "target": "method",
+      "type": "LRUCache",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "K",
+        "V"
+      ],
+      "summary": "Inserts a new key-value pair, evicting the least recently used entry first when at capacity; re-adding an existing key throws."
+    },
+    {
+      "target": "method",
+      "type": "LRUCache",
+      "name": null,
+      "method": "RemoveFirst",
+      "parameterTypes": [],
+      "summary": "Evicts the least recently used entry and notifies the onRemove callback with its value."
+    }
+  ]
+}

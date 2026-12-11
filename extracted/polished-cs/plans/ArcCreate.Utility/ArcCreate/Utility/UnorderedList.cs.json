@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "UnorderedList",
+      "name": "UnorderedList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "List wrapper used as the item storage of ArcCreate.Utility.RangeTree.RangeTree; removal swaps in the last element, so element order is not preserved."
+    },
+    {
+      "target": "field",
+      "type": "UnorderedList",
+      "name": "list",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Underlying storage; always non-null once the capacity constructor has been called."
+    },
+    {
+      "target": "method",
+      "type": "UnorderedList",
+      "name": null,
+      "method": "RemoveAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Removes the element at the given index by overwriting it with the last element and trimming the tail; out-of-range indices are ignored."
+    }
+  ]
+}

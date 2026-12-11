@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcDrawCall",
+      "name": "ArcDrawCall",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deferred instanced draw command for an arc or trace segment, queued by RenderService and sorted by ArcDrawCallComparer before being submitted."
+    },
+    {
+      "target": "field",
+      "type": "ArcDrawCall",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-instance shader properties: X holds the selected flag (1 or 0) and Y holds the highlight flag for arc calls; Z and W are unused."
+    },
+    {
+      "target": "field",
+      "type": "ArcDrawCall",
+      "name": "Depth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sort key consumed by ArcDrawCallComparer, which orders draw calls by descending depth before rendering."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Folder",
+      "name": "Folder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing singleton (the \u0060Folder\u0060 script global) that starts clipboard-style folder definitions via FolderBuilder."
+    },
+    {
+      "target": "field",
+      "type": "Folder",
+      "name": "env",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Environment that ultimately receives the folder node when the builder\u0027s Add is called."
+    },
+    {
+      "target": "field",
+      "type": "Folder",
+      "name": "script",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua script defining this folder; forwarded to builders so nodes are tied to their originating script."
+    },
+    {
+      "target": "method",
+      "type": "Folder",
+      "name": null,
+      "method": "New",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Creates a FolderBuilder for the given node id, reusing this instance\u0027s environment and script."
+    }
+  ]
+}

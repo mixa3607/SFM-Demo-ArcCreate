@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeystrokeSprites",
+      "name": "KeystrokeSprites",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject holding the mouse-button icons that KeystrokeDisplay swaps in for KeyCode.Mouse0/Mouse1/Mouse2 keystrokes."
+    }
+  ]
+}

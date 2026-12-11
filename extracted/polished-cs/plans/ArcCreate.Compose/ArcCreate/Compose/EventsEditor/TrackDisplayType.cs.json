@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrackDisplayType",
+      "name": "TrackDisplayType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in \u0022trackdisplay\u0022 scenecontrol type registered by ScenecontrolLuaEnvironment that fades the track (and optional darken overlay) to a target alpha over a duration."
+    },
+    {
+      "target": "field",
+      "type": "TrackDisplayType",
+      "name": "setup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guard ensuring the alpha channels are attached to the scene\u0027s track sprites only once."
+    },
+    {
+      "target": "field",
+      "type": "TrackDisplayType",
+      "name": "trackAlphaFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel multiplying the alpha of all track sprites; defaults to 1 so repeated events compose multiplicatively."
+    },
+    {
+      "target": "field",
+      "type": "TrackDisplayType",
+      "name": "darkenAlphaFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel controlling the scene darken overlay\u0027s opacity when the track alpha is not fully opaque."
+    },
+    {
+      "target": "method",
+      "type": "TrackDisplayType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Pauses the current alpha at the event timing, then lerps it to the requested value over the duration (track over duration, darken overlay over 250ms); any alpha below 255 also activates the darken overlay."
+    },
+    {
+      "target": "method",
+      "type": "TrackDisplayType",
+      "name": null,
+      "method": "SetupData",
+      "parameterTypes": [],
+      "summary": "Binds the alpha channels to the track\u0027s main, extra, and edge sprites plus the scene darken overlay, defaulting the track to opaque and the darken overlay to transparent."
+    }
+  ]
+}

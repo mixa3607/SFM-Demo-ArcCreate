@@ -1,0 +1,48 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Shell",
+      "name": "Shell",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static facade over StandaloneFileBrowser file dialogs and OS file-manager launching, shared by ArcCreate UI and localization code."
+    },
+    {
+      "target": "method",
+      "type": "Shell",
+      "name": null,
+      "method": "OpenFileDialog",
+      "parameterTypes": [
+        "ExtensionFilter",
+        "string",
+        "string"
+      ],
+      "summary": "Opens a single-file picker and returns a local path, decoding any file:// URL emitted by UnityWebRequest; returns null when the dialog is cancelled."
+    },
+    {
+      "target": "method",
+      "type": "Shell",
+      "name": null,
+      "method": "SaveFileDialog",
+      "parameterTypes": [
+        "ExtensionFilter",
+        "string",
+        "string",
+        "string"
+      ],
+      "summary": "Opens a save-file picker and returns the chosen local path, decoding file:// URLs; returns null when the dialog is cancelled."
+    },
+    {
+      "target": "method",
+      "type": "Shell",
+      "name": null,
+      "method": "OpenExplorer",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Reveals selectPath with the native file manager (Explorer, xdg-open, or open); on Windows a null path is forwarded unchanged to Process.Start."
+    }
+  ]
+}

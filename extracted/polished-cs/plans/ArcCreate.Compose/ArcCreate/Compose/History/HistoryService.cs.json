@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HistoryService",
+      "name": "HistoryService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undo/redo command stack for the editor, exposed as Services.History and driving the undo/redo buttons, counts, and i18n notifications."
+    },
+    {
+      "target": "field",
+      "type": "HistoryService",
+      "name": "undoStack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Commands in application order; the most recent command is on top and is popped by Undo."
+    },
+    {
+      "target": "field",
+      "type": "HistoryService",
+      "name": "redoStack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Commands undone most recently first, replayed by Redo and cleared whenever a new command is added."
+    },
+    {
+      "target": "method",
+      "type": "HistoryService",
+      "name": null,
+      "method": "AddCommand",
+      "parameterTypes": [
+        "ICommand"
+      ],
+      "summary": "Pushes and executes a command, discards the redo history, then refreshes UI state and notifies listeners."
+    },
+    {
+      "target": "method",
+      "type": "HistoryService",
+      "name": null,
+      "method": "AddCommandWithoutExecuting",
+      "parameterTypes": [
+        "ICommand"
+      ],
+      "summary": "Records an already-applied command without executing it again, discarding the redo history."
+    },
+    {
+      "target": "method",
+      "type": "HistoryService",
+      "name": null,
+      "method": "OnCommand",
+      "parameterTypes": [],
+      "summary": "Syncs undo/redo counts and button interactability, marks the project modified, and raises the edit action callback."
+    },
+    {
+      "target": "type",
+      "type": "HistoryService.RequireUndoStackAttribute",
+      "name": "RequireUndoStackAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Context requirement gating editor actions on a non-empty undo stack."
+    },
+    {
+      "target": "type",
+      "type": "HistoryService.RequireRedoStackAttribute",
+      "name": "RequireRedoStackAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Context requirement gating editor actions on a non-empty redo stack."
+    }
+  ]
+}

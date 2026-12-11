@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ShutterPreview",
+      "name": "ShutterPreview",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wires the show/hide buttons to a lazily built Info/Decoration/TriangleTile transition sequence and swaps button visibility to reflect the current shutter state."
+    }
+  ]
+}

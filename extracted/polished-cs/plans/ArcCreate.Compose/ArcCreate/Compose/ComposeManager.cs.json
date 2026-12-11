@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ComposeManager",
+      "name": "ComposeManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Compose scene entry point that loads the additive Gameplay scene, wires it into Services.Gameplay, and forwards Unity log messages to Services.Popups."
+    },
+    {
+      "target": "method",
+      "type": "ComposeManager",
+      "name": null,
+      "method": "StartCheckingStartupArgs",
+      "parameterTypes": [],
+      "summary": "Opens a project passed as the first command-line argument when it exists and has a .arcproj extension."
+    },
+    {
+      "target": "method",
+      "type": "ComposeManager",
+      "name": null,
+      "method": "OnLog",
+      "parameterTypes": [
+        "string",
+        "string",
+        "LogType"
+      ],
+      "summary": "Maps Unity log types to Popups severity, appending the stack trace for errors, exceptions, and warnings."
+    }
+  ]
+}

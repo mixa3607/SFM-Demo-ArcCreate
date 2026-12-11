@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "BloomController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 150
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BloomController",
+      "name": "BloomController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontroller that drives a post-processing Bloom effect, animating each Bloom parameter plus an HSVA color offset through ValueChannels."
+    },
+    {
+      "target": "property",
+      "type": "BloomController",
+      "name": "ColorH",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hue offset in degrees added to the hue derived from ColorR/G/B before converting back to RGBA."
+    },
+    {
+      "target": "property",
+      "type": "BloomController",
+      "name": "ColorS",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Saturation offset added to the saturation derived from ColorR/G/B, clamped to the 0-1 range."
+    },
+    {
+      "target": "property",
+      "type": "BloomController",
+      "name": "ColorV",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value (brightness) offset added before the result is clamped to the 0-1 range."
+    },
+    {
+      "target": "method",
+      "type": "BloomController",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Samples all channels at the given timing, applies the HSV color offsets, and writes the resolved values into the Bloom effect."
+    }
+  ]
+}

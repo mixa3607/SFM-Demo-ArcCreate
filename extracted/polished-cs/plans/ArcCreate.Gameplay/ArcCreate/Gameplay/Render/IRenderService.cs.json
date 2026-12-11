@@ -1,0 +1,111 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IRenderService",
+      "name": "IRenderService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rendering contract for note layers (tap/hold/arc/trace); calls are queued and flushed into instanced renderer pools by UpdateRenderers."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawArcCap",
+      "parameterTypes": [
+        "Texture",
+        "Matrix4x4",
+        "Color",
+        "bool"
+      ],
+      "summary": "Draws an arc cap; isController selects the controller mesh variant instead of the regular cap."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawArcHead",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "Matrix4x4",
+        "Color",
+        "bool",
+        "float",
+        "float"
+      ],
+      "summary": "Draws an arc head, tinting by skin colorId, height y (1..5.5 gradient), redValue (0..1 red highlight), and selected/highlight flags."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawArcSegment",
+      "parameterTypes": [
+        "int",
+        "bool",
+        "Matrix4x4",
+        "Color",
+        "bool",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Queues an arc segment draw call; colorId picks the skin color, y drives the vertical gradient, and depth controls draw ordering."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawArcShadow",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Color",
+        "Vector4"
+      ],
+      "summary": "Draws an arc shadow, with cornerOffset supplying the per-corner shadow offset vector."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawArcTap",
+      "parameterTypes": [
+        "bool",
+        "Texture",
+        "Matrix4x4",
+        "Color",
+        "bool"
+      ],
+      "summary": "Draws an arc tap; sfx selects the hit-sound variant mesh and pool instead of the silent variant."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "DrawHold",
+      "parameterTypes": [
+        "Texture",
+        "Matrix4x4",
+        "Color",
+        "bool",
+        "float",
+        "bool"
+      ],
+      "summary": "Draws a hold note, where from sets the hold start fraction and highlight toggles the highlight shader property."
+    },
+    {
+      "target": "method",
+      "type": "IRenderService",
+      "name": null,
+      "method": "SetTextures",
+      "parameterTypes": [
+        "Texture",
+        "Texture"
+      ],
+      "summary": "Assigns the height-indicator and arc-tap shadow textures, rebuilding their renderer pools."
+    }
+  ]
+}

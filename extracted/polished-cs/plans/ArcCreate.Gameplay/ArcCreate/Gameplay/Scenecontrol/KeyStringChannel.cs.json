@@ -1,0 +1,63 @@
+{
+  "renames": [
+    {
+      "type": "KeyStringChannel",
+      "method": ".ctor",
+      "parameterTypes": [],
+      "old": "list",
+      "new": "keyList",
+      "line": 21
+    },
+    {
+      "type": "KeyStringChannel",
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "old": "str",
+      "new": "serializedKey",
+      "line": 120
+    }
+  ],
+  "comments": [
+    {
+      "target": "field",
+      "type": "KeyStringChannel",
+      "name": "keySearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binary-search cache over the keyframe list, ordered by timing then override index."
+    },
+    {
+      "target": "method",
+      "type": "KeyStringChannel",
+      "name": null,
+      "method": "AddKey",
+      "parameterTypes": [
+        "int",
+        "string"
+      ],
+      "summary": "Inserts a keyframe, tagging it with OverrideIndex 1 when it replaces an existing key at the same timing."
+    },
+    {
+      "target": "field",
+      "type": "KeyStringChannel",
+      "name": "keys",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keyframes sorted by timing; later keys share the same timing with increasing override index."
+    },
+    {
+      "target": "method",
+      "type": "KeyStringChannel",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Parses each \u0022timing,value\u0022 entry, rounding timing to the nearest integer keyframe time."
+    }
+  ]
+}

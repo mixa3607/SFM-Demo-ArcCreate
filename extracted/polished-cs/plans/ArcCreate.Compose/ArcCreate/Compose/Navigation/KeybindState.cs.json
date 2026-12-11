@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindState",
+      "name": "KeybindState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Result of Keybind.CheckKeybind, consumed by NavigationService.CheckKeybind to decide whether a multi-keystroke keybind has finished, is partially matched, or did not match."
+    },
+    {
+      "target": "field",
+      "type": "KeybindState",
+      "name": "Complete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All keystrokes of the keybind matched; the bound action is executed and the keybind index resets."
+    },
+    {
+      "target": "field",
+      "type": "KeybindState",
+      "name": "InProgress",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The current keystroke matched but more keystrokes remain; the keybind index advances to await the next key."
+    },
+    {
+      "target": "field",
+      "type": "KeybindState",
+      "name": "Invalid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The current keystroke did not match; the keybind index is reset to 0 if any key was pressed this frame."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPostProcessing",
+      "name": "IPostProcessing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-control contract for a post-processing effect that advances its animation each frame; implemented by PostProcessingController\u003CT\u003E and driven by the gameplay update loop."
+    },
+    {
+      "target": "method",
+      "type": "IPostProcessing",
+      "name": null,
+      "method": "TryUpdate",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Advances the effect to the given chart timing, typically only when the underlying PostProcessVolume setting is enabled."
+    }
+  ]
+}

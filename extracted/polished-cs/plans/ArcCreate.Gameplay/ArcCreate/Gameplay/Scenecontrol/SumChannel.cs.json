@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "SumChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 19
+    },
+    {
+      "type": "SumChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SumChannel",
+      "name": "SumChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel whose value at a timing is the sum of two operand channels; created by the \u0027\u002B\u0027 operator overloads on ValueChannel."
+    }
+  ]
+}

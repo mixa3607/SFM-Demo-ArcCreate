@@ -1,0 +1,55 @@
+{
+  "renames": [
+    {
+      "type": "HSVA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "HSVA",
+        "float"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 45
+    },
+    {
+      "type": "HSVA",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "HSVA"
+      ],
+      "old": "num",
+      "new": "factor",
+      "line": 50
+    },
+    {
+      "type": "HSVA",
+      "method": "op_Division",
+      "parameterTypes": [
+        "HSVA",
+        "float"
+      ],
+      "old": "num",
+      "new": "divisor",
+      "line": 55
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HSVA",
+      "name": "HSVA",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed HSVA color struct whose arithmetic operators combine components element-wise, with hue in degrees (0-360) and S/V/A in 0-1."
+    },
+    {
+      "target": "field",
+      "type": "HSVA",
+      "name": "H",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hue in degrees, as produced by the Convert helpers (0-360)."
+    }
+  ]
+}

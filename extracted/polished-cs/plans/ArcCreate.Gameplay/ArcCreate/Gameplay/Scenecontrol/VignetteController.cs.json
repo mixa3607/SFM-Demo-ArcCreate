@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "VignetteController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedProperties",
+      "line": 152
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VignetteController",
+      "name": "VignetteController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol wrapper for the Post Processing Vignette effect, exposing its color/center/intensity/smoothness/roundness channels and serializing its overrides."
+    },
+    {
+      "target": "method",
+      "type": "VignetteController",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Samples the color channels at the given timing, applies HSV offsets with hue wrapping and saturation/value clamped to 0..1, then writes the result to the effect."
+    },
+    {
+      "target": "method",
+      "type": "VignetteController",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Serializes effect override flags and channel ids in the fixed order expected by DeserializeProperties."
+    },
+    {
+      "target": "method",
+      "type": "VignetteController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Captures the effect\u0027s initial values as defaults, storing color components scaled by 255 and resetting HSVA defaults to hue 0 with full saturation/value."
+    }
+  ]
+}

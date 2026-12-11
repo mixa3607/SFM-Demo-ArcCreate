@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IsMirrorOnChannel",
+      "name": "IsMirrorOnChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol value channel exposed as Context.IsMirrorOn, reporting the current mirror-notes setting as 1 when enabled and 0 otherwise."
+    },
+    {
+      "target": "method",
+      "type": "IsMirrorOnChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Returns null because the channel carries no serializable state; its value is read live from Settings.MirrorNotes."
+    }
+  ]
+}

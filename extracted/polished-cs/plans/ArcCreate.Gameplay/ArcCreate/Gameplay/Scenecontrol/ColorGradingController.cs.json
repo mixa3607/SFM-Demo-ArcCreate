@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "ColorGradingController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedProperties",
+      "line": 262
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorGradingController",
+      "name": "ColorGradingController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Post-processing controller that drives a Unity ColorGrading effect from timing-evaluated ValueChannels, persisting the effect\u0027s override flags and channel unit IDs through ScenecontrolSerialization."
+    },
+    {
+      "target": "method",
+      "type": "ColorGradingController",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Evaluates every channel at the given timing and applies it to the ColorGrading effect, converting hue (offset by 180), saturation, and brightness to Unity\u0027s -100..100 scale."
+    },
+    {
+      "target": "method",
+      "type": "ColorGradingController",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Emits the effect\u0027s enabled state and all override flags, followed by each channel\u0027s unit ID in the exact order consumed by DeserializeProperties."
+    }
+  ]
+}

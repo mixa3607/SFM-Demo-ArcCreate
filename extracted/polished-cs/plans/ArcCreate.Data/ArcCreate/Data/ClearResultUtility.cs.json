@@ -7,7 +7,7 @@
       "name": "ClearResultUtility",
       "method": null,
       "parameterTypes": null,
-      "summary": "Provides display-label helpers for clear-result grades."
+      "summary": "Provides display-string projections for gameplay result values such as Grade."
     },
     {
       "target": "method",
@@ -17,7 +17,7 @@
       "parameterTypes": [
         "Grade"
       ],
-      "summary": "Returns the short display label for a grade, falling back to \u0022D\u0022 for any unrecognized value."
+      "summary": "Returns the short display label for a grade, falling back to \u0022D\u0022 for D and Unknown."
     }
   ]
 }

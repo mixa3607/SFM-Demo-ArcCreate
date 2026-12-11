@@ -1,0 +1,75 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputFeedbackService",
+      "name": "InputFeedbackService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders lane-hit and float-line hit feedback each frame, and is registered as Services.InputFeedback."
+    },
+    {
+      "target": "field",
+      "type": "InputFeedbackService",
+      "name": "laneFeedbacks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane hit sprites keyed by lane index; created lazily and faded out by UpdateInputFeedback."
+    },
+    {
+      "target": "field",
+      "type": "InputFeedbackService",
+      "name": "floatLinePool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pool of float-line feedback transforms, created in Awake and fully recycled every frame."
+    },
+    {
+      "target": "field",
+      "type": "InputFeedbackService",
+      "name": "skyInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sky input marker whose world y caps the vertical position of float-line feedback."
+    },
+    {
+      "target": "method",
+      "type": "InputFeedbackService",
+      "name": null,
+      "method": "UpdateInputFeedback",
+      "parameterTypes": [],
+      "summary": "Fades every lane feedback sprite by the per-frame alpha delta and returns all float-line feedbacks to the pool."
+    },
+    {
+      "target": "method",
+      "type": "InputFeedbackService",
+      "name": null,
+      "method": "LaneFeedback",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Flashes the lane hit sprite for a lane by resetting its alpha and placing it at the lane\u0027s world x, ignoring out-of-range lanes."
+    },
+    {
+      "target": "method",
+      "type": "InputFeedbackService",
+      "name": null,
+      "method": "FloatlineFeedback",
+      "parameterTypes": [
+        "Single"
+      ],
+      "summary": "Spawns a pooled float-line feedback at the given y clamped to the sky input height, skipping positions below Values.MinVerticalFeedbackY."
+    },
+    {
+      "target": "method",
+      "type": "InputFeedbackService",
+      "name": null,
+      "method": "GetLaneFeedback",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the cached lane hit sprite for a lane, instantiating and caching one from laneHitPrefab on first use."
+    }
+  ]
+}

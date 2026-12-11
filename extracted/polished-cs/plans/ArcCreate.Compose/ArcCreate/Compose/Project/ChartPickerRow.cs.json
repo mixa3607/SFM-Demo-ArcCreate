@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartPickerRow",
+      "name": "ChartPickerRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single row in the chart picker list that opens or removes one ChartSettings and highlights it when it is the currently loaded chart."
+    },
+    {
+      "target": "field",
+      "type": "ChartPickerRow",
+      "name": "mainButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Clicking this row opens the represented chart via IProjectService.OpenChart."
+    },
+    {
+      "target": "field",
+      "type": "ChartPickerRow",
+      "name": "removeButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shows a confirmation dialog before removing the represented chart; hidden while the chart is active."
+    },
+    {
+      "target": "field",
+      "type": "ChartPickerRow",
+      "name": "currentlyActiveIndicator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Visual marker toggled on only for the row matching IProjectService.CurrentChart."
+    },
+    {
+      "target": "field",
+      "type": "ChartPickerRow",
+      "name": "label",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Displays the ChartSettings.ChartPath of the represented chart."
+    },
+    {
+      "target": "field",
+      "type": "ChartPickerRow",
+      "name": "chart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ChartSettings this row represents; may be removed from the project by the remove button."
+    },
+    {
+      "target": "method",
+      "type": "ChartPickerRow",
+      "name": null,
+      "method": "SetCurrentlyActive",
+      "parameterTypes": [
+        "Boolean"
+      ],
+      "summary": "Updates the active indicator and hides the remove button so the open chart cannot be deleted from its own row."
+    },
+    {
+      "target": "method",
+      "type": "ChartPickerRow",
+      "name": null,
+      "method": "OnChartLoad",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Keeps the active-row visuals in sync when any chart is opened through IProjectService.OnChartLoad."
+    }
+  ]
+}

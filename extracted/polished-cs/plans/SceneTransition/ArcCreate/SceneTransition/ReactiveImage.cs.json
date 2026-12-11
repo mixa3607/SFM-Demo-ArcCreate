@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ReactiveImage",
+      "name": "ReactiveImage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the attached UI Image\u0027s sprite in sync with a shared SpriteSO, subscribing in Awake and unsubscribing in OnDestroy."
+    },
+    {
+      "target": "field",
+      "type": "ReactiveImage",
+      "name": "spriteSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scriptable sprite source whose value changes are mirrored onto the cached Image."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PauseButtonMode",
+      "name": "PauseButtonMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Player setting selecting which input gesture (single click, double click, hold, or none) activates the pause button."
+    }
+  ]
+}

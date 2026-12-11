@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpriteSO",
+      "name": "SpriteSO",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject that wraps a Sprite and raises OnValueChange with the new sprite whenever Value is reassigned; ReactiveImage subscribes to it to keep an Image in sync."
+    },
+    {
+      "target": "type",
+      "type": "OnChangeEvent",
+      "name": "OnChangeEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UnityEvent payload carrying the replacement Sprite after Value is set."
+    }
+  ]
+}

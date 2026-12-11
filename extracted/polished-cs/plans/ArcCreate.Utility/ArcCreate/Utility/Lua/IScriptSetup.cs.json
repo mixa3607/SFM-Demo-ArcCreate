@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IScriptSetup",
+      "name": "IScriptSetup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hook invoked by LuaRunner.RunScript after the common globals are registered and before the script body executes, letting callers inject extra globals or types into the MoonSharp script."
+    },
+    {
+      "target": "method",
+      "type": "IScriptSetup",
+      "name": null,
+      "method": "SetupScript",
+      "parameterTypes": [
+        "Script"
+      ],
+      "summary": "Customizes the MoonSharp Script instance (typically by adding globals) before LuaRunner runs the script text."
+    }
+  ]
+}

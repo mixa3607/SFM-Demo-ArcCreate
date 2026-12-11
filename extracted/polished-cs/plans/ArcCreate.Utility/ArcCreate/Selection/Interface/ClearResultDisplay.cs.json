@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "ClearResultDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "ClearResult"
+      ],
+      "old": "array",
+      "new": "sprites",
+      "line": 26
+    },
+    {
+      "type": "ClearResultDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "ClearResult"
+      ],
+      "old": "num",
+      "new": "spriteCount",
+      "line": 31
+    },
+    {
+      "type": "ClearResultDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "ClearResult"
+      ],
+      "old": "num2",
+      "new": "spriteIndex",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClearResultDisplay",
+      "name": "ClearResultDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects and assigns the Image sprite matching a ClearResult, leaving the current sprite untouched when no mapping exists."
+    },
+    {
+      "target": "field",
+      "type": "ClearResultDisplay",
+      "name": "resultSprites",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized lookup table mapping each ClearResult to the sprite shown on the required Image."
+    }
+  ]
+}

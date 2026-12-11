@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "GrainController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 59
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GrainController",
+      "name": "GrainController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the Unity grain post-process effect from Intensity, Size, and LumContrib value channels exposed to SFM scenecontrol scripts."
+    },
+    {
+      "target": "property",
+      "type": "GrainController",
+      "name": "DefaultLumContrib",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LumContrib value captured at setup so the effect can be restored to its profile default on reset."
+    },
+    {
+      "target": "method",
+      "type": "GrainController",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Writes enabled state, the three override flags, and channel unit ids in the fixed order that DeserializeProperties reads back."
+    },
+    {
+      "target": "method",
+      "type": "GrainController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Snapshots the profile\u0027s colored and channel values before Reset replaces them with controllable defaults."
+    }
+  ]
+}

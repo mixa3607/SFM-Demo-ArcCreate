@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "type": "ScenecontrolService",
+      "method": "RemoveTimingGroup",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "old": "e",
+      "new": "scenecontrolEvent",
+      "line": 120
+    },
+    {
+      "type": "ScenecontrolService",
+      "method": "FindByTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "n",
+      "new": "scenecontrolEvent",
+      "line": 147
+    },
+    {
+      "type": "ScenecontrolService",
+      "method": "AddReferencedController",
+      "parameterTypes": [
+        "ISceneController"
+      ],
+      "old": "c",
+      "new": "controller",
+      "line": 261
+    },
+    {
+      "type": "ScenecontrolService",
+      "method": "RebuildList",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "firstEvent",
+      "line": 294
+    },
+    {
+      "type": "ScenecontrolService",
+      "method": "RebuildList",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "secondEvent",
+      "line": 294
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolService",
+      "name": "ScenecontrolService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the chart\u0027s scenecontrol events and referenced scene controllers, driving scene, post-processing, and glow updates as playback advances."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolService",
+      "name": "count",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Elapsed time within the current beat, clamped to [0, beatLength], used to interpolate the track glow alpha."
+    },
+    {
+      "target": "field",
+      "type": "ScenecontrolService",
+      "name": "loopSwitch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ping-pong direction (\u002B1/-1) that reverses the beat countdown when it reaches either end of the beat."
+    }
+  ]
+}

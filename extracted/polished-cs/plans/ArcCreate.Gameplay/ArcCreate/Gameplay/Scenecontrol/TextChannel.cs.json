@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextChannel",
+      "name": "TextChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract source of text content for a TextController; subclasses produce characters for a given timing and persist their state through the scenecontrol serializer."
+    },
+    {
+      "target": "property",
+      "type": "TextChannel",
+      "name": "MaxLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of characters this channel can yield, used by concatenation to size the output buffer."
+    },
+    {
+      "target": "method",
+      "type": "TextChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Returns the channel\u0027s character buffer at the given timing, reporting the valid length and whether the content changed since the last query."
+    }
+  ]
+}

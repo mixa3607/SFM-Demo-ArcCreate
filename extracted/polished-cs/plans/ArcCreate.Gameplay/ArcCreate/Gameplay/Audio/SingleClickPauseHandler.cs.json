@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SingleClickPauseHandler",
+      "name": "SingleClickPauseHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause button handler for ClickOnce mode that triggers the parent PauseButton\u0027s activation on a single pointer down."
+    },
+    {
+      "target": "method",
+      "type": "SingleClickPauseHandler",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Fires the owning PauseButton\u0027s OnActivation event immediately, pausing without any double-click or hold delay."
+    },
+    {
+      "target": "method",
+      "type": "SingleClickPauseHandler",
+      "name": null,
+      "method": "OnRelease",
+      "parameterTypes": [],
+      "summary": "No-op release callback required by IPauseButtonHandler since ClickOnce mode acts entirely on pointer down."
+    }
+  ]
+}

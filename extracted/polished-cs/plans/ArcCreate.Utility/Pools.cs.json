@@ -1,0 +1,54 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Pools",
+      "name": "Pools",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Global string-keyed registry that creates, retrieves, and destroys named Pool\u003CT\u003E instances shared across the game."
+    },
+    {
+      "target": "field",
+      "type": "Pools",
+      "name": "NameToPoolMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Holds every registered pool typed as object so pools of different component types can share one string namespace."
+    },
+    {
+      "target": "method",
+      "type": "Pools",
+      "name": null,
+      "method": "New",
+      "parameterTypes": [
+        "string",
+        "GameObject",
+        "Transform",
+        "int"
+      ],
+      "summary": "Returns the named pool of T, lazily creating and registering it with the supplied prefab, parent, and capacity."
+    },
+    {
+      "target": "method",
+      "type": "Pools",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Looks up a registered pool by name and casts it to Pool\u003CT\u003E, throwing if the name was never registered."
+    },
+    {
+      "target": "method",
+      "type": "Pools",
+      "name": null,
+      "method": "Destroy",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Destroys all objects owned by the named pool and unregisters it; a no-op when the name is unknown."
+    }
+  ]
+}

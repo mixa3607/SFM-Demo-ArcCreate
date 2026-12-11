@@ -1,0 +1,109 @@
+{
+  "renames": [
+    {
+      "type": "RawEditor",
+      "method": "LoadFromPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "chartText",
+      "line": 75
+    },
+    {
+      "type": "RawEditor",
+      "method": "OnEnable",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "chartText",
+      "line": 158
+    },
+    {
+      "type": "RawEditor",
+      "method": "ReloadEditor",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "chartText",
+      "line": 189
+    },
+    {
+      "type": "RawEditor",
+      "method": "OnEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "editedChartText",
+      "line": 222
+    },
+    {
+      "type": "RawEditor",
+      "method": "OnEndEditTask",
+      "parameterTypes": [
+        "string",
+        "CancellationToken"
+      ],
+      "old": "val",
+      "new": "editedChartText",
+      "line": 234
+    },
+    {
+      "type": "RawEditor",
+      "method": "OnValueChanged",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "editedChartText",
+      "line": 250
+    },
+    {
+      "type": "RawEditor",
+      "method": "OnValueChangedTask",
+      "parameterTypes": [
+        "string",
+        "CancellationToken"
+      ],
+      "old": "val",
+      "new": "editedChartText",
+      "line": 262
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawEditor",
+      "name": "RawEditor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw chart text editor that loads a chart file, re-serializes it for editing, and highlights parse faults produced by ChartAnalyzer."
+    },
+    {
+      "target": "field",
+      "type": "RawEditor",
+      "name": "maxFileLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum chart file size in bytes; larger files keep the editor disabled and show disabledNotify instead."
+    },
+    {
+      "target": "field",
+      "type": "RawEditor",
+      "name": "applyChangeOnNextEndEdit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set after the text is edited so the next end-edit applies the pending chart changes."
+    },
+    {
+      "target": "method",
+      "type": "RawEditor",
+      "name": null,
+      "method": "OnValueChangedTask",
+      "parameterTypes": [
+        "string",
+        "CancellationToken"
+      ],
+      "summary": "Debounces text edits by one second before re-analyzing the edited chart data."
+    }
+  ]
+}

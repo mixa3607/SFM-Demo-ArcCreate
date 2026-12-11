@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Keybind",
+      "name": "Keybind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A parsed multi-keystroke hotkey bound to an IAction; NavigationService polls it every frame and executes the action once the keystroke sequence completes."
+    },
+    {
+      "target": "field",
+      "type": "Keybind",
+      "name": "index",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based position of the next expected keystroke in the sequence; reset to 0 when the sequence completes, is interrupted by unrelated input, or is cancelled."
+    },
+    {
+      "target": "method",
+      "type": "Keybind",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Rewinds the sequence so the keybind must be entered again from its first keystroke, e.g. after another action starts."
+    },
+    {
+      "target": "method",
+      "type": "Keybind",
+      "name": null,
+      "method": "CheckKeybind",
+      "parameterTypes": [],
+      "summary": "Advances the keystroke sequence based on current input, returning Invalid (with reset on any key press), InProgress, or Complete when the final keystroke matches."
+    }
+  ]
+}

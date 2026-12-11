@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ITransition",
+      "name": "ITransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single visual transition step that TransitionSequence shows forward (EnableGameObject \u002B StartTransition) and reverses (EndTransition \u002B DisableGameObject)."
+    },
+    {
+      "target": "property",
+      "type": "ITransition",
+      "name": "DurationMs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forward animation length in milliseconds, used by TransitionSequence to compute the overall show/hide duration."
+    },
+    {
+      "target": "method",
+      "type": "ITransition",
+      "name": null,
+      "method": "EnableGameObject",
+      "parameterTypes": [],
+      "summary": "Activates the transition\u0027s GameObject before its forward animation is played."
+    },
+    {
+      "target": "method",
+      "type": "ITransition",
+      "name": null,
+      "method": "DisableGameObject",
+      "parameterTypes": [],
+      "summary": "Deactivates the transition\u0027s GameObject once its reverse animation has finished."
+    },
+    {
+      "target": "method",
+      "type": "ITransition",
+      "name": null,
+      "method": "StartTransition",
+      "parameterTypes": [],
+      "summary": "Completes once the forward transition animation has finished."
+    },
+    {
+      "target": "method",
+      "type": "ITransition",
+      "name": null,
+      "method": "EndTransition",
+      "parameterTypes": [],
+      "summary": "Plays the reverse animation, completing when the transition has been undone."
+    }
+  ]
+}

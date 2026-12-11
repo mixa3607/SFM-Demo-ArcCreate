@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CompositeAction",
+      "name": "CompositeAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Groups several named actions into one action whose execution runs each child in order through the navigation service."
+    },
+    {
+      "target": "field",
+      "type": "CompositeAction",
+      "name": "actions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered child actions executed sequentially when this composite action runs."
+    },
+    {
+      "target": "method",
+      "type": "CompositeAction",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Delegates to the navigation service so child editor actions are awaited in sequence while other actions run directly."
+    }
+  ]
+}

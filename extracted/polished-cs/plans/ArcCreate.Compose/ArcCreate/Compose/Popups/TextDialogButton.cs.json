@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "TextDialogButton",
+      "method": "Setup",
+      "parameterTypes": [
+        "string",
+        "Action",
+        "Color",
+        "TextDialog"
+      ],
+      "old": "text",
+      "new": "label",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextDialogButton",
+      "name": "TextDialogButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button instantiated by TextDialog for each ButtonSetting; shows the setting\u0027s label, then invokes its callback and closes the owning dialog when clicked."
+    },
+    {
+      "target": "method",
+      "type": "TextDialogButton",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Runs the configured callback (if any) before closing the owning dialog, so callbacks may safely reference the dialog."
+    }
+  ]
+}

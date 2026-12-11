@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "INoteSkinProvider",
+      "name": "INoteSkinProvider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the sprite/texture and tint used to render each gameplay note element, implemented per gamemode skin and delegated to by NoteSkinOption."
+    },
+    {
+      "target": "method",
+      "type": "INoteSkinProvider",
+      "name": null,
+      "method": "GetTapSkin",
+      "parameterTypes": [
+        "Tap"
+      ],
+      "summary": "Returns the tap note\u0027s texture together with its color tint."
+    },
+    {
+      "target": "method",
+      "type": "INoteSkinProvider",
+      "name": null,
+      "method": "GetHoldSkin",
+      "parameterTypes": [
+        "Hold"
+      ],
+      "summary": "Returns the texture used for the hold note\u0027s body."
+    },
+    {
+      "target": "method",
+      "type": "INoteSkinProvider",
+      "name": null,
+      "method": "GetArcTapSkin",
+      "parameterTypes": [
+        "ArcTap"
+      ],
+      "summary": "Returns the texture used for arc tap indicators."
+    },
+    {
+      "target": "method",
+      "type": "INoteSkinProvider",
+      "name": null,
+      "method": "GetArcCapSprite",
+      "parameterTypes": [
+        "Arc"
+      ],
+      "summary": "Returns the sprite used for the arc\u0027s endpoint caps."
+    }
+  ]
+}

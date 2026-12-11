@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LastRunMacroTable",
+      "name": "LastRunMacroTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Table of recently run macros whose data is populated by \u003Csee cref=\u0022MacroPicker.SetLastRunMacro\u0022/\u003E."
+    }
+  ]
+}

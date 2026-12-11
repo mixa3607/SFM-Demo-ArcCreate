@@ -6,7 +6,7 @@
       "parameterTypes": [],
       "old": "num",
       "new": "sdkInt",
-      "line": 31
+      "line": 32
     }
   ],
   "comments": [
@@ -16,15 +16,31 @@
       "name": "Constants",
       "method": null,
       "parameterTypes": null,
-      "summary": "Global gameplay tuning constants plus a lazily cached Android SDK version code."
+      "summary": "Shared gameplay tuning constants and lazily cached Android API level for ArcCreate.Data."
+    },
+    {
+      "target": "field",
+      "type": "Constants",
+      "name": "GoodPenaltyMultipler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Score multiplier applied to notes judged Good rather than Perfect."
+    },
+    {
+      "target": "field",
+      "type": "Constants",
+      "name": "MaxScore",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on the achievable score for a chart."
     },
     {
       "target": "property",
       "type": "Constants",
       "name": "AndroidVersionCode",
       "method": null,
-      "parameterTypes": null,
-      "summary": "Reads android.os.Build$VERSION.SDK_INT on first access and caches it in androidVersionCode."
+      "parameterTypes": [],
+      "summary": "Reads android.os.Build.VERSION.SDK_INT once and caches it; returns -1 until first access."
     }
   ]
 }

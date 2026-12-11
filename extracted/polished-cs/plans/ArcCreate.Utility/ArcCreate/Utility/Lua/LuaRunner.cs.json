@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "LuaRunner",
+      "method": "ToBool",
+      "parameterTypes": [
+        "DynValue"
+      ],
+      "old": "text",
+      "new": "lowercaseString",
+      "line": 92
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaRunner",
+      "name": "LuaRunner",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Runs Lua scripts and registers the shared ArcCreate global helpers (xy, xyz, hsva, rgba, Convert, log, toNumber, toBool) exposed to every script."
+    },
+    {
+      "target": "method",
+      "type": "LuaRunner",
+      "name": null,
+      "method": "ToBool",
+      "parameterTypes": [
+        "DynValue"
+      ],
+      "summary": "Coerces a Lua value to bool, falling back to lowercased string parsing and returning false on failure."
+    }
+  ]
+}

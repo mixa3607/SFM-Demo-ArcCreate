@@ -1,0 +1,84 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IAudioControl",
+      "name": "IAudioControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playback and timing contract for chart audio, implemented by AudioService and consumed by gameplay and UI."
+    },
+    {
+      "target": "property",
+      "type": "IAudioControl",
+      "name": "AudioTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current audio position in milliseconds, treated as the live source of truth for chart time."
+    },
+    {
+      "target": "property",
+      "type": "IAudioControl",
+      "name": "ChartTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart time in milliseconds, derived from AudioTiming minus the configured chart and global audio offsets."
+    },
+    {
+      "target": "property",
+      "type": "IAudioControl",
+      "name": "IsPlayingAndNotStationary",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while audio is actually advancing or rendering; false during a stationary pre-start hold."
+    },
+    {
+      "target": "property",
+      "type": "IAudioControl",
+      "name": "IsRendering",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, timing is driven by render/practice playback rather than live audio position."
+    },
+    {
+      "target": "method",
+      "type": "IAudioControl",
+      "name": null,
+      "method": "SetResumeAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Sets the timing that subsequent Resume* calls start playback from."
+    },
+    {
+      "target": "method",
+      "type": "IAudioControl",
+      "name": null,
+      "method": "SetReturnOnPause",
+      "parameterTypes": [
+        "Boolean",
+        "Int32"
+      ],
+      "summary": "Configures whether pausing snaps timing back to the given return timing."
+    },
+    {
+      "target": "method",
+      "type": "IAudioControl",
+      "name": null,
+      "method": "SetAudioTimingSilent",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Updates timing, video position, and progress slider without starting audio or resetting judges."
+    },
+    {
+      "target": "method",
+      "type": "IAudioControl",
+      "name": null,
+      "method": "PrepareVideoPlayback",
+      "parameterTypes": [],
+      "summary": "Prepares the video player and completes once it is ready to play."
+    }
+  ]
+}

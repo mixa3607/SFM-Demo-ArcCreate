@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "RangeValuePair",
+      "method": "Equals",
+      "parameterTypes": [
+        "object"
+      ],
+      "old": "obj",
+      "new": "otherObject",
+      "line": 62
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RangeValuePair",
+      "name": "RangeValuePair",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Immutable value range [From, To] carrying a Value, used as the item type stored and ordered by RangeTreeNode and RangeTree."
+    },
+    {
+      "target": "method",
+      "type": "RangeValuePair",
+      "name": null,
+      "method": "Equals",
+      "parameterTypes": [
+        "object"
+      ],
+      "summary": "Returns false for instances of a different generic instantiation, otherwise delegates to the strongly typed Equals."
+    }
+  ]
+}

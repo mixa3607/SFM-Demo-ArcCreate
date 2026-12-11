@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "RangeTreeEnumerator",
+      "method": "MoveNext",
+      "parameterTypes": [],
+      "old": "item",
+      "new": "rangeEntry",
+      "line": 54
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RangeTreeEnumerator",
+      "name": "RangeTreeEnumerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Struct enumerator that yields, via a shared traversal stack, every value in a RangeTree whose range intersects the query interval [from, to]."
+    },
+    {
+      "target": "field",
+      "type": "RangeTreeEnumerator",
+      "name": "Stack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared depth-first traversal stack; because it is static, the enumerator is not thread-safe and only one enumeration should run at a time."
+    },
+    {
+      "target": "field",
+      "type": "RangeTreeEnumerator",
+      "name": "from",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inclusive lower bound of the query interval against which ranges are tested."
+    },
+    {
+      "target": "field",
+      "type": "RangeTreeEnumerator",
+      "name": "to",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inclusive upper bound of the query interval against which ranges are tested."
+    }
+  ]
+}

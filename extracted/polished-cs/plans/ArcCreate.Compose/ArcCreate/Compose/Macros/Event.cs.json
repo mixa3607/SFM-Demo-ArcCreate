@@ -1,0 +1,110 @@
+{
+  "renames": [
+    {
+      "type": "Event",
+      "method": "Scenecontrol",
+      "parameterTypes": [
+        "int",
+        "string",
+        "int",
+        "DynValue[]"
+      ],
+      "old": "arg",
+      "new": "argValue",
+      "line": 163
+    },
+    {
+      "type": "Event",
+      "method": "CreateTimingGroup",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "e",
+      "new": "chartError",
+      "line": 189
+    },
+    {
+      "type": "Event",
+      "method": "GetCurrentSelection",
+      "parameterTypes": [
+        "EventSelectionConstraint"
+      ],
+      "old": "e",
+      "new": "luaEvent",
+      "line": 336
+    },
+    {
+      "type": "Event",
+      "method": "SetSelection",
+      "parameterTypes": [
+        "Table"
+      ],
+      "old": "list",
+      "new": "selectedNotes",
+      "line": 357
+    },
+    {
+      "type": "Event",
+      "method": "Query",
+      "parameterTypes": [
+        "EventSelectionConstraint"
+      ],
+      "old": "e",
+      "new": "luaEvent",
+      "line": 387
+    },
+    {
+      "type": "Event",
+      "method": "ConvertAll",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 441
+    },
+    {
+      "type": "Event",
+      "method": "ConvertAll",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 441
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Event",
+      "name": "Event",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing macro API that constructs chart event data and queries or selects events, grouping results by event type key."
+    },
+    {
+      "target": "method",
+      "type": "Event",
+      "name": null,
+      "method": "Scenecontrol",
+      "parameterTypes": [
+        "int",
+        "string",
+        "int",
+        "DynValue[]"
+      ],
+      "summary": "Builds a scenecontrol event, coercing each Lua argument to a string unless it reads as a non-zero number, in which case it becomes a float."
+    },
+    {
+      "target": "method",
+      "type": "Event",
+      "name": null,
+      "method": "ConvertAll",
+      "parameterTypes": [
+        "IEnumerable\u003CArcEvent\u003E"
+      ],
+      "summary": "Converts chart events into Lua wrappers bucketed under fixed keys \u0022tap\u0022, \u0022hold\u0022, \u0022arc\u0022, \u0022arctap\u0022, \u0022timing\u0022, \u0022camera\u0022 and \u0022scenecontrol\u0022, reusing one LuaArc per arc."
+    }
+  ]
+}

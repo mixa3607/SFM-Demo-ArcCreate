@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurrentScoreChannel",
+      "name": "CurrentScoreChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stateless scenecontrol value channel exposed as Context.CurrentScore that reads the live score from the score service."
+    },
+    {
+      "target": "method",
+      "type": "CurrentScoreChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Ignores the requested timing and returns the current score, since this channel reflects live gameplay state."
+    }
+  ]
+}

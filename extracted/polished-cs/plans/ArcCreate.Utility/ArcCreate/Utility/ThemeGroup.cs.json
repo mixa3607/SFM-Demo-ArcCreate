@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ThemeGroup",
+      "name": "ThemeGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset that resolves the active Theme (with an optional override), persists the selection in PlayerPrefs, and broadcasts changes to themed components."
+    },
+    {
+      "target": "field",
+      "type": "ThemeGroup",
+      "name": "playerPrefKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key under which the selected theme\u0027s enum value is stored."
+    },
+    {
+      "target": "field",
+      "type": "ThemeGroup",
+      "name": "defaultTheme",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Theme reported by LastSelectedTheme when no selection has been saved yet."
+    },
+    {
+      "target": "field",
+      "type": "ThemeGroup",
+      "name": "overrideValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Temporary theme override that takes precedence over the user-selected value while it has a value."
+    },
+    {
+      "target": "property",
+      "type": "ThemeGroup",
+      "name": "OverrideValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sets or clears the temporary override theme and re-broadcasts the effective selection."
+    },
+    {
+      "target": "property",
+      "type": "ThemeGroup",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Effective theme: the override when present, otherwise the user-selected value."
+    },
+    {
+      "target": "property",
+      "type": "ThemeGroup",
+      "name": "LastSelectedTheme",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Theme restored from PlayerPrefs, falling back to defaultTheme when nothing is stored."
+    },
+    {
+      "target": "property",
+      "type": "ThemeGroup",
+      "name": "OnValueChange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raised with the new theme whenever the effective selection changes; consumed by ThemedComponent."
+    },
+    {
+      "target": "method",
+      "type": "ThemeGroup",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Broadcasts the effective theme via OnValueChange and persists it to PlayerPrefs."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IInputFeedbackService",
+      "name": "IInputFeedbackService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposes per-frame and per-hit visual feedback for player input, implemented by InputFeedbackService and consumed by the gameplay services."
+    },
+    {
+      "target": "method",
+      "type": "IInputFeedbackService",
+      "name": null,
+      "method": "UpdateInputFeedback",
+      "parameterTypes": [],
+      "summary": "Drives the feedback visuals each frame: fades active lane flashes and recycles pooled floatline effects."
+    },
+    {
+      "target": "method",
+      "type": "IInputFeedbackService",
+      "name": null,
+      "method": "LaneFeedback",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Flashes the feedback sprite for the given lane at its world X position; lanes outside the playable range are ignored."
+    },
+    {
+      "target": "method",
+      "type": "IInputFeedbackService",
+      "name": null,
+      "method": "FloatlineFeedback",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Spawns a pooled floatline glow at the given vertical Y (clamped to the sky input height), skipping values below the minimum feedback threshold."
+    }
+  ]
+}

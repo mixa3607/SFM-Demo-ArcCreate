@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DoubleClickPauseHandler",
+      "name": "DoubleClickPauseHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause button handler that fires the parent PauseButton\u0027s OnActivation event when two releases occur within maxDuration."
+    },
+    {
+      "target": "field",
+      "type": "DoubleClickPauseHandler",
+      "name": "parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pause button whose OnActivation event is invoked once a double click is detected."
+    },
+    {
+      "target": "field",
+      "type": "DoubleClickPauseHandler",
+      "name": "maxDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum interval in seconds between two releases for them to count as a double click."
+    },
+    {
+      "target": "field",
+      "type": "DoubleClickPauseHandler",
+      "name": "lastClickAt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Time of the previous release, reset to float.MinValue once a double click has fired."
+    },
+    {
+      "target": "method",
+      "type": "DoubleClickPauseHandler",
+      "name": null,
+      "method": "OnClick",
+      "parameterTypes": [],
+      "summary": "Ignores press events; double-click timing is measured only on release."
+    }
+  ]
+}

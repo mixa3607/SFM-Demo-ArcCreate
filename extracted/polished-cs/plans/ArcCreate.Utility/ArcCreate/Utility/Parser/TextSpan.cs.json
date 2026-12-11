@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextSpan",
+      "name": "TextSpan",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs a parsed value with the start position and length of the source text it was read from."
+    },
+    {
+      "target": "field",
+      "type": "TextSpan",
+      "name": "StartPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Zero-based index in the source string where the parsed token begins."
+    },
+    {
+      "target": "field",
+      "type": "TextSpan",
+      "name": "Length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of characters consumed from the source string for this token."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IArcJudgementReceiver",
+      "name": "IArcJudgementReceiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Callback implemented by chart objects (e.g. Arc) that receive the outcome of a scheduled ArcJudgementRequest."
+    },
+    {
+      "target": "method",
+      "type": "IArcJudgementReceiver",
+      "name": null,
+      "method": "ProcessArcJudgement",
+      "parameterTypes": [
+        "bool",
+        "bool",
+        "GroupProperties"
+      ],
+      "summary": "Invoked when a requested judgement fires: isExpired marks a miss/late window, isJudgement grants hit effects and score, and properties supplies the timing group\u0027s judgement mapping and offsets."
+    }
+  ]
+}

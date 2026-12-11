@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "Database",
+      "method": "Initialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "databasePath",
+      "line": 26
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Database",
+      "name": "Database",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static accessor for the single UltraLiteDatabase backing ArcCreate persistent storage."
+    },
+    {
+      "target": "property",
+      "type": "Database",
+      "name": "Current",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The open database instance, created lazily by Initialize and cleared by Dispose."
+    },
+    {
+      "target": "method",
+      "type": "Database",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Registers the Color/HTML BSON serializer and opens the database at the supplied path, or FileStatics.DatabasePath when null."
+    }
+  ]
+}

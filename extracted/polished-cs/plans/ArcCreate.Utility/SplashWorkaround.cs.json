@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SplashWorkaround",
+      "name": "SplashWorkaround",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preserved static hook that suppresses the Unity splash screen during early runtime initialization without blocking the main thread."
+    },
+    {
+      "target": "method",
+      "type": "SplashWorkaround",
+      "name": null,
+      "method": "BeforeSplashScreen",
+      "parameterTypes": [],
+      "summary": "Runs before the splash screen is displayed and, when no Pro license is present, offloads StopSplashScreen to a thread-pool task."
+    },
+    {
+      "target": "method",
+      "type": "SplashWorkaround",
+      "name": null,
+      "method": "StopSplashScreen",
+      "parameterTypes": [],
+      "summary": "Immediately terminates the splash screen so the first scene can take over rendering."
+    }
+  ]
+}

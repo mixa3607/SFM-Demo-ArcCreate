@@ -7,7 +7,7 @@
       "name": "Timestamp",
       "method": null,
       "parameterTypes": null,
-      "summary": "A timing/message entry persisted in EditorProjectSettings.Timestamps, keyed per package name."
+      "summary": "A single saved project snapshot entry pairing a timing value with a descriptive message, grouped by project in EditorProjectSettings.Timestamps."
     }
   ]
 }

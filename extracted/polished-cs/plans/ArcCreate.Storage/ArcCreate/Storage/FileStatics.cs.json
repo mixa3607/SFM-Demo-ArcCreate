@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileStatics",
+      "name": "FileStatics",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central catalog of file/folder names and resolved persistent, streaming-asset, and temporary paths used by the storage layer."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "EditorDatabase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LiteDB filename kept at the persistentDataPath root for editor use rather than under the Persistent folder."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "FileStorageLegacy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Legacy asset storage folder name that FileStorage.MigrateToNewStorage moves into FileStorage."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "FileStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Folder name under RootPath where imported asset files are stored."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "Level",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Import type discriminator for level entries in a package\u0027s index.yml."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "Pack",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Import type discriminator for pack entries in a package\u0027s index.yml."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "DefaultPackagePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Streaming-assets path of the bundled default.arcpkg imported on first launch."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "TempImportPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TempPath/import, where archive entries are extracted before being moved into storage."
+    },
+    {
+      "target": "field",
+      "type": "FileStatics",
+      "name": "CheckImportPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "persistentDataPath/Import, polled at startup for .arcpkg files dropped by external tools."
+    }
+  ]
+}

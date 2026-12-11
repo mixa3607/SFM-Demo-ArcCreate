@@ -1,0 +1,96 @@
+{
+  "renames": [
+    {
+      "type": "PlayHistory",
+      "method": "AddPlay",
+      "parameterTypes": [
+        "PlayResult"
+      ],
+      "old": "a",
+      "new": "play1",
+      "line": 96
+    },
+    {
+      "type": "PlayHistory",
+      "method": "AddPlay",
+      "parameterTypes": [
+        "PlayResult"
+      ],
+      "old": "b",
+      "new": "play2",
+      "line": 96
+    },
+    {
+      "type": "PlayHistory",
+      "method": "AddPlay",
+      "parameterTypes": [
+        "PlayResult"
+      ],
+      "old": "a",
+      "new": "play1",
+      "line": 99
+    },
+    {
+      "type": "PlayHistory",
+      "method": "AddPlay",
+      "parameterTypes": [
+        "PlayResult"
+      ],
+      "old": "b",
+      "new": "play2",
+      "line": 99
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayHistory",
+      "name": "PlayHistory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-level/chart play record persisted in LiteDB, caching recent plays, top scores, and best result; retrieved via GetHistoryForChart and updated by StorageData.OnPlayComplete."
+    },
+    {
+      "target": "property",
+      "type": "PlayHistory",
+      "name": "BestScorePlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Play with the highest score, used as the previous best score shown on the result screen."
+    },
+    {
+      "target": "property",
+      "type": "PlayHistory",
+      "name": "BestResultPlay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Play with the highest-priority clear result (e.g. full recall over clear), independent of score."
+    },
+    {
+      "target": "method",
+      "type": "PlayHistory",
+      "name": null,
+      "method": "AddPlay",
+      "parameterTypes": [
+        "PlayResult"
+      ],
+      "summary": "Appends a play, re-sorts recent-by-date and top-by-score lists, trims them to their caps, and updates best score/result plus the play count."
+    },
+    {
+      "target": "method",
+      "type": "PlayHistory",
+      "name": null,
+      "method": "Delete",
+      "parameterTypes": [],
+      "summary": "Removes this record from the database and the in-memory cache lookup."
+    },
+    {
+      "target": "method",
+      "type": "PlayHistory",
+      "name": null,
+      "method": "Save",
+      "parameterTypes": [],
+      "summary": "Upserts this record into the database and registers/refreshes it in the cache."
+    }
+  ]
+}

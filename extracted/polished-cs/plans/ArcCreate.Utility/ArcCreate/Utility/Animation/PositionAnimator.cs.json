@@ -1,0 +1,78 @@
+{
+  "renames": [
+    {
+      "type": "PositionAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "moveTween",
+      "line": 35
+    },
+    {
+      "type": "PositionAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 36
+    },
+    {
+      "type": "PositionAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "moveTween",
+      "line": 44
+    },
+    {
+      "type": "PositionAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 45
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PositionAnimator",
+      "name": "PositionAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slides a RectTransform between its registered default position and an offset by animationMoveVector, driving the show/hide tween contract of ScriptedAnimatorComponent."
+    },
+    {
+      "target": "field",
+      "type": "PositionAnimator",
+      "name": "animationMoveVector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Offset from defaultPosition that the RectTransform is hidden at; also subtracted to compute the show tween\u0027s start position."
+    },
+    {
+      "target": "field",
+      "type": "PositionAnimator",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds to wait after the show/hide tween is created before it starts playing."
+    },
+    {
+      "target": "field",
+      "type": "PositionAnimator",
+      "name": "animationEase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Easing curve applied to the anchored-position tween."
+    },
+    {
+      "target": "field",
+      "type": "PositionAnimator",
+      "name": "defaultPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Anchored position captured by RegisterDefaultValues and treated as the fully shown position."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PracticeTimingControl",
+      "name": "PracticeTimingControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the practice-mode back/forward buttons and seeks audio by a playback-speed-scaled step, clamping to the track length."
+    },
+    {
+      "target": "field",
+      "type": "PracticeTimingControl",
+      "name": "gameplayData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies PlaybackSpeed, which scales the seek step so faster playback jumps proportionally further."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimingControl",
+      "name": null,
+      "method": "JumpBack",
+      "parameterTypes": [],
+      "summary": "Seeks back by 5000 ms times the playback speed, clamps the target to [0, audio length], then resumes playback after a 200 ms delay."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimingControl",
+      "name": null,
+      "method": "JumpForward",
+      "parameterTypes": [],
+      "summary": "Seeks forward by 5000 ms times the playback speed, clamps the target to [0, audio length], then resumes playback after a 200 ms delay."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimingControl",
+      "name": null,
+      "method": "JumpDuration",
+      "parameterTypes": [
+        "Single"
+      ],
+      "summary": "Converts a playback speed multiplier into a seek step of 5000 ms per unit, rounded to the nearest millisecond."
+    }
+  ]
+}

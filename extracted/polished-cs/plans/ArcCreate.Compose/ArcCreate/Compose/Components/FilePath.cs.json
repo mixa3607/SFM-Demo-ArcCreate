@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "FilePath",
+      "method": "AddNumberIdentifierToPath",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "num",
+      "new": "identifier",
+      "line": 93
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FilePath",
+      "name": "FilePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves a selected file into either a project-local path (copied when outside the project folder) or a global absolute path, exposing both the full and display-shortened forms."
+    },
+    {
+      "target": "property",
+      "type": "FilePath",
+      "name": "ShortenedPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path shown to the user: relative to the project directory for local files, otherwise the bare file name or absolute path."
+    },
+    {
+      "target": "property",
+      "type": "FilePath",
+      "name": "LocalToDirectory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Project directory the path was made local to, or null for globally selected files."
+    },
+    {
+      "target": "property",
+      "type": "FilePath",
+      "name": "ShouldCopy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the source file lies outside the project directory and must be copied in before use."
+    },
+    {
+      "target": "method",
+      "type": "FilePath",
+      "name": null,
+      "method": "RenameUntilNoOverwrite",
+      "parameterTypes": [],
+      "summary": "Appends an incrementing \u0022 (n)\u0022 suffix to the file name until neither the full nor shortened path collides with an existing file."
+    }
+  ]
+}

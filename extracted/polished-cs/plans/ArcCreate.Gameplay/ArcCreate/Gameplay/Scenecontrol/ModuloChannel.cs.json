@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "ModuloChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "dividend",
+      "line": 19
+    },
+    {
+      "type": "ModuloChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "divisor",
+      "line": 19
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ModuloChannel",
+      "name": "ModuloChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol channel evaluating the modulo of two child channels (dividend % divisor); produced by the ValueChannel % operator."
+    }
+  ]
+}

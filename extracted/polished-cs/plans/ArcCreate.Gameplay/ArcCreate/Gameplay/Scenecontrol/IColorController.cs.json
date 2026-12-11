@@ -1,0 +1,95 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IColorController",
+      "name": "IColorController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color module consumed by Controller.UpdateController, which samples these channels each timing frame when EnableColorModule is enabled."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "EnableColorModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gates per-frame color evaluation; false leaves the controller using its default color unchanged."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorR",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute red channel in the 0-255 range, converted along with G/B/A before the HSV offsets are applied."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorG",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute green channel in the 0-255 range, converted along with R/B/A before the HSV offsets are applied."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorB",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute blue channel in the 0-255 range, converted along with R/G/A before the HSV offsets are applied."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorH",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hue offset in degrees, added to the base color\u0027s hue modulo 360."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorS",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Additive saturation offset applied to the base color\u0027s saturation, then clamped to 0-1."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorV",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Additive value/brightness offset applied to the base color\u0027s value, then clamped to 0-1."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "ColorA",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute alpha channel in the 0-255 range."
+    },
+    {
+      "target": "property",
+      "type": "IColorController",
+      "name": "DefaultColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base color that the R/G/B/A channels are initialized from and that HSV offsets are applied to; also restored on reset."
+    },
+    {
+      "target": "method",
+      "type": "IColorController",
+      "name": null,
+      "method": "UpdateColor",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Applies the evaluated color to the underlying sprite, text, or renderer."
+    }
+  ]
+}

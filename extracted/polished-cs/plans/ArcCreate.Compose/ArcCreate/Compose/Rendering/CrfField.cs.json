@@ -1,0 +1,78 @@
+{
+  "renames": [
+    {
+      "type": "CrfField",
+      "method": "OnEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s",
+      "new": "inputText",
+      "line": 156
+    },
+    {
+      "type": "CrfField",
+      "method": "OnEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "parsedValue",
+      "line": 158
+    },
+    {
+      "type": "CrfField",
+      "method": "DisableInputField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s",
+      "new": "inputText",
+      "line": 169
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CrfField",
+      "name": "CrfField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drag/click widget for selecting the video render CRF quality (0-51), reporting changes to VideoRenderService via OnValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "CrfField",
+      "name": "ClickDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum pointer-down duration, in seconds, that still counts as a click and opens the text input instead of dragging."
+    },
+    {
+      "target": "field",
+      "type": "CrfField",
+      "name": "DefaultValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "CRF value with the neutral \u0022Default\u0022 label; also the initial value before any settings are applied."
+    },
+    {
+      "target": "method",
+      "type": "CrfField",
+      "name": null,
+      "method": "UpdateUI",
+      "parameterTypes": [],
+      "summary": "Refreshes the fill bar and maps the CRF value into a localized quality label band (Lossless/Default/VeryLow/Low/Medium/High)."
+    },
+    {
+      "target": "method",
+      "type": "CrfField",
+      "name": null,
+      "method": "OnEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the submitted text as a CRF value, clamps it to the min/max range, and then hides the input field."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawEventType",
+      "name": "RawEventType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Discriminator identifying which Aff chart construct a parsed line or event represents; produced by AffChartReader and consumed by AffChartFileWriter."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "Header",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key/value line in the chart header section, before the terminating \u0022-\u0022 line."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "Unknown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback for lines that match no supported event grammar."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "SceneControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "\u0022scenecontrol(...)\u0022 scripted scene command with optional typed arguments."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "TimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Opening \u0022timinggroup(...) { ... }\u0022 block whose settings apply to the enclosed events."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "TimingGroupEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Closing \u0022};\u0022 line that ends the current timing group block."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "Include",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "\u0022include(path)\u0022 directive that merges another chart file into this one."
+    },
+    {
+      "target": "field",
+      "type": "RawEventType",
+      "name": "Fragment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "\u0022fragment(timing, path)\u0022 directive that inlines a chart fragment at the given timing."
+    }
+  ]
+}

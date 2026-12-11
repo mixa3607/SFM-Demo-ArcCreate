@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "field",
+      "type": "GlowingSpriteController",
+      "name": "glowingSprite",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Glow-aware sprite wrapper that receives color updates instead of the base SpriteRenderer, so its alpha is composited by GlowingSprite.ApplyGlow."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteGroupController",
+      "name": "NoteGroupController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene controller bound to a single TimingGroup that applies its evaluated position, color, note-group and drop-rate channels to that group\u0027s properties each frame."
+    },
+    {
+      "target": "property",
+      "type": "NoteGroupController",
+      "name": "TimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart timing group whose GroupProperties receive the evaluated controller values; owned by the scene hierarchy."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroupController",
+      "name": null,
+      "method": "UpdateColor",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Writes the fully resolved color into the timing group\u0027s GroupProperties.Color."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroupController",
+      "name": null,
+      "method": "UpdateNoteGroup",
+      "parameterTypes": [
+        "Quaternion",
+        "Vector3",
+        "Vector2",
+        "Vector2",
+        "Vector3"
+      ],
+      "summary": "Stores individual rotation/scale plus scroll angle and judge size/offset channels into GroupProperties for per-note rendering."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroupController",
+      "name": null,
+      "method": "UpdateDropRate",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Sets GroupProperties.DropRateSC only while the drop-rate module is enabled."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroupController",
+      "name": null,
+      "method": "UpdatePosition",
+      "parameterTypes": [
+        "Vector3",
+        "Quaternion",
+        "Vector3"
+      ],
+      "summary": "Applies translation/rotation/scale to this transform and publishes the resulting local-to-world matrix as GroupProperties.GroupMatrix."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroupController",
+      "name": null,
+      "method": "SetActive",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles the controller\u0027s GameObject and mirrors its effective active state into GroupProperties.Visible so group notes hide with it."
+    }
+  ]
+}

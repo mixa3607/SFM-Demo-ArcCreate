@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FloatSetting",
+      "name": "FloatSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Float preference backed by PlayerPrefs that clamps writes to a configured range and broadcasts the stored value via OnValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "FloatSetting",
+      "name": "settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key used to persist the value across sessions."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "renames": [
+    {
+      "type": "FieldConstraint",
+      "method": "GetConstraintDescription",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "description",
+      "line": 116
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FieldConstraint",
+      "name": "FieldConstraint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fluent, Lua-exposed constraint builder used by DialogField and TextMacroField to validate text input."
+    }
+  ]
+}

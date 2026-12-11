@@ -1,0 +1,53 @@
+{
+  "renames": [
+    {
+      "type": "RawTimingGroup",
+      "method": "Parse",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "flag",
+      "new": "propertyKey",
+      "line": 169
+    },
+    {
+      "type": "RawTimingGroup",
+      "method": "GetPropertyStrings",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "list",
+      "new": "propertyStrings",
+      "line": 285
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawTimingGroup",
+      "name": "RawTimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parsed timing group definition holding per-group rendering flags, judgement remaps, and judgement display settings from a chart file."
+    },
+    {
+      "target": "property",
+      "type": "RawTimingGroup",
+      "name": "JudgementMaps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each source judgement window to the judgement it is remapped to within this timing group."
+    },
+    {
+      "target": "method",
+      "type": "RawTimingGroup",
+      "name": null,
+      "method": "GetPropertyStrings",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Serializes non-default settings into AFF-style property tokens, optionally including the group name; returns an empty list for a default group."
+    }
+  ]
+}

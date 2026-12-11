@@ -1,0 +1,237 @@
+{
+  "renames": [
+    {
+      "type": "KeybindUtils",
+      "method": "TryGetKeyCode",
+      "parameterTypes": [
+        "string",
+        "KeyCode"
+      ],
+      "old": "key2",
+      "new": "lowerAlias",
+      "line": 775
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag",
+      "new": "tildeAdded",
+      "line": 928
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag2",
+      "new": "exclamationAdded",
+      "line": 929
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag3",
+      "new": "atSignAdded",
+      "line": 930
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag4",
+      "new": "hashAdded",
+      "line": 931
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag5",
+      "new": "dollarAdded",
+      "line": 932
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag6",
+      "new": "percentAdded",
+      "line": 933
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag7",
+      "new": "caretAdded",
+      "line": 934
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag8",
+      "new": "ampersandAdded",
+      "line": 935
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag9",
+      "new": "asteriskAdded",
+      "line": 936
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag10",
+      "new": "leftParenAdded",
+      "line": 937
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag11",
+      "new": "rightParenAdded",
+      "line": 938
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag12",
+      "new": "underscoreAdded",
+      "line": 939
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag13",
+      "new": "plusAdded",
+      "line": 940
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag14",
+      "new": "leftBraceAdded",
+      "line": 941
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag15",
+      "new": "rightBraceAdded",
+      "line": 942
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag16",
+      "new": "pipeAdded",
+      "line": 943
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag17",
+      "new": "colonAdded",
+      "line": 944
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag18",
+      "new": "doubleQuoteAdded",
+      "line": 945
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag19",
+      "new": "lessThanAdded",
+      "line": 946
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag20",
+      "new": "greaterThanAdded",
+      "line": 947
+    },
+    {
+      "type": "KeybindUtils",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "flag21",
+      "new": "questionMarkAdded",
+      "line": 948
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindUtils",
+      "name": "KeybindUtils",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static utility that resolves key aliases and parses keystrokes for navigation keybinds, owning the alias tables consumed by NavigationService and KeystrokeDisplay."
+    },
+    {
+      "target": "field",
+      "type": "KeybindUtils",
+      "name": "KeyboardAlias",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps lowercase key aliases and shifted symbols to Unity KeyCodes used during keybind parsing."
+    },
+    {
+      "target": "field",
+      "type": "KeybindUtils",
+      "name": "IsShiftedKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Symbols that require an implicit Shift modifier when parsed from a single-character keybind token."
+    },
+    {
+      "target": "field",
+      "type": "KeybindUtils",
+      "name": "KeyToString",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reverse lookup producing display labels (e.g. \u0022LShift\u0022, \u0022Numpad 1\u0022) for KeyCodes shown to the user."
+    },
+    {
+      "target": "field",
+      "type": "KeybindUtils",
+      "name": "ModMap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Letter modifiers (c/s/a) accepted inside \u003C...\u003E keystrokes, mapped to their left-side modifier keys."
+    },
+    {
+      "target": "method",
+      "type": "KeybindUtils",
+      "name": null,
+      "method": "TryParseKeystroke",
+      "parameterTypes": [
+        "string",
+        "Keystroke",
+        "string"
+      ],
+      "summary": "Parses a single keystroke token, honoring h (hold) and u (release) modifiers and rejecting duplicate modifiers."
+    }
+  ]
+}

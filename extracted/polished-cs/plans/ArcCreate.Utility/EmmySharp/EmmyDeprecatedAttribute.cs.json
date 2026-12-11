@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyDeprecatedAttribute",
+      "name": "EmmyDeprecatedAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a member as deprecated; EmmySharpBuilder emits its DeprecationNotice as an \u0027---@deprecated\u0027 line in the generated EmmyLua stubs."
+    }
+  ]
+}

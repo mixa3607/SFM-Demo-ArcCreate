@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "LuaArithmetic",
+      "method": "SetupForBaseType",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "operatorMembers",
+      "line": 17
+    },
+    {
+      "type": "LuaArithmetic",
+      "method": "SetupForBaseType",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "subtype",
+      "line": 25
+    },
+    {
+      "type": "LuaArithmetic",
+      "method": "SetupForBaseType",
+      "parameterTypes": [],
+      "old": "item",
+      "new": "operatorMember",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaArithmetic",
+      "name": "LuaArithmetic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposes MoonSharp user-data registration for a base type and propagates its operator overloads to all subclasses."
+    },
+    {
+      "target": "method",
+      "type": "LuaArithmetic",
+      "name": null,
+      "method": "SetupForBaseType",
+      "parameterTypes": [],
+      "summary": "Registers T for Lua interop, then copies T\u0027s operator overload members onto every registered subclass descriptor so arithmetic works on derived types."
+    }
+  ]
+}

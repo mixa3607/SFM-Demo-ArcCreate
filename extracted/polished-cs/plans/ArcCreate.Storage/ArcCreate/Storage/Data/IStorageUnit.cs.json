@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IStorageUnit",
+      "name": "IStorageUnit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for an imported asset record persisted in the UltraLiteDB storage, implemented by StorageUnit\u003CT\u003E and consumed by FileImportManager during package import."
+    },
+    {
+      "target": "property",
+      "type": "IStorageUnit",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset category (e.g. \u0022level\u0022, \u0022pack\u0022, \u0022character\u0022) used as the storage subdirectory name and for import dispatch."
+    },
+    {
+      "target": "property",
+      "type": "IStorageUnit",
+      "name": "IsDefaultAsset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when this unit was imported from the bundled default package rather than a user package."
+    },
+    {
+      "target": "property",
+      "type": "IStorageUnit",
+      "name": "Identifier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unique in-package identifier used to detect conflicting imports."
+    },
+    {
+      "target": "method",
+      "type": "IStorageUnit",
+      "name": null,
+      "method": "GetConflictingIdentifier",
+      "parameterTypes": [],
+      "summary": "Returns the already-stored unit sharing this unit\u0027s Identifier, or null when the identifier is free."
+    },
+    {
+      "target": "method",
+      "type": "IStorageUnit",
+      "name": null,
+      "method": "ValidateSelf",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Checks that the unit\u0027s fields are importable; returns false and populates reason when the package entry should be skipped."
+    },
+    {
+      "target": "method",
+      "type": "IStorageUnit",
+      "name": null,
+      "method": "GetParentDirectory",
+      "parameterTypes": [],
+      "summary": "Returns the per-asset directory FileStoragePath/Type/Identifier where its files are stored."
+    },
+    {
+      "target": "method",
+      "type": "IStorageUnit",
+      "name": null,
+      "method": "GetRealPath",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Resolves a package-relative path against GetParentDirectory, returning None when the file does not exist."
+    }
+  ]
+}

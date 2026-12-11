@@ -1,0 +1,72 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LongNoteGroup",
+      "name": "LongNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generic group of long notes (holds/arcs) that indexes notes by both timing and floor-position ranges so overlap queries stay cheap."
+    },
+    {
+      "target": "field",
+      "type": "LongNoteGroup",
+      "name": "timingTree",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Range tree keyed by [Timing, EndTiming], used for judgement, combo, and timing-overlap lookups."
+    },
+    {
+      "target": "field",
+      "type": "LongNoteGroup",
+      "name": "floorPositionTree",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Range tree keyed by the min/max floor position of each long note, used to cull notes outside the render window."
+    },
+    {
+      "target": "field",
+      "type": "LongNoteGroup",
+      "name": "lastRenderingNotes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Notes collected by the most recent UpdateRender call; exposed via GetRenderingNotes to the renderer."
+    },
+    {
+      "target": "method",
+      "type": "LongNoteGroup",
+      "name": null,
+      "method": "UpdateJudgement",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Judges notes whose timing range overlaps [timing - 120, timing \u002B 240], the grace window covering long-note tails."
+    },
+    {
+      "target": "method",
+      "type": "LongNoteGroup",
+      "name": null,
+      "method": "UpdateRender",
+      "parameterTypes": [
+        "int",
+        "double",
+        "GroupProperties"
+      ],
+      "summary": "Refills lastRenderingNotes from notes whose floor position overlaps the visible Z range of -100..53.5, widened by the current camera offset."
+    },
+    {
+      "target": "method",
+      "type": "LongNoteGroup",
+      "name": null,
+      "method": "FindByEndTiming",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Yields notes whose EndTiming falls within [from, to]; complements FindByTiming which filters on start Timing."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EnwidenLanesType",
+      "name": "EnwidenLanesType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in \u0022enwidenlanes\u0022 scenecontrol that widens (or restores) the playfield lanes by keyframing a lane-widening factor over time."
+    },
+    {
+      "target": "field",
+      "type": "EnwidenLanesType",
+      "name": "setup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the one-time SetupData channel wiring has already been applied; guarded so track/beatline bindings happen once per instance."
+    },
+    {
+      "target": "field",
+      "type": "EnwidenLanesType",
+      "name": "enwidenLaneFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keyframed 0..1 factor driving lane widening; 0 keeps normal lanes, 1 fully widens them."
+    },
+    {
+      "target": "method",
+      "type": "EnwidenLanesType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Reads the \u0022duration\u0022 and \u0022toggle\u0022 arguments and keyframes the lane-widening factor to the toggled value after that duration."
+    },
+    {
+      "target": "method",
+      "type": "EnwidenLanesType",
+      "name": null,
+      "method": "SetupData",
+      "parameterTypes": [],
+      "summary": "Binds the lane-widening factor into track sprites, lane edge alphas and beatline scale so later factor keyframes drive the widening effect."
+    }
+  ]
+}

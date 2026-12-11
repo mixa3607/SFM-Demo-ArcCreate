@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GameplayData",
+      "name": "GameplayData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared ScriptableObject holding the current chart/skin state and gameplay events, mutated by loaders and dispatched through the internal Notify* methods."
+    },
+    {
+      "target": "field",
+      "type": "GameplayData",
+      "name": "isUsingDefaultBackground",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while Background falls back to the skin\u0027s default, so a loaded texture is only destroyed when it was not the shared default."
+    },
+    {
+      "target": "field",
+      "type": "GameplayData",
+      "name": "isUsingDefaultJacket",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while Jacket falls back to defaultJacket, so a loaded texture is only destroyed when it was not the shared default."
+    },
+    {
+      "target": "method",
+      "type": "GameplayData",
+      "name": null,
+      "method": "NotifyUpdate",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Forwards the current chart timing in milliseconds to OnGameplayUpdate; called every frame by GameplayManager.Update."
+    },
+    {
+      "target": "method",
+      "type": "GameplayData",
+      "name": null,
+      "method": "NotifySkinValuesChange",
+      "parameterTypes": [],
+      "summary": "Re-resolves the default background from the active skin and raises OnSkinValuesChange so skin-driven views refresh."
+    }
+  ]
+}

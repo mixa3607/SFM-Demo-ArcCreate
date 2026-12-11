@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawArcTap",
+      "name": "RawArcTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single arctap note embedded inside a RawArc, carrying its timing and optional width multiplier."
+    },
+    {
+      "target": "property",
+      "type": "RawArcTap",
+      "name": "Width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-tap visual width multiplier parsed from the optional second [arctap(...)] argument; defaults to 1."
+    }
+  ]
+}

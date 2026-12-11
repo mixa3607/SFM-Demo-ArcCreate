@@ -1,0 +1,90 @@
+{
+  "renames": [
+    {
+      "type": "ClampChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "value",
+      "line": 21
+    },
+    {
+      "type": "ClampChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "lowerBound",
+      "line": 21
+    },
+    {
+      "type": "ClampChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "c",
+      "new": "upperBound",
+      "line": 21
+    },
+    {
+      "type": "ClampChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 38
+    },
+    {
+      "type": "ClampChannel",
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "value",
+      "line": 47
+    },
+    {
+      "type": "ClampChannel",
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num2",
+      "new": "lowerBound",
+      "line": 48
+    },
+    {
+      "type": "ClampChannel",
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num3",
+      "new": "upperBound",
+      "line": 49
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ClampChannel",
+      "name": "ClampChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel that clamps channel a into the range bounded below by b and above by c, with the lower bound taking priority."
+    }
+  ]
+}

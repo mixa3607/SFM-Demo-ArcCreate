@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroBuilder",
+      "name": "MacroBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fluent Lua-facing builder that accumulates a macro node\u0027s settings and registers it into MacroLuaEnvironment when Add() is called."
+    },
+    {
+      "target": "field",
+      "type": "MacroBuilder",
+      "name": "id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unique node id, also used as the lookup key in MacroLuaEnvironment and as the default display name."
+    },
+    {
+      "target": "field",
+      "type": "MacroBuilder",
+      "name": "parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Id of the parent node, or null when the node is added at the macro tree root."
+    },
+    {
+      "target": "field",
+      "type": "MacroBuilder",
+      "name": "function",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua callback coroutine executed each time the macro is invoked from the picker."
+    }
+  ]
+}

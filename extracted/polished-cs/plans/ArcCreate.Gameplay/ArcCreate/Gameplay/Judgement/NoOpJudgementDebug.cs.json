@@ -1,0 +1,35 @@
+{
+  "renames": [
+    {
+      "type": "NoOpJudgementDebug",
+      "method": "ShowGrace",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "v",
+      "new": "graceValue",
+      "line": 29
+    },
+    {
+      "type": "NoOpJudgementDebug",
+      "method": "ShowInputLock",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "old": "v",
+      "new": "lockValue",
+      "line": 33
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoOpJudgementDebug",
+      "name": "NoOpJudgementDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Null-object IJudgementDebug used by JudgementService when the debug overlay is disabled, discarding every display callback."
+    }
+  ]
+}

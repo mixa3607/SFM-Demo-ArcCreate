@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "SaveItemNameDialog",
+      "method": "OnLabelInputChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "inputText",
+      "line": 39
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SaveItemNameDialog",
+      "name": "SaveItemNameDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal dialog that prompts for a name and delegates validation and persistence to its IItemNameDialogConsumer (e.g. PanelLayoutManager)."
+    },
+    {
+      "target": "field",
+      "type": "SaveItemNameDialog",
+      "name": "duplicateError",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Error label shown with the consumer\u0027s rejection reason when the entered name is invalid."
+    },
+    {
+      "target": "method",
+      "type": "SaveItemNameDialog",
+      "name": null,
+      "method": "OnLabelInputChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Re-validates the typed name on every edit and toggles the duplicate-error label."
+    },
+    {
+      "target": "method",
+      "type": "SaveItemNameDialog",
+      "name": null,
+      "method": "OnConfirm",
+      "parameterTypes": [],
+      "summary": "Saves the item through the consumer and closes the dialog only when the final name passes validation."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "renames": [
+    {
+      "type": "LoopingTriggerChannel",
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "old": "x",
+      "new": "percent",
+      "line": 48
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LoopingTriggerChannel",
+      "name": "LoopingTriggerChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger channel that restarts its eased transition from zero each time a trigger event is dispatched, latching the final value once the event duration elapses."
+    },
+    {
+      "target": "field",
+      "type": "LoopingTriggerChannel",
+      "name": "dispatching",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger event currently being eased toward; replaced whenever a new event is dispatched."
+    },
+    {
+      "target": "field",
+      "type": "LoopingTriggerChannel",
+      "name": "currentValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latched final value of the last completed dispatch, added on top of the base value."
+    },
+    {
+      "target": "field",
+      "type": "LoopingTriggerChannel",
+      "name": "isDispatchComplete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True when no easing transition is in progress, either before any dispatch or after the last one finished."
+    },
+    {
+      "target": "method",
+      "type": "LoopingTriggerChannel",
+      "name": null,
+      "method": "Dispatch",
+      "parameterTypes": [
+        "TriggerValueDispatchEvent"
+      ],
+      "summary": "Discards any in-progress transition and starts easing from zero toward the new event\u0027s value."
+    },
+    {
+      "target": "method",
+      "type": "LoopingTriggerChannel",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Cancels any in-progress transition and clears the latched value."
+    },
+    {
+      "target": "method",
+      "type": "LoopingTriggerChannel",
+      "name": null,
+      "method": "CalculateAfterPoll",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the base value plus either the in-progress eased offset or the latched final value."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreateNoteMode",
+      "name": "CreateNoteMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Note-creation tool currently selected in the palette, consumed by NoteCreation to place notes and by NotePallete for highlight state."
+    },
+    {
+      "target": "field",
+      "type": "CreateNoteMode",
+      "name": "Idle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "No creation tool active; NotePallete.RequirePallete fails and the lane cursor is disabled while in this mode."
+    },
+    {
+      "target": "field",
+      "type": "CreateNoteMode",
+      "name": "ArcTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc tap note attached to an existing arc rather than starting a new arc."
+    }
+  ]
+}

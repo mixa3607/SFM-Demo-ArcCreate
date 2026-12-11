@@ -1,0 +1,2348 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Gameplay",
+  "count": 234,
+  "withEditsCount": 228,
+  "files": [
+    {
+      "relativePath": "ArcCreate/Gameplay/ArcColorLogic.cs",
+      "primaryType": "ArcCreate.Gameplay.ArcColorLogic",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/ArcColorLogic.cs.json",
+      "renames": 0,
+      "comments": 10,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:57.778Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/ArcFormula.cs",
+      "primaryType": "ArcCreate.Gameplay.ArcFormula",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/ArcFormula.cs.json",
+      "renames": 91,
+      "comments": 10,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:53.055Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/AudioService.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.AudioService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/AudioService.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:24.124Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/DoubleClickPauseHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.DoubleClickPauseHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/DoubleClickPauseHandler.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:24.819Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/HoldPauseHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.HoldPauseHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/HoldPauseHandler.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:37.792Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/IAudioService.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.IAudioService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/IAudioService.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:03.348Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/IPauseButtonHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.IPauseButtonHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/IPauseButtonHandler.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:34.243Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/NoOpPauseHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.NoOpPauseHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/NoOpPauseHandler.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:20.832Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/PauseButton.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.PauseButton",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/PauseButton.cs.json",
+      "renames": 2,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:48.265Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/PauseMenu.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.PauseMenu",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/PauseMenu.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:57.962Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/Practice/PracticeMenu.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.Practice.PracticeMenu",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeMenu.cs.json",
+      "renames": 4,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:53.802Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/Practice/PracticeTimeline.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.Practice.PracticeTimeline",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeTimeline.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:02.761Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/Practice/PracticeTimingControl.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.Practice.PracticeTimingControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeTimingControl.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:46.384Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/Practice/SpeedSlider.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.Practice.SpeedSlider",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/SpeedSlider.cs.json",
+      "renames": 22,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:52.596Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Audio/SingleClickPauseHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Audio.SingleClickPauseHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/SingleClickPauseHandler.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:25.880Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/CachedBinarySearch.cs",
+      "primaryType": "ArcCreate.Gameplay.CachedBinarySearch",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/CachedBinarySearch.cs.json",
+      "renames": 3,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:39:38.720Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/CachedBisect.cs",
+      "primaryType": "ArcCreate.Gameplay.CachedBisect",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/CachedBisect.cs.json",
+      "renames": 9,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:22.218Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/ArcNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.ArcNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ArcNoteGroup.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:16.274Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/ArcTapNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.ArcTapNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ArcTapNoteGroup.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:16.623Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/Beatline.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.Beatline",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/Beatline.cs.json",
+      "renames": 0,
+      "comments": 11,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:41.822Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/BeatlineBehaviour.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.BeatlineBehaviour",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/BeatlineBehaviour.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:22.861Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/BeatlineDisplay.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.BeatlineDisplay",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/BeatlineDisplay.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:31.048Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/ChartService.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.ChartService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ChartService.cs.json",
+      "renames": 31,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:52.679Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/GameplayBeatlineGenerator.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.GameplayBeatlineGenerator",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/GameplayBeatlineGenerator.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:28.346Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/HoldNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.HoldNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/HoldNoteGroup.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:39.239Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/IBeatlineGenerator.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.IBeatlineGenerator",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/IBeatlineGenerator.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:49.419Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/IChartService.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.IChartService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/IChartService.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:19.901Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/LongNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.LongNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/LongNoteGroup.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:02.918Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/NoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.NoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/NoteGroup.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:55.843Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/ShortNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.ShortNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ShortNoteGroup.cs.json",
+      "renames": 1,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:06.372Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/TapNoteGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.TapNoteGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/TapNoteGroup.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:40:58.722Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Chart/TimingGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Chart.TimingGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/TimingGroup.cs.json",
+      "renames": 13,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:45.272Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/Arc.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.Arc",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Arc.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:16.503Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcChart.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcChart",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcChart.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:42.946Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcEvent.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:40.822Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcLineType.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcLineType",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcLineType.cs.json",
+      "renames": 0,
+      "comments": 10,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:39.808Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcLineTypeConvert.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcLineTypeConvert",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcLineTypeConvert.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:32.348Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcSegmentData.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcSegmentData",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcSegmentData.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:38.910Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ArcTap.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ArcTap",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcTap.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:02.557Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/CameraEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.CameraEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraEvent.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:06.418Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/CameraType.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.CameraType",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraType.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:53.702Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/CameraTypeConvert.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.CameraTypeConvert",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraTypeConvert.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:07.961Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ChartTimingGroup.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ChartTimingGroup",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ChartTimingGroup.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:07.016Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ColliderTriangle.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ColliderTriangle",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:41:48.553Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/FragmentEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.FragmentEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/FragmentEvent.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:11.700Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/GroupProperties.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.GroupProperties",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/GroupProperties.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:28.360Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/Hold.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.Hold",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Hold.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:16.636Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ILongNote.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ILongNote",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ILongNote.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:25.197Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/INote.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.INote",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/INote.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:41.351Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/IncludeEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.IncludeEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/IncludeEvent.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:47.081Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/LongNote.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.LongNote",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/LongNote.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:51.008Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/Note.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.Note",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Note.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:57.201Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/ScenecontrolEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.ScenecontrolEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ScenecontrolEvent.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:55.181Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/Tap.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.Tap",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Tap.cs.json",
+      "renames": 0,
+      "comments": 11,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:09.654Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Data/TimingEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Data.TimingEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/TimingEvent.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:55.985Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/GameplayCamera/CameraService.cs",
+      "primaryType": "ArcCreate.Gameplay.GameplayCamera.CameraService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayCamera/CameraService.cs.json",
+      "renames": 3,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:42:47.397Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/GameplayCamera/ICameraService.cs",
+      "primaryType": "ArcCreate.Gameplay.GameplayCamera.ICameraService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayCamera/ICameraService.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:01.365Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/GameplayData.cs",
+      "primaryType": "ArcCreate.Gameplay.GameplayData",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayData.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:31.337Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/GameplayManager.cs",
+      "primaryType": "ArcCreate.Gameplay.GameplayManager",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayManager.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:06.629Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Hitsound/HitsoundService.cs",
+      "primaryType": "ArcCreate.Gameplay.Hitsound.HitsoundService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/HitsoundService.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:02.147Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Hitsound/IHitsoundPlayer.cs",
+      "primaryType": "ArcCreate.Gameplay.Hitsound.IHitsoundPlayer",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/IHitsoundPlayer.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:05.569Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Hitsound/IHitsoundService.cs",
+      "primaryType": "ArcCreate.Gameplay.Hitsound.IHitsoundService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/IHitsoundService.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:22.478Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Hitsound/UnityHitsoundPlayer.cs",
+      "primaryType": "ArcCreate.Gameplay.Hitsound.UnityHitsoundPlayer",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/UnityHitsoundPlayer.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:17.056Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/IAudioControl.cs",
+      "primaryType": "ArcCreate.Gameplay.IAudioControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/IAudioControl.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:34.797Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/ICameraControl.cs",
+      "primaryType": "ArcCreate.Gameplay.ICameraControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/ICameraControl.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:57.129Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/IChartControl.cs",
+      "primaryType": "ArcCreate.Gameplay.IChartControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/IChartControl.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:48.297Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/IGameplayControl.cs",
+      "primaryType": "ArcCreate.Gameplay.IGameplayControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/IGameplayControl.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:02.723Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/IScenecontrolControl.cs",
+      "primaryType": "ArcCreate.Gameplay.IScenecontrolControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/IScenecontrolControl.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:59.166Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/ISkinControl.cs",
+      "primaryType": "ArcCreate.Gameplay.ISkinControl",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/ISkinControl.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:22.396Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/InputFeedback/IInputFeedbackService.cs",
+      "primaryType": "ArcCreate.Gameplay.InputFeedback.IInputFeedbackService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/InputFeedback/IInputFeedbackService.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:03.973Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/InputFeedback/InputFeedbackService.cs",
+      "primaryType": "ArcCreate.Gameplay.InputFeedback.InputFeedbackService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/InputFeedback/InputFeedbackService.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:53.523Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/ArcJudgementRequest.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.ArcJudgementRequest",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ArcJudgementRequest.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:10.164Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/ArcTapJudgementRequest.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.ArcTapJudgementRequest",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ArcTapJudgementRequest.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:54.047Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/IArcJudgementReceiver.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.IArcJudgementReceiver",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IArcJudgementReceiver.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:49.026Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/IArcTapJudgementReceiver.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.IArcTapJudgementReceiver",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IArcTapJudgementReceiver.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:43:59.474Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/IJudgementDebug.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.IJudgementDebug",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IJudgementDebug.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:18.282Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/IJudgementService.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.IJudgementService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IJudgementService.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:31.280Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/ILaneHoldJudgementReceiver.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.ILaneHoldJudgementReceiver",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ILaneHoldJudgementReceiver.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:10.466Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/ILaneTapJudgementReceiver.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.ILaneTapJudgementReceiver",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ILaneTapJudgementReceiver.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:25.967Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/AutoControllerInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.AutoControllerInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/AutoControllerInputHandler.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:31.722Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/AutoInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.AutoInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/AutoInputHandler.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:42.879Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/ControllerInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.ControllerInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/ControllerInputHandler.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:43.080Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/IInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.IInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/IInputHandler.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:48.397Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/IdleInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.IdleInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/IdleInputHandler.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:53.812Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/MouseInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.MouseInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/MouseInputHandler.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:54.979Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/TouchInput.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.TouchInput",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/TouchInput.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:44:52.528Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/Input/TouchInputHandler.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.Input.TouchInputHandler",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/TouchInputHandler.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:17.683Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/JudgementDebug.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.JudgementDebug",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementDebug.cs.json",
+      "renames": 3,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:23.021Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/JudgementResult.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.JudgementResult",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementResult.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:05.980Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/JudgementResultExtension.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.JudgementResultExtension",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementResultExtension.cs.json",
+      "renames": 6,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:02.727Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/JudgementService.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.JudgementService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementService.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:11.785Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/LaneHoldJudgementRequest.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.LaneHoldJudgementRequest",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/LaneHoldJudgementRequest.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:15.884Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/LaneTapJudgementRequest.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.LaneTapJudgementRequest",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/LaneTapJudgementRequest.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:21.524Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Judgement/NoOpJudgementDebug.cs",
+      "primaryType": "ArcCreate.Gameplay.Judgement.NoOpJudgementDebug",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/NoOpJudgementDebug.cs.json",
+      "renames": 2,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:25.369Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Particle/IParticleService.cs",
+      "primaryType": "ArcCreate.Gameplay.Particle.IParticleService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/IParticleService.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:33.910Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Particle/Particle.cs",
+      "primaryType": "ArcCreate.Gameplay.Particle.Particle",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/Particle.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:30.379Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Particle/ParticleSchedule.cs",
+      "primaryType": "ArcCreate.Gameplay.Particle.ParticleSchedule",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/ParticleSchedule.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:38.838Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Particle/ParticleService.cs",
+      "primaryType": "ArcCreate.Gameplay.Particle.ParticleService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/ParticleService.cs.json",
+      "renames": 5,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:44.073Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Projection.cs",
+      "primaryType": "ArcCreate.Gameplay.Projection",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Projection.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:42.409Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Render/ArcDrawCall.cs",
+      "primaryType": "ArcCreate.Gameplay.Render.ArcDrawCall",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/ArcDrawCall.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:48.235Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Render/ArcDrawCallComparer.cs",
+      "primaryType": "ArcCreate.Gameplay.Render.ArcDrawCallComparer",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/ArcDrawCallComparer.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:50.363Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Render/IRenderService.cs",
+      "primaryType": "ArcCreate.Gameplay.Render.IRenderService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/IRenderService.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:00.762Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Render/InstancedRendererPool.cs",
+      "primaryType": "ArcCreate.Gameplay.Render.InstancedRendererPool",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/InstancedRendererPool.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:45:57.138Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Render/RenderService.cs",
+      "primaryType": "ArcCreate.Gameplay.Render.RenderService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/RenderService.cs.json",
+      "renames": 1,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:02.533Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/AccumulatingTriggerChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.AccumulatingTriggerChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/AccumulatingTriggerChannel.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:30.015Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/AutoExposureController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.AutoExposureController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/AutoExposureController.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:25.333Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/BPMChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.BPMChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BPMChannel.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:05.298Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/BeatlinesController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.BeatlinesController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BeatlinesController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:32.505Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/BloomController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.BloomController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BloomController.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:45.186Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CameraController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CameraController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CameraController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:37.796Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CanvasController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CanvasController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CanvasController.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:19.429Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ChromaticAberrationController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ChromaticAberrationController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ChromaticAberrationController.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:51.088Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ClampChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ClampChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ClampChannel.cs.json",
+      "renames": 7,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:36.553Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ColorGradingController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ColorGradingController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ColorGradingController.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:40.531Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ComposerController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ComposerController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ComposerController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:45.759Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ConcatTextChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ConcatTextChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConcatTextChannel.cs.json",
+      "renames": 3,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:50.626Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ConditionalChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ConditionalChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConditionalChannel.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:46.852Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ConstantChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ConstantChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConstantChannel.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:56.503Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ConstantTextChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ConstantTextChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConstantTextChannel.cs.json",
+      "renames": 4,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:46:58.368Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Context.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Context",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Context.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:01.704Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Controller.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Controller",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Controller.cs.json",
+      "renames": 6,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:09.079Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CosChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CosChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CosChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:14.594Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CurrentComboChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CurrentComboChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentComboChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:18.719Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CurrentScoreChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CurrentScoreChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentScoreChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:23.622Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/CurrentTimingChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.CurrentTimingChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentTimingChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:48.492Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/DepthOfFieldController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.DepthOfFieldController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DepthOfFieldController.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:35.486Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/DifficultyController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.DifficultyController",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:30.876Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/DivisorChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.DivisorChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DivisorChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:36.059Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/DropRateChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.DropRateChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DropRateChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:42.760Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/EnabledFeatures.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.EnabledFeatures",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/EnabledFeatures.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:41.478Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ExpChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ExpChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ExpChannel.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:44.315Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/FFTChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.FFTChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/FFTChannel.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:12.739Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/FloorPositionChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.FloorPositionChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/FloorPositionChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:49.713Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/GlobalOffsetChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.GlobalOffsetChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlobalOffsetChannel.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:44.468Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/GlowingSprite.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.GlowingSprite",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlowingSprite.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:49.902Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/GlowingSpriteController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.GlowingSpriteController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlowingSpriteController.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:47:55.259Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/GrainController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.GrainController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GrainController.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:19.913Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/HUDController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.HUDController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/HUDController.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:08.384Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ICameraController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ICameraController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ICameraController.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:28.617Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IColorController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IColorController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IColorController.cs.json",
+      "renames": 0,
+      "comments": 11,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:50.763Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:20.373Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ILayerController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ILayerController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ILayerController.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:05.204Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/INoteGroupController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.INoteGroupController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/INoteGroupController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:30.192Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IPositionController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IPositionController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IPositionController.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:54.382Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IPostProcessing.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IPostProcessing",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IPostProcessing.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:36.604Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IRectController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IRectController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IRectController.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:42.761Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ISceneController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ISceneController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ISceneController.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:59.251Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IScenecontrolService.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IScenecontrolService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IScenecontrolService.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:41.808Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ISerializableUnit.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ISerializableUnit",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ISerializableUnit.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:41.528Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ITextController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ITextController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITextController.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:48:47.008Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ITextureController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ITextureController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITextureController.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:08.928Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ITrackController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ITrackController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITrackController.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:19.073Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ImageController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ImageController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ImageController.cs.json",
+      "renames": 2,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:30.345Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/InfoPanelController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.InfoPanelController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/InfoPanelController.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:13.748Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/InverseChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.InverseChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/InverseChannel.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:20.339Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/IsMirrorOnChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.IsMirrorOnChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IsMirrorOnChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:25.215Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/JudgementTrigger.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.JudgementTrigger",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/JudgementTrigger.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:51.340Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Key.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Key",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Key.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:45.080Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/KeyChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.KeyChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyChannel.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:39.986Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/KeyStringChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.KeyStringChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyStringChannel.cs.json",
+      "renames": 2,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:33.581Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/KeyTextChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.KeyTextChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyTextChannel.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:46.323Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/LensDistortionController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.LensDistortionController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/LensDistortionController.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:55.892Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/LoopingTriggerChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.LoopingTriggerChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/LoopingTriggerChannel.cs.json",
+      "renames": 1,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:56.613Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/MaxChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.MaxChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MaxChannel.cs.json",
+      "renames": 2,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:45.220Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/MinChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.MinChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MinChannel.cs.json",
+      "renames": 3,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:53.930Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ModuloChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ModuloChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ModuloChannel.cs.json",
+      "renames": 2,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:49:57.983Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/MotionBlurController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.MotionBlurController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MotionBlurController.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:20.095Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/NegateChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.NegateChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NegateChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:05.035Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/NoiseChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.NoiseChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NoiseChannel.cs.json",
+      "renames": 0,
+      "comments": 10,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:15.348Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/NoteGroupController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.NoteGroupController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NoteGroupController.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:29.645Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ObserveTrigger.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ObserveTrigger",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ObserveTrigger.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:47.723Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Perlin.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Perlin",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Perlin.cs.json",
+      "renames": 15,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:47.927Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/PostProcessing.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.PostProcessing",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/PostProcessing.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:25.404Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/PostProcessingController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.PostProcessingController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/PostProcessingController.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:42.001Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ProductChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ProductChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ProductChannel.cs.json",
+      "renames": 2,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:30.845Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/RandomChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.RandomChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/RandomChannel.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:36.248Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SawChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SawChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SawChannel.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:38.458Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Scene.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Scene",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Scene.cs.json",
+      "renames": 7,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:58.839Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScenecontrolDeserialization.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScenecontrolDeserialization",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolDeserialization.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:52.997Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScenecontrolSerialization.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScenecontrolSerialization",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolSerialization.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:56.798Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScenecontrolService.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScenecontrolService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolService.cs.json",
+      "renames": 5,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:02.425Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScenecontrolVersioning.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScenecontrolVersioning",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolVersioning.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:51.336Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScreenHeightChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScreenHeightChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenHeightChannel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:50:59.582Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScreenIs16By9Channel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScreenIs16By9Channel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenIs16By9Channel.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:08.632Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ScreenWidthChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ScreenWidthChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenWidthChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:18.257Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SerializedUnit.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SerializedUnit",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SerializedUnit.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:22.400Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SettingTriggerChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SettingTriggerChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SettingTriggerChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:26.037Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SineChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SineChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SineChannel.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:47.745Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SpriteController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SpriteController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SpriteController.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:32.280Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/StackingTriggerChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.StackingTriggerChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StackingTriggerChannel.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:36.617Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/StringChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.StringChannel",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:32.482Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/StringChannelBuilder.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.StringChannelBuilder",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StringChannelBuilder.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:41.924Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/StringKey.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.StringKey",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StringKey.cs.json",
+      "renames": 8,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:00.132Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/SumChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.SumChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SumChannel.cs.json",
+      "renames": 2,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:45.274Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TextChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TextChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextChannel.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:21.048Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TextChannelBuilder.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TextChannelBuilder",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:46.501Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TextController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TextController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextController.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:54.387Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TextKey.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TextKey",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextKey.cs.json",
+      "renames": 8,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:12.263Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TitleController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TitleController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TitleController.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:51:55.315Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TrackController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TrackController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TrackController.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:00.860Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/Trigger.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.Trigger",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Trigger.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:32.727Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TriggerBuilder.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TriggerBuilder",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:09.831Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TriggerChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TriggerChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerChannel.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:38.596Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TriggerChannelBuilder.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TriggerChannelBuilder",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:18.571Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatch.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TriggerValueDispatch",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatch.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:31.597Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatchEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.TriggerValueDispatchEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatchEvent.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:26.291Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ValueChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ValueChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueChannel.cs.json",
+      "renames": 32,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:55.126Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ValueChannelBuilder.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ValueChannelBuilder",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueChannelBuilder.cs.json",
+      "renames": 9,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:52.990Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/ValueToTextChannel.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.ValueToTextChannel",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueToTextChannel.cs.json",
+      "renames": 3,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:43.347Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Scenecontrol/VignetteController.cs",
+      "primaryType": "ArcCreate.Gameplay.Scenecontrol.VignetteController",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/VignetteController.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:57.464Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Score/IScoreService.cs",
+      "primaryType": "ArcCreate.Gameplay.Score.IScoreService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/IScoreService.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:44.014Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Score/ScoreElementsDisplay.cs",
+      "primaryType": "ArcCreate.Gameplay.Score.ScoreElementsDisplay",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreElementsDisplay.cs.json",
+      "renames": 1,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:47.183Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Score/ScoreEvent.cs",
+      "primaryType": "ArcCreate.Gameplay.Score.ScoreEvent",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreEvent.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:52:49.315Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Score/ScoreService.cs",
+      "primaryType": "ArcCreate.Gameplay.Score.ScoreService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreService.cs.json",
+      "renames": 68,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:27.963Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Score/StatisticCalculator.cs",
+      "primaryType": "ArcCreate.Gameplay.Score.StatisticCalculator",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/StatisticCalculator.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:13.891Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Services.cs",
+      "primaryType": "ArcCreate.Gameplay.Services",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Services.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:04.798Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/AccentOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.AccentOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/AccentOption.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:31.815Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/AlignmentOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.AlignmentOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/AlignmentOption.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:19.891Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/GamemodeNoteSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.GamemodeNoteSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/GamemodeNoteSkinOption.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:44.649Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/INoteSkinProvider.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.INoteSkinProvider",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/INoteSkinProvider.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:26.466Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/ISkinService.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.ISkinService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/ISkinService.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:56.238Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/JoyconNoteSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.JoyconNoteSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/JoyconNoteSkinOption.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:34.021Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/NoteSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.NoteSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/NoteSkinOption.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:52.307Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/NoteSkinOverride.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.NoteSkinOverride",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/NoteSkinOverride.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:46.889Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/ParticleSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.ParticleSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/ParticleSkinOption.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:56.877Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/SingleLineOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.SingleLineOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SingleLineOption.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:40.008Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/SkinApplier.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.SkinApplier",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SkinApplier.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:48.932Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/SkinService.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.SkinService",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SkinService.cs.json",
+      "renames": 3,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:54.767Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/TouchNoteSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.TouchNoteSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/TouchNoteSkinOption.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:53:50.301Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Skin/TrackSkinOption.cs",
+      "primaryType": "ArcCreate.Gameplay.Skin.TrackSkinOption",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/TrackSkinOption.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:54:04.723Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Utility/ArcMeshGenerator.cs",
+      "primaryType": "ArcCreate.Gameplay.Utility.ArcMeshGenerator",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Utility/ArcMeshGenerator.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:54:00.051Z"
+    },
+    {
+      "relativePath": "ArcCreate/Gameplay/Values.cs",
+      "primaryType": "ArcCreate.Gameplay.Values",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Gameplay/Values.cs.json",
+      "renames": 3,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:54:17.980Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Easing.cs",
+      "primaryType": "ArcCreate.Utility.Easing",
+      "planPath": "plans/ArcCreate.Gameplay/ArcCreate/Utility/Easing.cs.json",
+      "renames": 86,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:54:54.048Z"
+    },
+    {
+      "relativePath": "InstancedRenderer.cs",
+      "primaryType": "InstancedRenderer",
+      "planPath": "plans/ArcCreate.Gameplay/InstancedRenderer.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-38-52-053Z-24a87903",
+      "verifiedAt": "2026-12-11T20:54:07.582Z"
+    }
+  ]
+}

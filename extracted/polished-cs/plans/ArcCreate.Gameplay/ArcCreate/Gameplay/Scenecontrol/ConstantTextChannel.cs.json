@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "ConstantTextChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "text",
+      "line": 29
+    },
+    {
+      "type": "ConstantTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "ConstantTextChannel",
+        "TextChannel"
+      ],
+      "old": "a",
+      "new": "constant",
+      "line": 35
+    },
+    {
+      "type": "ConstantTextChannel",
+      "method": "Concat",
+      "parameterTypes": [
+        "ConstantTextChannel",
+        "TextChannel"
+      ],
+      "old": "b",
+      "new": "other",
+      "line": 35
+    },
+    {
+      "type": "ConstantTextChannel",
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "old": "array",
+      "new": "currentText",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "field",
+      "type": "ConstantTextChannel",
+      "name": "readOnce",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set after the first ValueAt call so \u0060hasChanged\u0060 reports true only once, matching the constant text never mutating."
+    },
+    {
+      "target": "method",
+      "type": "ConstantTextChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Returns the fixed text for any timing, marking it changed only on the first query."
+    }
+  ]
+}

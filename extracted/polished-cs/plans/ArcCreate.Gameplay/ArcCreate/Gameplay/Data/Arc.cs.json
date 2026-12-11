@@ -1,0 +1,61 @@
+{
+  "renames": [
+    {
+      "type": "Arc",
+      "method": "RequestJudgement",
+      "parameterTypes": [
+        "GroupProperties"
+      ],
+      "old": "num",
+      "new": "judgementIndex",
+      "line": 299
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Arc",
+      "name": "Arc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Long note rendered as a curved/straight arc between XStart/YStart and XEnd/YEnd, split into ArcSegmentData for drawing and judged at fixed intervals along its timing span."
+    },
+    {
+      "target": "method",
+      "type": "Arc",
+      "name": null,
+      "method": "RequestJudgement",
+      "parameterTypes": [
+        "GroupProperties"
+      ],
+      "summary": "Emits ArcJudgementRequest objects for every combo point not yet sent (from numJudgementRequestsSent up to TotalCombo), spacing them by TimeIncrement."
+    },
+    {
+      "target": "method",
+      "type": "Arc",
+      "name": null,
+      "method": "UpdateSegmentsAndArcCap",
+      "parameterTypes": [
+        "int",
+        "double",
+        "int",
+        "double",
+        "Vector3",
+        "float",
+        "bool"
+      ],
+      "summary": "Refreshes each segment\u0027s From clip value and returns the arc-cap matrix/alpha for the current timing, or (false, default, zero) when no cap should be drawn."
+    },
+    {
+      "target": "method",
+      "type": "Arc",
+      "name": null,
+      "method": "SetGroupHighlight",
+      "parameterTypes": [
+        "bool",
+        "int"
+      ],
+      "summary": "Recursively propagates the highlight state and long-particle cutoff timing to subsequent arcs, guarded against re-entry by recursivelyCalled."
+    }
+  ]
+}

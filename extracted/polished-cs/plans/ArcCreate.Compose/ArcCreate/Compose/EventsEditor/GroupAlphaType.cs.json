@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroupAlphaType",
+      "name": "GroupAlphaType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in \u0027groupalpha\u0027 scenecontrol that fades a note group\u0027s ColorA channel to a new alpha over a duration."
+    },
+    {
+      "target": "property",
+      "type": "GroupAlphaType",
+      "name": "ArgumentNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua argument names: duration in milliseconds and target alpha in the 0-255 range."
+    },
+    {
+      "target": "method",
+      "type": "GroupAlphaType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Lazily creates the group\u0027s internal ColorA key channel, then adds a hold key at the event timing and a fade key to alpha/255 at timing \u002B duration."
+    }
+  ]
+}

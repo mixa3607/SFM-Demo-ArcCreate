@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExternalSprite",
+      "name": "ExternalSprite",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wraps a built-in sprite that can be replaced by a same-named image file under the Skin folder, caching loaded textures across instances."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSprite",
+      "name": "Extensions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supported image extensions, probed in order so earlier formats win when duplicates exist."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSprite",
+      "name": "Cache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps resolved file paths to loaded sprites so repeated loads share one texture; cleared by ClearCache."
+    },
+    {
+      "target": "field",
+      "type": "ExternalSprite",
+      "name": "fullRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the replacement sprite uses FullRect mesh generation instead of the default tight packing."
+    },
+    {
+      "target": "property",
+      "type": "ExternalSprite",
+      "name": "Value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Returns the loaded external sprite when available, otherwise falls back to the original built-in sprite."
+    },
+    {
+      "target": "method",
+      "type": "ExternalSprite",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [],
+      "summary": "Searches the Skin folder for a matching extension, loading and caching a texture that preserves the original sprite\u0027s wrap mode, pivot, and pixels-per-unit."
+    },
+    {
+      "target": "method",
+      "type": "ExternalSprite",
+      "name": null,
+      "method": "Unload",
+      "parameterTypes": [],
+      "summary": "Destroys the externally loaded texture and sprite, reverting Value to the original sprite."
+    }
+  ]
+}

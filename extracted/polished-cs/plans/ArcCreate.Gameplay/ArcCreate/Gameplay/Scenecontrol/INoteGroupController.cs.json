@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "INoteGroupController",
+      "name": "INoteGroupController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene controller module contract exposing note-group transform/judgement channels and drop-rate overrides, driven by Controller.UpdateController when the corresponding enable flag is set."
+    },
+    {
+      "target": "method",
+      "type": "INoteGroupController",
+      "name": null,
+      "method": "UpdateNoteGroup",
+      "parameterTypes": [
+        "Quaternion",
+        "Vector3",
+        "Vector2",
+        "Vector2",
+        "Vector3"
+      ],
+      "summary": "Applies the per-note group rotation/scale plus judge angle, size, and offset to the target timing group\u0027s GroupProperties."
+    },
+    {
+      "target": "method",
+      "type": "INoteGroupController",
+      "name": null,
+      "method": "UpdateDropRate",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Overrides the timing group\u0027s scenecontrol drop rate; implementations ignore the value unless EnableDropRateModule is true."
+    }
+  ]
+}

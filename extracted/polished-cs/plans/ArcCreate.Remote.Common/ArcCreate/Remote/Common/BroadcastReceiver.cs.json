@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BroadcastReceiver",
+      "name": "BroadcastReceiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Listens for UDP broadcast datagrams on a configured port and raises OnBroadcastReceived for each ASCII message received."
+    },
+    {
+      "target": "method",
+      "type": "BroadcastReceiver",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Binds a reusable UDP socket to the given port and starts a background thread that receives broadcasts."
+    },
+    {
+      "target": "method",
+      "type": "BroadcastReceiver",
+      "name": null,
+      "method": "Receive",
+      "parameterTypes": [],
+      "summary": "Continuously receives datagrams, decodes them as ASCII, and dispatches them until the socket is closed; errors are logged and the loop continues."
+    }
+  ]
+}

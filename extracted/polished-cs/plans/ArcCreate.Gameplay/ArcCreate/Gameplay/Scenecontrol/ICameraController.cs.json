@@ -1,0 +1,56 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICameraController",
+      "name": "ICameraController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scene controllers that drive the game camera\u0027s field of view and tilt; resolved channel values are pushed to the camera via UpdateCamera."
+    },
+    {
+      "target": "property",
+      "type": "ICameraController",
+      "name": "EnableCameraModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the camera module is active; assigning FieldOfView or TiltFactor turns it on."
+    },
+    {
+      "target": "property",
+      "type": "ICameraController",
+      "name": "FieldOfView",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel whose value is added to the camera\u0027s default field of view."
+    },
+    {
+      "target": "property",
+      "type": "ICameraController",
+      "name": "TiltFactor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel whose value multiplies the camera\u0027s tilt rotation."
+    },
+    {
+      "target": "property",
+      "type": "ICameraController",
+      "name": "DefaultFieldOfView",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline field of view (0) used before the FieldOfView channel offset is applied."
+    },
+    {
+      "target": "method",
+      "type": "ICameraController",
+      "name": null,
+      "method": "UpdateCamera",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Pushes the resolved field-of-view offset and tilt factor to the game camera for the current frame."
+    }
+  ]
+}

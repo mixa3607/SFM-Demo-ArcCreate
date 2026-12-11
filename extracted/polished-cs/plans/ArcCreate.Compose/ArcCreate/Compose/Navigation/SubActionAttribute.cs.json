@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SubActionAttribute",
+      "name": "SubActionAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks an EditorAction method as an invocable sub-action, discovered by NavigationService and turned into a SubAction keyed by id under the action\u0027s full path."
+    },
+    {
+      "target": "property",
+      "type": "SubActionAttribute",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sub-action identifier appended to the owning action\u0027s full path; defaults to the annotated method\u0027s name when null."
+    },
+    {
+      "target": "property",
+      "type": "SubActionAttribute",
+      "name": "ShouldDisplayOnContextMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether NavigationService lists this sub-action in the context menu."
+    },
+    {
+      "target": "property",
+      "type": "SubActionAttribute",
+      "name": "DefaultHotkeys",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hotkey strings parsed into keybinds for this sub-action, superseded by any override in keybind.yaml."
+    }
+  ]
+}

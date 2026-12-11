@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NewProjectDialog",
+      "name": "NewProjectDialog",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Modal dialog that collects project file, audio, chart, BPM, jacket, and background inputs, then delegates project creation to IProjectService."
+    },
+    {
+      "target": "field",
+      "type": "NewProjectDialog",
+      "name": "currentFolder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Directory of the selected project file, used as the search root when autofilling asset fields."
+    },
+    {
+      "target": "method",
+      "type": "NewProjectDialog",
+      "name": null,
+      "method": "OnConfirm",
+      "parameterTypes": [],
+      "summary": "Validates required fields and BPM, resolves selected assets relative to the project folder, and creates the project via Services.Project."
+    },
+    {
+      "target": "method",
+      "type": "NewProjectDialog",
+      "name": null,
+      "method": "AutofillFields",
+      "parameterTypes": [],
+      "summary": "Derives candidate filename prefixes from the starting chart name and fills each asset selector with the first matching file."
+    },
+    {
+      "target": "method",
+      "type": "NewProjectDialog",
+      "name": null,
+      "method": "AutofillFilefield",
+      "parameterTypes": [
+        "string[]",
+        "string[]",
+        "FileSelectField"
+      ],
+      "summary": "Assigns the first existing file matching any extension and prefix combination to the given selector."
+    },
+    {
+      "target": "method",
+      "type": "NewProjectDialog",
+      "name": null,
+      "method": "OnChartFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Restores the default starting chart name \u00222\u0022 when the field is cleared, then re-runs asset autofill."
+    },
+    {
+      "target": "method",
+      "type": "NewProjectDialog",
+      "name": null,
+      "method": "ClearFields",
+      "parameterTypes": [],
+      "summary": "Resets all input fields to their defaults, including the starting chart name \u00222\u0022 and base BPM 100."
+    }
+  ]
+}

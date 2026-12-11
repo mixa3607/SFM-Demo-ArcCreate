@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "MotionBlurController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 44
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MotionBlurController",
+      "name": "MotionBlurController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the motion blur post-processing effect\u0027s shutter angle and sample count from scenecontrol ValueChannels."
+    },
+    {
+      "target": "method",
+      "type": "MotionBlurController",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "EnabledFeatures",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Restores effect state from the serialized property bag, disabling the effect when advanced graphics are turned off."
+    }
+  ]
+}

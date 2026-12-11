@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "TimingGroupField",
+      "method": "OnWindow",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "old": "obj",
+      "new": "selectedGroup",
+      "line": 57
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingGroupField",
+      "name": "TimingGroupField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector field that displays the current timing group, opens a TimingGroupPicker, and broadcasts selection changes via OnValueChanged."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupField",
+      "name": null,
+      "method": "OnWindow",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "summary": "Callback wired to the picker\u0027s OnEndEdit that commits the chosen group and notifies listeners."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupField",
+      "name": null,
+      "method": "SetPreview",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "summary": "Updates the label with the group name/number and syncs the open picker owned by this field without raising change events."
+    }
+  ]
+}

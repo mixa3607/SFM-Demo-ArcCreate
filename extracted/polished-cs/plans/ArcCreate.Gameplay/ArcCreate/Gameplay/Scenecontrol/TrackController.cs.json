@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "TrackController",
+      "method": "SetTrackSprite",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "skinName",
+      "line": 347
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TrackController",
+      "name": "TrackController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the track field\u0027s lane, divide-line and critical-line sprites plus their animated alpha channels, exposing them to scene controllers via Services.Scenecontrol."
+    },
+    {
+      "target": "field",
+      "type": "TrackController",
+      "name": "edgeLAlphaShaderID",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached shader property IDs for the per-lane track alpha uniforms set by UpdateLane."
+    }
+  ]
+}

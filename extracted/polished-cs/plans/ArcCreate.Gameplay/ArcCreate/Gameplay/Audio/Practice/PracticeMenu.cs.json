@@ -1,0 +1,86 @@
+{
+  "renames": [
+    {
+      "type": "PracticeMenu",
+      "method": "UpdateRepeatRange",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "swapTiming",
+      "line": 124
+    },
+    {
+      "type": "PracticeMenu",
+      "method": "CheckRepeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "toleranceMs",
+      "line": 137
+    },
+    {
+      "type": "PracticeMenu",
+      "method": "CheckRepeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "flag",
+      "new": "outsideRepeatRange",
+      "line": 138
+    },
+    {
+      "type": "PracticeMenu",
+      "method": "CheckRepeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "flag2",
+      "new": "atAudioEnd",
+      "line": 139
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PracticeMenu",
+      "name": "PracticeMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Practice-mode UI that drives playback speed and the looping A-B repeat range, resuming audio whenever the timeline leaves the selected range."
+    },
+    {
+      "target": "field",
+      "type": "PracticeMenu",
+      "name": "repeatFromTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loop start point in milliseconds; kept at least 1000 ms before repeatToTiming."
+    },
+    {
+      "target": "field",
+      "type": "PracticeMenu",
+      "name": "repeatToTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loop end point in milliseconds; clamped to the audio length and at least 1000 ms after repeatFromTiming."
+    },
+    {
+      "target": "method",
+      "type": "PracticeMenu",
+      "name": null,
+      "method": "UpdateRepeatRange",
+      "parameterTypes": [],
+      "summary": "Orders the two loop endpoints, enforces a 1000 ms minimum span, and pushes the range to PracticeTimeline for waveform display."
+    },
+    {
+      "target": "method",
+      "type": "PracticeMenu",
+      "name": null,
+      "method": "CheckRepeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Gameplay-update hook that restarts playback from the loop start once the audio timing leaves the repeat range while playing."
+    }
+  ]
+}

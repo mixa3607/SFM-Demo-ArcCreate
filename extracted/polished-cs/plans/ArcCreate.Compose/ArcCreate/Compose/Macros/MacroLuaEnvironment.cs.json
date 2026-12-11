@@ -1,0 +1,33 @@
+{
+  "renames": [
+    {
+      "type": "MacroLuaEnvironment",
+      "method": "LoadMacrosFrom",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "dictionary",
+      "new": "errorData",
+      "line": 268
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroLuaEnvironment",
+      "name": "MacroLuaEnvironment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sets up the MoonSharp Lua environment exposed to macro definition scripts, loading them from the bundled and user Macros folders into a macro tree consumed by the MacroPicker."
+    },
+    {
+      "target": "field",
+      "type": "MacroLuaEnvironment",
+      "name": "blockReload",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses picker refreshes while macros are reloaded in bulk, and is cleared once loading finishes."
+    }
+  ]
+}

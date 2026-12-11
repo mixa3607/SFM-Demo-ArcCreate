@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "ChartSerializer",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "float",
+        "IEnumerable\u003C(RawTimingGroup properties, IEnumerable\u003CRawEvent\u003E events)\u003E"
+      ],
+      "old": "dictionary",
+      "new": "groupsByFile",
+      "line": 23
+    },
+    {
+      "type": "ChartSerializer",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "float",
+        "IEnumerable\u003C(RawTimingGroup properties, IEnumerable\u003CRawEvent\u003E events)\u003E"
+      ],
+      "old": "item",
+      "new": "fileGroups",
+      "line": 33
+    },
+    {
+      "type": "ChartSerializer",
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "float",
+        "IEnumerable\u003C(RawTimingGroup properties, IEnumerable\u003CRawEvent\u003E events)\u003E"
+      ],
+      "old": "g",
+      "new": "groupPair",
+      "line": 35
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartSerializer",
+      "name": "ChartSerializer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Writes chart timing groups to disk or memory, splitting them by each group\u0027s target file via ChartFileWriterFactory."
+    },
+    {
+      "target": "method",
+      "type": "ChartSerializer",
+      "name": null,
+      "method": "Write",
+      "parameterTypes": [
+        "int",
+        "float",
+        "IEnumerable\u003C(RawTimingGroup properties, IEnumerable\u003CRawEvent\u003E events)\u003E"
+      ],
+      "summary": "Groups the supplied timing groups by their File name and appends each file, skipping a file entirely when any of its groups is not Editable."
+    }
+  ]
+}

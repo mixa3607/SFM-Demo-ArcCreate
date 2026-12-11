@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IController",
+      "name": "IController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scenecontrol components that are toggled on and off over time via an Active value channel."
+    },
+    {
+      "target": "property",
+      "type": "IController",
+      "name": "Active",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel sampled per timing point; the controller is active when it evaluates to 0.5 or greater."
+    },
+    {
+      "target": "property",
+      "type": "IController",
+      "name": "DefaultActive",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial active state captured from the GameObject before any channel overrides it."
+    }
+  ]
+}

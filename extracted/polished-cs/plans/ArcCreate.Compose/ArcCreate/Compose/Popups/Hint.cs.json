@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "Hint",
+      "method": "SetContent",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "old": "text",
+      "new": "content",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Hint",
+      "name": "Hint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space tooltip that follows the mouse while it stays inside its owner RectTransform and hides otherwise."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "colors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background tint per Severity, indexed by the enum\u0027s int value."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "minDistanceFromBorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum gap in canvas-local units kept between the hint and the canvas border."
+    },
+    {
+      "target": "field",
+      "type": "Hint",
+      "name": "maxWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on the hint\u0027s text width before text wraps."
+    },
+    {
+      "target": "method",
+      "type": "Hint",
+      "name": null,
+      "method": "SetContent",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "summary": "Shows the hint at the given screen position, tinted by severity, and binds it to the owner rect/camera for follow-and-dismiss tracking."
+    }
+  ]
+}

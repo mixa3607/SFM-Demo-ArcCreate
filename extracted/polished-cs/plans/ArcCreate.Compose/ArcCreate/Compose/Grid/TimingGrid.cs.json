@@ -1,0 +1,183 @@
+{
+  "renames": [
+    {
+      "type": "TimingGrid",
+      "method": "MoveTimingBackward",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 40
+    },
+    {
+      "type": "TimingGrid",
+      "method": "MoveTimingForward",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 50
+    },
+    {
+      "type": "TimingGrid",
+      "method": "MoveTimingBackwardByBeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 60
+    },
+    {
+      "type": "TimingGrid",
+      "method": "MoveTimingForwardByBeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 85
+    },
+    {
+      "type": "TimingGrid",
+      "method": "SnapToTimingGrid",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 110
+    },
+    {
+      "type": "TimingGrid",
+      "method": "SnapToTimingGrid",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "b",
+      "new": "beatline",
+      "line": 111
+    },
+    {
+      "type": "TimingGrid",
+      "method": "OnAudioChange",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "old": "obj",
+      "new": "clip",
+      "line": 194
+    },
+    {
+      "type": "TimingGrid",
+      "method": "LoadBeatline",
+      "parameterTypes": [
+        "int",
+        "AudioClip"
+      ],
+      "old": "a",
+      "new": "first",
+      "line": 241
+    },
+    {
+      "type": "TimingGrid",
+      "method": "LoadBeatline",
+      "parameterTypes": [
+        "int",
+        "AudioClip"
+      ],
+      "old": "b",
+      "new": "second",
+      "line": 241
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingGrid",
+      "name": "TimingGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders editor beatlines from the current timing group and answers beatline-based timing move/snap queries consumed by GridService."
+    },
+    {
+      "target": "field",
+      "type": "TimingGrid",
+      "name": "beatlineColorSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Density-to-color rules used to color generated beatlines; the density-1 entry marks whole beats for beat-wise navigation."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "MoveTimingBackward",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the timing of the closest beatline strictly before sourceTiming, or sourceTiming if none exists."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "MoveTimingForward",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the timing of the closest beatline at or after sourceTiming, or sourceTiming if none exists."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "MoveTimingBackwardByBeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the previous beatline whose color matches the density-1 setting, skipping sub-beat lines."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "MoveTimingForwardByBeat",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the next beatline whose color matches the density-1 setting, skipping sub-beat lines."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "SnapToTimingGrid",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Snaps sourceTiming to the nearest surrounding beatline, preferring earlier lines on ties."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "LoadGridSettings",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "summary": "Computes the visible lane span in world X (with a 2.125-unit margin) and recenters/scales the beatline parent over it."
+    },
+    {
+      "target": "method",
+      "type": "TimingGrid",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [],
+      "summary": "Creates the beatline pool/display and subscribes to timing-group, density, chart-load, and audio changes."
+    }
+  ]
+}

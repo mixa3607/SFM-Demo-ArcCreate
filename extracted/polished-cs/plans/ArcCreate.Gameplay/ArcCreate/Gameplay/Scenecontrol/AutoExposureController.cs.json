@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutoExposureController",
+      "name": "AutoExposureController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed controller that drives the Unity PostProcess AutoExposure effect from ValueChannel tracks sampled at a chart timing."
+    },
+    {
+      "target": "method",
+      "type": "AutoExposureController",
+      "name": null,
+      "method": "EnableEffect",
+      "parameterTypes": [
+        "string[]"
+      ],
+      "summary": "Enables the effect and marks the named AutoExposure parameters (case-insensitive, e.g. \u0022filtering\u0022, \u0022minLuminance\u0022) as overridden."
+    },
+    {
+      "target": "method",
+      "type": "AutoExposureController",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "EnabledFeatures",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Restores serialized overrides and channels; a serialized enabled flag is forced off when advanced graphics are disabled in Settings."
+    },
+    {
+      "target": "method",
+      "type": "AutoExposureController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Captures the volume profile\u0027s authored values as defaults, which Reset reapplies via constant channels."
+    }
+  ]
+}

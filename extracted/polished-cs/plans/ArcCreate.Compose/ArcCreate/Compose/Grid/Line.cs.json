@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Line",
+      "name": "Line",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Line definition consumed by VerticalGrid, describing a grid segment and whether it acts as a snap target."
+    },
+    {
+      "target": "field",
+      "type": "Line",
+      "name": "Interactable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether this line is a snap target; VerticalGrid renders non-interactable lines as decorative only."
+    }
+  ]
+}

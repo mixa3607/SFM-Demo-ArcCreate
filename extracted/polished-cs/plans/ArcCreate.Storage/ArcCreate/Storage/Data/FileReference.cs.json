@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileReference",
+      "name": "FileReference",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UltraLiteDB document mapping a storage-relative virtual path to its physical file path, enumerated by FileStorage during legacy storage migration."
+    },
+    {
+      "target": "property",
+      "type": "FileReference",
+      "name": "VirtualPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "BsonId key; path relative to the current storage root, used as the copy destination during migration."
+    },
+    {
+      "target": "property",
+      "type": "FileReference",
+      "name": "RealPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path relative to the legacy storage root where the physical file currently resides."
+    }
+  ]
+}

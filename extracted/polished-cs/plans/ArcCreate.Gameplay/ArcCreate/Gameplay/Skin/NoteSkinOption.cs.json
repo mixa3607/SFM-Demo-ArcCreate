@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteSkinOption",
+      "name": "NoteSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skin asset that dispatches note-sprite lookups to a per-gamemode skin, choosing JoyconSkin for controller input modes and TouchSkin otherwise."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOption",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifier matched against the requested note-skin name by SkinService."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOption",
+      "name": "TouchSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gamemode skin used for touch and other non-controller input modes."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOption",
+      "name": "JoyconSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gamemode skin used for Controller and AutoController input modes."
+    },
+    {
+      "target": "property",
+      "type": "NoteSkinOption",
+      "name": "CurrentMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input mode from the current settings, used to select which gamemode skin serves note lookups."
+    }
+  ]
+}

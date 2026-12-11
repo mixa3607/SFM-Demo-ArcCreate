@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraTypeConvert",
+      "name": "CameraTypeConvert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Converts CameraType enum values to and from their lower-case chart-script string tokens."
+    },
+    {
+      "target": "method",
+      "type": "CameraTypeConvert",
+      "name": null,
+      "method": "ToCameraString",
+      "parameterTypes": [
+        "CameraType"
+      ],
+      "summary": "Maps a CameraType to its chart token (\u0022l\u0022, \u0022qi\u0022, \u0022qo\u0022, \u0022s\u0022), falling back to \u0022reset\u0022 for any other value."
+    },
+    {
+      "target": "method",
+      "type": "CameraTypeConvert",
+      "name": null,
+      "method": "ToCameraType",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Parses a chart token into a CameraType, treating an unrecognized token as S when it is \u0022s\u0022 and Reset otherwise."
+    }
+  ]
+}

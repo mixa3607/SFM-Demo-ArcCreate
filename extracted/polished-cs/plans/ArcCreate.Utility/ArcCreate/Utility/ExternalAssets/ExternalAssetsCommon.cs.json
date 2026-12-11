@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExternalAssetsCommon",
+      "name": "ExternalAssetsCommon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared path provider for external skin assets, used by ExternalAudioClip, ExternalSprite and ExternalTexture to locate override files."
+    },
+    {
+      "target": "field",
+      "type": "ExternalAssetsCommon",
+      "name": "SkinFolderPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute path to the \u0022Skin\u0022 folder beside the Unity data directory, where per-user asset overrides are stored."
+    }
+  ]
+}

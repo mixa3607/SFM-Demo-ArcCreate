@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "TriggerChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "triggerIds",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerChannel",
+      "name": "TriggerChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract value channel that polls its bound triggers each call and derives its value from the dispatched trigger events; subclasses control how those events combine."
+    },
+    {
+      "target": "field",
+      "type": "TriggerChannel",
+      "name": "triggers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Triggers owned by this channel; each is bound back to this channel and polled on every ValueAt call."
+    },
+    {
+      "target": "property",
+      "type": "TriggerChannel",
+      "name": "BaseValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Baseline value subclasses add to their dispatched value when computing the channel output."
+    },
+    {
+      "target": "method",
+      "type": "TriggerChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Polls every bound trigger at the given timing before letting the subclass calculate the resulting channel value."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICursorService",
+      "name": "ICursorService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exposes the lane/timing cursor state and interactive selection requests implemented by CursorService."
+    },
+    {
+      "target": "method",
+      "type": "ICursorService",
+      "name": null,
+      "method": "RequestTimingSelection",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "Action\u003Cint\u003E",
+        "Func\u003Cint, bool\u003E"
+      ],
+      "summary": "Enters timing-selection mode, invoking update on movement and constraint to reject invalid timings, and resolves to (confirmed, timing)."
+    },
+    {
+      "target": "method",
+      "type": "ICursorService",
+      "name": null,
+      "method": "RequestLaneSelection",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "Action\u003Cint\u003E",
+        "Func\u003Cint, bool\u003E"
+      ],
+      "summary": "Enters lane-selection mode restricted to the valid lane range, and resolves to (confirmed, lane)."
+    },
+    {
+      "target": "method",
+      "type": "ICursorService",
+      "name": null,
+      "method": "RequestVerticalSelection",
+      "parameterTypes": [
+        "SubAction",
+        "SubAction",
+        "int",
+        "Action\u003CVector2\u003E",
+        "Func\u003CVector2, bool\u003E"
+      ],
+      "summary": "Displays the vertical selection plane at the given timing and resolves to (confirmed, world point)."
+    },
+    {
+      "target": "method",
+      "type": "ICursorService",
+      "name": null,
+      "method": "ForceUpdateLaneCursor",
+      "parameterTypes": [],
+      "summary": "Recomputes the cursor world position and hit state immediately from the current mouse position."
+    }
+  ]
+}

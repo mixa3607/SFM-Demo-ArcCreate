@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InputExtension",
+      "name": "InputExtension",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Screen-space input helpers that rescale the raw mouse position into a fixed reference resolution."
+    },
+    {
+      "target": "property",
+      "type": "InputExtension",
+      "name": "ScaledMousePosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mouse position scaled against a 1920-pixel reference width so UI hit-testing is resolution independent."
+    },
+    {
+      "target": "method",
+      "type": "InputExtension",
+      "name": null,
+      "method": "ScaledMousePositionWithSize",
+      "parameterTypes": [
+        "UnityEngine.Vector2"
+      ],
+      "summary": "Mouse position scaled by the width of the supplied reference size, for canvases narrower or wider than 1920."
+    }
+  ]
+}

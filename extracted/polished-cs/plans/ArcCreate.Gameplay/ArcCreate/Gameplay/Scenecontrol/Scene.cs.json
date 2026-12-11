@@ -1,0 +1,131 @@
+{
+  "renames": [
+    {
+      "type": "Scene",
+      "method": "ClearCache",
+      "parameterTypes": [],
+      "old": "item",
+      "new": "cachedPair",
+      "line": 742
+    },
+    {
+      "type": "Scene",
+      "method": "CreateFromTypeName",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "typeArgument",
+      "line": 977
+    },
+    {
+      "type": "Scene",
+      "method": "CreateFromTypeName",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num",
+      "new": "dotIndex",
+      "line": 979
+    },
+    {
+      "type": "Scene",
+      "method": "GetBaseControlerFromTypeName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "arg",
+      "new": "typeArgument",
+      "line": 1029
+    },
+    {
+      "type": "Scene",
+      "method": "GetBaseControlerFromTypeName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "array",
+      "new": "textParameters",
+      "line": 1137
+    },
+    {
+      "type": "Scene",
+      "method": "GetBaseControlerFromTypeName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "array",
+      "new": "imageParameters",
+      "line": 1154
+    },
+    {
+      "type": "Scene",
+      "method": "GetBaseControlerFromTypeName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "old": "array",
+      "new": "spriteParameters",
+      "line": 1169
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Scene",
+      "name": "Scene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed facade that owns sprite caching and creates or resolves the serialized scene controllers referenced by scenecontrol scripts."
+    },
+    {
+      "target": "type",
+      "type": "SpriteDefinition",
+      "name": "SpriteDefinition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cache key identifying a single loaded sprite by source URI, pivot and texture wrap mode."
+    },
+    {
+      "target": "field",
+      "type": "Scene",
+      "name": "spriteCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sprites keyed by their definition; a null value marks a download that is still in flight."
+    },
+    {
+      "target": "method",
+      "type": "Scene",
+      "name": null,
+      "method": "ClearCache",
+      "parameterTypes": [],
+      "summary": "Destroys every cached sprite and its texture, then clears the note group cache as well."
+    },
+    {
+      "target": "method",
+      "type": "Scene",
+      "name": null,
+      "method": "CreateFromTypeName",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a \u0022baseType.arguments\u0022 identifier into a controller, cloning persistent controllers when the identifier is prefixed with \u0027$\u0027."
+    },
+    {
+      "target": "method",
+      "type": "Scene",
+      "name": null,
+      "method": "GetBaseControlerFromTypeName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Maps a base type name to its serialized controller, building text, image, sprite and canvas controllers from the comma-separated arguments."
+    }
+  ]
+}

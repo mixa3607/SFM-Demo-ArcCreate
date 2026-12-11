@@ -1,0 +1,156 @@
+{
+  "renames": [
+    {
+      "type": "CachedBisect",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IEnumerable\u003CT\u003E",
+        "Func\u003CT, R\u003E",
+        "IComparer\u003CT\u003E"
+      ],
+      "old": "list",
+      "new": "items",
+      "line": 40
+    },
+    {
+      "type": "CachedBisect",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IEnumerable\u003CT\u003E",
+        "Func\u003CT, R\u003E",
+        "IComparer\u003CT\u003E"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 52
+    },
+    {
+      "type": "CachedBisect",
+      "method": ".ctor",
+      "parameterTypes": [
+        "IEnumerable\u003CT\u003E",
+        "Func\u003CT, R\u003E",
+        "IComparer\u003CT\u003E"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 52
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 70
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Sort",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 70
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Bisect",
+      "parameterTypes": [
+        "R"
+      ],
+      "old": "num",
+      "new": "resultIndex",
+      "line": 82
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Bisect",
+      "parameterTypes": [
+        "R"
+      ],
+      "old": "num2",
+      "new": "bisectIndex",
+      "line": 92
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Bisect",
+      "parameterTypes": [
+        "R"
+      ],
+      "old": "num3",
+      "new": "nextIndex",
+      "line": 106
+    },
+    {
+      "type": "CachedBisect",
+      "method": "Bisect",
+      "parameterTypes": [
+        "R"
+      ],
+      "old": "num4",
+      "new": "previousIndex",
+      "line": 111
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CachedBisect",
+      "name": "CachedBisect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Caches a binary-search index into a property-sorted list and reuses it while the queried value stays within the maintained checkpoint bounds."
+    },
+    {
+      "target": "field",
+      "type": "CachedBisect",
+      "name": "nextRebisect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Property of the element at cachedIndex \u002B 1; queries above it invalidate the cache and force a full re-bisect."
+    },
+    {
+      "target": "field",
+      "type": "CachedBisect",
+      "name": "nextIncrement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Property of the element at cachedIndex; queries above it advance the cached index by one."
+    },
+    {
+      "target": "field",
+      "type": "CachedBisect",
+      "name": "prevDecrement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Property of the element at cachedIndex - 1; queries at or below it retreat the cached index by one."
+    },
+    {
+      "target": "field",
+      "type": "CachedBisect",
+      "name": "prevRebisect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Property of the element at cachedIndex - 2; queries at or below it invalidate the cache and force a full re-bisect."
+    },
+    {
+      "target": "field",
+      "type": "CachedBisect",
+      "name": "hasResetted",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the next Bisect call must perform a fresh bisect instead of reusing cachedIndex."
+    },
+    {
+      "target": "method",
+      "type": "CachedBisect",
+      "name": null,
+      "method": "Bisect",
+      "parameterTypes": [
+        "R"
+      ],
+      "summary": "Returns the index of the closest element whose property is not greater than value, reusing or minimally adjusting the cached index."
+    }
+  ]
+}

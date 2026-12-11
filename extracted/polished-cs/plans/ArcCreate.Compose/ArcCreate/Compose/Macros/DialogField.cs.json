@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DialogField",
+      "name": "DialogField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fluent Lua-facing definition of one macro dialog field, rendered by MacroDialog and read back through Key."
+    },
+    {
+      "target": "property",
+      "type": "DialogField",
+      "name": "Key",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifier the macro uses to read this field\u0027s result from the completed request."
+    },
+    {
+      "target": "property",
+      "type": "DialogField",
+      "name": "DropdownOptions",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Choices shown when FieldType is Dropdown, populated by DropdownMenu."
+    },
+    {
+      "target": "property",
+      "type": "DialogField",
+      "name": "DefaultValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value pre-filled into the control when the dialog opens."
+    },
+    {
+      "target": "property",
+      "type": "DialogField",
+      "name": "FieldConstraint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Validation applied to text input, defaulting to an unconstrained Any constraint."
+    }
+  ]
+}

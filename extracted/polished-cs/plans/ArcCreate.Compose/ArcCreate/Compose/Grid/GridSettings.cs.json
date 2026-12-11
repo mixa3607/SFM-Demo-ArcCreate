@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GridSettings",
+      "name": "GridSettings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-slot user configuration for the compose grid, held in 10 slots and persisted under keys of the form CustomGrid.\u003Cslot\u003E.*."
+    },
+    {
+      "target": "method",
+      "type": "GridSettings",
+      "name": null,
+      "method": "Initialize",
+      "parameterTypes": [],
+      "summary": "Populates the 10 setting slots; called once from GridService.Awake."
+    },
+    {
+      "target": "method",
+      "type": "GridSettings",
+      "name": null,
+      "method": "GetSlot",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the slot settings, clamping the index into the valid range [0, 9]."
+    },
+    {
+      "target": "method",
+      "type": "GridSettings",
+      "name": null,
+      "method": "GetVerticalSettings",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Builds the vertical grid from the slot\u0027s Lua script, using defaultScript when defaults are enabled or the script is empty and falling back to DefaultVerticalGridSettings if the script fails."
+    },
+    {
+      "target": "method",
+      "type": "GridSettings",
+      "name": null,
+      "method": "ScriptWithFallback",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Returns the slot\u0027s custom grid script, or fallbackScript when no script is set."
+    }
+  ]
+}

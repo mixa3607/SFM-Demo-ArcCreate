@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolEvent",
+      "name": "ScenecontrolEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timed scenecontrol command parsed from the chart, stored in ScenecontrolService\u0027s sorted event list and applied by its controllers."
+    },
+    {
+      "target": "property",
+      "type": "ScenecontrolEvent",
+      "name": "Typename",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Command name from the chart\u0027s scenecontrol statement, used by ScenecontrolService to resolve which controller handles the event."
+    },
+    {
+      "target": "property",
+      "type": "ScenecontrolEvent",
+      "name": "Arguments",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw argument values for the command, kept as objects because each scenecontrol command expects a different argument shape."
+    }
+  ]
+}

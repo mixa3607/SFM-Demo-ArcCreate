@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IconText",
+      "name": "IconText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "I18n text that resizes its parent RectTransform width to the rendered text width plus a fixed spacing whenever the locale is applied."
+    },
+    {
+      "target": "field",
+      "type": "IconText",
+      "name": "parent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "RectTransform whose width is driven by the text\u0027s preferred width plus spacing."
+    },
+    {
+      "target": "field",
+      "type": "IconText",
+      "name": "spacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra horizontal padding reserved beyond the text\u0027s preferred width."
+    },
+    {
+      "target": "method",
+      "type": "IconText",
+      "name": null,
+      "method": "UpdateSize",
+      "parameterTypes": [],
+      "summary": "Recomputes the parent width from the current text preferred width and spacing without changing the locale."
+    }
+  ]
+}

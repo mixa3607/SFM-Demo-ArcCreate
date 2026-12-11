@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "CreditsView",
+      "method": "StartReloading",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "creditsText",
+      "line": 34
+    },
+    {
+      "type": "CreditsView",
+      "method": "StartReloading",
+      "parameterTypes": [],
+      "old": "m",
+      "new": "match",
+      "line": 64
+    },
+    {
+      "type": "CreditsView",
+      "method": "StartReloading",
+      "parameterTypes": [],
+      "old": "m",
+      "new": "match",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CreditsView",
+      "name": "CreditsView",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Loads StreamingAssets/credits.txt into the required TMP_Text and re-reads it whenever I18n raises OnLocaleChanged."
+    },
+    {
+      "target": "method",
+      "type": "CreditsView",
+      "name": null,
+      "method": "StartReloading",
+      "parameterTypes": [],
+      "summary": "Reads the credits file (via UnityWebRequest on Android), expands {i18nKey} placeholders with I18n.S and [localeId] with I18n.GetLocalName, then assigns the result to the TMP text."
+    }
+  ]
+}

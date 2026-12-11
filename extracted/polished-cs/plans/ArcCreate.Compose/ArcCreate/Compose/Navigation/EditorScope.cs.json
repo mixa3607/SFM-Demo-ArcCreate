@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorScope",
+      "name": "EditorScope",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Describes a navigation action scope: the owning type, its ID, and the instance whose methods the navigation service invokes."
+    },
+    {
+      "target": "property",
+      "type": "EditorScope",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scope type, matched against an action\u0027s whitelist to decide whether its actions may execute."
+    },
+    {
+      "target": "property",
+      "type": "EditorScope",
+      "name": "Instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instance on which the scope\u0027s action methods are invoked via reflection."
+    },
+    {
+      "target": "property",
+      "type": "EditorScope",
+      "name": "I18nName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization key prefix derived from the scope name, used as the action category name."
+    }
+  ]
+}

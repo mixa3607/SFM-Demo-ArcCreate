@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "MacroService",
+      "method": "SelectEventsAction",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "old": "item",
+      "new": "chartEvent",
+      "line": 116
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroService",
+      "name": "MacroService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-scoped service implementing IMacroService: fulfills macro requests for dialogs, event/lane/position/timing selection, and exposes each as a navigable editor action."
+    },
+    {
+      "target": "field",
+      "type": "MacroService",
+      "name": "currentSelectionRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending event-selection request together with its constraint; populated by RequestSelection and consumed asynchronously by SelectEventsAction."
+    },
+    {
+      "target": "field",
+      "type": "MacroService",
+      "name": "currentMacroRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pending lane/position/timing request; timing is the target timing used by the vertical position picker and is 0 for lane/timing requests."
+    },
+    {
+      "target": "method",
+      "type": "MacroService",
+      "name": null,
+      "method": "SelectEventsAction",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "summary": "Polls each frame until the selection satisfies the constraint and is confirmed (or is a single note when selectSingle), reverting invalid selections until then."
+    }
+  ]
+}

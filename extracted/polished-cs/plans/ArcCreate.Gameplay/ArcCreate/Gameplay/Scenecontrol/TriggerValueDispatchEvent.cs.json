@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriggerValueDispatchEvent",
+      "name": "TriggerValueDispatchEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Immutable payload a Trigger dispatches to its bound TriggerChannel, describing one eased value ramp to be evaluated from StartTiming over Duration."
+    },
+    {
+      "target": "field",
+      "type": "TriggerValueDispatchEvent",
+      "name": "Easing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interpolation invoked as Easing(from, to, progress) where progress is normalized elapsed time in [0, 1]."
+    },
+    {
+      "target": "field",
+      "type": "TriggerValueDispatchEvent",
+      "name": "StartTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gameplay timing, in milliseconds, at which the ramp begins; channels use it to compute elapsed progress."
+    },
+    {
+      "target": "field",
+      "type": "TriggerValueDispatchEvent",
+      "name": "Duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ramp length in milliseconds; Trigger.Dispatch clamps it to at least 1 to avoid division by zero."
+    }
+  ]
+}

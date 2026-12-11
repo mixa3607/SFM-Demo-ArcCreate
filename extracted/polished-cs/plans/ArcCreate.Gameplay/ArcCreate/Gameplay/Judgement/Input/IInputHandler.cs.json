@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IInputHandler",
+      "name": "IInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input-mode strategy consumed by JudgementService that samples player input and resolves each queued judgement request type."
+    },
+    {
+      "target": "method",
+      "type": "IInputHandler",
+      "name": null,
+      "method": "PollInput",
+      "parameterTypes": [],
+      "summary": "Samples raw device input for the current frame; called before the Handle* methods so newly pressed input can satisfy requests."
+    },
+    {
+      "target": "method",
+      "type": "IInputHandler",
+      "name": null,
+      "method": "HandleTapRequests",
+      "parameterTypes": [
+        "int",
+        "UnorderedList\u003CLaneTapJudgementRequest\u003E",
+        "UnorderedList\u003CArcTapJudgementRequest\u003E"
+      ],
+      "summary": "Resolves or expires queued lane-tap and arc-tap requests for the current timing and removes resolved ones from the lists."
+    },
+    {
+      "target": "method",
+      "type": "IInputHandler",
+      "name": null,
+      "method": "HandleLaneHoldRequests",
+      "parameterTypes": [
+        "int",
+        "UnorderedList\u003CLaneHoldJudgementRequest\u003E"
+      ],
+      "summary": "Resolves or expires queued lane-hold requests for the current timing and removes resolved ones from the list."
+    },
+    {
+      "target": "method",
+      "type": "IInputHandler",
+      "name": null,
+      "method": "HandleArcRequests",
+      "parameterTypes": [
+        "int",
+        "UnorderedList\u003CArcJudgementRequest\u003E"
+      ],
+      "summary": "Resolves or expires queued arc requests for the current timing and removes resolved ones from the list."
+    },
+    {
+      "target": "method",
+      "type": "IInputHandler",
+      "name": null,
+      "method": "ResetJudge",
+      "parameterTypes": [],
+      "summary": "Drops any retained input/judgement state when requests are cleared or the input mode changes."
+    }
+  ]
+}

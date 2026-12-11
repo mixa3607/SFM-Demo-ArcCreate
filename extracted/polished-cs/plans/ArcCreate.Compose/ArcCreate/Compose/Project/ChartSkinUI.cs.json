@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartSkinUI",
+      "name": "ChartSkinUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds the chart\u0027s skin dropdowns (side, note, particle, accent, track, single line) to ChartSettings and mirrors each selection into the live gameplay skin."
+    },
+    {
+      "target": "method",
+      "type": "ChartSkinUI",
+      "name": null,
+      "method": "ApplySide",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Pushes the alignment skin to gameplay and picks the dark theme for the \u0022conflict\u0022 skin, light otherwise."
+    },
+    {
+      "target": "method",
+      "type": "ChartSkinUI",
+      "name": null,
+      "method": "CreateSkinObjectIfNull",
+      "parameterTypes": [],
+      "summary": "Lazily allocates Target.Skin so the first skin field edit does not write to a null settings object."
+    }
+  ]
+}

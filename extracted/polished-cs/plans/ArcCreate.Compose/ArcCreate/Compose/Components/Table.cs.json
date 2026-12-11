@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Table",
+      "name": "Table",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract virtualized list view that recycles a pooled set of Row\u003CT\u003E instances to display a slice of data starting at StartPos."
+    },
+    {
+      "target": "field",
+      "type": "Table",
+      "name": "maxRowCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Hard cap on the number of pooled rows instantiated by RebuildRows, guarding against oversized viewports."
+    },
+    {
+      "target": "property",
+      "type": "Table",
+      "name": "StartPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the first data entry shown in the current row window; EndPos is derived as StartPos plus the active row count."
+    },
+    {
+      "target": "method",
+      "type": "Table",
+      "name": null,
+      "method": "RebuildRows",
+      "parameterTypes": [],
+      "summary": "Rebuilds the pooled row set to fill the rowParent height, then clamps StartPos and repopulates row references."
+    },
+    {
+      "target": "method",
+      "type": "Table",
+      "name": null,
+      "method": "BuildList",
+      "parameterTypes": [],
+      "summary": "Binds the visible data slice to rows, disables surplus rows, and refreshes highlight and scrollbar state."
+    }
+  ]
+}

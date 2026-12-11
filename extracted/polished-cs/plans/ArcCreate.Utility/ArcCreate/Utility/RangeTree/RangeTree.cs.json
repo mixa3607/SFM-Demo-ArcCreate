@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RangeTree",
+      "name": "RangeTree",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Interval tree over double ranges that stores values and answers overlap queries through its [from, to] indexer."
+    },
+    {
+      "target": "field",
+      "type": "RangeTree",
+      "name": "root",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Root of the internal interval tree used by the indexer; rebuilt from the flat item list by Rebuild."
+    },
+    {
+      "target": "field",
+      "type": "RangeTree",
+      "name": "items",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flat list of every stored range, backing Count, Items, and the source of truth for Rebuild."
+    },
+    {
+      "target": "method",
+      "type": "RangeTree",
+      "name": null,
+      "method": "AddSilent",
+      "parameterTypes": [
+        "double",
+        "double",
+        "T"
+      ],
+      "summary": "Adds a range to the flat list only; the query tree stays stale until Rebuild is called."
+    },
+    {
+      "target": "method",
+      "type": "RangeTree",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "double",
+        "double",
+        "T"
+      ],
+      "summary": "Adds a range to both the flat list and the live interval tree so queries see it immediately."
+    },
+    {
+      "target": "method",
+      "type": "RangeTree",
+      "name": null,
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Reconstructs the interval tree from all ranges currently held in the flat list."
+    },
+    {
+      "target": "method",
+      "type": "RangeTree",
+      "name": null,
+      "method": "RemoveAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Removes the range at the given flat-list index from both the list and the interval tree."
+    }
+  ]
+}

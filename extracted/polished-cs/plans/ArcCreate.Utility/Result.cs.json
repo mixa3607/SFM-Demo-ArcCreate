@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "Result",
+      "method": "Err",
+      "parameterTypes": [
+        "E"
+      ],
+      "old": "e",
+      "new": "error",
+      "line": 35
+    },
+    {
+      "type": "Result",
+      "method": "Err",
+      "parameterTypes": [
+        "E"
+      ],
+      "old": "e",
+      "new": "error",
+      "line": 102
+    }
+  ],
+  "comments": [
+    {
+      "target": "method",
+      "type": "Result",
+      "name": null,
+      "method": "UnwrapOrElse",
+      "parameterTypes": [
+        "Func\u003CE, T\u003E"
+      ],
+      "summary": "Returns Value on success, otherwise the mapped handler result, or default(T) when no handler is supplied."
+    },
+    {
+      "target": "method",
+      "type": "Result",
+      "name": null,
+      "method": "Map",
+      "parameterTypes": [
+        "Func\u003CT, T\u003E"
+      ],
+      "summary": "Transforms Value on success, preserving Error unchanged; a null mapper leaves the value untouched."
+    }
+  ]
+}

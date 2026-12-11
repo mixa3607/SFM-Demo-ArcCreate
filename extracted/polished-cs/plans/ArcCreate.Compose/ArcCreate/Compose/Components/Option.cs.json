@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Option",
+      "name": "Option",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A selectable entry in an OptionsPanel; clicking it reports itself to its owning panel, which matches entries by Value."
+    },
+    {
+      "target": "field",
+      "type": "Option",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key string compared against OptionsPanel.Value when selecting or resolving this option."
+    },
+    {
+      "target": "field",
+      "type": "Option",
+      "name": "highlight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Graphic that is enabled only while this option is the panel\u0027s selected entry."
+    }
+  ]
+}

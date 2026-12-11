@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpriteController",
+      "name": "SpriteController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontroller that drives a SpriteRenderer\u0027s transform, sorting layer, tint, and texture offset/scale from Lua-exposed ValueChannels."
+    },
+    {
+      "target": "field",
+      "type": "SpriteController",
+      "name": "TextureModifyShaderId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached shader property id for _Modify, a Vector4 packing texture offset (xy) and texture scale (zw)."
+    },
+    {
+      "target": "field",
+      "type": "SpriteController",
+      "name": "mpb",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused MaterialPropertyBlock so per-frame texture updates avoid allocating a new block."
+    },
+    {
+      "target": "method",
+      "type": "SpriteController",
+      "name": null,
+      "method": "SetupDefault",
+      "parameterTypes": [],
+      "summary": "Captures the renderer and transform\u0027s initial state as the reset defaults, reading the current _Modify vector for texture offset/scale."
+    },
+    {
+      "target": "method",
+      "type": "SpriteController",
+      "name": null,
+      "method": "Copy",
+      "parameterTypes": [],
+      "summary": "Instantiates a non-persistent duplicate with a copied material, copies channel state to and from child controllers, and registers the clone with the scenecontrol service."
+    }
+  ]
+}

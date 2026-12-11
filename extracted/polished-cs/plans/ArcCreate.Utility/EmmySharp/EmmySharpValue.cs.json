@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmySharpValue",
+      "name": "EmmySharpValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Describes one field or property of a type so EmmySharpBuilder can emit its EmmyLua annotation, doc comment, and static/instance placement."
+    },
+    {
+      "target": "property",
+      "type": "EmmySharpValue",
+      "name": "Doc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw EmmyLua documentation text emitted as leading \u0060---\u0060 lines by EmmySharpBuilder.AppendDoc; null when the member has no EmmyDoc attribute."
+    },
+    {
+      "target": "property",
+      "type": "EmmySharpValue",
+      "name": "Options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Allowed string literals from EmmyChoiceAttribute, rendered as a \u0060(\u0027a\u0027 | \u0027b\u0027)\u0060 union in place of plain \u0060string\u0060."
+    },
+    {
+      "target": "property",
+      "type": "EmmySharpValue",
+      "name": "IsStatic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Determines whether the member is emitted as a class-level \u0060Type.name = nil\u0060 entry or as an instance \u0060---@field\u0060."
+    }
+  ]
+}

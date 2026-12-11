@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GlobalOffsetChannel",
+      "name": "GlobalOffsetChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol channel that ignores timing and evaluates to the player\u0027s global audio offset setting, exposed as Context.GlobalOffset."
+    }
+  ]
+}

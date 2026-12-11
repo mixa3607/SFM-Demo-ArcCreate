@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RandomChannel",
+      "name": "RandomChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel returning a uniformly random value between the min and max channels per timing, seeded for deterministic serialization."
+    },
+    {
+      "target": "field",
+      "type": "RandomChannel",
+      "name": "seed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seed persisted on serialization and used to rebuild the deterministic random generator on deserialization."
+    },
+    {
+      "target": "field",
+      "type": "RandomChannel",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel providing the inclusive lower bound of the random range at each timing."
+    },
+    {
+      "target": "field",
+      "type": "RandomChannel",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel providing the upper bound of the random range at each timing."
+    }
+  ]
+}

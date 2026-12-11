@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RapidAction",
+      "name": "RapidAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Throttles repeated executions by returning true only after a cooldown that shrinks toward a minimum interval on each successful call."
+    },
+    {
+      "target": "field",
+      "type": "RapidAction",
+      "name": "decreaseRate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Amount subtracted from the cooldown length after each execution, accelerating repeated actions."
+    },
+    {
+      "target": "field",
+      "type": "RapidAction",
+      "name": "currentCount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cooldown length in frames applied after the next execution; never drops below 1."
+    },
+    {
+      "target": "field",
+      "type": "RapidAction",
+      "name": "i",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Remaining frames before the next execution is permitted."
+    }
+  ]
+}

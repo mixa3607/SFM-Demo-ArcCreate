@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "SettingFields",
+      "method": "OnPlaybackSpeedField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "str",
+      "new": "text",
+      "line": 246
+    },
+    {
+      "type": "SettingFields",
+      "method": "OnPlaybackSpeedGameplayChange",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "obj",
+      "new": "playbackSpeed",
+      "line": 255
+    },
+    {
+      "type": "SettingFields",
+      "method": "OnSpeedField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "value2",
+      "new": "parsedDropRate",
+      "line": 272
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingFields",
+      "name": "SettingFields",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Wires the compose settings UI widgets to the arcade Settings/Values config values and keeps them in sync in both directions."
+    },
+    {
+      "target": "method",
+      "type": "SettingFields",
+      "name": null,
+      "method": "OnPlaybackSpeedField",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the playback-speed input, clamps it to a minimum of 0.1, and rewrites the field from the stored value."
+    },
+    {
+      "target": "method",
+      "type": "SettingFields",
+      "name": null,
+      "method": "OnSpeedField",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Converts the drop-rate input to internal units (field value x 30, minimum 0.1) and rounds it into Settings.DropRate."
+    }
+  ]
+}

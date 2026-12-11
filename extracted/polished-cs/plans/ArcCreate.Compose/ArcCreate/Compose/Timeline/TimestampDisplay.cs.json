@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "TimestampDisplay",
+      "method": "AddTimestamp",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 119
+    },
+    {
+      "type": "TimestampDisplay",
+      "method": "AddTimestamp",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 119
+    },
+    {
+      "type": "TimestampDisplay",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 164
+    },
+    {
+      "type": "TimestampDisplay",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 164
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimestampDisplay",
+      "name": "TimestampDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the timeline timestamp UI: creates, deletes and sorts markers persisted per chart in editor settings, and jumps audio playback between them."
+    },
+    {
+      "target": "field",
+      "type": "TimestampDisplay",
+      "name": "timestampCapacity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of reusable TimestampMarker instances allocated in the marker pool."
+    },
+    {
+      "target": "method",
+      "type": "TimestampDisplay",
+      "name": null,
+      "method": "JumpToPrevious",
+      "parameterTypes": [],
+      "summary": "Moves audio to the previous marker, using a 1000ms look-ahead offset while playing so the currently audible marker is still selected."
+    }
+  ]
+}

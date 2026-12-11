@@ -1,0 +1,85 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ImportInformation",
+      "name": "ImportInformation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Entry in a package\u0027s index.yml describing one importable asset, its settings file, and how to deserialize it into an IStorageUnit."
+    },
+    {
+      "target": "field",
+      "type": "ImportInformation",
+      "name": "FileName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Name of the index file expected at the root of an imported package."
+    },
+    {
+      "target": "field",
+      "type": "ImportInformation",
+      "name": "LevelType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Type discriminator selecting LevelStorage during import."
+    },
+    {
+      "target": "field",
+      "type": "ImportInformation",
+      "name": "PackType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Type discriminator selecting PackStorage during import."
+    },
+    {
+      "target": "field",
+      "type": "ImportInformation",
+      "name": "CharacterType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Type discriminator selecting CharacterStorage during import."
+    },
+    {
+      "target": "property",
+      "type": "ImportInformation",
+      "name": "Directory",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Subfolder inside the package that holds this asset\u0027s files."
+    },
+    {
+      "target": "property",
+      "type": "ImportInformation",
+      "name": "Identifier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Package-unique asset ID, used to detect duplicates and conflicts with existing storage units."
+    },
+    {
+      "target": "property",
+      "type": "ImportInformation",
+      "name": "SettingsFile",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Settings file name, relative to Directory, deserialized into the asset settings."
+    },
+    {
+      "target": "property",
+      "type": "ImportInformation",
+      "name": "Version",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Asset version compared against an existing unit\u0027s version; the higher version wins import conflicts."
+    },
+    {
+      "target": "property",
+      "type": "ImportInformation",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "One of LevelType, PackType, or CharacterType, choosing which storage unit class is instantiated."
+    }
+  ]
+}

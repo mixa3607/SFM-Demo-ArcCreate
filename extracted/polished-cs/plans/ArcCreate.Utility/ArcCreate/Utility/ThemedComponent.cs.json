@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ThemedComponent",
+      "name": "ThemedComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps the color of its required Graphic in sync with the active theme resolved by an assigned ThemeColor."
+    },
+    {
+      "target": "field",
+      "type": "ThemedComponent",
+      "name": "themeGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source of the active theme and the change event that triggers recoloring."
+    },
+    {
+      "target": "field",
+      "type": "ThemedComponent",
+      "name": "themeColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Palette that resolves each theme to a concrete color, with a fallback when no entry matches."
+    },
+    {
+      "target": "field",
+      "type": "ThemedComponent",
+      "name": "graphic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached Graphic whose color is updated to the resolved theme color."
+    },
+    {
+      "target": "method",
+      "type": "ThemedComponent",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Caches the Graphic, subscribes to theme changes, and applies the current theme color immediately."
+    },
+    {
+      "target": "method",
+      "type": "ThemedComponent",
+      "name": null,
+      "method": "OnDestroy",
+      "parameterTypes": [],
+      "summary": "Unsubscribes from the theme change event to avoid dangling listeners after destruction."
+    }
+  ]
+}

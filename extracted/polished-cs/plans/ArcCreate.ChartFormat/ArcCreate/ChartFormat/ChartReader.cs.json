@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "ChartReader",
+      "method": "Parse",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "firstEvent",
+      "line": 132
+    },
+    {
+      "type": "ChartReader",
+      "method": "Parse",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "secondEvent",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartReader",
+      "name": "ChartReader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base chart parser that reads header and event lines, merges referenced charts, and reports accumulated format errors."
+    },
+    {
+      "target": "method",
+      "type": "ChartReader",
+      "name": null,
+      "method": "BlockReferences",
+      "parameterTypes": [
+        "IEnumerable\u003Cstring\u003E",
+        "IEnumerable\u003Cstring\u003E"
+      ],
+      "summary": "Marks the given include and fragment paths as already consumed so they are not expanded again."
+    }
+  ]
+}

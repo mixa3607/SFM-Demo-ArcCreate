@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GreetingScene",
+      "name": "GreetingScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Title scene representative that plays the greeting tile animation, waits for the player to click, then hands control to the Select scene via SceneTransitionManager."
+    },
+    {
+      "target": "method",
+      "type": "GreetingScene",
+      "name": null,
+      "method": "Transition",
+      "parameterTypes": [],
+      "summary": "Hides the click prompt, starts the Select-scene color/scale transition, and kicks off the proceed animation before the actual scene switch."
+    }
+  ]
+}

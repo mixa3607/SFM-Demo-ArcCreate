@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GamemodeNoteSkinOption",
+      "name": "GamemodeNoteSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base ScriptableObject providing note/arc skin textures for one input mode (touch or joycon); NoteSkinOption selects between concrete subclasses at runtime."
+    },
+    {
+      "target": "field",
+      "type": "GamemodeNoteSkinOption",
+      "name": "arcTapSfxSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source texture used for arc taps whose Sfx field names a custom sound effect."
+    },
+    {
+      "target": "field",
+      "type": "GamemodeNoteSkinOption",
+      "name": "ConnectionLineColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color applied to tap connection lines, returned alongside tap skin from GetTapSkin."
+    },
+    {
+      "target": "property",
+      "type": "GamemodeNoteSkinOption",
+      "name": "ArcTapSfxTexture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "External texture wrapper loaded from the Note/SfxTap directory during skin registration."
+    },
+    {
+      "target": "method",
+      "type": "GamemodeNoteSkinOption",
+      "name": null,
+      "method": "RegisterExternalSkin",
+      "parameterTypes": [],
+      "summary": "Wraps the serialized Sfx texture into an ExternalTexture resolved under Note/SfxTap; subclasses extend this to register their own textures."
+    },
+    {
+      "target": "method",
+      "type": "GamemodeNoteSkinOption",
+      "name": null,
+      "method": "LoadExternalSkin",
+      "parameterTypes": [],
+      "summary": "Loads the Sfx arc tap texture; overrides should await base before loading their own textures."
+    }
+  ]
+}

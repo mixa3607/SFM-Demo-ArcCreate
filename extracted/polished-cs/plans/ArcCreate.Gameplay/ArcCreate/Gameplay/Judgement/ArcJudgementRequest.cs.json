@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcJudgementRequest",
+      "name": "ArcJudgementRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-arc judgement request queued with JudgementService and consumed by input handlers, carrying its timing window, arc, and judgement callback."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "StartAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Earliest timing at which the arc may accept input; may be advanced by 100ms when EarlyJudgement applies to the first judgement."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "ExpireAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing at or after which the request is removed and reported as expired."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "AutoAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing at which autoplay resolves the request without input."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "Arc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The arc note this request judges; its timing range drives collision checks."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "IsJudgement",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True for combo-affecting judgements; false for highlight-only requests that must not affect score."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "Receiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Callback target notified via ProcessArcJudgement when the request resolves or expires."
+    },
+    {
+      "target": "field",
+      "type": "ArcJudgementRequest",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group properties supplying judgement size/offset, autoplay routing, and SloppyJudgement behavior."
+    }
+  ]
+}

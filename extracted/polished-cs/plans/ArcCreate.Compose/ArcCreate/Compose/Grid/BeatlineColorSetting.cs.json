@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BeatlineColorSetting",
+      "name": "BeatlineColorSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized color tier for editor beatlines: beatlines whose spacing matches Density are drawn with Color, and a Density of 1 marks the beat line."
+    },
+    {
+      "target": "field",
+      "type": "BeatlineColorSetting",
+      "name": "Density",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beatline density (in beats per line) at which this color applies; 1 targets whole beats and settings are applied in ascending Density order."
+    },
+    {
+      "target": "field",
+      "type": "BeatlineColorSetting",
+      "name": "Color",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color rendered for beatlines that fall on this setting\u0027s density tier."
+    }
+  ]
+}

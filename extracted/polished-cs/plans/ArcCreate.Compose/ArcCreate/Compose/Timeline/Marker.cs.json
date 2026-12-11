@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "Marker",
+      "method": "AlignNumberBackground",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "textRects",
+      "line": 108
+    },
+    {
+      "type": "Marker",
+      "method": "OnTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "fieldText",
+      "line": 147
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Marker",
+      "name": "Marker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draggable timing handle in the timeline that reports audio or chart timing to MarkerRange via OnValueChanged and OnEndEdit."
+    },
+    {
+      "target": "field",
+      "type": "Marker",
+      "name": "useChartTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, reported timings are converted to chart timing by subtracting the global chart audio offset."
+    },
+    {
+      "target": "field",
+      "type": "Marker",
+      "name": "queueTimingEdit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Defers syncing the input field text until it loses focus, so edits are not overwritten mid-typing."
+    },
+    {
+      "target": "method",
+      "type": "Marker",
+      "name": null,
+      "method": "OnTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the input field text as a float, clamps it to the audio length, and broadcasts the resulting timing."
+    },
+    {
+      "target": "method",
+      "type": "Marker",
+      "name": null,
+      "method": "AlignNumberBackground",
+      "parameterTypes": [],
+      "summary": "Resizes the background to the field width and shifts the number so it stays visible when the marker nears a timeline edge."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PhysicalFileAccess",
+      "name": "PhysicalFileAccess",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "IFileAccessWrapper implementation that reads and writes chart files directly on the local filesystem."
+    },
+    {
+      "target": "method",
+      "type": "PhysicalFileAccess",
+      "name": null,
+      "method": "ReadFileByLines",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Returns the file\u0027s lines wrapped in Some, or None when the path does not exist."
+    },
+    {
+      "target": "method",
+      "type": "PhysicalFileAccess",
+      "name": null,
+      "method": "WriteFile",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Creates or truncates the file at path and returns a writer for it."
+    }
+  ]
+}

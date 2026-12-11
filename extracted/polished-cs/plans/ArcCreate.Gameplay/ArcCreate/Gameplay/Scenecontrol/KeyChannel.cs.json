@@ -1,0 +1,52 @@
+{
+  "renames": [
+    {
+      "type": "KeyChannel",
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "old": "text",
+      "new": "serializedKey",
+      "line": 186
+    },
+    {
+      "type": "KeyChannel",
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "old": "array",
+      "new": "keyTokens",
+      "line": 188
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeyChannel",
+      "name": "KeyChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Piecewise value channel that interpolates between time-sorted keys, serialized as \u0022timing,value,easing\u0022 strings."
+    },
+    {
+      "target": "field",
+      "type": "KeyChannel",
+      "name": "defaultEasing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Easing assigned to newly added keys that specify none; falls back to Easing.Linear."
+    },
+    {
+      "target": "field",
+      "type": "KeyChannel",
+      "name": "keySearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sorted key timeline cache used for binary-search lookups by timing."
+    }
+  ]
+}

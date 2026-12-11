@@ -1,0 +1,86 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TouchInputHandler",
+      "name": "TouchInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Default IInputHandler that polls Unity touches into per-frame TouchInput snapshots and resolves lane tap/hold and arc judgement requests against playfield hitboxes."
+    },
+    {
+      "target": "property",
+      "type": "TouchInputHandler",
+      "name": "CurrentInputs",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Touch snapshots collected for the current frame; MouseInputHandler reuses and overrides this list."
+    },
+    {
+      "target": "method",
+      "type": "TouchInputHandler",
+      "name": null,
+      "method": "HandleTapRequests",
+      "parameterTypes": [
+        "Int32",
+        "UnorderedList\u003CLaneTapJudgementRequest\u003E",
+        "UnorderedList\u003CArcTapJudgementRequest\u003E"
+      ],
+      "summary": "Per tap, picks the request with the earliest expiry and then the closest screen distance, preferring arc-tap over lane-tap when both qualify."
+    },
+    {
+      "target": "method",
+      "type": "TouchInputHandler",
+      "name": null,
+      "method": "HandleArcRequests",
+      "parameterTypes": [
+        "Int32",
+        "UnorderedList\u003CArcJudgementRequest\u003E"
+      ],
+      "summary": "Runs the multi-pass arc pipeline: per-color finger tracking, lift handling, start of a grace period when overlapping arcs collide, then hit/miss and acceptance resolution before applying the red value."
+    },
+    {
+      "target": "method",
+      "type": "TouchInputHandler",
+      "name": null,
+      "method": "ArcCollide",
+      "parameterTypes": [
+        "TouchInput",
+        "Arc",
+        "Int32",
+        "Vector2",
+        "Vector3"
+      ],
+      "summary": "Tests arc hit using screen-space and world-space hitboxes scaled by judgement size (factors 1.9/2.5 over 4.25), clamping the touch\u0027s vertical position at the sky input line."
+    },
+    {
+      "target": "method",
+      "type": "TouchInputHandler",
+      "name": null,
+      "method": "ArcTapCollide",
+      "parameterTypes": [
+        "TouchInput",
+        "Vector3",
+        "Vector3",
+        "Single",
+        "Vector2"
+      ],
+      "summary": "Tests arc-tap hit; widthFactor expands the horizontal hitbox from note width (2.125 slope plus 3.02 base) and the vertical band is asymmetric (-3.1 below, 2.5 above, relative to 4.25)."
+    },
+    {
+      "target": "method",
+      "type": "TouchInputHandler",
+      "name": null,
+      "method": "LaneCollide",
+      "parameterTypes": [
+        "TouchInput",
+        "Vector3",
+        "Single",
+        "Vector2",
+        "Boolean"
+      ],
+      "summary": "Returns true on screen-space overlap, or on lane proximity when the lane hitbox is wider than half the touch\u0027s lane distance."
+    }
+  ]
+}

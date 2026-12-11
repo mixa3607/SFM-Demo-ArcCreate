@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PostProcessing",
+      "name": "PostProcessing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unity component that owns the scene\u0027s post-processing effect controllers and hands them to scenecontrol scripts and the scenecontrol deserializer."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessing",
+      "name": null,
+      "method": "CreateFromTypeName",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a serialized effect key such as \u0022bloom\u0022 to its controller, registers it as referenced, and returns null for unknown keys."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessing",
+      "name": null,
+      "method": "EnablePostProcess",
+      "parameterTypes": [],
+      "summary": "Enables the post-process layer and volume unless advanced graphics are disabled in settings."
+    },
+    {
+      "target": "method",
+      "type": "PostProcessing",
+      "name": null,
+      "method": "Awake",
+      "parameterTypes": [],
+      "summary": "Assigns each controller its serialized type key so exports and deserialization can map it back."
+    }
+  ]
+}

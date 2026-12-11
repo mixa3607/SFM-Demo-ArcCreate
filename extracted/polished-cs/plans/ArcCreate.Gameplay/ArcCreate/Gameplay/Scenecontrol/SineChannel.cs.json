@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SineChannel",
+      "name": "SineChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol value channel that oscillates sinusoidally between its min and max channels, completing one cycle every period timings with the given phase offset."
+    },
+    {
+      "target": "field",
+      "type": "SineChannel",
+      "name": "period",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel giving the length in timings of one full sine cycle."
+    },
+    {
+      "target": "field",
+      "type": "SineChannel",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel added to the current timing before evaluating the sine phase."
+    },
+    {
+      "target": "field",
+      "type": "SineChannel",
+      "name": "min",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel giving the lower bound that the sine output is mapped to."
+    },
+    {
+      "target": "field",
+      "type": "SineChannel",
+      "name": "max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel giving the upper bound that the sine output is mapped to."
+    },
+    {
+      "target": "method",
+      "type": "SineChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Evaluates sin((timing \u002B offset) * 2\u03C0 / period) and linearly remaps the [-1, 1] range onto [min, max]."
+    }
+  ]
+}

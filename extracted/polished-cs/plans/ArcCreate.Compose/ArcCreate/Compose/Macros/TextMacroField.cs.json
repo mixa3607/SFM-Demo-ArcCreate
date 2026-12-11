@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "TextMacroField",
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "inputText",
+      "line": 42
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextMacroField",
+      "name": "TextMacroField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialog field that captures free-form text, validates it against the field\u0027s FieldConstraint, and publishes the accepted value into the macro request."
+    },
+    {
+      "target": "field",
+      "type": "TextMacroField",
+      "name": "textField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Input field the user types the macro\u0027s text value into."
+    },
+    {
+      "target": "field",
+      "type": "TextMacroField",
+      "name": "invalidFeedback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Label displaying the constraint violation message when the current input is invalid."
+    },
+    {
+      "target": "field",
+      "type": "TextMacroField",
+      "name": "baseHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Field height used when no validation feedback needs to be shown."
+    },
+    {
+      "target": "field",
+      "type": "TextMacroField",
+      "name": "constraint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Constraint taken from the dialog field, used to validate typed text and produce the feedback message."
+    },
+    {
+      "target": "method",
+      "type": "TextMacroField",
+      "name": null,
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "summary": "Validates the current text, stores it in Request.Result when valid, and resizes the field to fit any error message."
+    }
+  ]
+}

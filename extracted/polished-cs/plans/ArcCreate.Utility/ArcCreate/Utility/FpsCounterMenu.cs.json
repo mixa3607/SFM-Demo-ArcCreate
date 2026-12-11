@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FpsCounterMenu",
+      "name": "FpsCounterMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps this GameObject\u0027s active state synchronized with the user\u0027s Settings.ShowFPSCounter toggle."
+    }
+  ]
+}

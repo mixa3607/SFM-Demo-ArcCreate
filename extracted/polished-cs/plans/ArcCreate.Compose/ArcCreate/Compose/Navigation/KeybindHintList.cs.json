@@ -1,0 +1,75 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindHintList",
+      "name": "KeybindHintList",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal, scrollable hint bar that pools KeybindDisplay rows for the keybinds supplied by NavigationService.GetKeybindsToDisplay."
+    },
+    {
+      "target": "field",
+      "type": "KeybindHintList",
+      "name": "mainDisplayOffset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical offset applied to the main display when the hint bar is hidden or shown."
+    },
+    {
+      "target": "field",
+      "type": "KeybindHintList",
+      "name": "baseScrollSensitivity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-instance multiplier combined with Settings.ScrollSensitivityHorizontal when scrolling the hint bar."
+    },
+    {
+      "target": "field",
+      "type": "KeybindHintList",
+      "name": "queueRebuild",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when a rebuild is requested while the object is inactive; consumed on OnEnable."
+    },
+    {
+      "target": "field",
+      "type": "KeybindHintList",
+      "name": "offset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current horizontal scroll offset in pixels, clamped to at most 0 so hints never scroll past the left edge."
+    },
+    {
+      "target": "method",
+      "type": "KeybindHintList",
+      "name": null,
+      "method": "RebuildList",
+      "parameterTypes": [],
+      "summary": "Requests a rebuild, deferring it until OnEnable when the GameObject is not active in the hierarchy."
+    },
+    {
+      "target": "method",
+      "type": "KeybindHintList",
+      "name": null,
+      "method": "OnScroll",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Scrolls the hint bar, preferring the larger of the horizontal and vertical delta magnitudes scaled by the configured sensitivity."
+    },
+    {
+      "target": "method",
+      "type": "KeybindHintList",
+      "name": null,
+      "method": "IsModifier",
+      "parameterTypes": [
+        "Keybind",
+        "KeyCode",
+        "KeyCode"
+      ],
+      "summary": "Returns whether the keybind\u0027s first keystroke requires either the left or right variant of the given modifier key."
+    }
+  ]
+}

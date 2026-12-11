@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "DropRateChannel",
+      "name": "DropRateChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Read-only leaf channel that always evaluates to the current gameplay drop rate setting; created by Context.DropRate for use in scenecontrol expressions."
+    },
+    {
+      "target": "method",
+      "type": "DropRateChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Leaf channel with no owned state, so nothing is emitted; returns null by contract."
+    },
+    {
+      "target": "method",
+      "type": "DropRateChannel",
+      "name": null,
+      "method": "GetChildrenChannels",
+      "parameterTypes": [],
+      "summary": "Leaf channel with no child channels to traverse for name lookup."
+    }
+  ]
+}

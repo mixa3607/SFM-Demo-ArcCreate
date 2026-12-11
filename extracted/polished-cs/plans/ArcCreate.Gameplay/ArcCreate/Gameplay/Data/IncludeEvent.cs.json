@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IncludeEvent",
+      "name": "IncludeEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart event that includes another chart file, stored in the owning timing group\u0027s reference events by ArcChart."
+    },
+    {
+      "target": "property",
+      "type": "IncludeEvent",
+      "name": "File",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path of the chart file to include, copied from the raw include event during chart loading."
+    }
+  ]
+}

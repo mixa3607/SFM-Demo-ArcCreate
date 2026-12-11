@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TouchInput",
+      "name": "TouchInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pointer snapshot for a single touch/mouse input, resolved into a playfield lane and projected vertical position via a camera ray at construction."
+    },
+    {
+      "target": "field",
+      "type": "TouchInput",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Finger id used to correlate the same pointer across frames in the arc logic."
+    },
+    {
+      "target": "field",
+      "type": "TouchInput",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Playfield lane index from Projection.CastRayOntoPlayfield, or Values.InvalidLane when the ray misses the playfield."
+    },
+    {
+      "target": "field",
+      "type": "TouchInput",
+      "name": "VerticalPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ray intersection with the playfield plane (x, y, 0), later clamped to the sky-input line during collision checks."
+    },
+    {
+      "target": "field",
+      "type": "TouchInput",
+      "name": "IsTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True only on the frame the touch begins (TouchPhase.Began)."
+    },
+    {
+      "target": "field",
+      "type": "TouchInput",
+      "name": "Phase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Current touch phase, used to detect lift/cancel when releasing arc fingers."
+    }
+  ]
+}

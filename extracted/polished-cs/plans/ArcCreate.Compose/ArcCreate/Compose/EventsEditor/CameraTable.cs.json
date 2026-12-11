@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "CameraTable",
+      "method": "ReloadGroup",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "c",
+      "new": "cameraEvent",
+      "line": 586
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraTable",
+      "name": "CameraTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Events editor table that lists the camera events of the current timing group and drives interactive free-camera editing of the selected event."
+    },
+    {
+      "target": "field",
+      "type": "CameraTable",
+      "name": "highlightColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tint applied to the free-camera button image while free-camera editing is active."
+    },
+    {
+      "target": "field",
+      "type": "CameraTable",
+      "name": "normalColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base tint restored on the free-camera button image once free-camera editing ends."
+    },
+    {
+      "target": "method",
+      "type": "CameraTable",
+      "name": null,
+      "method": "BeginFreeCamera",
+      "parameterTypes": [
+        "EditorAction"
+      ],
+      "summary": "Runs the per-frame free-camera loop, applying move/rotate input to the selected camera event and committing or reverting it on confirm/cancel."
+    },
+    {
+      "target": "method",
+      "type": "CameraTable",
+      "name": null,
+      "method": "ReloadGroup",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Loads every camera event belonging to the given timing group into the table."
+    }
+  ]
+}

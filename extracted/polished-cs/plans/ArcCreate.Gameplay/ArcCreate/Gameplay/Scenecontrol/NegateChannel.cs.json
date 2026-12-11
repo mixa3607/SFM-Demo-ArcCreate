@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NegateChannel",
+      "name": "NegateChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ValueChannel wrapper produced by the unary minus operator that returns the negated value of its wrapped channel."
+    },
+    {
+      "target": "field",
+      "type": "NegateChannel",
+      "name": "target",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The wrapped channel whose value is negated; resolved by ID during deserialization and serialized as this unit\u0027s only child."
+    }
+  ]
+}

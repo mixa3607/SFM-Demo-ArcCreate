@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "CameraService",
+      "method": "RemoveTimingGroup",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "old": "e",
+      "new": "cameraEvent",
+      "line": 150
+    },
+    {
+      "type": "CameraService",
+      "method": "RebuildList",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "left",
+      "line": 353
+    },
+    {
+      "type": "CameraService",
+      "method": "RebuildList",
+      "parameterTypes": [],
+      "old": "b",
+      "new": "right",
+      "line": 353
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraService",
+      "name": "CameraService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the gameplay and overlay cameras and applies camera events up to the current timing."
+    },
+    {
+      "target": "field",
+      "type": "CameraService",
+      "name": "isReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the camera is in the default (non-chart) pose, gating tilt smoothing and resetting the accumulated arc position."
+    },
+    {
+      "target": "field",
+      "type": "CameraService",
+      "name": "currentTilt",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Smoothed camera tilt in the range produced by UpdateCameraTilt, scaled by the external tilt factor."
+    },
+    {
+      "target": "field",
+      "type": "CameraService",
+      "name": "currentArcPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated arc world X since the last tilt update, consumed once per UpdateCameraTilt call."
+    }
+  ]
+}

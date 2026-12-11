@@ -1,0 +1,43 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SceneTransitionManager",
+      "name": "SceneTransitionManager",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton that coordinates additive scene loading, transition playback, and hand-off of each scene\u0027s SceneRepresentative."
+    },
+    {
+      "target": "field",
+      "type": "SceneTransitionManager",
+      "name": "loadingSceneRep",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by LoadSceneComplete and polled by LoadScene to await the freshly loaded scene\u0027s representative."
+    },
+    {
+      "target": "method",
+      "type": "SceneTransitionManager",
+      "name": null,
+      "method": "SwitchScene",
+      "parameterTypes": [
+        "string",
+        "Func\u003CSceneRepresentative, UniTask\u003E",
+        "Action\u003CException\u003E"
+      ],
+      "summary": "Loads sceneName additively, passes it to passData, unloads the previous scene, and drives the TransitionState machine; failures unload the new scene and are routed to onException."
+    },
+    {
+      "target": "method",
+      "type": "SceneTransitionManager",
+      "name": null,
+      "method": "LoadSceneComplete",
+      "parameterTypes": [
+        "SceneRepresentative"
+      ],
+      "summary": "Called by SceneRepresentative.NotifyManager to hand its instance back to the pending LoadScene or SwitchScene operation."
+    }
+  ]
+}

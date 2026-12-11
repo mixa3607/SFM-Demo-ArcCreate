@@ -1,0 +1,109 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IGridService",
+      "name": "IGridService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-facing contract for timing and vertical grid snapping/navigation, implemented by GridService on top of TimingGrid and VerticalGrid."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "SnapTimingToGridIfGridIsEnabled",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Snaps the timing to the nearest beatline only when IsGridEnabled is true; otherwise returns sourceTiming unchanged."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "SnapTimingToGrid",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Snaps the timing to the nearest beatline regardless of whether the grid is enabled."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "MoveTimingBackward",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the timing of the nearest beatline strictly before sourceTiming, or sourceTiming if none exists."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "MoveTimingForward",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the timing of the nearest beatline strictly after sourceTiming, or sourceTiming if none exists."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "MoveTimingBackwardByBeat",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Moves backward to the previous full-beat beatline (density 1), skipping finer subdivisions."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "MoveTimingForwardByBeat",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Moves forward to the next full-beat beatline (density 1), skipping finer subdivisions."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "SnapPointToGridIfEnabled",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "summary": "Snaps a world-space point to the vertical grid only when IsGridEnabled is true; otherwise returns point unchanged."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "SnapPointToGrid",
+      "parameterTypes": [
+        "Vector2"
+      ],
+      "summary": "Snaps a world-space point to the nearest vertical grid intersection regardless of whether the grid is enabled."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "GetVerticalGridBound",
+      "parameterTypes": [],
+      "summary": "Returns the vertical grid area as (minX, minY, maxX, maxY) in world space, with the vertical scale applied."
+    },
+    {
+      "target": "method",
+      "type": "IGridService",
+      "name": null,
+      "method": "GetTimingGridBound",
+      "parameterTypes": [],
+      "summary": "Returns the horizontal extent of the timing grid for the configured lane range as (laneFromX, minY, laneToX, maxY)."
+    }
+  ]
+}

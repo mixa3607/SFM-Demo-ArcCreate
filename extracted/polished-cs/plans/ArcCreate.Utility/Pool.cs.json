@@ -1,0 +1,120 @@
+{
+  "renames": [
+    {
+      "type": "Pool",
+      "method": "Get",
+      "parameterTypes": [
+        "Transform",
+        "bool"
+      ],
+      "old": "obj",
+      "new": "pooledObject",
+      "line": 50
+    },
+    {
+      "type": "Pool",
+      "method": "Return",
+      "parameterTypes": [
+        "T"
+      ],
+      "old": "obj",
+      "new": "pooledObject",
+      "line": 60
+    },
+    {
+      "type": "Pool",
+      "method": "ReturnAll",
+      "parameterTypes": [],
+      "old": "obj",
+      "new": "pooledObject",
+      "line": 73
+    },
+    {
+      "type": "Pool",
+      "method": "Destroy",
+      "parameterTypes": [],
+      "old": "obj",
+      "new": "pooledObject",
+      "line": 84
+    },
+    {
+      "type": "Pool",
+      "method": "Destroy",
+      "parameterTypes": [],
+      "old": "obj",
+      "new": "pooledObject",
+      "line": 91
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Pool",
+      "name": "Pool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reusable-component pool that preinstantiates a prefab\u0027s children under a shared parent and tracks available versus occupied instances."
+    },
+    {
+      "target": "field",
+      "type": "Pool",
+      "name": "available",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Deactivated instances waiting to be handed out by Get."
+    },
+    {
+      "target": "field",
+      "type": "Pool",
+      "name": "occupied",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instances currently checked out and not yet returned to the pool."
+    },
+    {
+      "target": "property",
+      "type": "Pool",
+      "name": "IsDestroyed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set once Destroy has disposed every instance and released the internal collections."
+    },
+    {
+      "target": "method",
+      "type": "Pool",
+      "name": null,
+      "method": "Get",
+      "parameterTypes": [
+        "Transform",
+        "bool"
+      ],
+      "summary": "Takes an instance from the pool (growing it if empty), reparents it when requested, and activates it."
+    },
+    {
+      "target": "method",
+      "type": "Pool",
+      "name": null,
+      "method": "Return",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Returns an instance to the available queue, deactivates it, and reparents it back under the pool parent."
+    },
+    {
+      "target": "method",
+      "type": "Pool",
+      "name": null,
+      "method": "ReturnAll",
+      "parameterTypes": [],
+      "summary": "Returns every occupied instance to the available queue and clears the occupied set."
+    },
+    {
+      "target": "method",
+      "type": "Pool",
+      "name": null,
+      "method": "Destroy",
+      "parameterTypes": [],
+      "summary": "Destroys all pooled GameObjects, nulls the internal collections, and marks the pool as destroyed."
+    }
+  ]
+}

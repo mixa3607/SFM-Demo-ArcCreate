@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EventsEditor",
+      "name": "EventsEditor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives the events editor\u0027s three tabbed panels (timing, camera, scenecontrol), highlighting the active tab and gating interaction on the selected timing group\u0027s editability."
+    },
+    {
+      "target": "field",
+      "type": "EventsEditor",
+      "name": "highlightColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Image tint applied to the tab button of the currently visible section."
+    },
+    {
+      "target": "field",
+      "type": "EventsEditor",
+      "name": "normalColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Image tint applied to inactive tab buttons."
+    },
+    {
+      "target": "method",
+      "type": "EventsEditor",
+      "name": null,
+      "method": "OnTimingGroup",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "When Values.EditingTimingGroup changes, disables the canvas group\u0027s interaction unless the selected timing group\u0027s properties are marked Editable."
+    }
+  ]
+}

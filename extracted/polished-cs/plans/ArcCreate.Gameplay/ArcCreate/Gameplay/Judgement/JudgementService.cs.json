@@ -1,0 +1,34 @@
+{
+  "renames": [
+    {
+      "type": "JudgementService",
+      "method": "PruneExpiredRequests",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "m",
+      "new": "arcTapIndex",
+      "line": 147
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JudgementService",
+      "name": "JudgementService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the lane tap/hold and arc/arc-tap judgement request queues, dispatching them to the active input handler and pruning requests whose expiry timing has passed."
+    },
+    {
+      "target": "method",
+      "type": "JudgementService",
+      "name": null,
+      "method": "OnInputModeChange",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Selects the input handler from the persisted input mode: 0/1 are autoplay handlers, 2 touch, 3 controller, 4 mouse, and anything else falls back to the idle handler."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "AudioRenderer",
+      "method": "CreateAudio",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 70
+    },
+    {
+      "type": "AudioRenderer",
+      "method": "CreateAudio",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 71
+    },
+    {
+      "type": "AudioRenderer",
+      "method": "CreateAudio",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 72
+    },
+    {
+      "type": "AudioRenderer",
+      "method": "CreateAudio",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 73
+    },
+    {
+      "type": "AudioRenderer",
+      "method": "CreateAudio",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 76
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioRenderer",
+      "name": "AudioRenderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bakes the song, note hit sounds and transition cues into per-note WAV files under .rendering, which FrameRenderer hands to ffmpeg for the final video mix."
+    },
+    {
+      "target": "method",
+      "type": "AudioRenderer",
+      "name": null,
+      "method": "GetSongSamples",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "summary": "Extracts the [startTiming, endTiming] slice of the song and left-shifts it by the transition\u0027s full sequence duration so audio aligns with the rendered frames."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TriangleTileTransition",
+      "name": "TriangleTileTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene transition that plays the triangle-tile color and scale animation owned by TransitionScene, optionally using the combined in/out timing variant."
+    },
+    {
+      "target": "field",
+      "type": "TriangleTileTransition",
+      "name": "inOutVariant",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects the longer in/out scale animation timing instead of the out-only timing when driving TransitionScene."
+    },
+    {
+      "target": "method",
+      "type": "TriangleTileTransition",
+      "name": null,
+      "method": "EndTransition",
+      "parameterTypes": [],
+      "summary": "Hides the triangle tile via TransitionScene and completes once its hide animation duration elapses."
+    },
+    {
+      "target": "method",
+      "type": "TriangleTileTransition",
+      "name": null,
+      "method": "StartTransition",
+      "parameterTypes": [],
+      "summary": "Shows the triangle tile via TransitionScene and completes once its show animation duration elapses."
+    }
+  ]
+}

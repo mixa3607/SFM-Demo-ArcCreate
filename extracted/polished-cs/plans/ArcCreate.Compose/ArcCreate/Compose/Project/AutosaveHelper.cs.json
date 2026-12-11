@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutosaveHelper",
+      "name": "AutosaveHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Periodically saves the project via ProjectService until disposed, driven by the user\u0027s autosave settings."
+    },
+    {
+      "target": "field",
+      "type": "AutosaveHelper",
+      "name": "interval",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Autosave period in seconds, sourced from Settings.AutosaveInterval."
+    },
+    {
+      "target": "method",
+      "type": "AutosaveHelper",
+      "name": null,
+      "method": "StartSession",
+      "parameterTypes": [],
+      "summary": "Loops saving the project every interval until the helper is disposed."
+    }
+  ]
+}

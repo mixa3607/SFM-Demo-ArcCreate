@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollSensitivity",
+      "name": "ScrollSensitivity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keeps a ScrollRect\u0027s scrollSensitivity synced with either the vertical or horizontal scroll-sensitivity FloatSetting from Settings."
+    },
+    {
+      "target": "field",
+      "type": "ScrollSensitivity",
+      "name": "isVertical",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selects Settings.ScrollSensitivityVertical when set, otherwise Settings.ScrollSensitivityHorizontal."
+    }
+  ]
+}

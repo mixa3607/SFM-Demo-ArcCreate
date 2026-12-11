@@ -1,0 +1,229 @@
+{
+  "renames": [
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "u",
+      "new": "fadeX",
+      "line": 43
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "a",
+      "new": "gradLeft",
+      "line": 44
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "b",
+      "new": "gradRight",
+      "line": 45
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "u",
+      "new": "fadeX",
+      "line": 55
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "v",
+      "new": "fadeY",
+      "line": 56
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "a",
+      "new": "hashLeft",
+      "line": 57
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "old": "b",
+      "new": "hashRight",
+      "line": 58
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "u",
+      "new": "fadeX",
+      "line": 79
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "v",
+      "new": "fadeY",
+      "line": 80
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "w",
+      "new": "fadeZ",
+      "line": 81
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "a",
+      "new": "hashX",
+      "line": 82
+    },
+    {
+      "type": "Perlin",
+      "method": "Noise",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "b",
+      "new": "hashXNext",
+      "line": 85
+    },
+    {
+      "type": "Perlin",
+      "method": "Grad",
+      "parameterTypes": [
+        "int",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "h",
+      "new": "hashIndex",
+      "line": 215
+    },
+    {
+      "type": "Perlin",
+      "method": "Grad",
+      "parameterTypes": [
+        "int",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "u",
+      "new": "primaryTerm",
+      "line": 216
+    },
+    {
+      "type": "Perlin",
+      "method": "Grad",
+      "parameterTypes": [
+        "int",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "v",
+      "new": "secondaryTerm",
+      "line": 217
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Perlin",
+      "name": "Perlin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Classic Perlin gradient noise (Ken Perlin\u0027s reference permutation implementation) consumed by NoiseChannel to generate scene-control noise values."
+    },
+    {
+      "target": "field",
+      "type": "Perlin",
+      "name": "perm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference permutation table of 256 entries plus a duplicated first entry, so lookups at index \u002B 1 never wrap manually."
+    },
+    {
+      "target": "method",
+      "type": "Perlin",
+      "name": null,
+      "method": "Fbm",
+      "parameterTypes": [
+        "float",
+        "int"
+      ],
+      "summary": "Fractal Brownian motion: sums octaves of noise with halving amplitude and doubled frequency."
+    },
+    {
+      "target": "method",
+      "type": "Perlin",
+      "name": null,
+      "method": "Fade",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Quintic smoothing curve 6t^5-15t^4\u002B10t^3 applied to cell-local coordinates for C2-continuous interpolation."
+    },
+    {
+      "target": "method",
+      "type": "Perlin",
+      "name": null,
+      "method": "Grad",
+      "parameterTypes": [
+        "int",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Selects a pseudo-random gradient from the low nibble of the hash and returns its dot product with the offset vector."
+    }
+  ]
+}

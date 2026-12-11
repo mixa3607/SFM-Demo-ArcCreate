@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ComposerController",
+      "name": "ComposerController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "HUD text controller whose content is the chart\u0027s composer metadata, sourced from GameplayData.Composer."
+    },
+    {
+      "target": "field",
+      "type": "ComposerController",
+      "name": "gameplayData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject supplying the chart\u0027s Composer string, which Reset binds into the text channel."
+    },
+    {
+      "target": "method",
+      "type": "ComposerController",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Restores base channels, then rebinds Text to a constant channel holding the current chart\u0027s composer value."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BroadcastSender",
+      "name": "BroadcastSender",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sends ASCII payloads as UDP broadcasts to a fixed port, using a throwaway client per message so callers need no socket state."
+    },
+    {
+      "target": "field",
+      "type": "BroadcastSender",
+      "name": "udpClient",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Instance only kept so Destroy can release it; Broadcast never sends through this client."
+    },
+    {
+      "target": "field",
+      "type": "BroadcastSender",
+      "name": "port",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Destination UDP port for every broadcast sent by this instance."
+    },
+    {
+      "target": "method",
+      "type": "BroadcastSender",
+      "name": null,
+      "method": "Broadcast",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Creates a temporary UdpClient with ReuseAddress enabled and broadcasts the ASCII-encoded message, then disposes the client."
+    },
+    {
+      "target": "method",
+      "type": "BroadcastSender",
+      "name": null,
+      "method": "Destroy",
+      "parameterTypes": [],
+      "summary": "Disposes the long-lived UdpClient instance held by the field."
+    }
+  ]
+}

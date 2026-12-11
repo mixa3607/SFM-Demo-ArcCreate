@@ -1,0 +1,84 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SelectionService",
+      "name": "SelectionService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the editor\u0027s selected-note set, translating pointer raycasts and range markers into selection changes, inspector refreshes, and selection-change events."
+    },
+    {
+      "target": "type",
+      "type": "RequireSelectionAttribute",
+      "name": "RequireSelectionAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Context requirement enabling editor actions only while at least one note is selected; its static set is wired to the service\u0027s live selection."
+    },
+    {
+      "target": "type",
+      "type": "RaycastHitComparer",
+      "name": "RaycastHitComparer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orders note raycast hits by ascending distance so the nearest note is considered first."
+    },
+    {
+      "target": "field",
+      "type": "SelectionService",
+      "name": "rangeSelected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set when a range selection completes; the next single click consumes and clears it to avoid immediately deselecting the fresh range."
+    },
+    {
+      "target": "field",
+      "type": "SelectionService",
+      "name": "hitResults",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reused fixed-size buffer of 32 raycast hits, sorted nearest-first before picking a note."
+    },
+    {
+      "target": "field",
+      "type": "SelectionService",
+      "name": "search",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scratch set used while expanding arc chains or swapping between arcs and arc taps."
+    },
+    {
+      "target": "method",
+      "type": "SelectionService",
+      "name": null,
+      "method": "TryGetNoteUnderCursor",
+      "parameterTypes": [
+        "Note",
+        "SelectionMode"
+      ],
+      "summary": "Raycasts under the mouse and returns a valid hit matching selectionMode, cycling past already-selected notes for Any mode."
+    },
+    {
+      "target": "method",
+      "type": "SelectionService",
+      "name": null,
+      "method": "TryGetNoteUnderCursorToggle",
+      "parameterTypes": [
+        "Note"
+      ],
+      "summary": "Raycasts under the mouse, preferring unselected valid notes before falling back to any valid hit for toggle selection."
+    },
+    {
+      "target": "method",
+      "type": "SelectionService",
+      "name": null,
+      "method": "IsValidHit",
+      "parameterTypes": [
+        "NoteRaycastHit"
+      ],
+      "summary": "Rejects hits outside the playfield z-range and notes that are not editable or are behind the current chart timing, allowing long notes that are still held."
+    }
+  ]
+}

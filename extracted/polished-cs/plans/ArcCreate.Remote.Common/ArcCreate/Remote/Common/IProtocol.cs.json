@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IProtocol",
+      "name": "IProtocol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Handler for incoming remote messages that MessageChannel dispatches to Process after unpacking each RemoteControl command."
+    },
+    {
+      "target": "method",
+      "type": "IProtocol",
+      "name": null,
+      "method": "Process",
+      "parameterTypes": [
+        "RemoteControl",
+        "byte[]"
+      ],
+      "summary": "Applies the unpacked command payload received over the message channel, where message is the raw command body."
+    }
+  ]
+}

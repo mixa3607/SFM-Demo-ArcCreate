@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawCamera",
+      "name": "RawCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parsed representation of an Aff \u0060camera(...)\u0060 event, holding absolute stage translation/rotation and playback metadata consumed by AffChartFileWriter."
+    },
+    {
+      "target": "property",
+      "type": "RawCamera",
+      "name": "Move",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute camera position offset serialized as the first three camera() float arguments."
+    },
+    {
+      "target": "property",
+      "type": "RawCamera",
+      "name": "Rotate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Absolute camera rotation in degrees, serialized as the next three camera() float arguments."
+    },
+    {
+      "target": "property",
+      "type": "RawCamera",
+      "name": "CameraType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera behavior name token from the chart (e.g. \u0022normal\u0022/\u0022inverted\u0022), written verbatim before the duration."
+    },
+    {
+      "target": "property",
+      "type": "RawCamera",
+      "name": "Duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera transition length in milliseconds; the parser rejects negative values."
+    }
+  ]
+}

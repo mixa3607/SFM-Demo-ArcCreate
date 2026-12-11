@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcTypePickerWindow",
+      "name": "ArcTypePickerWindow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Popup window for choosing an ArcLineType; opens at a screen position clamped inside the canvas and reports selections through OnTypeChanged to the owning ArcTypeSelector."
+    },
+    {
+      "target": "field",
+      "type": "ArcTypePickerWindow",
+      "name": "minDistanceFromBorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum margin, in canvas units, kept between the popup and the canvas edge when it is positioned by OpenAt."
+    },
+    {
+      "target": "property",
+      "type": "ArcTypePickerWindow",
+      "name": "Owner",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The caller (typically an ArcTypeSelector) that opened this window, used to route type changes back to it."
+    },
+    {
+      "target": "method",
+      "type": "ArcTypePickerWindow",
+      "name": null,
+      "method": "OpenAt",
+      "parameterTypes": [
+        "Vector2",
+        "ArcLineType?",
+        "object"
+      ],
+      "summary": "Shows the popup at the given screen position, clamped inside the canvas rect, optionally preselecting a type without notifying listeners."
+    }
+  ]
+}

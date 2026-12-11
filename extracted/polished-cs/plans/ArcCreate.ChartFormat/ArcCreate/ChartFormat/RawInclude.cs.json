@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawInclude",
+      "name": "RawInclude",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart event produced by an include(...) directive; AffChartReader emits it and recursively parses the referenced file."
+    },
+    {
+      "target": "property",
+      "type": "RawInclude",
+      "name": "File",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path of the included chart file, relative to the including chart\u0027s directory."
+    },
+    {
+      "target": "method",
+      "type": "RawInclude",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [],
+      "summary": "Initializes an include event; Length is fixed to -1 since includes have no source span in the including chart."
+    }
+  ]
+}

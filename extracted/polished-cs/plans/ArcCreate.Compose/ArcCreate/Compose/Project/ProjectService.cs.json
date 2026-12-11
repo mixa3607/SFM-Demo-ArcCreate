@@ -1,0 +1,254 @@
+{
+  "renames": [
+    {
+      "type": "ProjectService",
+      "method": "CreateNewProject",
+      "parameterTypes": [
+        "NewProjectInfo"
+      ],
+      "old": "text",
+      "new": "projectPath",
+      "line": 82
+    },
+    {
+      "type": "ProjectService",
+      "method": "CreateNewChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 150
+    },
+    {
+      "type": "ProjectService",
+      "method": "CreateNewChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 150
+    },
+    {
+      "type": "ProjectService",
+      "method": "OpenProject",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "item",
+      "new": "chart",
+      "line": 235
+    },
+    {
+      "type": "ProjectService",
+      "method": "OnOpenConfirmed",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "lastProjectPath",
+      "line": 257
+    },
+    {
+      "type": "ProjectService",
+      "method": "OnOpenConfirmed",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "filters",
+      "line": 258
+    },
+    {
+      "type": "ProjectService",
+      "method": "OnOpenConfirmed",
+      "parameterTypes": [],
+      "old": "text2",
+      "new": "selectedPath",
+      "line": 281
+    },
+    {
+      "type": "ProjectService",
+      "method": "OnShouldAutosaveChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "arg0",
+      "new": "shouldAutosave",
+      "line": 319
+    },
+    {
+      "type": "ProjectService",
+      "method": "DeserializeProject",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "contents",
+      "line": 354
+    },
+    {
+      "type": "ProjectService",
+      "method": "AutofillChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "array",
+      "new": "pathParts",
+      "line": 376
+    },
+    {
+      "type": "ProjectService",
+      "method": "AutofillChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "text",
+      "new": "difficultyToken",
+      "line": 377
+    },
+    {
+      "type": "ProjectService",
+      "method": "AutofillChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "num",
+      "new": "difficultyIndex",
+      "line": 378
+    },
+    {
+      "type": "ProjectService",
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "text",
+      "new": "chartFilePath",
+      "line": 403
+    },
+    {
+      "type": "ProjectService",
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "list",
+      "new": "timingGroups",
+      "line": 415
+    },
+    {
+      "type": "ProjectService",
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "item",
+      "new": "timingGroup",
+      "line": 416
+    },
+    {
+      "type": "ProjectService",
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "list2",
+      "new": "events",
+      "line": 417
+    },
+    {
+      "type": "ProjectService",
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "old": "dictionary",
+      "new": "errorContext",
+      "line": 439
+    },
+    {
+      "type": "ProjectService",
+      "method": "SerializeChart",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "old": "text",
+      "new": "chartDirectory",
+      "line": 469
+    },
+    {
+      "type": "ProjectService",
+      "method": "SerializeChart",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "old": "text2",
+      "new": "scenecontrolJson",
+      "line": 495
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ProjectService",
+      "name": "ProjectService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns ArcCreate project and chart lifecycle (new/open/save/load/autosave) and wires the project toolbar buttons and file browser dialogs."
+    },
+    {
+      "target": "field",
+      "type": "ProjectService",
+      "name": "defaultDifficultyColors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Difficulty color palette indexed by the chart path\u0027s leading difficulty token (\u00220\u0022-\u00224\u0022), with index 2 as the fallback."
+    },
+    {
+      "target": "field",
+      "type": "ProjectService",
+      "name": "defaultDifficultyNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Difficulty display names indexed identically to defaultDifficultyColors."
+    },
+    {
+      "target": "method",
+      "type": "ProjectService",
+      "name": null,
+      "method": "OnShouldAutosaveChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Rebuilds the autosave helper from the current interval whenever the autosave toggle changes."
+    },
+    {
+      "target": "method",
+      "type": "ProjectService",
+      "name": null,
+      "method": "AutofillChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Fills default title/composer and derives the difficulty color and name from the chart path\u0027s leading token."
+    },
+    {
+      "target": "method",
+      "type": "ProjectService",
+      "name": null,
+      "method": "LoadChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Creates the chart file with a default BPM timing point if missing, then parses it and hands the result to gameplay."
+    },
+    {
+      "target": "method",
+      "type": "ProjectService",
+      "name": null,
+      "method": "SerializeChart",
+      "parameterTypes": [
+        "ProjectSettings"
+      ],
+      "summary": "Writes the current chart plus an optional timestamped backup and the exported scenecontrol JSON beside the project file."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraViews",
+      "name": "CameraViews",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the camera-view preset list for the events editor: spawns a CameraViewRow per preset, applies a chosen preset to the editor camera, and toggles the preset picker."
+    },
+    {
+      "target": "field",
+      "type": "CameraViews",
+      "name": "views",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset entries offered in the picker; Awake instantiates one CameraViewRow for each."
+    },
+    {
+      "target": "field",
+      "type": "CameraViews",
+      "name": "currentViewText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Label showing the localized name of the currently active camera view."
+    },
+    {
+      "target": "field",
+      "type": "CameraViews",
+      "name": "picker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Preset panel whose active state is toggled by togglePickerButton."
+    },
+    {
+      "target": "method",
+      "type": "CameraViews",
+      "name": null,
+      "method": "Select",
+      "parameterTypes": [
+        "CameraViewProperty"
+      ],
+      "summary": "Copies the preset\u0027s transform and projection onto the editor camera and updates the current-view label."
+    },
+    {
+      "target": "method",
+      "type": "CameraViews",
+      "name": null,
+      "method": "SetDefaultView",
+      "parameterTypes": [],
+      "summary": "Switches back to the gameplay camera and shows the localized default view label."
+    }
+  ]
+}

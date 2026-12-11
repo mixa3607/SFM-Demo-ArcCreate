@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcNoteGroup",
+      "name": "ArcNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc note group that links spatially and temporally adjacent arcs into PreviousArc/NextArc chains for continuous rendering and judgement."
+    },
+    {
+      "target": "method",
+      "type": "ArcNoteGroup",
+      "name": null,
+      "method": "Compare",
+      "parameterTypes": [
+        "Arc",
+        "Arc"
+      ],
+      "summary": "Orders arcs by camera depth so the renderer can draw far arcs before near ones."
+    },
+    {
+      "target": "method",
+      "type": "ArcNoteGroup",
+      "name": null,
+      "method": "ChainArcIntoGroups",
+      "parameterTypes": [
+        "Arc"
+      ],
+      "summary": "Links the arc to neighbors within one timing unit whose endpoints coincide and whose trace/color flags match, preserving the existing chain when colors agree."
+    },
+    {
+      "target": "method",
+      "type": "ArcNoteGroup",
+      "name": null,
+      "method": "RemoveArcFromChainGroups",
+      "parameterTypes": [
+        "Arc"
+      ],
+      "summary": "Detaches the arc from its neighbors so a stale link is never left pointing at a removed arc."
+    },
+    {
+      "target": "method",
+      "type": "ArcNoteGroup",
+      "name": null,
+      "method": "IsChained",
+      "parameterTypes": [
+        "Arc",
+        "Arc"
+      ],
+      "summary": "Returns whether the first arc\u0027s end connects to the second arc\u0027s start within endpoint and trace-type tolerance."
+    }
+  ]
+}

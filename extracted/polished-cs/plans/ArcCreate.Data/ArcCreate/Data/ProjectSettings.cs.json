@@ -7,7 +7,7 @@
       "name": "ProjectSettings",
       "method": null,
       "parameterTypes": null,
-      "summary": "Root of a chart project\u0027s YAML settings, grouping all chart entries plus the last editor state."
+      "summary": "Root YAML document describing a project: the list of its charts, the last opened chart, and editor preferences."
     },
     {
       "target": "property",
@@ -15,7 +15,7 @@
       "name": "Path",
       "method": null,
       "parameterTypes": null,
-      "summary": "Filesystem location of the project file; excluded from YAML serialization."
+      "summary": "Filesystem path of the project file; excluded from YAML serialization."
     },
     {
       "target": "property",
@@ -23,7 +23,7 @@
       "name": "LastOpenedChartPath",
       "method": null,
       "parameterTypes": null,
-      "summary": "ChartPath of the chart that was most recently opened in the editor."
+      "summary": "Chart path restored on project load so the editor reopens the previously edited difficulty."
     },
     {
       "target": "property",
@@ -31,7 +31,7 @@
       "name": "Charts",
       "method": null,
       "parameterTypes": null,
-      "summary": "All chart entries belonging to the project, each with its own difficulty metadata."
+      "summary": "All chart entries belonging to this project; must be non-empty for the fallback lookup in GetClosestDifficultyToChart."
     },
     {
       "target": "property",
@@ -39,7 +39,7 @@
       "name": "EditorSettings",
       "method": null,
       "parameterTypes": null,
-      "summary": "Persisted editor state such as last publisher/package fields and per-file timestamps."
+      "summary": "Per-project editor state persisted alongside the chart list."
     },
     {
       "target": "method",
@@ -49,7 +49,7 @@
       "parameterTypes": [
         "ChartSettings"
       ],
-      "summary": "Resolves the chart entry closest to the given chart\u0027s difficulty, falling back to the first chart when none is selected."
+      "summary": "Resolves the entry closest to the given chart\u0027s constant (matching its path on ties), falling back to the first chart when none is selected."
     },
     {
       "target": "method",
@@ -60,7 +60,7 @@
         "double",
         "string"
       ],
-      "summary": "Selects the chart entry whose ChartConstant is closest to the requested constant, preferring the entry matching chartPath on a tie."
+      "summary": "Scans all charts for the smallest ChartConstant minus constant offset, preferring the entry with the exact chartPath when offsets tie."
     }
   ]
 }

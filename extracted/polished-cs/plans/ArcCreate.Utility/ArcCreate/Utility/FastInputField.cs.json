@@ -1,0 +1,182 @@
+{
+  "renames": [
+    {
+      "type": "FastInputField",
+      "method": "OnScroll",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num",
+      "new": "targetPositionX",
+      "line": 100
+    },
+    {
+      "type": "FastInputField",
+      "method": "Append",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "c",
+      "new": "ch",
+      "line": 175
+    },
+    {
+      "type": "FastInputField",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "textComponent",
+      "line": 215
+    },
+    {
+      "type": "FastInputField",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "old": "rect2",
+      "new": "sizeRect",
+      "line": 220
+    },
+    {
+      "type": "FastInputField",
+      "method": "LateUpdate",
+      "parameterTypes": [],
+      "old": "rect3",
+      "new": "latestRect",
+      "line": 227
+    },
+    {
+      "type": "FastInputField",
+      "method": "OnHorizontalScrollbar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "val",
+      "new": "normalizedValue",
+      "line": 256
+    },
+    {
+      "type": "FastInputField",
+      "method": "OnHorizontalScrollbar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "offsetX",
+      "line": 259
+    },
+    {
+      "type": "FastInputField",
+      "method": "OnVerticalScrollbar",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "val",
+      "new": "normalizedValue",
+      "line": 264
+    },
+    {
+      "type": "FastInputField",
+      "method": "OnScrollHorizontal",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "targetX",
+      "line": 299
+    },
+    {
+      "type": "FastInputField",
+      "method": "UpdateScrollbarVerticalPosition",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "offsetY",
+      "line": 369
+    },
+    {
+      "type": "FastInputField",
+      "method": "Insert",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "c",
+      "new": "insertedText",
+      "line": 376
+    },
+    {
+      "type": "FastInputField",
+      "method": "Insert",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "textToInsert",
+      "line": 378
+    },
+    {
+      "type": "FastInputField",
+      "method": "Delete",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "textBeforeCaret",
+      "line": 404
+    },
+    {
+      "type": "FastInputField",
+      "method": "Delete",
+      "parameterTypes": [],
+      "old": "text2",
+      "new": "textAfterSelection",
+      "line": 405
+    },
+    {
+      "type": "FastInputField",
+      "method": "Delete",
+      "parameterTypes": [],
+      "old": "text3",
+      "new": "textBeforeSelection",
+      "line": 411
+    },
+    {
+      "type": "FastInputField",
+      "method": "Delete",
+      "parameterTypes": [],
+      "old": "text4",
+      "new": "textAfterCaret",
+      "line": 412
+    },
+    {
+      "type": "FastInputField",
+      "method": "ForceUnityToNotBeStupid",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "visibleText",
+      "line": 467
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FastInputField",
+      "name": "FastInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "InputField variant that only renders the currently visible character range and drives custom horizontal/vertical scrollbars from the caret position."
+    },
+    {
+      "target": "field",
+      "type": "FastInputField",
+      "name": "shouldJumpToPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by SetCurrentPosition so LateUpdate applies the queued caret jump after Unity finishes its own layout pass."
+    },
+    {
+      "target": "method",
+      "type": "FastInputField",
+      "name": null,
+      "method": "ForceUnityToNotBeStupid",
+      "parameterTypes": [],
+      "summary": "Rewrites the Text component with the visible substring while temporarily detaching the dirty layout/vertex callbacks that would otherwise reset the drawn range."
+    }
+  ]
+}

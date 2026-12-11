@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteRaycastHit",
+      "name": "NoteRaycastHit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single ray/note intersection produced by NoteRaycaster and consumed by SelectionService for cursor picking."
+    },
+    {
+      "target": "field",
+      "type": "NoteRaycastHit",
+      "name": "HitPoint",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space intersection point; SelectionService uses its z to reject notes outside the visible depth range."
+    },
+    {
+      "target": "field",
+      "type": "NoteRaycastHit",
+      "name": "HitDistance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance along the ray to the hit; SelectionService sorts ascending so the nearest note is picked first."
+    },
+    {
+      "target": "field",
+      "type": "NoteRaycastHit",
+      "name": "Note",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The note whose collider triangles the ray intersected."
+    }
+  ]
+}

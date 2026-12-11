@@ -1,0 +1,80 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MessageChannel",
+      "name": "MessageChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duplex TCP channel that pairs a background listener with a sender connection, framing traffic through MessagePackager and dispatching decoded messages to an IProtocol."
+    },
+    {
+      "target": "field",
+      "type": "MessageChannel",
+      "name": "waitingForConnection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Set by WaitForConnection so the next matching StartConnection message triggers the onConnected callback."
+    },
+    {
+      "target": "field",
+      "type": "MessageChannel",
+      "name": "code",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ASCII pairing code a remote sender must include in its StartConnection message to be accepted."
+    },
+    {
+      "target": "field",
+      "type": "MessageChannel",
+      "name": "onConnected",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Invoked with the remote address once an incoming connection presents the expected pairing code."
+    },
+    {
+      "target": "method",
+      "type": "MessageChannel",
+      "name": null,
+      "method": "SetupSender",
+      "parameterTypes": [
+        "IPAddress",
+        "int",
+        "string",
+        "int"
+      ],
+      "summary": "Starts a background connect thread and, once connected or timed out, sends StartConnection carrying the pairing code before marking the channel running."
+    },
+    {
+      "target": "method",
+      "type": "MessageChannel",
+      "name": null,
+      "method": "WaitForConnection",
+      "parameterTypes": [
+        "string",
+        "Action\u003CIPAddress\u003E"
+      ],
+      "summary": "Arms the listener to accept the next connection whose StartConnection code matches and report its address."
+    },
+    {
+      "target": "method",
+      "type": "MessageChannel",
+      "name": null,
+      "method": "SendMessage",
+      "parameterTypes": [
+        "RemoteControl",
+        "byte[]"
+      ],
+      "summary": "Writes a framed header plus optional payload, silently skipping when no live target client is connected."
+    },
+    {
+      "target": "method",
+      "type": "MessageChannel",
+      "name": null,
+      "method": "ListenForData",
+      "parameterTypes": [],
+      "summary": "Accept loop that reads frames into a 5 MiB buffer, handles connection handshakes, forwards messages to the protocol, and raises OnError on socket failure."
+    }
+  ]
+}

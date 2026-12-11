@@ -1,0 +1,50 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BeatlineDisplay",
+      "name": "BeatlineDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the pooled BeatlineBehaviour instances and keeps only the beatlines inside the vertical visibility window bound and updated each frame."
+    },
+    {
+      "target": "field",
+      "type": "BeatlineDisplay",
+      "name": "floorPositionSearch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bisect index over the current timing group\u0027s beatlines keyed by floor position for fast window lookups."
+    },
+    {
+      "target": "field",
+      "type": "BeatlineDisplay",
+      "name": "previousBeatlinesInRange",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beatlines that held a pooled instance during the last update, used to detect and revoke those leaving the window."
+    },
+    {
+      "target": "method",
+      "type": "BeatlineDisplay",
+      "name": null,
+      "method": "LoadFromTimingGroup",
+      "parameterTypes": [
+        "Int32",
+        "Int32"
+      ],
+      "summary": "Clears the pool and rebuilds the beatline list for the given timing group, returning it for chart service consumption."
+    },
+    {
+      "target": "method",
+      "type": "BeatlineDisplay",
+      "name": null,
+      "method": "UpdateBeatlines",
+      "parameterTypes": [
+        "Double"
+      ],
+      "summary": "Revokes beatlines that left the visible band and assigns and updates pooled instances for beatlines now within it."
+    }
+  ]
+}

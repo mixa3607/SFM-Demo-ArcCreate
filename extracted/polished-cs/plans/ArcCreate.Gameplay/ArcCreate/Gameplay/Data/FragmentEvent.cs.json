@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FragmentEvent",
+      "name": "FragmentEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timed chart event that references an external chart fragment file, inheriting timing and timing-group data from ArcEvent."
+    },
+    {
+      "target": "property",
+      "type": "FragmentEvent",
+      "name": "File",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Path or identifier of the chart fragment file associated with this event."
+    }
+  ]
+}

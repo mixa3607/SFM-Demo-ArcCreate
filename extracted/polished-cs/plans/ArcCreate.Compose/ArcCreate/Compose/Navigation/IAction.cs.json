@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IAction",
+      "name": "IAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for a navigable navigation command exposing its identity, localization keys, context-menu visibility, and an execution entry point."
+    },
+    {
+      "target": "property",
+      "type": "IAction",
+      "name": "FullPath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scope-qualified dotted path used as the action\u0027s lookup identity when starting it by string."
+    },
+    {
+      "target": "property",
+      "type": "IAction",
+      "name": "CategoryI18nName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization key of the category under which the action is grouped in menus."
+    },
+    {
+      "target": "method",
+      "type": "IAction",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Runs the action, typically via the navigation service or a direct editor method invocation."
+    }
+  ]
+}

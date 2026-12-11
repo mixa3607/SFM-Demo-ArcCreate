@@ -1,0 +1,52 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BPMChannel",
+      "name": "BPMChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol value channel that reports the BPM of a timing group at a given timing point."
+    },
+    {
+      "target": "field",
+      "type": "BPMChannel",
+      "name": "group",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group whose BPM timeline this channel samples."
+    },
+    {
+      "target": "method",
+      "type": "BPMChannel",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "List\u003Cobject\u003E",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Resolves the timing group from the first serialized property, which stores its group number."
+    },
+    {
+      "target": "method",
+      "type": "BPMChannel",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Persists only the timing group number so the channel can be rebound on load."
+    },
+    {
+      "target": "method",
+      "type": "BPMChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the timing group\u0027s BPM at the supplied chart timing."
+    }
+  ]
+}

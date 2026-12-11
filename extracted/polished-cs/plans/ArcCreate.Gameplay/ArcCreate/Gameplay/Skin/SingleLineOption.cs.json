@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SingleLineOption",
+      "name": "SingleLineOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject skin option describing a single-line track skin, selected by SkinService via the SingleLineSkin name lookup and falling back to AlignmentOption.DefaultSingleLineOption."
+    },
+    {
+      "target": "field",
+      "type": "SingleLineOption",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lookup key matched against the saved SingleLineSkin option name when SkinService resolves the active skin."
+    },
+    {
+      "target": "field",
+      "type": "SingleLineOption",
+      "name": "Enable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Controls whether SkinService enables both single-line renderers when this option is applied."
+    },
+    {
+      "target": "field",
+      "type": "SingleLineOption",
+      "name": "singleLineSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serialized source sprite that is wrapped into SingleLineSkin and loaded from the \u0022SingleLine\u0022 external asset subdirectory."
+    }
+  ]
+}

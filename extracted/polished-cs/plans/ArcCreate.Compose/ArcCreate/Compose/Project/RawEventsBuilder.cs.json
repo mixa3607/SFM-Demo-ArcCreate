@@ -1,0 +1,67 @@
+{
+  "renames": [
+    {
+      "type": "RawEventsBuilder",
+      "method": "GetEvents",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "a",
+      "new": "eventA",
+      "line": 44
+    },
+    {
+      "type": "RawEventsBuilder",
+      "method": "GetEvents",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "b",
+      "new": "eventB",
+      "line": 44
+    },
+    {
+      "type": "RawEventsBuilder",
+      "method": "GetImportance",
+      "parameterTypes": [
+        "ArcEvent"
+      ],
+      "old": "a",
+      "new": "arcEvent",
+      "line": 189
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawEventsBuilder",
+      "name": "RawEventsBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gathers all chart events for matching timing groups and converts them into serializable raw events for chart writing."
+    },
+    {
+      "target": "method",
+      "type": "RawEventsBuilder",
+      "name": null,
+      "method": "GetEvents",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Collects timing groups (optionally filtered by file and editability), sorts their events by timing, and maps them to raw events."
+    },
+    {
+      "target": "method",
+      "type": "RawEventsBuilder",
+      "name": null,
+      "method": "GetImportance",
+      "parameterTypes": [
+        "ArcEvent"
+      ],
+      "summary": "Returns the ordering priority used to break ties between events sharing the same timing, from timing events (0) to unknown types (8)."
+    }
+  ]
+}

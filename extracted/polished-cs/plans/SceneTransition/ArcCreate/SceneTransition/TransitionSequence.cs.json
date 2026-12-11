@@ -1,0 +1,67 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransitionSequence",
+      "name": "TransitionSequence",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builder that registers ITransition steps for scene show and hide, running each phase concurrently as a single awaited sequence; consumed by SceneTransitionManager."
+    },
+    {
+      "target": "field",
+      "type": "TransitionSequence",
+      "name": "mode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Registration mode for subsequent AddTransition calls: -1 = show only, 1 = hide only, 0 = both."
+    },
+    {
+      "target": "field",
+      "type": "TransitionSequence",
+      "name": "cts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Token source for the current show/hide phase, cancelled and recreated by KillAllAnimations so newly started phases abort in-flight steps."
+    },
+    {
+      "target": "method",
+      "type": "TransitionSequence",
+      "name": null,
+      "method": "AddTransition",
+      "parameterTypes": [
+        "ITransition",
+        "int"
+      ],
+      "summary": "Registers a forward transition according to the current mode and extends the show/hide duration to the longest step duration plus its delay."
+    },
+    {
+      "target": "method",
+      "type": "TransitionSequence",
+      "name": null,
+      "method": "AddTransitionReversed",
+      "parameterTypes": [
+        "ITransition",
+        "int"
+      ],
+      "summary": "Registers a reversed transition (EndTransition on show, StartTransition on hide) and extends the matching phase duration."
+    },
+    {
+      "target": "method",
+      "type": "TransitionSequence",
+      "name": null,
+      "method": "EnableGameObject",
+      "parameterTypes": [],
+      "summary": "Disables show-phase transitions and enables hide-phase transitions, used while the incoming scene has not yet taken over."
+    },
+    {
+      "target": "method",
+      "type": "TransitionSequence",
+      "name": null,
+      "method": "KillAllAnimations",
+      "parameterTypes": [],
+      "summary": "Cancels the active token source and replaces it with a fresh one so any running show/hide steps stop."
+    }
+  ]
+}

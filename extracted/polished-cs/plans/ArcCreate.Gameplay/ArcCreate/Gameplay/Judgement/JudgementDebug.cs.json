@@ -1,0 +1,75 @@
+{
+  "renames": [
+    {
+      "type": "JudgementDebug",
+      "method": "ShowInputLock",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "old": "v",
+      "new": "lockAmount",
+      "line": 77
+    },
+    {
+      "type": "JudgementDebug",
+      "method": "ShowGrace",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "v",
+      "new": "graceAmount",
+      "line": 86
+    },
+    {
+      "type": "JudgementDebug",
+      "method": "DrawLine",
+      "parameterTypes": [
+        "Vector2",
+        "Vector2",
+        "Color",
+        "string"
+      ],
+      "old": "text",
+      "new": "label",
+      "line": 160
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JudgementDebug",
+      "name": "JudgementDebug",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On-screen debug overlay that renders touch, input-lock, grace and arc-existence indicators driven by JudgementService."
+    },
+    {
+      "target": "field",
+      "type": "JudgementDebug.GUILine",
+      "name": "Until",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lifespan deadline in Time.realtimeSinceStartup seconds after which the line is no longer drawn."
+    },
+    {
+      "target": "field",
+      "type": "JudgementDebug",
+      "name": "lineBuffer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active debug lines keyed by color lane offset, with assigned, miss and hit states occupying separate key bands."
+    },
+    {
+      "target": "method",
+      "type": "JudgementDebug",
+      "name": null,
+      "method": "ShowInputLock",
+      "parameterTypes": [
+        "int",
+        "float"
+      ],
+      "summary": "Updates the per-lane input-lock slider and shows the locked indicator whenever the amount exceeds Mathf.Epsilon."
+    }
+  ]
+}

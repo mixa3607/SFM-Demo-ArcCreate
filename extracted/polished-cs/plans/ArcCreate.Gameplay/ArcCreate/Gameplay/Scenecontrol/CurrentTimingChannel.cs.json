@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurrentTimingChannel",
+      "name": "CurrentTimingChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stateless value channel that exposes the current timing itself, surfaced to scenecontrol scripts as Context.CurrentTiming."
+    },
+    {
+      "target": "method",
+      "type": "CurrentTimingChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the input timing unchanged so the channel always evaluates to the current timing value."
+    }
+  ]
+}

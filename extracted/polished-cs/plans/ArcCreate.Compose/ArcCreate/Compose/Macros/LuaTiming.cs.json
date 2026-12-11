@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaTiming",
+      "name": "LuaTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing macro wrapper around a gameplay TimingEvent, letting scripts read and edit BPM and beat divisor before saving."
+    },
+    {
+      "target": "property",
+      "type": "LuaTiming",
+      "name": "Bpm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beats per minute of the timing point; written verbatim into the TimingEvent created by CreateInstance."
+    },
+    {
+      "target": "property",
+      "type": "LuaTiming",
+      "name": "Divisor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beat divisor controlling how the timing point subdivides beats."
+    },
+    {
+      "target": "method",
+      "type": "LuaTiming",
+      "name": null,
+      "method": "CreateInstance",
+      "parameterTypes": [],
+      "summary": "Builds the gameplay TimingEvent, rounding the float Timing to the nearest whole tick."
+    }
+  ]
+}

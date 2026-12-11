@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "LRUCacheItem",
+      "method": ".ctor",
+      "parameterTypes": [
+        "K",
+        "V"
+      ],
+      "old": "v",
+      "new": "initialValue",
+      "line": 10
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LRUCacheItem",
+      "name": "LRUCacheItem",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Key/value entry stored as a node in LRUCache\u0027s recency-ordered linked list."
+    },
+    {
+      "target": "method",
+      "type": "LRUCacheItem",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "K",
+        "V"
+      ],
+      "summary": "Creates an entry pairing the cache key with its cached value."
+    }
+  ]
+}

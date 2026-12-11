@@ -1,0 +1,93 @@
+{
+  "renames": [
+    {
+      "type": "AffChartReader",
+      "method": "ParseLine",
+      "parameterTypes": [
+        "string",
+        "string",
+        "int"
+      ],
+      "old": "item",
+      "new": "includePathKey",
+      "line": 99
+    },
+    {
+      "type": "AffChartReader",
+      "method": "ParseLine",
+      "parameterTypes": [
+        "string",
+        "string",
+        "int"
+      ],
+      "old": "item",
+      "new": "fragmentPathKey",
+      "line": 121
+    },
+    {
+      "type": "AffChartReader",
+      "method": "ParseArc",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "array",
+      "new": "tapParts",
+      "line": 478
+    },
+    {
+      "type": "AffChartReader",
+      "method": "ParseArc",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "pos2",
+      "new": "tapEndPos",
+      "line": 498
+    },
+    {
+      "type": "AffChartReader",
+      "method": "ParseSceneControl",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "text",
+      "new": "pendingQuotedArgument",
+      "line": 628
+    },
+    {
+      "type": "AffChartReader",
+      "method": "ParseSceneControl",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "item",
+      "new": "quotedArgument",
+      "line": 661
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AffChartReader",
+      "name": "AffChartReader",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ChartReader implementation that parses AFF-format chart lines into raw events, includes, and fragments, tracking timing groups."
+    },
+    {
+      "target": "method",
+      "type": "AffChartReader",
+      "name": null,
+      "method": "SwitchFileName",
+      "parameterTypes": [
+        "string",
+        "string"
+      ],
+      "summary": "Resolves a referenced include/fragment path relative to the directory of the current chart file."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InstancedRenderer",
+      "name": "InstancedRenderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulates per-instance matrices, colors, and properties then submits them in a single DrawMeshInstanced call; a full buffer makes RegisterInstance return false so InstancedRendererPool can allocate another renderer."
+    },
+    {
+      "target": "field",
+      "type": "InstancedRenderer",
+      "name": "Population",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum number of instances a single renderer can batch before RegisterInstance fails."
+    },
+    {
+      "target": "field",
+      "type": "InstancedRenderer",
+      "name": "ColorShaderId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached shader property id for the per-instance _Color array."
+    },
+    {
+      "target": "field",
+      "type": "InstancedRenderer",
+      "name": "PropertyShaderId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached shader property id for the optional per-instance _Properties array."
+    },
+    {
+      "target": "field",
+      "type": "InstancedRenderer",
+      "name": "useProperties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the extra _Properties vector is uploaded, allowing shaders to consume per-instance custom data."
+    },
+    {
+      "target": "method",
+      "type": "InstancedRenderer",
+      "name": null,
+      "method": "RegisterInstance",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Color",
+        "Vector4"
+      ],
+      "summary": "Stores one instance\u0027s transform, color, and optional property, returning false once the Population cap is reached."
+    },
+    {
+      "target": "method",
+      "type": "InstancedRenderer",
+      "name": null,
+      "method": "Draw",
+      "parameterTypes": [
+        "Camera",
+        "LayerMask"
+      ],
+      "summary": "Uploads the accumulated arrays and draws them, then resets the instance count so the buffer can be reused next frame."
+    }
+  ]
+}

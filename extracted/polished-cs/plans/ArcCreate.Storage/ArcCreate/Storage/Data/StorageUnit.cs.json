@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StorageUnit",
+      "name": "StorageUnit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base LiteDB-backed asset record shared by packs, levels, and characters; each unit lives in its own folder under FileStoragePath/Type/Identifier."
+    },
+    {
+      "target": "property",
+      "type": "StorageUnit",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LiteDB primary key assigned on insertion."
+    },
+    {
+      "target": "property",
+      "type": "StorageUnit",
+      "name": "Identifier",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unique asset name that also forms the on-disk directory segment beneath the type folder."
+    },
+    {
+      "target": "method",
+      "type": "StorageUnit",
+      "name": null,
+      "method": "Delete",
+      "parameterTypes": [],
+      "summary": "Recursively removes the asset\u0027s storage directory and then its database record."
+    },
+    {
+      "target": "method",
+      "type": "StorageUnit",
+      "name": null,
+      "method": "GetConflictingIdentifier",
+      "parameterTypes": [],
+      "summary": "Finds another stored unit of the same type sharing this unit\u0027s Identifier, used for import conflict detection."
+    },
+    {
+      "target": "method",
+      "type": "StorageUnit",
+      "name": null,
+      "method": "GetRealPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a path relative to the unit\u0027s directory, returning None if the file does not exist."
+    },
+    {
+      "target": "method",
+      "type": "StorageUnit",
+      "name": null,
+      "method": "Equals",
+      "parameterTypes": [
+        "ArcCreate.Storage.Data.IStorageUnit"
+      ],
+      "summary": "Units are equal only when both Type and Id match."
+    }
+  ]
+}

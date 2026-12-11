@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AutoInputHandler",
+      "name": "AutoInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stateless input handler that resolves queued judgement requests automatically, used by JudgementService for autoplay and as the base of AutoControllerInputHandler."
+    },
+    {
+      "target": "method",
+      "type": "AutoInputHandler",
+      "name": null,
+      "method": "HandleTapRequests",
+      "parameterTypes": [
+        "Int32",
+        "UnorderedList\u003CLaneTapJudgementRequest\u003E",
+        "UnorderedList\u003CArcTapJudgementRequest\u003E"
+      ],
+      "summary": "Removes every lane and arc tap request whose ExpireAtTiming has passed, judging it as a miss (offset 0)."
+    },
+    {
+      "target": "method",
+      "type": "AutoInputHandler",
+      "name": null,
+      "method": "HandleLaneHoldRequests",
+      "parameterTypes": [
+        "Int32",
+        "UnorderedList\u003CLaneHoldJudgementRequest\u003E"
+      ],
+      "summary": "Auto-judges each lane hold request once currentTiming reaches its AutoAtTiming, never reporting it as expired."
+    },
+    {
+      "target": "method",
+      "type": "AutoInputHandler",
+      "name": null,
+      "method": "HandleArcRequests",
+      "parameterTypes": [
+        "Int32",
+        "UnorderedList\u003CArcJudgementRequest\u003E"
+      ],
+      "summary": "Auto-judges each arc request once currentTiming reaches its AutoAtTiming, never reporting it as expired."
+    }
+  ]
+}

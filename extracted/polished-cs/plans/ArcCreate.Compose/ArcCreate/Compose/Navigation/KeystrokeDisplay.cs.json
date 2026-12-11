@@ -1,0 +1,36 @@
+{
+  "renames": [
+    {
+      "type": "KeystrokeDisplay",
+      "method": "AddChars",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "old": "s",
+      "new": "text",
+      "line": 103
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeystrokeDisplay",
+      "name": "KeystrokeDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Renders a single keystroke\u0027s modifier sequence and key icon into a pooled hint, computing its width for KeybindDisplay layout."
+    },
+    {
+      "target": "method",
+      "type": "KeystrokeDisplay",
+      "name": null,
+      "method": "AddChars",
+      "parameterTypes": [
+        "string",
+        "int"
+      ],
+      "summary": "Appends characters to the shared buffer at the given offset, stopping at buffer capacity and returning the new write position."
+    }
+  ]
+}

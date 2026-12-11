@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "SkinService",
+      "method": "SetVideoBackground",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "flag",
+      "new": "videoEnabled",
+      "line": 535
+    },
+    {
+      "type": "SkinService",
+      "method": "SetVideoBackground",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "text",
+      "new": "normalizedPath",
+      "line": 542
+    },
+    {
+      "type": "SkinService",
+      "method": "SetVideoBackground",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "old": "text2",
+      "new": "videoUrl",
+      "line": 543
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SkinService",
+      "name": "SkinService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the active skin configuration: registers/loads external skin assets and exposes note, arc, track, and accent skin lookups to the rest of gameplay."
+    },
+    {
+      "target": "method",
+      "type": "SkinService",
+      "name": null,
+      "method": "SetVideoBackground",
+      "parameterTypes": [
+        "string",
+        "bool"
+      ],
+      "summary": "Enables the video background only for a non-empty path with advanced graphics on, then assigns the escaped URI or local file URL to the player."
+    },
+    {
+      "target": "method",
+      "type": "SkinService",
+      "name": null,
+      "method": "Desaturate",
+      "parameterTypes": [
+        "Color"
+      ],
+      "summary": "Halves the HSV saturation while preserving alpha, producing the muted palette used for low arc particle colors."
+    }
+  ]
+}

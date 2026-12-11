@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PackStorage",
+      "name": "PackStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Level pack storage unit grouping levels by identifier, imported from an .arcpkg index via PackImportInformation and persisted in the PackCollection."
+    },
+    {
+      "target": "property",
+      "type": "PackStorage",
+      "name": "PackName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Display name of the pack shown in the pack selector; copied from PackImportInformation.PackName during import."
+    },
+    {
+      "target": "property",
+      "type": "PackStorage",
+      "name": "ImagePath",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pack-relative path to the cover image, resolved against the pack directory by StorageUnit.GetRealPath."
+    },
+    {
+      "target": "property",
+      "type": "PackStorage",
+      "name": "LevelIdentifiers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Identifiers of the levels belonging to this pack, persisted and resolved into Levels by StorageData.FetchLevelsForPack."
+    },
+    {
+      "target": "property",
+      "type": "PackStorage",
+      "name": "Levels",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transient resolved level objects; excluded from Bson persistence and repopulated by StorageData.FetchLevelsForPack."
+    },
+    {
+      "target": "method",
+      "type": "PackStorage",
+      "name": null,
+      "method": "ValidateSelf",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Rejects packs with a missing name, missing cover image, or no level identifiers, after validating the base storage unit."
+    }
+  ]
+}

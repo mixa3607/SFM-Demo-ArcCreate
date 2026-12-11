@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IGameplayControl",
+      "name": "IGameplayControl",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Aggregate gameplay facade exposed by GameplayManager, giving access to the chart, skin, audio, camera and scenecontrol subsystems."
+    },
+    {
+      "target": "property",
+      "type": "IGameplayControl",
+      "name": "IsLoaded",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True once the chart, scenecontrol, render and hitsound services have all finished loading."
+    },
+    {
+      "target": "property",
+      "type": "IGameplayControl",
+      "name": "EnablePauseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the pause menu may be opened by player input during gameplay."
+    },
+    {
+      "target": "property",
+      "type": "IGameplayControl",
+      "name": "ShouldNotifyOnAudioEnd",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether a completion notification is dispatched when the audio track finishes."
+    },
+    {
+      "target": "property",
+      "type": "IGameplayControl",
+      "name": "Scenecontrol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Access to the scenecontrol script runtime, including the active scene and post-processing."
+    },
+    {
+      "target": "method",
+      "type": "IGameplayControl",
+      "name": null,
+      "method": "SetCameraViewportRect",
+      "parameterTypes": [
+        "Rect"
+      ],
+      "summary": "Applies the given viewport rect to both the background and overlay cameras and refreshes the recorded screen size."
+    },
+    {
+      "target": "method",
+      "type": "IGameplayControl",
+      "name": null,
+      "method": "SetEnableArcDebug",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Toggles the judgement debug display for arc objects."
+    }
+  ]
+}

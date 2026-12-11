@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HideGroupType",
+      "name": "HideGroupType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Built-in \u0022hidegroup\u0022 scenecontrol that animates note-group opacity via an internal key channel on the active note group."
+    },
+    {
+      "target": "property",
+      "type": "HideGroupType",
+      "name": "ArgumentNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol arguments; index 1 is the hide amount (0 = visible, 1 = fully hidden) and index 0 is unused."
+    },
+    {
+      "target": "method",
+      "type": "HideGroupType",
+      "name": null,
+      "method": "ExecuteCommand",
+      "parameterTypes": [
+        "ScenecontrolEvent"
+      ],
+      "summary": "Ensures an \u0022internal\u0022 constant-eased channel exists on the target note group, then keys opacity to 1 - hide at the event timing."
+    }
+  ]
+}

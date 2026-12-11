@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPositionController",
+      "name": "IPositionController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Supplies animated translation, rotation, and scale channels that Controller samples per timing and applies through UpdatePosition."
+    },
+    {
+      "target": "property",
+      "type": "IPositionController",
+      "name": "EnablePositionModule",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When false, Controller skips position sampling and leaves the transform untouched."
+    },
+    {
+      "target": "method",
+      "type": "IPositionController",
+      "name": null,
+      "method": "UpdatePosition",
+      "parameterTypes": [
+        "Vector3",
+        "Quaternion",
+        "Vector3"
+      ],
+      "summary": "Applies the sampled translation, rotation, and scale to the controller\u0027s transform."
+    }
+  ]
+}

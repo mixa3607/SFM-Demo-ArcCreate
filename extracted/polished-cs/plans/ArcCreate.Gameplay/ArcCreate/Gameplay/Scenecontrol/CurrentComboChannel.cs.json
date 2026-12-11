@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CurrentComboChannel",
+      "name": "CurrentComboChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stateless scenecontrol channel, exposed as Context.CurrentCombo, that evaluates to the player\u0027s live combo count from the score service."
+    },
+    {
+      "target": "method",
+      "type": "CurrentComboChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the current combo count read from Services.Score, ignoring the requested timing."
+    }
+  ]
+}

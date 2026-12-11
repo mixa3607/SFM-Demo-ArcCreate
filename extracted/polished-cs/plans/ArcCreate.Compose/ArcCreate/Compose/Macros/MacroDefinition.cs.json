@@ -1,0 +1,75 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroDefinition",
+      "name": "MacroDefinition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node in the macro tree shown by MacroPicker; a null Callback marks a folder, otherwise the node is an executable Lua macro."
+    },
+    {
+      "target": "field",
+      "type": "MacroDefinition",
+      "name": "ExpandedIds",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ids of folders the user has expanded, persisted across macro reloads so fold state survives re-scanning."
+    },
+    {
+      "target": "property",
+      "type": "MacroDefinition",
+      "name": "Callback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua entry point executed by MacroLuaEnvironment.RunMacro; null for folder nodes."
+    },
+    {
+      "target": "property",
+      "type": "MacroDefinition",
+      "name": "Icon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Material icon unicode for this node; when null MacroCell falls back to the folder icon for folders and hides the icon otherwise."
+    },
+    {
+      "target": "property",
+      "type": "MacroDefinition",
+      "name": "Script",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua script that registered this macro; used to spawn the callback coroutine at run time."
+    },
+    {
+      "target": "method",
+      "type": "MacroDefinition",
+      "name": null,
+      "method": "ToggleCollapseByDefault",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Flips the stored default fold state for the given folder id when the user clicks it in MacroCell."
+    },
+    {
+      "target": "method",
+      "type": "MacroDefinition",
+      "name": null,
+      "method": "RemoveNode",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Recursively removes the descendant with the given id from this node\u0027s subtree, including nested matches."
+    },
+    {
+      "target": "method",
+      "type": "MacroDefinition",
+      "name": null,
+      "method": "CompareTo",
+      "parameterTypes": [
+        "MacroDefinition"
+      ],
+      "summary": "Orders macro tree nodes alphabetically by id."
+    }
+  ]
+}

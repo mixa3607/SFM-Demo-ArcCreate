@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawTap",
+      "name": "RawTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single tap note parsed from an Aff \u0060(timing,lane)\u0060 line, distinguished from holds/arcs by its zero-duration Length sentinel."
+    },
+    {
+      "target": "property",
+      "type": "RawTap",
+      "name": "Lane",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal position in lanes; fractional values are preserved and written back with three decimals by the Aff writer."
+    },
+    {
+      "target": "method",
+      "type": "RawTap",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [],
+      "summary": "Sets Length to -1 to mark the tap as having no hold duration, overriding the base event\u0027s default."
+    }
+  ]
+}

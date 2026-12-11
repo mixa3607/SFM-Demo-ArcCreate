@@ -1,0 +1,40 @@
+{
+  "renames": [
+    {
+      "type": "WhitelistScopesAttribute",
+      "method": ".ctor",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "array",
+      "new": "noScopes",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "WhitelistScopesAttribute",
+      "name": "WhitelistScopesAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks an editor action with the scope types it may run under; NavigationService reads it to build the action\u0027s whitelist and whitelist-all flag."
+    },
+    {
+      "target": "property",
+      "type": "WhitelistScopesAttribute",
+      "name": "Scopes",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scope types under which the action is allowed to execute; empty when the boolean constructor is used."
+    },
+    {
+      "target": "property",
+      "type": "WhitelistScopesAttribute",
+      "name": "All",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the action is allowed in every scope, bypassing the Scopes list."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InstancedRendererPool",
+      "name": "InstancedRendererPool",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pools InstancedRenderer batches for a single mesh/material pair, spilling into a new batch whenever the active one reaches its population limit; callers register all instances for a frame and then Draw."
+    },
+    {
+      "target": "field",
+      "type": "InstancedRendererPool",
+      "name": "index",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the batch currently accepting instances; reset to 0 by Draw so the pool is reused each frame."
+    },
+    {
+      "target": "method",
+      "type": "InstancedRendererPool",
+      "name": null,
+      "method": "RegisterInstance",
+      "parameterTypes": [
+        "Matrix4x4",
+        "Color",
+        "Vector4"
+      ],
+      "summary": "Registers one instance into the active batch, advancing to (or creating) the next batch when it is full."
+    },
+    {
+      "target": "method",
+      "type": "InstancedRendererPool",
+      "name": null,
+      "method": "Draw",
+      "parameterTypes": [
+        "Camera",
+        "LayerMask"
+      ],
+      "summary": "Draws every batch up to and including the active one, then resets the batch cursor for the next frame."
+    },
+    {
+      "target": "method",
+      "type": "InstancedRendererPool",
+      "name": null,
+      "method": "CreateNewRenderer",
+      "parameterTypes": [],
+      "summary": "Instantiates a copy of the shared material and creates a new batch using it, tracking the clone for disposal."
+    }
+  ]
+}

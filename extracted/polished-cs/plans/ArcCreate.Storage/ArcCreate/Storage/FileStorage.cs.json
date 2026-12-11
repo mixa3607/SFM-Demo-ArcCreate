@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileStorage",
+      "name": "FileStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static facade for the LiteDB-backed file store, exposing the current and legacy storage roots and migrating files from the legacy layout."
+    },
+    {
+      "target": "property",
+      "type": "FileStorage",
+      "name": "StoragePathLegacy",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Legacy \u0022storage\u0022 directory whose files are migrated into StoragePath; used only as a fallback source during migration."
+    },
+    {
+      "target": "property",
+      "type": "FileStorage",
+      "name": "Collection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LiteDB collection of persisted file references in the current database."
+    },
+    {
+      "target": "method",
+      "type": "FileStorage",
+      "name": null,
+      "method": "MigrateToNewStorage",
+      "parameterTypes": [],
+      "summary": "Copies each referenced file from the legacy storage root into the current root, then clears the collection and deletes the legacy directory."
+    },
+    {
+      "target": "method",
+      "type": "FileStorage",
+      "name": null,
+      "method": "AddDirectoryPrefix",
+      "parameterTypes": [
+        "String"
+      ],
+      "summary": "Builds the two-level shard path (first/second character subdirectories) that legacy storage used to disambiguate files."
+    }
+  ]
+}

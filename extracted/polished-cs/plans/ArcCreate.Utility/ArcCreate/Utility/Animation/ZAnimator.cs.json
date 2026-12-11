@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ZAnimator",
+      "name": "ZAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Slides the transform along its local Z axis to tween between the shown position (defaultZ) and the hidden position (defaultZ - animationMoveAmount)."
+    },
+    {
+      "target": "field",
+      "type": "ZAnimator",
+      "name": "animationMoveAmount",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Distance along local Z that the element travels between the shown and hidden states."
+    },
+    {
+      "target": "field",
+      "type": "ZAnimator",
+      "name": "defaultZ",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Local Z position of the shown state; the hidden state rests at defaultZ - animationMoveAmount."
+    },
+    {
+      "target": "field",
+      "type": "ZAnimator",
+      "name": "animationEase",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "DOTween easing curve applied to both the show and hide slides."
+    }
+  ]
+}

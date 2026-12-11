@@ -1,0 +1,41 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JoyconNoteSkinOption",
+      "name": "JoyconNoteSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Note skin option for the Joycon gamemode, mapping notes to mirrored left/right textures based on lane or world X position."
+    },
+    {
+      "target": "field",
+      "type": "JoyconNoteSkinOption",
+      "name": "arcCapSprites",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc cap textures indexed by Arc.Color; the last entry serves as the fallback when the color index is out of range."
+    },
+    {
+      "target": "method",
+      "type": "JoyconNoteSkinOption",
+      "name": null,
+      "method": "GetArcTapSkin",
+      "parameterTypes": [
+        "ArcTap"
+      ],
+      "summary": "Uses the Sfx tap texture when the note has an Sfx, otherwise the middle sprite within 0.5 world units or a mirrored left/right sprite by WorldX sign."
+    },
+    {
+      "target": "method",
+      "type": "JoyconNoteSkinOption",
+      "name": null,
+      "method": "GetArcCapSprite",
+      "parameterTypes": [
+        "Arc"
+      ],
+      "summary": "Selects the arc cap sprite by Arc.Color, falling back to the final sprite when the index exceeds the array bounds."
+    }
+  ]
+}

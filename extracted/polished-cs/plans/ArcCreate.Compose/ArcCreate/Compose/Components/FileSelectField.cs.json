@@ -1,0 +1,91 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FileSelectField",
+      "name": "FileSelectField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reusable file-picker UI that resolves a chosen path into a FilePath, raises OnValueChanged, and can copy external files into the current project folder."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "invalidIndicator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Indicator shown while no valid file is selected; forced visible when the field is required."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "required",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, an empty selection is treated as invalid instead of clearing the field."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "isLocalFileSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves paths relative to the current project folder and copies files picked outside that folder into it."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "initPathPrefKey",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key storing the folder last browsed by this field, used as the dialog\u0027s initial directory."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "modifyPref",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether a confirmed selection should also persist its directory to initPathPrefKey."
+    },
+    {
+      "target": "field",
+      "type": "FileSelectField",
+      "name": "defaultSaveFileName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Initial file name proposed by the save dialog when isSaveFile is set."
+    },
+    {
+      "target": "method",
+      "type": "FileSelectField",
+      "name": null,
+      "method": "SetPathWithoutNotify",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Validates and normalizes a path into CurrentPath, copying external local files into the project, without raising OnValueChanged."
+    },
+    {
+      "target": "method",
+      "type": "FileSelectField",
+      "name": null,
+      "method": "UseFilePathIfValid",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Records the browsed folder, appends the first accepted extension for save dialogs, then applies the path and notifies listeners."
+    },
+    {
+      "target": "method",
+      "type": "FileSelectField",
+      "name": null,
+      "method": "OnValidFilePath",
+      "parameterTypes": [
+        "FilePath"
+      ],
+      "summary": "Extension hook invoked after a valid path is applied; subclasses such as ImageFileSelectField load a preview here."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScrollDetector",
+      "name": "ScrollDetector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI scroll forwarder that relays IScrollHandler events from this object to the ScrollReceiver found on a parent transform."
+    },
+    {
+      "target": "field",
+      "type": "ScrollDetector",
+      "name": "passToComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Parent ScrollReceiver resolved in Awake, which consumes the forwarded scroll events."
+    }
+  ]
+}

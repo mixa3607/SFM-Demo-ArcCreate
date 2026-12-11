@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MacroAction",
+      "name": "MacroAction",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Adapts a macro name to IAction, used by NavigationService for composite keybind entries that do not match a registered editor action."
+    },
+    {
+      "target": "field",
+      "type": "MacroAction",
+      "name": "macro",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Macro name passed to Services.Macros.RunMacro and also reused as the action id, full path, and i18n name."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "CanvasController",
+      "method": "Copy",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "childIndex",
+      "line": 392
+    },
+    {
+      "type": "CanvasController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "w",
+      "new": "width",
+      "line": 426
+    },
+    {
+      "type": "CanvasController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "h",
+      "new": "height",
+      "line": 426
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CanvasController",
+      "name": "CanvasController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene controller that drives a UI Canvas\u0027s layer/sort/alpha, anchored transform, and rect anchors/pivot/size from scripting channels."
+    },
+    {
+      "target": "method",
+      "type": "CanvasController",
+      "name": null,
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "summary": "Applies anchor/pivot values and sets the rect size along each axis, overriding offsets."
+    }
+  ]
+}

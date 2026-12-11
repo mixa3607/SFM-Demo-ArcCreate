@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "LineHighlightComponent",
+      "method": "SetContent",
+      "parameterTypes": [
+        "Severity",
+        "string"
+      ],
+      "old": "text",
+      "new": "hintText",
+      "line": 120
+    },
+    {
+      "type": "LineHighlightComponent",
+      "method": "SetContent",
+      "parameterTypes": [
+        "Severity",
+        "string"
+      ],
+      "old": "array",
+      "new": "severityColors",
+      "line": 123
+    },
+    {
+      "type": "LineHighlightComponent",
+      "method": "OnPointerEnter",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "text",
+      "new": "hintText",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LineHighlightComponent",
+      "name": "LineHighlightComponent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Highlight bar over a single chart-fault line in the RawEditor, colored by severity and showing the fault description as a popup hint on hover."
+    },
+    {
+      "target": "field",
+      "type": "LineHighlightComponent",
+      "name": "MinWidth",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback horizontal width used when the end character index falls outside the generated text."
+    },
+    {
+      "target": "field",
+      "type": "LineHighlightComponent",
+      "name": "colors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Background palette indexed by Severity (Info, Warning, Error)."
+    }
+  ]
+}

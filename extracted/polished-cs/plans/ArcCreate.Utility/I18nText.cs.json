@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "I18nText",
+      "name": "I18nText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds a TMP_Text to an I18n localization key and re-resolves its content whenever I18n.OnLocaleChanged fires."
+    },
+    {
+      "target": "field",
+      "type": "I18nText",
+      "name": "id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization key passed to I18n.S; when readIdFromContent is set it is overwritten by the initial TMP_Text content."
+    },
+    {
+      "target": "field",
+      "type": "I18nText",
+      "name": "readIdFromContent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the localization key is taken from the text already authored on the TMP_Text instead of the serialized id."
+    },
+    {
+      "target": "method",
+      "type": "I18nText",
+      "name": null,
+      "method": "ApplyLocale",
+      "parameterTypes": [],
+      "summary": "Resolves the current key for the active locale; subclasses override to reflow layout after the text changes."
+    }
+  ]
+}

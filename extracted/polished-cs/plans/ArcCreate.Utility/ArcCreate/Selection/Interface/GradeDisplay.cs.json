@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "GradeDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "Grade"
+      ],
+      "old": "array",
+      "new": "sprites",
+      "line": 26
+    },
+    {
+      "type": "GradeDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "Grade"
+      ],
+      "old": "num",
+      "new": "spriteCount",
+      "line": 31
+    },
+    {
+      "type": "GradeDisplay",
+      "method": "Display",
+      "parameterTypes": [
+        "Grade"
+      ],
+      "old": "num2",
+      "new": "spriteIndex",
+      "line": 32
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GradeDisplay",
+      "name": "GradeDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Swaps the Image sprite to the entry in gradeSprites matching the assigned Grade."
+    },
+    {
+      "target": "method",
+      "type": "GradeDisplay",
+      "name": null,
+      "method": "Display",
+      "parameterTypes": [
+        "Grade"
+      ],
+      "summary": "Sets the Image sprite matching grade, or leaves it unchanged when gradeSprites is empty or has no matching entry."
+    }
+  ]
+}

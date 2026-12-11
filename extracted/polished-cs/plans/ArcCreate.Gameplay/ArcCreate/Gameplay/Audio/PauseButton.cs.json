@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "PauseButton",
+      "method": "OnHideSettings",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "val",
+      "new": "hidden",
+      "line": 68
+    },
+    {
+      "type": "PauseButton",
+      "method": "OnModeSettings",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "mode",
+      "line": 74
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PauseButton",
+      "name": "PauseButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "On-screen pause control that forwards pointer down/up to a mode-selected IPauseButtonHandler and raises OnActivation when a pause gesture completes."
+    },
+    {
+      "target": "field",
+      "type": "PauseButton",
+      "name": "MaxDoubleClickDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maximum gap in seconds between two taps for DoubleClickPauseHandler to treat them as a double click."
+    },
+    {
+      "target": "field",
+      "type": "PauseButton",
+      "name": "MinLongPressDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum hold duration in seconds before HoldPauseHandler registers a long press."
+    },
+    {
+      "target": "field",
+      "type": "PauseButton",
+      "name": "image",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button image whose alpha is lowered to 0.01 to hide the button while keeping it interactable."
+    },
+    {
+      "target": "field",
+      "type": "PauseButton",
+      "name": "pauseButtonHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Active pause gesture strategy, rebuilt from Settings.PauseButtonMode on awake and on mode change."
+    },
+    {
+      "target": "method",
+      "type": "PauseButton",
+      "name": null,
+      "method": "Activate",
+      "parameterTypes": [],
+      "summary": "Raises OnActivation, which PauseMenu listens to in order to open the pause screen."
+    }
+  ]
+}

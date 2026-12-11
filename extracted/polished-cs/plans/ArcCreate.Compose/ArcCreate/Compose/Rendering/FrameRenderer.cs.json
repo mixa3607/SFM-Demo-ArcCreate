@@ -1,0 +1,57 @@
+{
+  "renames": [
+    {
+      "type": "FrameRenderer",
+      "method": "GetFFmpegProcess",
+      "parameterTypes": [
+        "string",
+        "List\u003Cstring\u003E"
+      ],
+      "old": "enumerator",
+      "new": "sfxEnumerator",
+      "line": 247
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FrameRenderer",
+      "name": "FrameRenderer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captures gameplay cameras frame by frame and streams raw ARGB pixels into an ffmpeg process to export a video, restoring camera targets and time scale afterwards."
+    },
+    {
+      "target": "method",
+      "type": "FrameRenderer",
+      "name": null,
+      "method": "RenderVideo",
+      "parameterTypes": [
+        "CancellationToken",
+        "RenderStatusDelegate"
+      ],
+      "summary": "Runs the capture loop, writing each rendered frame to ffmpeg and reporting elapsed/remaining render time through the ETA callback."
+    },
+    {
+      "target": "method",
+      "type": "FrameRenderer",
+      "name": null,
+      "method": "GetFFmpegProcess",
+      "parameterTypes": [
+        "string",
+        "List\u003Cstring\u003E"
+      ],
+      "summary": "Builds and starts the ffmpeg command that mixes the raw video pipe with the song and per-SFX audio tracks, returning the running process."
+    },
+    {
+      "target": "method",
+      "type": "FrameRenderer",
+      "name": null,
+      "method": "GetPath",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves a file path inside the project\u0027s .rendering directory, creating that directory when it does not yet exist."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PracticeTimeline",
+      "name": "PracticeTimeline",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Practice-mode waveform timeline that draws audio samples into a RawImage via shader properties and seeks playback when the user clicks or drags it."
+    },
+    {
+      "target": "field",
+      "type": "PracticeTimeline",
+      "name": "viewCamera",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera used to convert screen pointer positions into the timeline\u0027s local rectangle coordinates."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimeline",
+      "name": null,
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Maps the pointer x position onto a clamped [0, 1] audio position and resumes playback from that timing."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimeline",
+      "name": null,
+      "method": "LoadWaveformFor",
+      "parameterTypes": [
+        "AudioClip"
+      ],
+      "summary": "Encodes the clip into a waveform texture and updates the length shader property in samples."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimeline",
+      "name": null,
+      "method": "SetRepeatRange",
+      "parameterTypes": [
+        "bool",
+        "int",
+        "int"
+      ],
+      "summary": "Pushes the repeat range (in milliseconds, or -1 when repeat is off) to the shader as sample offsets."
+    },
+    {
+      "target": "method",
+      "type": "PracticeTimeline",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [],
+      "summary": "Feeds the current playback timing into the shader each frame so the playhead marker tracks audio."
+    }
+  ]
+}

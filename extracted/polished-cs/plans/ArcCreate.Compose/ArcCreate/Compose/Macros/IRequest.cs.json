@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IRequest",
+      "name": "IRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for a request yielded by a macro coroutine; MacroLuaEnvironment polls Complete and resumes the script once it becomes true."
+    }
+  ]
+}

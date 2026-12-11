@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "TimingRow",
+      "method": "OnFieldSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "inputText",
+      "line": 87
+    },
+    {
+      "type": "TimingRow",
+      "method": "OnField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg",
+      "new": "inputText",
+      "line": 92
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingRow",
+      "name": "TimingRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editable table row backing a single TimingEvent\u0027s timing, BPM, and divisor fields inside a TimingTable."
+    },
+    {
+      "target": "method",
+      "type": "TimingRow",
+      "name": null,
+      "method": "OnFieldSelect",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Selects this row\u0027s timing event in the parent table when one of its input fields gains focus."
+    },
+    {
+      "target": "method",
+      "type": "TimingRow",
+      "name": null,
+      "method": "OnField",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the edited fields, records a timing-edit command in history, and rebuilds the timing table and marker."
+    }
+  ]
+}

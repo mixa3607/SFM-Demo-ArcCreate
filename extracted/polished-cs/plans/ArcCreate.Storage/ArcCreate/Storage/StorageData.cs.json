@@ -1,0 +1,136 @@
+{
+  "renames": [
+    {
+      "type": "StorageData",
+      "method": "EnsurePersistent",
+      "parameterTypes": [
+        "Object"
+      ],
+      "old": "obj",
+      "new": "persistentAsset",
+      "line": 258
+    },
+    {
+      "type": "StorageData",
+      "method": "ReleasePersistent",
+      "parameterTypes": [
+        "Object"
+      ],
+      "old": "obj",
+      "new": "persistentAsset",
+      "line": 263
+    },
+    {
+      "type": "StorageData",
+      "method": "GetLastSelectedChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "item",
+      "new": "prefChart",
+      "line": 427
+    },
+    {
+      "type": "StorageData",
+      "method": "GetLastSelectedChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "item2",
+      "new": "previousChart",
+      "line": 438
+    },
+    {
+      "type": "StorageData",
+      "method": "DestroyCache",
+      "parameterTypes": [
+        "Incompletable\u003CT\u003E"
+      ],
+      "old": "obj",
+      "new": "cacheEntry",
+      "line": 474
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StorageData",
+      "name": "StorageData",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject registry owning the level/pack/character collections, the shared jacket texture cache, and the gameplay/result scene transitions."
+    },
+    {
+      "target": "type",
+      "type": "StorageData",
+      "name": "Incompletable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Shared cache entry exposing in-flight load completion, success, and value so concurrent callers can wait on a single texture request."
+    },
+    {
+      "target": "field",
+      "type": "StorageData",
+      "name": "JacketCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "LRU cache of jacket textures keyed by resolved file path, bounded to 50 entries and evicted through DestroyCache."
+    },
+    {
+      "target": "field",
+      "type": "StorageData",
+      "name": "PersistentCache",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Objects pinned for the app lifetime; evicting their cache entry defers destruction until ReleasePersistent."
+    },
+    {
+      "target": "field",
+      "type": "StorageData",
+      "name": "QueuedForDelete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Evicted objects whose destruction is postponed until their last persistent reference is released."
+    },
+    {
+      "target": "method",
+      "type": "StorageData",
+      "name": null,
+      "method": "EnsurePersistent",
+      "parameterTypes": [
+        "Object"
+      ],
+      "summary": "Pins an object so cache eviction queues it for deletion instead of destroying it immediately."
+    },
+    {
+      "target": "method",
+      "type": "StorageData",
+      "name": null,
+      "method": "SwitchToPlayScene",
+      "parameterTypes": [
+        "(LevelStorage level, ChartSettings chart)"
+      ],
+      "summary": "Writes chart metadata into gameplay data, runs the transition sequence, and starts loading the selection; ignored while a transition is active."
+    },
+    {
+      "target": "method",
+      "type": "StorageData",
+      "name": null,
+      "method": "GetLastSelectedChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves the last selected level and chart for a pack, falling back to saved preferences and then the closest difficulty."
+    },
+    {
+      "target": "method",
+      "type": "StorageData",
+      "name": null,
+      "method": "DestroyCache",
+      "parameterTypes": [
+        "Incompletable\u003CT\u003E"
+      ],
+      "summary": "LRU eviction callback that destroys an entry\u0027s texture unless it is currently pinned as persistent."
+    }
+  ]
+}

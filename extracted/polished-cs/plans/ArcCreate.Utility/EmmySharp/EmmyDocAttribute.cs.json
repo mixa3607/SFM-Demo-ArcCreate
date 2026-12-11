@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyDocAttribute",
+      "name": "EmmyDocAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Attaches documentation text to a class, method, property, or field so EmmySharpBuilder emits it as EmmyLua \u0060---\u0060 comments."
+    },
+    {
+      "target": "property",
+      "type": "EmmyDocAttribute",
+      "name": "Documentation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw doc text; EmmySharpBuilder.AppendDoc splits it on newlines and prefixes each line with \u0060---\u0060."
+    }
+  ]
+}

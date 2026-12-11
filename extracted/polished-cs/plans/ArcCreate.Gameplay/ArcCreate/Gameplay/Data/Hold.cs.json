@@ -1,0 +1,73 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Hold",
+      "name": "Hold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lane-anchored long note that consumes one tap judgement plus a stream of per-tick hold judgements until its end timing."
+    },
+    {
+      "target": "field",
+      "type": "Hold",
+      "name": "locked",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stays true until the player hits the note, allowing the initial tap judgement request to be sent."
+    },
+    {
+      "target": "field",
+      "type": "Hold",
+      "name": "longParticleUntil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart timing until which the hold particle keeps playing after the most recent hit; int.MinValue means inactive."
+    },
+    {
+      "target": "field",
+      "type": "Hold",
+      "name": "numHoldJudgementRequestsSent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Count of per-tick hold judgement requests already dispatched, used as the next combo index for RequestHoldJudgement."
+    },
+    {
+      "target": "field",
+      "type": "Hold",
+      "name": "holdHighlightRequestSent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Guards against dispatching more than one non-judging highlight request per hit."
+    },
+    {
+      "target": "field",
+      "type": "Hold",
+      "name": "spawnedParticleThisFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Prevents emitting duplicate judgement particles within a single frame; cleared each UpdateJudgement call."
+    },
+    {
+      "target": "method",
+      "type": "Hold",
+      "name": null,
+      "method": "RecalculateJudgeTimings",
+      "parameterTypes": [],
+      "summary": "Derives TotalCombo, FirstJudgeTime and TimeIncrement from the note\u0027s BPM, using a 30000 or 60000 base interval depending on whether BPM is below 255."
+    },
+    {
+      "target": "method",
+      "type": "Hold",
+      "name": null,
+      "method": "ProcessLaneHoldJudgement",
+      "parameterTypes": [
+        "Boolean",
+        "Boolean",
+        "GroupProperties"
+      ],
+      "summary": "Applies a single hold-tick judgement: refreshes highlight/lastHitTime, or resets them and scores a late miss when expired."
+    }
+  ]
+}

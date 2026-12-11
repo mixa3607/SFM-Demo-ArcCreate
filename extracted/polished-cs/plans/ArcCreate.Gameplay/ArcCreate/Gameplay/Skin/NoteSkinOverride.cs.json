@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteSkinOverride",
+      "name": "NoteSkinOverride",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-timing-group note skin selection serialized as the chart side override and resolved to a note skin option by SkinService."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOverride",
+      "name": "Default",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Uses the currently selected note skin, like ordinary timing groups."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOverride",
+      "name": "Light",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces SkinService\u0027s first alternate note skin option for this timing group."
+    },
+    {
+      "target": "field",
+      "type": "NoteSkinOverride",
+      "name": "Conflict",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Forces SkinService\u0027s second alternate note skin option for this timing group."
+    }
+  ]
+}

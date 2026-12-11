@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Keystroke",
+      "name": "Keystroke",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single key combination within a keybind, holding the required modifier keys and the actuation mode used to poll Unity input."
+    },
+    {
+      "target": "field",
+      "type": "Keystroke",
+      "name": "Modifiers",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keys that must all be held down for this keystroke to actuate."
+    },
+    {
+      "target": "field",
+      "type": "Keystroke",
+      "name": "Key",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The primary key whose input state determines whether the keystroke actuates."
+    },
+    {
+      "target": "field",
+      "type": "Keystroke",
+      "name": "ActuateOnRelease",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the keystroke actuates on key-up instead of key-down."
+    },
+    {
+      "target": "field",
+      "type": "Keystroke",
+      "name": "ActuateOnHold",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When true, the keystroke stays actuated while the key is held and takes precedence over the release and press modes."
+    }
+  ]
+}

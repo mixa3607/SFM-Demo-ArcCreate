@@ -1,0 +1,33 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsEnum",
+      "name": "SettingsEnum",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI control that displays an IntSetting backed by an enum and cycles to the next enum value when the button is clicked, localizing labels via the i18n key plus a lowercased enum member name."
+    },
+    {
+      "target": "method",
+      "type": "SettingsEnum",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "IntSetting",
+        "Type",
+        "string"
+      ],
+      "summary": "Binds the control to the given setting and enum type, subscribes to value changes, and resolves the initial label under the key \u0027{i18nKey}.{enumNameLower}\u0027."
+    },
+    {
+      "target": "method",
+      "type": "SettingsEnum",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [],
+      "summary": "Advances the setting to the next enum member, wrapping back to the first after the last."
+    }
+  ]
+}

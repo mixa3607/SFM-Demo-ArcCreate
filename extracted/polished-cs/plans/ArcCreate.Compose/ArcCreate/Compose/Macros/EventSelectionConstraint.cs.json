@@ -1,0 +1,70 @@
+{
+  "renames": [
+    {
+      "type": "EventSelectionConstraint",
+      "method": "GetConstraintDescription",
+      "parameterTypes": [],
+      "old": "text",
+      "new": "description",
+      "line": 273
+    }
+  ],
+  "comments": [
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "SolidArc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Matches only arc notes whose trace flag is off (excludes trace/void arcs)."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "VoidArc",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Matches only arcs marked as trace (\u0022void\u0022 arcs); the Lua alias \u0022trace\u0022 maps here."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "Floor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convenience group matching both tap and hold notes."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "Long",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convenience group matching hold and arc notes (including traces)."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "Short",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convenience group matching tap and arctap notes."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "Sky",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convenience group matching arc, trace (void arc), and arctap notes."
+    },
+    {
+      "target": "field",
+      "type": "EventType",
+      "name": "Judgeable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Convenience group matching judgeable notes: tap, hold, arctap, and non-trace arcs."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IProjectService",
+      "name": "IProjectService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for managing the loaded ArcCreate project and its charts, including creation, opening, saving, and load notifications."
+    },
+    {
+      "target": "property",
+      "type": "IProjectService",
+      "name": "CurrentProject",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The project currently open in the editor, or null when no project is loaded."
+    },
+    {
+      "target": "method",
+      "type": "IProjectService",
+      "name": null,
+      "method": "CreateNewProject",
+      "parameterTypes": [
+        "NewProjectInfo"
+      ],
+      "summary": "Copies the requested assets, writes a new .arcproj file, and opens it as the current project."
+    },
+    {
+      "target": "method",
+      "type": "IProjectService",
+      "name": null,
+      "method": "CreateNewChart",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Clones the current chart to the given path, adds it to the project, and makes it the open chart."
+    },
+    {
+      "target": "method",
+      "type": "IProjectService",
+      "name": null,
+      "method": "OpenChart",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Switches the active chart, records it as last opened, and reloads gameplay data for it."
+    },
+    {
+      "target": "method",
+      "type": "IProjectService",
+      "name": null,
+      "method": "OpenProject",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Deserializes the project at the given path, loads its last opened chart, and records the path for later sessions."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TapNoteGroup",
+      "name": "TapNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Note group for lane taps that maintains bidirectional links to arc taps within a \u00B11ms timing window for connection-line rendering."
+    },
+    {
+      "target": "method",
+      "type": "TapNoteGroup",
+      "name": null,
+      "method": "SetupConnection",
+      "parameterTypes": [
+        "Tap"
+      ],
+      "summary": "Rebuilds the tap\u0027s arc-tap links by clearing existing connections, pairing with arc taps in the \u00B11ms window, then recalculating floor position."
+    }
+  ]
+}

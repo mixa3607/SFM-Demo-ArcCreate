@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingEvent",
+      "name": "TimingEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "BPM change event within a timing group; TimingGroup uses its Bpm, Divisor and FloorPosition to convert between timings and floor positions."
+    },
+    {
+      "target": "property",
+      "type": "TimingEvent",
+      "name": "FloorPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Accumulated floor position at this event\u0027s timing, recomputed by TimingGroup whenever the timing list changes."
+    },
+    {
+      "target": "property",
+      "type": "TimingEvent",
+      "name": "Bpm",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tempo in beats per minute active from this event until the next one; values above 10000 suppress beatlines."
+    },
+    {
+      "target": "property",
+      "type": "TimingEvent",
+      "name": "Divisor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beat subdivision used when generating beatlines (e.g. 4 for quarter beats)."
+    }
+  ]
+}

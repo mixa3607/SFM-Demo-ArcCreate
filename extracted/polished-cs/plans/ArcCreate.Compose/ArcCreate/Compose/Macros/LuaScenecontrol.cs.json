@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaScenecontrol",
+      "name": "LuaScenecontrol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-facing scenecontrol event that maps its Type and Args onto a gameplay ScenecontrolEvent when instantiated."
+    },
+    {
+      "target": "property",
+      "type": "LuaScenecontrol",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol command name, assigned to ScenecontrolEvent.Typename when the event is created."
+    },
+    {
+      "target": "property",
+      "type": "LuaScenecontrol",
+      "name": "Args",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered command arguments, converted to a list and assigned to ScenecontrolEvent.Arguments."
+    }
+  ]
+}

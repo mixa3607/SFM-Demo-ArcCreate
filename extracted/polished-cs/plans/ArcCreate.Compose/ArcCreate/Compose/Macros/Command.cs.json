@@ -1,0 +1,25 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Command",
+      "name": "Command",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp-exposed singleton factory that builds LuaChartCommand instances from save/delete event lists."
+    },
+    {
+      "target": "method",
+      "type": "Command",
+      "name": null,
+      "method": "Create",
+      "parameterTypes": [
+        "string",
+        "LuaChartEvent[]",
+        "LuaChartEvent[]"
+      ],
+      "summary": "Partitions save events into added (unattached) and edited (attached) lists and delete events into removed ones, skipping unattached or zero-timing events."
+    }
+  ]
+}

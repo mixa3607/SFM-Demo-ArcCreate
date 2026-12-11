@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "GroupTable",
+      "method": "OnEditingTimingGroupField",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "old": "obj",
+      "new": "group",
+      "line": 91
+    },
+    {
+      "type": "GroupTable",
+      "method": "OnAddButton",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "formatArgs",
+      "line": 109
+    },
+    {
+      "type": "GroupTable",
+      "method": "OnRemoveButton",
+      "parameterTypes": [],
+      "old": "c",
+      "new": "cameraEvent",
+      "line": 130
+    },
+    {
+      "type": "GroupTable",
+      "method": "OnRemoveButton",
+      "parameterTypes": [],
+      "old": "s",
+      "new": "sceneControlEvent",
+      "line": 131
+    },
+    {
+      "type": "GroupTable",
+      "method": "OnRemoveButton",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "formatArgs",
+      "line": 134
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroupTable",
+      "name": "GroupTable",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Events-editor table of timing groups that mutates the chart through history commands and keeps the group picker field in sync with Values.EditingTimingGroup."
+    },
+    {
+      "target": "method",
+      "type": "GroupTable",
+      "name": null,
+      "method": "OnRemoveButton",
+      "parameterTypes": [],
+      "summary": "Removes the selected group together with all camera and scenecontrol events that reference its group number, as one combined history command."
+    }
+  ]
+}

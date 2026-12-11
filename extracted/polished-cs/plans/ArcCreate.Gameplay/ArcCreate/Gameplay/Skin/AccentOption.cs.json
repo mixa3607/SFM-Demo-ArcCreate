@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AccentOption",
+      "name": "AccentOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Skin option bundling the critical line sprites and combo color that SkinService applies when an accent skin is selected."
+    },
+    {
+      "target": "field",
+      "type": "AccentOption",
+      "name": "ComboColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color assigned to the combo text, its outline, and its outline material by SkinService.AccentSkin."
+    },
+    {
+      "target": "property",
+      "type": "AccentOption",
+      "name": "CriticalLineSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "External sprite applied to every critical line renderer while this accent skin is active."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PauseMenu",
+      "name": "PauseMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Owns the in-game pause screen: wires the pause button and play/retry/return actions, toggles practice controls and swapped layouts, and pauses audio on mobile audio-config changes."
+    },
+    {
+      "target": "field",
+      "type": "PauseMenu",
+      "name": "retryTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transition sequence (sound, tiles, retry-count overlay, decoration) played when the chart is restarted."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnAudioConfig",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "On mobile, pauses playback and shows the audio-config prompt when the output device changes mid-play."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnFocusChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Opens the pause menu when the application loses focus, so gameplay does not continue in the background."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnPauseButton",
+      "parameterTypes": [],
+      "summary": "Opens the pause screen when allowed, ignoring presses near the end of the chart (within 1000ms of the audio length) and requiring every current touch to be inside the pause button bounds."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "StartRetry",
+      "parameterTypes": [],
+      "summary": "Plays the retry transition, rewinds audio timing to -2000ms, then restarts audio after the configured delay and briefly disables the pause button."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "DisablePauseButton",
+      "parameterTypes": [],
+      "summary": "Temporarily disables the pause button for one second to absorb stray input during a transition."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "SetPracticeMode",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Shows the practice menu and timing control in practice mode, otherwise the normal pause control layout."
+    },
+    {
+      "target": "method",
+      "type": "PauseMenu",
+      "name": null,
+      "method": "OnReturnButton",
+      "parameterTypes": [],
+      "summary": "Switches back to the chart-select scene with the shared tile/decoration transition."
+    }
+  ]
+}

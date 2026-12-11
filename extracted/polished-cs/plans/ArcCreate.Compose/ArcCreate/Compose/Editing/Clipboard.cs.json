@@ -1,0 +1,80 @@
+{
+  "renames": [
+    {
+      "type": "Clipboard",
+      "method": "StartPasting",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "t",
+      "new": "previewTiming",
+      "line": 154
+    },
+    {
+      "type": "Clipboard",
+      "method": "StartPasting",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E",
+        "SubAction",
+        "SubAction"
+      ],
+      "old": "n",
+      "new": "pastedNote",
+      "line": 210
+    },
+    {
+      "type": "Clipboard",
+      "method": "MakePaste",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E"
+      ],
+      "old": "n",
+      "new": "candidateNote",
+      "line": 306
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Clipboard",
+      "name": "Clipboard",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor-scope clipboard actions (copy/cut/paste, default and key-bound named buffers) that spawn pasted notes anchored to a cursor-selected timing."
+    },
+    {
+      "target": "method",
+      "type": "Clipboard",
+      "name": null,
+      "method": "StartPasting",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E",
+        "SubAction",
+        "SubAction"
+      ],
+      "summary": "Previews the pasted notes at the cursor timing, relinks arc taps to cloned arcs, and registers the paste as a single history command."
+    },
+    {
+      "target": "method",
+      "type": "Clipboard",
+      "name": null,
+      "method": "MakeClipboard",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E"
+      ],
+      "summary": "Clones the selection into clipboard form, pairing each copied arc with clones of its arc taps unless those taps are already selected."
+    },
+    {
+      "target": "method",
+      "type": "Clipboard",
+      "name": null,
+      "method": "MakePaste",
+      "parameterTypes": [
+        "HashSet\u003CNote\u003E"
+      ],
+      "summary": "Clones clipboard notes into new instances, reattaching arc taps to the cloned arc so pasted notes form independent objects."
+    }
+  ]
+}

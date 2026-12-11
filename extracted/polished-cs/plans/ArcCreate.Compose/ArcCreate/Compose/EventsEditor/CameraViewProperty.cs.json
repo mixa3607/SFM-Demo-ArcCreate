@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraViewProperty",
+      "name": "CameraViewProperty",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable camera preset that CameraViews.Select applies to the gameplay editor camera."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewProperty",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localization key resolved through I18n.S for the picker label and current-view text."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewProperty",
+      "name": "OrthographicSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Half vertical view size in world units; only meaningful when Orthographic is true."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewProperty",
+      "name": "Position",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor camera position in world space assigned to Services.Gameplay.Camera.EditorCameraPosition."
+    },
+    {
+      "target": "field",
+      "type": "CameraViewProperty",
+      "name": "Rotation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor camera Euler rotation in degrees assigned to Services.Gameplay.Camera.EditorCameraRotation."
+    }
+  ]
+}

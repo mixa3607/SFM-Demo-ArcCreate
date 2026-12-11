@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RemoveTimingGroupCommand",
+      "name": "RemoveTimingGroupCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "History command that removes a timing group from the chart and reinserts it on undo."
+    },
+    {
+      "target": "field",
+      "type": "RemoveTimingGroupCommand",
+      "name": "group",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group captured at construction so undo can restore the exact same instance."
+    },
+    {
+      "target": "property",
+      "type": "RemoveTimingGroupCommand",
+      "name": "Name",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Localized label displayed for this entry in the history panel."
+    }
+  ]
+}

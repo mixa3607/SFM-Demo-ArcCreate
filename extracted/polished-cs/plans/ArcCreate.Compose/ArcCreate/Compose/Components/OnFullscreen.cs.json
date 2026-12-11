@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "OnFullscreen",
+      "method": "OnFullScreenChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "gameObject2",
+      "new": "selfObject",
+      "line": 34
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "OnFullscreen",
+      "name": "OnFullscreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables or disables this GameObject in response to changes of the shared Values.FullScreen state."
+    },
+    {
+      "target": "field",
+      "type": "OnFullscreen",
+      "name": "enableOnFullScreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether this object should be active while fullscreen is enabled; the object is deactivated otherwise."
+    },
+    {
+      "target": "method",
+      "type": "OnFullscreen",
+      "name": null,
+      "method": "OnFullScreenChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Applies enableOnFullScreen to this object\u0027s active state whenever fullscreen mode is toggled."
+    }
+  ]
+}

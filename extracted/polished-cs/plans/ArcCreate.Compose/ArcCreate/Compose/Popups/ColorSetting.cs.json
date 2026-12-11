@@ -1,0 +1,47 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ColorSetting",
+      "name": "ColorSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A selectable arc color entry shown in ArcColorPickerWindow and rendered as a gradient by ArcColorPickerRow."
+    },
+    {
+      "target": "field",
+      "type": "ColorSetting",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the color slot; 0/1/2 map to the Blue/Red/Green presets and other values are custom, and it alone determines equality."
+    },
+    {
+      "target": "field",
+      "type": "ColorSetting",
+      "name": "Low",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Low-end color of the arc gradient (secondary gradient stop in ArcColorPickerRow)."
+    },
+    {
+      "target": "field",
+      "type": "ColorSetting",
+      "name": "High",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "High-end color of the arc gradient (primary gradient stop in ArcColorPickerRow)."
+    },
+    {
+      "target": "method",
+      "type": "ColorSetting",
+      "name": null,
+      "method": "Equals",
+      "parameterTypes": [
+        "ColorSetting"
+      ],
+      "summary": "Compares entries by Id only, so gradient colors do not affect selection identity."
+    }
+  ]
+}

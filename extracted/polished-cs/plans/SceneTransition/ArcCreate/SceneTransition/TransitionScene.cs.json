@@ -1,0 +1,54 @@
+{
+  "renames": [
+    {
+      "type": "TransitionScene",
+      "method": "SetTargetCamera",
+      "parameterTypes": [
+        "Camera",
+        "string",
+        "int"
+      ],
+      "old": "t",
+      "new": "aspectFactor",
+      "line": 291
+    },
+    {
+      "type": "TransitionScene",
+      "method": "Awake",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "aspectFactor",
+      "line": 348
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransitionScene",
+      "name": "TransitionScene",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Singleton overlay scene that animates the triangle-tile shader, transition audio, and decorative canvases during scene changes."
+    },
+    {
+      "target": "method",
+      "type": "TransitionScene",
+      "name": null,
+      "method": "SetTargetCamera",
+      "parameterTypes": [
+        "Camera",
+        "string",
+        "int"
+      ],
+      "summary": "Binds all transition canvases to the given camera and blends its field of view from 50\u00B0 to 65\u00B0 as the aspect ratio widens past 9:16."
+    },
+    {
+      "target": "field",
+      "type": "TransitionScene",
+      "name": "lastColor1",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Target color cached by the previous color animation so the triangle tile can be shown again from the last state."
+    }
+  ]
+}

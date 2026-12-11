@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EnabledFeatures",
+      "name": "EnabledFeatures",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Flags for optional scenecontrol feature sets recorded per chart; gates which note-group properties are serialized/deserialized by Controller and ISerializableUnit."
+    },
+    {
+      "target": "field",
+      "type": "EnabledFeatures",
+      "name": "JudgeManipulation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the five judge size/offset channels on note-group controllers during deserialization."
+    },
+    {
+      "target": "field",
+      "type": "EnabledFeatures",
+      "name": "DropRateManipulation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Enables the drop-rate channel and enable flag on note-group controllers during deserialization."
+    }
+  ]
+}

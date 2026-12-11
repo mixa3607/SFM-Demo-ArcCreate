@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EventCommand",
+      "name": "EventCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undoable history command that batches additions, removals, and in-place updates of ArcEvents against the gameplay chart."
+    },
+    {
+      "target": "field",
+      "type": "EventCommand",
+      "name": "add",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Events added to the chart on Execute and removed again on Undo."
+    },
+    {
+      "target": "field",
+      "type": "EventCommand",
+      "name": "remove",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Events removed from the chart on Execute and re-added on Undo."
+    },
+    {
+      "target": "field",
+      "type": "EventCommand",
+      "name": "update",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-event triples of live instance, cloned snapshot of the prior value, and the value to assign on Execute."
+    },
+    {
+      "target": "method",
+      "type": "EventCommand",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Applies pending adds, removals, and updates, then refreshes the chart\u0027s event indexes for changed instances."
+    },
+    {
+      "target": "method",
+      "type": "EventCommand",
+      "name": null,
+      "method": "Undo",
+      "parameterTypes": [],
+      "summary": "Reverts Execute by restoring removed events, deleting added ones, and reassigning each update\u0027s cloned old value."
+    }
+  ]
+}

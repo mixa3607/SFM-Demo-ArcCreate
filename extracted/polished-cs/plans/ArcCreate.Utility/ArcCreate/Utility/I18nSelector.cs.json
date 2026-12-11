@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "I18nSelector",
+      "method": "Reload",
+      "parameterTypes": [],
+      "old": "s",
+      "new": "entry",
+      "line": 85
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "I18nSelector",
+      "name": "I18nSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dropdown UI that selects the active locale and rebuilds its options whenever I18n dispatches OnLocaleChanged."
+    },
+    {
+      "target": "field",
+      "type": "I18nSelector",
+      "name": "options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached locale entries currently backing the dropdown, indexed by its selected value."
+    },
+    {
+      "target": "method",
+      "type": "I18nSelector",
+      "name": null,
+      "method": "OnDropdown",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Clamps the dropdown index into the locale list and persists/applies the chosen locale."
+    },
+    {
+      "target": "method",
+      "type": "I18nSelector",
+      "name": null,
+      "method": "Reload",
+      "parameterTypes": [],
+      "summary": "Repopulates dropdown options from I18n.LocaleList and selects the entry matching the current locale."
+    }
+  ]
+}

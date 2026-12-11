@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LevelStorage",
+      "name": "LevelStorage",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Storage unit representing a playable level, persisted alongside its ProjectSettings."
+    },
+    {
+      "target": "property",
+      "type": "LevelStorage",
+      "name": "Settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Project settings holding the level\u0027s charts and metadata; required for the level to be valid."
+    },
+    {
+      "target": "method",
+      "type": "LevelStorage",
+      "name": null,
+      "method": "ValidateSelf",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Rejects levels whose settings are missing or whose chart list is empty."
+    }
+  ]
+}

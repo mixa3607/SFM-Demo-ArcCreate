@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MouseInputHandler",
+      "name": "MouseInputHandler",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Adapts the left mouse button into a single synthetic TouchInput so the touch-based judgement pipeline can be driven by a mouse."
+    },
+    {
+      "target": "method",
+      "type": "MouseInputHandler",
+      "name": null,
+      "method": "PollInput",
+      "parameterTypes": [],
+      "summary": "Rebuilds CurrentInputs from the left mouse button each frame, mapping button down/up/held to the Began/Ended/Moved touch phases and casting the cursor ray onto the playfield for lane, vertical, and screen coordinates."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RawEvent",
+      "name": "RawEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base DTO for a parsed chart event, carrying timing, timing-group membership, and source-location metadata shared by all event types."
+    },
+    {
+      "target": "property",
+      "type": "RawEvent",
+      "name": "Timing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Event start time in chart milliseconds."
+    },
+    {
+      "target": "property",
+      "type": "RawEvent",
+      "name": "TimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the timing group the event belongs to; 0 is the default group."
+    },
+    {
+      "target": "property",
+      "type": "RawEvent",
+      "name": "Line",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Source line number the event was parsed from, used for error reporting."
+    },
+    {
+      "target": "property",
+      "type": "RawEvent",
+      "name": "CharacterStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character offset within the source line where the event text begins."
+    },
+    {
+      "target": "property",
+      "type": "RawEvent",
+      "name": "Length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character length of the event text in its source line, or -1 when unspecified."
+    }
+  ]
+}

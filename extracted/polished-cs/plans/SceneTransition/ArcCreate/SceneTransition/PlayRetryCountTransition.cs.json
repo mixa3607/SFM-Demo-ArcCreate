@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PlayRetryCountTransition",
+      "name": "PlayRetryCountTransition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ITransition adapter that toggles and animates the play-retry count overlay through the TransitionScene singleton."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartTimingGroup",
+      "name": "ChartTimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw timing-group container produced by ArcChart, holding the group\u0027s properties and its note/timing event lists until TimingGroup.Load consumes it."
+    },
+    {
+      "target": "property",
+      "type": "ChartTimingGroup",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Raw timing-group properties (mirror handling, no-input flag, etc.) sourced from the chart file."
+    },
+    {
+      "target": "property",
+      "type": "ChartTimingGroup",
+      "name": "ReferenceEvents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Include and fragment events belonging to this group, retained for reference resolution."
+    }
+  ]
+}

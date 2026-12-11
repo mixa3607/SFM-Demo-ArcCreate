@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Services",
+      "name": "Services",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene-level service locator that publishes the serialized Compose services (project, popups, timeline, history, navigation, cursor, grid, selection, macros) as static singletons in Awake."
+    },
+    {
+      "target": "property",
+      "type": "Services",
+      "name": "Gameplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Injected externally rather than serialized, since the Gameplay control lives in a separate scene/module."
+    }
+  ]
+}

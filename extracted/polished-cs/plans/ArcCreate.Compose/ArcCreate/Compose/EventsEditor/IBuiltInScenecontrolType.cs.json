@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IBuiltInScenecontrolType",
+      "name": "IBuiltInScenecontrolType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for built-in scenecontrol commands registered by ScenecontrolLuaEnvironment, keyed by Typename and exposed to Lua via their ArgumentNames."
+    },
+    {
+      "target": "property",
+      "type": "IBuiltInScenecontrolType",
+      "name": "Typename",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol command name matching ScenecontrolEvent.Typename and used as the key in the scenecontrol type registry."
+    },
+    {
+      "target": "property",
+      "type": "IBuiltInScenecontrolType",
+      "name": "ArgumentNames",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Names of the command arguments, published through ScenecontrolTable.SetArgument for editor and Lua autocompletion."
+    }
+  ]
+}

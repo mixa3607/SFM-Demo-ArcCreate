@@ -7,7 +7,7 @@
       "name": "EditorProjectSettings",
       "method": null,
       "parameterTypes": null,
-      "summary": "Editor-only project state persisted alongside ProjectSettings, holding the last publish form values and timestamp markers."
+      "summary": "Project-scoped editor state persisted as ProjectSettings.EditorSettings, remembering the last publishing target and per-key timestamps."
     },
     {
       "target": "property",
@@ -15,7 +15,7 @@
       "name": "Timestamps",
       "method": null,
       "parameterTypes": null,
-      "summary": "Timestamp markers grouped by chart, reused by the editor timeline."
+      "summary": "Editor timestamp markers persisted with the project, grouped by a string key."
     }
   ]
 }

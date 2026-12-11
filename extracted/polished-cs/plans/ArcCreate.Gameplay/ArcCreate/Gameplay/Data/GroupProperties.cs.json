@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "GroupProperties",
+      "name": "GroupProperties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-timing-group gameplay and render configuration, built from a RawTimingGroup and consumed by note rendering and judgement for every note in that group."
+    },
+    {
+      "target": "property",
+      "type": "GroupProperties",
+      "name": "DropRateSC",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fallback drop rate used when DropRate is NaN; the setter only updates this fallback while the getter prefers a non-NaN DropRate."
+    },
+    {
+      "target": "property",
+      "type": "GroupProperties",
+      "name": "JudgementMaps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-group remapping applied to judged results before scoring and particle display."
+    },
+    {
+      "target": "property",
+      "type": "GroupProperties",
+      "name": "FallDirection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Unit world-space direction that notes in this group fall along, derived from the group angles and the current mirror setting."
+    },
+    {
+      "target": "property",
+      "type": "GroupProperties",
+      "name": "NoArcCap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses the cap geometry that terminates the ends of arc notes."
+    },
+    {
+      "target": "property",
+      "type": "GroupProperties",
+      "name": "NoConnection",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Suppresses the connector geometry joining consecutive segments of an arc."
+    },
+    {
+      "target": "method",
+      "type": "GroupProperties",
+      "name": null,
+      "method": "MapJudgementResult",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "summary": "Returns JudgementResult.Max for autoplay or non-manual input modes, otherwise maps the result through JudgementMaps and falls back to the original result."
+    }
+  ]
+}

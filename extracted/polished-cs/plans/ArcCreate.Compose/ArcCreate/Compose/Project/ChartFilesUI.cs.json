@@ -1,0 +1,51 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartFilesUI",
+      "name": "ChartFilesUI",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart metadata panel that binds the audio, jacket, background, and video file fields to ChartSettings and pushes the selected assets into the gameplay loaders."
+    },
+    {
+      "target": "method",
+      "type": "ChartFilesUI",
+      "name": null,
+      "method": "ApplyChartSettings",
+      "parameterTypes": [
+        "ChartSettings"
+      ],
+      "summary": "Loads the given chart\u0027s file paths into the fields without firing change events, then reloads audio, jacket, background, and video in the gameplay layer."
+    },
+    {
+      "target": "method",
+      "type": "ChartFilesUI",
+      "name": null,
+      "method": "Start",
+      "parameterTypes": [],
+      "summary": "Invokes the base metadata initialization and subscribes each file field\u0027s change callback."
+    },
+    {
+      "target": "method",
+      "type": "ChartFilesUI",
+      "name": null,
+      "method": "OnJacket",
+      "parameterTypes": [
+        "FilePath"
+      ],
+      "summary": "Commits the jacket path to the chart, or restores the default jacket when the selection is cleared."
+    },
+    {
+      "target": "method",
+      "type": "ChartFilesUI",
+      "name": null,
+      "method": "OnVideo",
+      "parameterTypes": [
+        "FilePath"
+      ],
+      "summary": "Commits the video background path (normalized to forward slashes), or unloads the video background when cleared."
+    }
+  ]
+}

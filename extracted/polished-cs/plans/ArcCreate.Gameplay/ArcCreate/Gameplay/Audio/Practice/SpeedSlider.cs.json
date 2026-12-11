@@ -1,0 +1,242 @@
+{
+  "renames": [
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num",
+      "new": "dragGuardEnd",
+      "line": 60
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num2",
+      "new": "xOffsetRatio",
+      "line": 68
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num3",
+      "new": "pointerHeight",
+      "line": 70
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num4",
+      "new": "normalizedX",
+      "line": 71
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num5",
+      "new": "largeIncrementHeightThreshold",
+      "line": 72
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num6",
+      "new": "incrementStep",
+      "line": 73
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num7",
+      "new": "clampedX",
+      "line": 74
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num8",
+      "new": "scaledValue",
+      "line": 75
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num9",
+      "new": "stepCount",
+      "line": 76
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num10",
+      "new": "snappedValue",
+      "line": 77
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "old": "num11",
+      "new": "clampedValue",
+      "line": 78
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "SetValue",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "fillAnchorX",
+      "line": 96
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "SetValueWithoutNotify",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "fillAnchorX",
+      "line": 105
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "IncrementSpeed",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "stepUnits",
+      "line": 130
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "IncrementSpeed",
+      "parameterTypes": [],
+      "old": "num2",
+      "new": "nextStepUnits",
+      "line": 131
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "IncrementSpeed",
+      "parameterTypes": [],
+      "old": "num3",
+      "new": "snappedValue",
+      "line": 132
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "IncrementSpeed",
+      "parameterTypes": [],
+      "old": "num4",
+      "new": "clampedValue",
+      "line": 133
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "DecrementSpeed",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "stepUnits",
+      "line": 139
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "DecrementSpeed",
+      "parameterTypes": [],
+      "old": "num2",
+      "new": "previousStepUnits",
+      "line": 140
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "DecrementSpeed",
+      "parameterTypes": [],
+      "old": "num3",
+      "new": "snappedValue",
+      "line": 141
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "DecrementSpeed",
+      "parameterTypes": [],
+      "old": "num4",
+      "new": "clampedValue",
+      "line": 142
+    },
+    {
+      "type": "SpeedSlider",
+      "method": "UpdateUI",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "fillAnchorX",
+      "line": 149
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SpeedSlider",
+      "name": "SpeedSlider",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drag-controlled practice playback-speed slider that maps horizontal drag position to a value between AbsoluteMin and MaxValue snapped to Increment steps and feeds it to PracticeMenu via OnValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "SpeedSlider",
+      "name": "lastDown",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timestamp of the last pointer-down; drags within ClickDuration of it are ignored so a tap does not move the slider."
+    },
+    {
+      "target": "field",
+      "type": "SpeedSlider",
+      "name": "fillRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fill image whose horizontal anchorMax is driven by the normalized speed to visualize the value."
+    },
+    {
+      "target": "method",
+      "type": "SpeedSlider",
+      "name": null,
+      "method": "OnDrag",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Maps the drag\u0027s local x to a 0..2 speed, snapping to Increment (or IncrementLarge when raised above the rect) and clamping to the valid range."
+    }
+  ]
+}

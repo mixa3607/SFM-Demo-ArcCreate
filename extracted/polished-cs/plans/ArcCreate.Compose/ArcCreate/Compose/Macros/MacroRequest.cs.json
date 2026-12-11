@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "property",
+      "type": "MacroRequest",
+      "name": "Result",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Named values (e.g. \u0022lane\u0022, \u0022x\u0022, \u0022y\u0022, \u0022xy\u0022, \u0022timing\u0022) populated by MacroService once the request completes, exposed to Lua as the request result."
+    },
+    {
+      "target": "property",
+      "type": "MacroRequest",
+      "name": "Complete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the pending user-input request has been fulfilled; hidden from Lua and used by MacroLuaEnvironment to resume the waiting macro."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "InverseChannel",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "properties",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InverseChannel",
+      "name": "InverseChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value channel that yields the reciprocal (1 / target) of its single child channel\u0027s value."
+    },
+    {
+      "target": "field",
+      "type": "InverseChannel",
+      "name": "target",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The denominator channel; its value at a timing is inverted to produce this channel\u0027s value."
+    }
+  ]
+}

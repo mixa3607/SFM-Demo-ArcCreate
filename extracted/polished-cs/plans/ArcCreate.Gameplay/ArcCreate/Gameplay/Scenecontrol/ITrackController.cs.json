@@ -1,0 +1,54 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ITrackController",
+      "name": "ITrackController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol contract for the gameplay track, exposing per-lane alpha channels and custom-skin selection so track controllers can be driven and serialized uniformly by Controller."
+    },
+    {
+      "target": "property",
+      "type": "ITrackController",
+      "name": "EdgeLAlpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left edge alpha channel evaluated in the 0-255 range, divided by 255 before being written to the track\u0027s shader."
+    },
+    {
+      "target": "property",
+      "type": "ITrackController",
+      "name": "CustomSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Custom track skin name, serialized with the controller and reapplied on load; ignored for the persistent original track."
+    },
+    {
+      "target": "method",
+      "type": "ITrackController",
+      "name": null,
+      "method": "UpdateLane",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Pushes the six normalized (0-1) lane alpha values into the track sprite material."
+    },
+    {
+      "target": "method",
+      "type": "ITrackController",
+      "name": null,
+      "method": "ApplySkin",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Applies a custom track skin by name; only effective on copies of the original persistent track controller."
+    }
+  ]
+}

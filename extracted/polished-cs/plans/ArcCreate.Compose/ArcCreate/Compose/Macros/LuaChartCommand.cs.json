@@ -1,0 +1,50 @@
+{
+  "renames": [
+    {
+      "type": "LuaChartCommand",
+      "method": "Add",
+      "parameterTypes": [
+        "LuaChartCommand"
+      ],
+      "old": "c",
+      "new": "other",
+      "line": 49
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaChartCommand",
+      "name": "LuaChartCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed batch of chart event and timing group edits that is committed as one undoable history command."
+    },
+    {
+      "target": "field",
+      "type": "LuaChartCommand",
+      "name": "groupAssignment",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps each target timing group to the added/edited events that should be reassigned to it on commit."
+    },
+    {
+      "target": "method",
+      "type": "LuaChartCommand",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "LuaChartCommand"
+      ],
+      "summary": "Merges another command\u0027s pending event, timing group, and assignment lists into this one and returns this for chaining."
+    },
+    {
+      "target": "method",
+      "type": "LuaChartCommand",
+      "name": null,
+      "method": "Commit",
+      "parameterTypes": [],
+      "summary": "Applies timing group and event changes, then records the combined undoable command in history without executing it again."
+    }
+  ]
+}

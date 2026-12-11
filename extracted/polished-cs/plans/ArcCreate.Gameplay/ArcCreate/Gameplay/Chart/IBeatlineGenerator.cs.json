@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IBeatlineGenerator",
+      "name": "IBeatlineGenerator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Generates the Beatline positions for a timing group; implemented by GameplayBeatlineGenerator and consumed by BeatlineDisplay.LoadFromTimingGroup."
+    },
+    {
+      "target": "method",
+      "type": "IBeatlineGenerator",
+      "name": null,
+      "method": "Generate",
+      "parameterTypes": [
+        "TimingGroup",
+        "int"
+      ],
+      "summary": "Yields every beatline for the timing group between the chart start and the given audio length in milliseconds."
+    }
+  ]
+}

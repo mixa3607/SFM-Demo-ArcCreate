@@ -1,0 +1,44 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "MeshBuilder",
+      "name": "MeshBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Builds the runtime meshes consumed by VerticalGrid: the world-space grid panel, the lane floor quad, and arbitrary area polygons."
+    },
+    {
+      "target": "method",
+      "type": "MeshBuilder",
+      "name": null,
+      "method": "BuildQuadMeshVertical",
+      "parameterTypes": [
+        "UnityEngine.Rect"
+      ],
+      "summary": "Builds a two-triangle quad spanning the given world-space rect in the XY plane with full 0..1 UV coverage."
+    },
+    {
+      "target": "method",
+      "type": "MeshBuilder",
+      "name": null,
+      "method": "BuildQuadMeshLane",
+      "parameterTypes": [
+        "float",
+        "float"
+      ],
+      "summary": "Builds a horizontal floor quad between the given X bounds, extruded along Z from -100 up to the playfield plane at 0."
+    },
+    {
+      "target": "method",
+      "type": "MeshBuilder",
+      "name": null,
+      "method": "BuildGenericVerticalMesh",
+      "parameterTypes": [
+        "UnityEngine.Vector3[]"
+      ],
+      "summary": "Builds a triangle-fan mesh anchored at the first point so any ordered polygon of area vertices can be rendered; UVs are left at zero."
+    }
+  ]
+}

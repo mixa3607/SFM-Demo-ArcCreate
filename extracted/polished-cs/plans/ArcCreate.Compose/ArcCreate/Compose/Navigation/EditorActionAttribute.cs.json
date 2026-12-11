@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorActionAttribute",
+      "name": "EditorActionAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a method within an EditorScope as a navigation action discovered and registered by NavigationService."
+    },
+    {
+      "target": "property",
+      "type": "EditorActionAttribute",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Action identifier within its scope; NavigationService falls back to the method name when null."
+    },
+    {
+      "target": "property",
+      "type": "EditorActionAttribute",
+      "name": "ShouldDisplayOnContextMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether this action is offered in the editor context menu; defaults to true."
+    },
+    {
+      "target": "property",
+      "type": "EditorActionAttribute",
+      "name": "DefaultHotkeys",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Keybind strings parsed into Keybinds unless overridden by the user\u0027s keybind.yaml."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "renames": [
+    {
+      "type": "ValueChannel",
+      "method": "op_UnaryPlus",
+      "parameterTypes": [
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "channel",
+      "line": 21
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_UnaryNegation",
+      "parameterTypes": [
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "channel",
+      "line": 26
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 31
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 31
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 36
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 36
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "left",
+      "line": 42
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Addition",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "right",
+      "line": 42
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 48
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 48
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 54
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 54
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "left",
+      "line": 60
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Subtraction",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "right",
+      "line": 60
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 67
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 67
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "left",
+      "line": 73
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "right",
+      "line": 73
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 79
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 79
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 84
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 84
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "left",
+      "line": 90
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "right",
+      "line": 90
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 97
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Division",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 97
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 102
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 102
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 107
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "float",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 107
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 113
+    },
+    {
+      "type": "ValueChannel",
+      "method": "op_Modulus",
+      "parameterTypes": [
+        "ValueChannel",
+        "float"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 113
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ValueChannel",
+      "name": "ValueChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract scenecontrol channel whose operator overloads build composite channel trees (sum, product, negation, modulo) evaluated lazily via ValueAt."
+    },
+    {
+      "target": "method",
+      "type": "ValueChannel",
+      "name": null,
+      "method": "Find",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Recursively searches this channel and all its child channels, returning the first whose Name matches."
+    }
+  ]
+}

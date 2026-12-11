@@ -1,0 +1,657 @@
+{
+  "renames": [
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "channelValue",
+      "line": 16
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "redScaled",
+      "line": 17
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "redByte",
+      "line": 18
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "text",
+      "new": "redHex",
+      "line": 20
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "greenScaled",
+      "line": 21
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "greenByte",
+      "line": 22
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "text2",
+      "new": "greenHex",
+      "line": 24
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "blueScaled",
+      "line": 25
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num7",
+      "new": "blueByte",
+      "line": 26
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "text3",
+      "new": "blueHex",
+      "line": 28
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num8",
+      "new": "alphaScaled",
+      "line": 29
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num9",
+      "new": "alphaByte",
+      "line": 30
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "text4",
+      "new": "alphaHex",
+      "line": 32
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num",
+      "new": "channelValue",
+      "line": 39
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num2",
+      "new": "redScaled",
+      "line": 41
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num3",
+      "new": "redByte",
+      "line": 42
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "text",
+      "new": "redHex",
+      "line": 44
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num4",
+      "new": "greenScaled",
+      "line": 46
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num5",
+      "new": "greenByte",
+      "line": 47
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "text2",
+      "new": "greenHex",
+      "line": 49
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num6",
+      "new": "blueScaled",
+      "line": 51
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num7",
+      "new": "blueByte",
+      "line": 52
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "text3",
+      "new": "blueHex",
+      "line": 54
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num8",
+      "new": "alphaScaled",
+      "line": 56
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "num9",
+      "new": "alphaByte",
+      "line": 57
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHex",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "text4",
+      "new": "alphaHex",
+      "line": 59
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "h",
+      "new": "normalizedHue",
+      "line": 66
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num",
+      "new": "channelValue",
+      "line": 71
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num2",
+      "new": "redUnit",
+      "line": 72
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num3",
+      "new": "redByte",
+      "line": 73
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num4",
+      "new": "redChannel",
+      "line": 74
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "text",
+      "new": "redHex",
+      "line": 76
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num5",
+      "new": "greenUnit",
+      "line": 77
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num6",
+      "new": "greenByte",
+      "line": 78
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num7",
+      "new": "greenChannel",
+      "line": 79
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "text2",
+      "new": "greenHex",
+      "line": 81
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num8",
+      "new": "blueUnit",
+      "line": 82
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num9",
+      "new": "blueByte",
+      "line": 83
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num10",
+      "new": "blueChannel",
+      "line": 84
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "text3",
+      "new": "blueHex",
+      "line": 86
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num11",
+      "new": "alphaUnit",
+      "line": 88
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num12",
+      "new": "alphaByte",
+      "line": 89
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "num13",
+      "new": "alphaChannel",
+      "line": 90
+    },
+    {
+      "type": "Convert",
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "old": "text4",
+      "new": "alphaHex",
+      "line": 92
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "a2",
+      "new": "normalizedAlpha",
+      "line": 150
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "r2",
+      "new": "normalizedRed",
+      "line": 151
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "g2",
+      "new": "normalizedGreen",
+      "line": 152
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "b2",
+      "new": "normalizedBlue",
+      "line": 153
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "h",
+      "new": "hueDegrees",
+      "line": 161
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "a3",
+      "new": "resultAlpha",
+      "line": 162
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "b2",
+      "new": "normalizedBlue",
+      "line": 182
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "a2",
+      "new": "normalizedAlpha",
+      "line": 184
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "h",
+      "new": "hueDegrees",
+      "line": 188
+    },
+    {
+      "type": "Convert",
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "RGBA"
+      ],
+      "old": "a3",
+      "new": "resultAlpha",
+      "line": 189
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Convert",
+      "name": "Convert",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static color-conversion helpers exposed to Lua, bridging RGBA/HSVA structs and #RRGGBBAA hex strings."
+    },
+    {
+      "target": "method",
+      "type": "Convert",
+      "name": null,
+      "method": "HSVAToHex",
+      "parameterTypes": [
+        "HSVA"
+      ],
+      "summary": "Converts HSVA (hue in degrees) to a hex string using Unity\u0027s HDR HSV-to-RGB conversion."
+    },
+    {
+      "target": "method",
+      "type": "Convert",
+      "name": null,
+      "method": "HexToHSVA",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses a Unity hex string, returning a fully transparent black HSVA when parsing fails."
+    },
+    {
+      "target": "method",
+      "type": "Convert",
+      "name": null,
+      "method": "RGBAToHSVA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Treats input channels as 0-255 values and returns HSVA with hue expressed in degrees."
+    },
+    {
+      "target": "method",
+      "type": "Convert",
+      "name": null,
+      "method": "HSVAToRGBA",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Converts HSVA (hue in degrees, S/V/A in 0-1) to RGBA with channels scaled to 0-255."
+    }
+  ]
+}

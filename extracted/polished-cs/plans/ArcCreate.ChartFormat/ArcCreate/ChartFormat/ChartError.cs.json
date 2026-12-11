@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartError",
+      "name": "ChartError",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "A single chart-loading error that records the offending line, its content, and a localized reason, and is accumulated into ChartFileErrors."
+    },
+    {
+      "target": "property",
+      "type": "ChartError",
+      "name": "ErrorKind",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Error category that also selects the i18n key Format.Exception.{Kind} used to build the reason text."
+    },
+    {
+      "target": "property",
+      "type": "ChartError",
+      "name": "StartPosition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character offset of the offending token within the line, when the error was located."
+    },
+    {
+      "target": "property",
+      "type": "ChartError",
+      "name": "Length",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character length of the offending token within the line, when the error was located."
+    },
+    {
+      "target": "method",
+      "type": "ChartError",
+      "name": null,
+      "method": "Parsing",
+      "parameterTypes": [
+        "string",
+        "int",
+        "RawEventType",
+        "ParsingError"
+      ],
+      "summary": "Builds a Kind.Parsing error whose reason and token span come from the underlying parsing error."
+    },
+    {
+      "target": "method",
+      "type": "ChartError",
+      "name": null,
+      "method": "ReferencedFile",
+      "parameterTypes": [
+        "string",
+        "int",
+        "RawEventType",
+        "ChartFileErrors"
+      ],
+      "summary": "Builds a Kind.ReferencedFileError that spans the whole line and wraps the nested file errors\u0027 message."
+    }
+  ]
+}

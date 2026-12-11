@@ -1,0 +1,44 @@
+{
+  "renames": [
+    {
+      "type": "ScenecontrolDeserialization",
+      "method": "GetUnitFromId",
+      "parameterTypes": [
+        "object"
+      ],
+      "old": "obj",
+      "new": "idObject",
+      "line": 61
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScenecontrolDeserialization",
+      "name": "ScenecontrolDeserialization",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves serialized scenecontrol units into typed instances and caches them by index so later units can reference earlier ones by id."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolDeserialization",
+      "name": null,
+      "method": "GetUnitFromId",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Lazily deserializes and caches the unit at the given index, updating the active feature flags when the unit is a versioning entry."
+    },
+    {
+      "target": "method",
+      "type": "ScenecontrolDeserialization",
+      "name": null,
+      "method": "GetUnitFromType",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Maps a serialized type name to a channel, trigger or controller instance, falling back to scene and post-processing controller factories and throwing if unresolved."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FaultNavigation",
+      "name": "FaultNavigation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Collects chart faults reported by RawEditor and moves the raw editor caret between their positions, wrapping around at the ends of the document."
+    },
+    {
+      "target": "field",
+      "type": "FaultNavigation",
+      "name": "faults",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "All faults registered since the last Clear, which corresponds to one analyzer run over the raw chart text."
+    },
+    {
+      "target": "field",
+      "type": "FaultNavigation",
+      "name": "previousPos",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Character position of the caret from the last jump, used as the anchor for finding the next or previous fault."
+    },
+    {
+      "target": "method",
+      "type": "FaultNavigation",
+      "name": null,
+      "method": "RegisterFault",
+      "parameterTypes": [
+        "ChartFault"
+      ],
+      "summary": "Adds a fault to the navigation list, increments the matching severity counter, and refreshes the warning/error labels."
+    },
+    {
+      "target": "method",
+      "type": "FaultNavigation",
+      "name": null,
+      "method": "NextFault",
+      "parameterTypes": [],
+      "summary": "Moves the caret to the closest fault after the current position, wrapping to the earliest fault when none lie ahead."
+    },
+    {
+      "target": "method",
+      "type": "FaultNavigation",
+      "name": null,
+      "method": "PreviousFault",
+      "parameterTypes": [],
+      "summary": "Moves the caret to the closest fault before the current position, wrapping to the latest fault when none lie behind."
+    },
+    {
+      "target": "method",
+      "type": "FaultNavigation",
+      "name": null,
+      "method": "JumpToFault",
+      "parameterTypes": [
+        "ChartFault"
+      ],
+      "summary": "Sets the caret directly to the given fault and records its position as the new navigation anchor."
+    }
+  ]
+}

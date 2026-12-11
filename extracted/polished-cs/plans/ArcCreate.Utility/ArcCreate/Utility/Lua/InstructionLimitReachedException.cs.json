@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InstructionLimitReachedException",
+      "name": "InstructionLimitReachedException",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable exception raised when a Lua script exceeds its allowed instruction limit, with the limit formatted into the localized message."
+    }
+  ]
+}

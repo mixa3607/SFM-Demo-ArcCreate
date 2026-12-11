@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VerticalSplitter",
+      "name": "VerticalSplitter",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Each frame sizes the top and bottom RectTransforms to fractions of this rect\u0027s height and anchors the bottom directly beneath the top section."
+    },
+    {
+      "target": "field",
+      "type": "VerticalSplitter",
+      "name": "topRatio",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fraction of the splitter\u0027s height allocated to the top section; the bottom section is offset downward by this same amount."
+    }
+  ]
+}

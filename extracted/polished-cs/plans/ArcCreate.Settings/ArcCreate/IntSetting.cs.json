@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IntSetting",
+      "name": "IntSetting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs-backed integer setting that clamps assigned values to [minvalue, maxvalue], persists the result, and notifies OnValueChanged."
+    },
+    {
+      "target": "field",
+      "type": "IntSetting",
+      "name": "settings",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "PlayerPrefs key under which the value is stored and loaded."
+    },
+    {
+      "target": "field",
+      "type": "IntSetting",
+      "name": "minvalue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound applied to every value assigned through the Value setter."
+    },
+    {
+      "target": "field",
+      "type": "IntSetting",
+      "name": "maxvalue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound applied to every value assigned through the Value setter."
+    }
+  ]
+}

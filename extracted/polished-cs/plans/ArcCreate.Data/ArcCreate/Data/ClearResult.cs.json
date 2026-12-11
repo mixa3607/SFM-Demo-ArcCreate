@@ -7,7 +7,7 @@
       "name": "ClearResult",
       "method": null,
       "parameterTypes": null,
-      "summary": "Ordered outcome of a play, ranked from Fail upward through Clear, combo/all-hit milestones, to Max (all max judgements); the stored values are comparable ranks."
+      "summary": "Overall chart clear outcome, ranked from Fail up to Max; computed by PlayResult.ClearResult from gauge, combo, and judgment counts."
     },
     {
       "target": "field",
@@ -15,7 +15,39 @@
       "name": "Unknown",
       "method": null,
       "parameterTypes": null,
-      "summary": "Returned by PlayResult.ClearResult when the chart has no notes."
+      "summary": "No play recorded, e.g. a chart with zero notes."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "Fail",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gauge did not exceed the stage\u0027s clear requirement."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "Clear",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gauge passed, but not every note was hit or maxed."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "FullCombo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Every note was hit (max combo equals note count) but accuracy was below all-good."
+    },
+    {
+      "target": "field",
+      "type": "ClearResult",
+      "name": "AllPerfect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Every note was judged Perfect or better, but not all were Max judgments."
     },
     {
       "target": "field",
@@ -23,7 +55,7 @@
       "name": "Max",
       "method": null,
       "parameterTypes": null,
-      "summary": "Every note judged Max (highest per-note judgement), ranking above AllPerfect."
+      "summary": "Every note received the highest Max judgment."
     }
   ]
 }

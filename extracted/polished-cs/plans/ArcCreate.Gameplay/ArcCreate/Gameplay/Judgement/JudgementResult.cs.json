@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "JudgementResult",
+      "name": "JudgementResult",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing judgement produced by JudgementResultExtension.CalculateJudgeResult, ordered from earliest to latest offset with Max as the perfect center."
+    },
+    {
+      "target": "field",
+      "type": "JudgementResult",
+      "name": "Max",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Perfect hit whose input offset falls within \u00B125ms of the note timing."
+    }
+  ]
+}

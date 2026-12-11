@@ -1,0 +1,84 @@
+{
+  "renames": [
+    {
+      "type": "RangeTreeNode",
+      "method": ".ctor",
+      "parameterTypes": [
+        "RangeValuePair\u003CT\u003E"
+      ],
+      "old": "item",
+      "new": "pair",
+      "line": 24
+    },
+    {
+      "type": "RangeTreeNode",
+      "method": ".ctor",
+      "parameterTypes": [
+        "UnorderedList\u003CRangeValuePair\u003CT\u003E\u003E"
+      ],
+      "old": "item",
+      "new": "pair",
+      "line": 38
+    },
+    {
+      "type": "RangeTreeNode",
+      "method": ".ctor",
+      "parameterTypes": [
+        "UnorderedList\u003CRangeValuePair\u003CT\u003E\u003E"
+      ],
+      "old": "item2",
+      "new": "pair",
+      "line": 48
+    },
+    {
+      "type": "RangeTreeNode",
+      "method": "System.Collections.Generic.IComparer\u003CArcCreate.Utility.RangeTree.RangeValuePair\u003CT\u003E\u003E.Compare",
+      "parameterTypes": [
+        "RangeValuePair\u003CT\u003E",
+        "RangeValuePair\u003CT\u003E"
+      ],
+      "old": "num",
+      "new": "fromComparison",
+      "line": 132
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "RangeTreeNode",
+      "name": "RangeTreeNode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Node of an interval tree that stores items overlapping its Center and partitions the rest into LeftNode/RightNode by range."
+    },
+    {
+      "target": "property",
+      "type": "RangeTreeNode",
+      "name": "Center",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Split point derived from the items\u0027 range midpoints; left items end before it, right items start after it."
+    },
+    {
+      "target": "method",
+      "type": "RangeTreeNode",
+      "name": null,
+      "method": ".ctor",
+      "parameterTypes": [
+        "UnorderedList\u003CRangeValuePair\u003CT\u003E\u003E"
+      ],
+      "summary": "Builds the subtree and, when no item straddles Center, collapses all remaining items into this node as a leaf."
+    },
+    {
+      "target": "method",
+      "type": "RangeTreeNode",
+      "name": null,
+      "method": "System.Collections.Generic.IComparer\u003CArcCreate.Utility.RangeTree.RangeValuePair\u003CT\u003E\u003E.Compare",
+      "parameterTypes": [
+        "RangeValuePair\u003CT\u003E",
+        "RangeValuePair\u003CT\u003E"
+      ],
+      "summary": "Orders items by From and breaks ties by To so the node\u0027s Items list stays sorted."
+    }
+  ]
+}

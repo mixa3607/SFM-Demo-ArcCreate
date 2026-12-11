@@ -1,0 +1,138 @@
+{
+  "renames": [
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Clamp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "valueChannel",
+      "line": 29
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Clamp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "minChannel",
+      "line": 29
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Clamp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "c",
+      "new": "maxChannel",
+      "line": 29
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Constant",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "val",
+      "new": "value",
+      "line": 41
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Exp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "num",
+      "new": "baseChannel",
+      "line": 53
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Max",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "firstChannel",
+      "line": 59
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Max",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "secondChannel",
+      "line": 59
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Min",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "a",
+      "new": "firstChannel",
+      "line": 65
+    },
+    {
+      "type": "ValueChannelBuilder",
+      "method": "Min",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "b",
+      "new": "secondChannel",
+      "line": 65
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ValueChannelBuilder",
+      "name": "ValueChannelBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp singleton factory exposed to storyboard scripts as \u0022Channel\u0022 for constructing ValueChannel graph nodes."
+    },
+    {
+      "target": "method",
+      "type": "ValueChannelBuilder",
+      "name": null,
+      "method": "Clamp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "summary": "Creates a ClampChannel; the arguments are the clamped value, the minimum channel, and the maximum channel, in that order."
+    },
+    {
+      "target": "method",
+      "type": "ValueChannelBuilder",
+      "name": null,
+      "method": "Exp",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "summary": "Creates an ExpChannel computing base raised to the power of the exponent channel at each timing point."
+    }
+  ]
+}

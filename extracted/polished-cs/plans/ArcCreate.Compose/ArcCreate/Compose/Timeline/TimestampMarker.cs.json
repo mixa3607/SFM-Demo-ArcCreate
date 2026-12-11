@@ -1,0 +1,57 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimestampMarker",
+      "name": "TimestampMarker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draggable timeline marker bound to a Timestamp; owning TimestampDisplay pools these via SetContent and reads Timestamp/IsFocused."
+    },
+    {
+      "target": "field",
+      "type": "TimestampMarker",
+      "name": "unfocusDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds after the input field loses focus during which IsFocused still reports true, guarding against accidental deselection."
+    },
+    {
+      "target": "field",
+      "type": "TimestampMarker",
+      "name": "spacing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal padding added to the preferred text width when sizing the marker background."
+    },
+    {
+      "target": "method",
+      "type": "TimestampMarker",
+      "name": null,
+      "method": "SetContent",
+      "parameterTypes": [
+        "Timestamp"
+      ],
+      "summary": "Binds this pooled marker to the given timestamp and refreshes position and message text."
+    },
+    {
+      "target": "method",
+      "type": "TimestampMarker",
+      "name": null,
+      "method": "SetDragPosition",
+      "parameterTypes": [
+        "Single"
+      ],
+      "summary": "Clamps the local X position to the timeline view, converts it to a normalized ratio, and maps it back to an audio timing."
+    },
+    {
+      "target": "method",
+      "type": "TimestampMarker",
+      "name": null,
+      "method": "AlignNumberBackground",
+      "parameterTypes": [],
+      "summary": "Resizes the marker to fit its text and shifts the background inward so it stays inside the timeline bounds."
+    }
+  ]
+}

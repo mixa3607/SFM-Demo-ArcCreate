@@ -1,0 +1,96 @@
+{
+  "renames": [
+    {
+      "type": "VerticalGridHelper",
+      "method": "SnapPoint",
+      "parameterTypes": [
+        "List\u003CLine\u003E",
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "float"
+      ],
+      "old": "result2",
+      "new": "lineSnapResult",
+      "line": 35
+    },
+    {
+      "type": "VerticalGridHelper",
+      "method": "PrecalculateIntersections",
+      "parameterTypes": [
+        "List\u003CLine\u003E"
+      ],
+      "old": "line2",
+      "new": "otherLine",
+      "line": 82
+    },
+    {
+      "type": "VerticalGridHelper",
+      "method": "LinesIntersect",
+      "parameterTypes": [
+        "Vector2",
+        "Line",
+        "Line"
+      ],
+      "old": "line1",
+      "new": "firstLine",
+      "line": 119
+    },
+    {
+      "type": "VerticalGridHelper",
+      "method": "LinesIntersect",
+      "parameterTypes": [
+        "Vector2",
+        "Line",
+        "Line"
+      ],
+      "old": "line2",
+      "new": "secondLine",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VerticalGridHelper",
+      "name": "VerticalGridHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Stateless geometry helpers backing vertical grid snapping: point/line proximity, pairwise line intersections, and segment nearest-point queries."
+    },
+    {
+      "target": "method",
+      "type": "VerticalGridHelper",
+      "name": null,
+      "method": "SnapPoint",
+      "parameterTypes": [
+        "List\u003CLine\u003E",
+        "List\u003CVector2\u003E",
+        "Vector2",
+        "float"
+      ],
+      "summary": "Snaps to the nearest precomputed intersection first, then falls back to the nearest point on any line within the squared tolerance."
+    },
+    {
+      "target": "method",
+      "type": "VerticalGridHelper",
+      "name": null,
+      "method": "PrecalculateIntersections",
+      "parameterTypes": [
+        "List\u003CLine\u003E"
+      ],
+      "summary": "Adds the intersection of every ordered line pair, skipping near-parallel pairs whose cross product is below Mathf.Epsilon."
+    },
+    {
+      "target": "method",
+      "type": "VerticalGridHelper",
+      "name": null,
+      "method": "LinesIntersect",
+      "parameterTypes": [
+        "Vector2",
+        "Line",
+        "Line"
+      ],
+      "summary": "Returns false and a zero point when the lines are near-parallel; otherwise outputs the intersection point on firstLine\u0027s parameterization."
+    }
+  ]
+}

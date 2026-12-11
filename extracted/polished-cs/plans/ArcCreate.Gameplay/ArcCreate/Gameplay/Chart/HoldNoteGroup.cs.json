@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "HoldNoteGroup",
+      "name": "HoldNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-timing-group container for Hold notes, instantiated and loaded by TimingGroup; inherits all timing and floor-position range-tree lookup from LongNoteGroup and needs no extra per-note bookkeeping."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "renames": [
+    {
+      "type": "ThemeColor",
+      "method": "GetColor",
+      "parameterTypes": [
+        "Theme"
+      ],
+      "old": "list",
+      "new": "definitions",
+      "line": 27
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ThemeColor",
+      "name": "ThemeColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject mapping each Theme to an override Color, with a fallback used when no mapping exists."
+    },
+    {
+      "target": "type",
+      "type": "ThemeColor.ThemeDefinition",
+      "name": "ThemeDefinition",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Pairs a Theme with the Color that themed components should display for it."
+    },
+    {
+      "target": "field",
+      "type": "ThemeColor",
+      "name": "colors",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered theme-to-color mappings scanned by GetColor; the first matching Theme wins."
+    },
+    {
+      "target": "field",
+      "type": "ThemeColor",
+      "name": "fallback",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Color returned when the requested Theme has no entry in colors and as the default asset value."
+    },
+    {
+      "target": "method",
+      "type": "ThemeColor",
+      "name": null,
+      "method": "GetColor",
+      "parameterTypes": [
+        "Theme"
+      ],
+      "summary": "Resolves the Color for the given Theme from colors, falling back to fallback when unmapped."
+    }
+  ]
+}

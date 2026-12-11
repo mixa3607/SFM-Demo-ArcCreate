@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmyGroupAttribute",
+      "name": "EmmyGroupAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a class as a member of a named EmmyLua documentation group that EmmySharpBuilder.AppendGroup emits when building lib.lua."
+    },
+    {
+      "target": "property",
+      "type": "EmmyGroupAttribute",
+      "name": "GroupName",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Group key matched by EmmySharpBuilder.AppendGroup(string) to decide which types are included."
+    }
+  ]
+}

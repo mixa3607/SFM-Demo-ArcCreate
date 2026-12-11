@@ -1,0 +1,91 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcColorLogic",
+      "name": "ArcColorLogic",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks per-color finger assignment and red-arc flash state that arbitrates which touched arc (hold) each finger is judging; one instance per color is created on demand via Get."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "UnassignedFingerId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sentinel finger id and timing value indicating that no finger is assigned and no lock/grace period is active."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "lockUntil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Frame timing until which input for this color is rejected after a finger is lifted while an arc remains in range."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "graceUntil",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Frame timing until which wrong-finger hits are ignored while the color\u0027s assignment is being re-established."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "currentRedArcValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Red-arc indicator intensity in [0,1] that decays over redArcDuration and is pushed to the skin via ApplyRedValue."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "redArcDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing span over which currentRedArcValue decays from 1 to 0, set to arcJudgeInterval * 4 capped at 1000."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorLogic",
+      "name": "minDistanceThisFrame",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Closest finger-to-arc hit distance observed this frame, used to pick which finger claims this color."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorLogic",
+      "name": null,
+      "method": "NewFrame",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Advances every color instance to the given timing, resetting per-frame flags and decaying the red-arc indicators."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorLogic",
+      "name": null,
+      "method": "FingerHit",
+      "parameterTypes": [
+        "Int32",
+        "Single",
+        "Single"
+      ],
+      "summary": "Registers a touching finger, triggering red-arc flashes for wrong/missed assignments and claiming the color for the nearest finger when unassigned."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorLogic",
+      "name": null,
+      "method": "StartGracePeriod",
+      "parameterTypes": [],
+      "summary": "Clears the current lock and assignment and ignores wrong-finger input for the next 600 timing units."
+    }
+  ]
+}

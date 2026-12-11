@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditorScopeAttribute",
+      "name": "EditorScopeAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks a class as an editor scope whose instance hosts EditorAction methods; NavigationService registers these types and derives each action\u0027s full path from the scope id."
+    },
+    {
+      "target": "property",
+      "type": "EditorScopeAttribute",
+      "name": "Id",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scope identifier used as the path prefix for registered actions, falling back to the declaring type\u0027s name when null."
+    }
+  ]
+}

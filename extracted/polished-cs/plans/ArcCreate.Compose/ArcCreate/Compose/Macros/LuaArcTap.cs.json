@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaArcTap",
+      "name": "LuaArcTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lua-exposed arctap event bound to a LuaArc; it lives on that arc\u0027s timing group and converts to a gameplay ArcTap via CreateInstance."
+    },
+    {
+      "target": "property",
+      "type": "LuaArcTap",
+      "name": "Width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arctap hitbox width multiplier, defaulting to 1 (normal size) and passed through to the generated ArcTap."
+    },
+    {
+      "target": "property",
+      "type": "LuaArcTap",
+      "name": "TraceTimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group inherited from the owning arc, so the tap always shares the arc\u0027s group."
+    },
+    {
+      "target": "method",
+      "type": "LuaArcTap",
+      "name": null,
+      "method": "CreateInstance",
+      "parameterTypes": [],
+      "summary": "Builds a gameplay ArcTap from this macro; requires Arc to already have a created instance (Arc.InstanceAsArc())."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "renames": [
+    {
+      "type": "BackupHelper",
+      "method": "ClearBackupRoot",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "left",
+      "line": 44
+    },
+    {
+      "type": "BackupHelper",
+      "method": "ClearBackupRoot",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "b",
+      "new": "right",
+      "line": 44
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "BackupHelper",
+      "name": "BackupHelper",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Writes timestamped chart backups under the project\u0027s hidden \u0022.\u003Cname\u003E_backup\u0022 folder and prunes the oldest ones via ClearBackupRoot."
+    },
+    {
+      "target": "method",
+      "type": "BackupHelper",
+      "name": null,
+      "method": "Serialize",
+      "parameterTypes": [
+        "int",
+        "float",
+        "List\u003C(RawTimingGroup groups, IEnumerable\u003CRawEvent\u003E events)\u003E"
+      ],
+      "summary": "Creates a new timestamped backup directory under the project backup root and serializes the chart into it."
+    },
+    {
+      "target": "method",
+      "type": "BackupHelper",
+      "name": null,
+      "method": "ClearBackupRoot",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Deletes the oldest timestamp-named backup folders so that at most Settings.BackupCount remain."
+    }
+  ]
+}

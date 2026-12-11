@@ -1,0 +1,24 @@
+{
+  "renames": [
+    {
+      "type": "ScoreElementsDisplay",
+      "method": "OnScoreDisplayMode",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "v",
+      "new": "modeIndex",
+      "line": 53
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScoreElementsDisplay",
+      "name": "ScoreElementsDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Applies the layout preset whose ScoreDisplayMode matches the Settings.ScoreDisplayMode value to the score text, predictive indicator, and title."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcTapJudgementRequest",
+      "name": "ArcTapJudgementRequest",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Queued arc tap judgement request polled by JudgementService and consumed by the input handlers, which collide touches against the arc tap\u0027s world position."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "ExpireAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing at which the request expires and is pruned as a miss by JudgementService."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "AutoAtTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reference arc tap timing; the judged offset is computed as currentTiming minus this value."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "X",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World X position of the arc tap, offset by the group\u0027s judgement offset during collision."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "Y",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World Y position of the arc tap, offset by the group\u0027s judgement offset during collision."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "Width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc tap width, scaled into the horizontal hitbox by the input handlers."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "Receiver",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Callback target notified via ProcessArcTapJudgement when the request is hit or expires."
+    },
+    {
+      "target": "field",
+      "type": "ArcTapJudgementRequest",
+      "name": "Properties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timing group properties supplying judgement size, offset, and autoplay routing."
+    }
+  ]
+}

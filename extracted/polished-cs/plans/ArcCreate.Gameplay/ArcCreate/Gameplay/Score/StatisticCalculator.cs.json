@@ -1,0 +1,63 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "StatisticCalculator",
+      "name": "StatisticCalculator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Welford online accumulator for timing offsets, shared with ScoreService to fill PlayResult offset mean and spread."
+    },
+    {
+      "target": "field",
+      "type": "StatisticCalculator",
+      "name": "m2",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Running sum of squared deviations from the mean (Welford\u0027s M2), used for the sample variance."
+    },
+    {
+      "target": "field",
+      "type": "StatisticCalculator",
+      "name": "count",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of values accumulated since the last Reset."
+    },
+    {
+      "target": "property",
+      "type": "StatisticCalculator",
+      "name": "Mean",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Running arithmetic mean of all accumulated values."
+    },
+    {
+      "target": "property",
+      "type": "StatisticCalculator",
+      "name": "StandardDeviation",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sample variance (M2 divided by count-1, 0 when fewer than two values have been accumulated)."
+    },
+    {
+      "target": "method",
+      "type": "StatisticCalculator",
+      "name": null,
+      "method": "UpdateStatistics",
+      "parameterTypes": [
+        "double"
+      ],
+      "summary": "Folds one new value into the running mean and M2 using Welford\u0027s incremental update."
+    },
+    {
+      "target": "method",
+      "type": "StatisticCalculator",
+      "name": null,
+      "method": "Reset",
+      "parameterTypes": [],
+      "summary": "Clears the accumulator so a new play session starts from zero statistics."
+    }
+  ]
+}

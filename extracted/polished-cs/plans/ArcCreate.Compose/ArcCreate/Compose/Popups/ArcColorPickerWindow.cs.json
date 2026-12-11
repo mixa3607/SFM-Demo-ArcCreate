@@ -1,0 +1,75 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcColorPickerWindow",
+      "name": "ArcColorPickerWindow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Popup table for choosing one of the chart\u0027s arc color indices; opened by PopupsService/ArcColorSelector and reports picks through OnColorChanged, with Owner identifying the requesting selector."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerWindow",
+      "name": "closeButton",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Button that hides the window without changing the current color selection."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerWindow",
+      "name": "canvasRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Canvas RectTransform used to convert screen click positions into local coordinates for placement."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerWindow",
+      "name": "minDistanceFromBorder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Padding in canvas units kept between the window and each canvas edge when clamping its position."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorPickerWindow",
+      "name": "rect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached RectTransform of the window GameObject, recentered on the canvas pivot in Awake."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerWindow",
+      "name": null,
+      "method": "OpenAt",
+      "parameterTypes": [
+        "Vector2",
+        "int?",
+        "object"
+      ],
+      "summary": "Shows the window at the clamped screen position, rebuilds the color table, and optionally selects the given color index without firing OnColorChanged; caller becomes Owner."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerWindow",
+      "name": null,
+      "method": "SetColorWithoutNotify",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Selects the clamped color index without invoking OnColorChanged, used to mirror a selector\u0027s own value."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorPickerWindow",
+      "name": null,
+      "method": "UpdateTable",
+      "parameterTypes": [],
+      "summary": "Rebuilds rows from the current chart\u0027s Arc/ArcLow hex colors, falling back to the gameplay skin\u0027s default arc and arc-low colors when the chart defines none."
+    }
+  ]
+}

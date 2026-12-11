@@ -1,0 +1,115 @@
+{
+  "renames": [
+    {
+      "type": "XYZ",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "XYZ",
+        "float"
+      ],
+      "old": "num",
+      "new": "scale",
+      "line": 75
+    },
+    {
+      "type": "XYZ",
+      "method": "op_Multiply",
+      "parameterTypes": [
+        "float",
+        "XYZ"
+      ],
+      "old": "num",
+      "new": "scale",
+      "line": 87
+    },
+    {
+      "type": "XYZ",
+      "method": "op_Division",
+      "parameterTypes": [
+        "XYZ",
+        "float"
+      ],
+      "old": "num",
+      "new": "divisor",
+      "line": 99
+    },
+    {
+      "type": "XYZ",
+      "method": "MirrorX",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "doubleAxis",
+      "line": 113
+    },
+    {
+      "type": "XYZ",
+      "method": "MirrorY",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "doubleAxis",
+      "line": 124
+    },
+    {
+      "type": "XYZ",
+      "method": "MirrorZ",
+      "parameterTypes": [
+        "float"
+      ],
+      "old": "num",
+      "new": "doubleAxis",
+      "line": 135
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "XYZ",
+      "name": "XYZ",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Mutable-friendly 3D float vector exposed to Lua scripts as the global \u0060xyz(x, y, z)\u0060 constructor via MoonSharp user data."
+    },
+    {
+      "target": "method",
+      "type": "XYZ",
+      "name": null,
+      "method": "MirrorX",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reflects X across the plane at the given axis coordinate (X becomes 2*axis - X), leaving Y and Z unchanged."
+    },
+    {
+      "target": "method",
+      "type": "XYZ",
+      "name": null,
+      "method": "MirrorY",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reflects Y across the plane at the given axis coordinate (Y becomes 2*axis - Y), leaving X and Z unchanged."
+    },
+    {
+      "target": "method",
+      "type": "XYZ",
+      "name": null,
+      "method": "MirrorZ",
+      "parameterTypes": [
+        "float"
+      ],
+      "summary": "Reflects Z across the plane at the given axis coordinate (Z becomes 2*axis - Z), leaving X and Y unchanged."
+    },
+    {
+      "target": "method",
+      "type": "XYZ",
+      "name": null,
+      "method": "ToVector",
+      "parameterTypes": [],
+      "summary": "Converts to a Unity Vector3 component-wise; hidden from MoonSharp so scripts only see the Lua-friendly members."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticleSkinOption",
+      "name": "ParticleSkinOption",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ScriptableObject asset holding tap/SFX particle textures and hold-effect color/gradient settings; loaded by SkinService and applied via Services.Particle when a particle option is selected."
+    },
+    {
+      "target": "field",
+      "type": "ParticleSkinOption",
+      "name": "HoldEffectColorMin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower-bound color of the hold particle effect, passed to Services.Particle.SetHoldParticleSkin."
+    },
+    {
+      "target": "field",
+      "type": "ParticleSkinOption",
+      "name": "HoldEffectColorMax",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper-bound color of the hold particle effect, interpolated with HoldEffectColorMin."
+    },
+    {
+      "target": "field",
+      "type": "ParticleSkinOption",
+      "name": "HoldEffectColorGrid",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Grid-line color used when rendering the hold particle effect."
+    },
+    {
+      "target": "property",
+      "type": "ParticleSkinOption",
+      "name": "ParticleSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "External tap particle texture resolved from the \u0022Particles\u0022 subdirectory by RegisterExternalSkin."
+    },
+    {
+      "target": "property",
+      "type": "ParticleSkinOption",
+      "name": "SfxParticleSkin",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "External tap SFX particle texture resolved from the \u0022Particles\u0022 subdirectory by RegisterExternalSkin."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "renames": [
+    {
+      "type": "SettingsInputFieldFloat",
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "value2",
+      "new": "parsedValue",
+      "line": 60
+    },
+    {
+      "type": "SettingsInputFieldFloat",
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num2",
+      "new": "scaledValue",
+      "line": 62
+    },
+    {
+      "type": "SettingsInputFieldFloat",
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "num5",
+      "new": "roundedValue",
+      "line": 65
+    },
+    {
+      "type": "SettingsInputFieldFloat",
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "value3",
+      "new": "finalValue",
+      "line": 93
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsInputFieldFloat",
+      "name": "SettingsInputFieldFloat",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "TMP input field control that evaluates user-entered expressions, rounds them to the configured decimal precision with banker\u0027s rounding, and writes the result back to a FloatSetting."
+    },
+    {
+      "target": "field",
+      "type": "SettingsInputFieldFloat",
+      "name": "rounding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Power of ten derived from the decimal-place count; used to scale values before rounding and to rescale afterward."
+    },
+    {
+      "target": "method",
+      "type": "SettingsInputFieldFloat",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Parses the field text (via Evaluator, falling back to float parsing), rounds the scaled value with banker\u0027s rounding, stores it in the setting, and normalizes the displayed text."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Trigger",
+      "name": "Trigger",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract scenecontrol trigger that subclasses poll each frame and emit value/duration/easing events to the TriggerChannel it is bound to."
+    },
+    {
+      "target": "field",
+      "type": "Trigger",
+      "name": "channel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel this trigger was registered with; receives every event emitted via Dispatch."
+    },
+    {
+      "target": "property",
+      "type": "Trigger",
+      "name": "TriggerDispatch",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Value, duration, easing function, and easing string used when this trigger fires."
+    },
+    {
+      "target": "method",
+      "type": "Trigger",
+      "name": null,
+      "method": "BindToChannel",
+      "parameterTypes": [
+        "TriggerChannel"
+      ],
+      "summary": "Called by TriggerChannel on construction or deserialization to route this trigger\u0027s dispatches to that channel."
+    },
+    {
+      "target": "method",
+      "type": "Trigger",
+      "name": null,
+      "method": "Poll",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Invoked each frame by the bound channel\u0027s ValueAt to evaluate trigger conditions at the given timing."
+    },
+    {
+      "target": "method",
+      "type": "Trigger",
+      "name": null,
+      "method": "Dispatch",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Sends the configured value/duration/easing to the bound channel, clamping duration to at least 1 timing unit."
+    }
+  ]
+}

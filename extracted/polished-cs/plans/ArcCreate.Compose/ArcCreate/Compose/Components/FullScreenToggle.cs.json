@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FullScreenToggle",
+      "name": "FullScreenToggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reparents the gameplay viewport between default and full-screen transforms, mirroring the state in Values.FullScreen and bound to F11."
+    },
+    {
+      "target": "field",
+      "type": "FullScreenToggle",
+      "name": "forceCloseOnFullScreen",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialogs/game objects hidden or closed when entering full screen so they do not overlay the viewport."
+    },
+    {
+      "target": "field",
+      "type": "FullScreenToggle",
+      "name": "hideHintDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds to wait before fading out the full-screen hint after entering full screen."
+    },
+    {
+      "target": "field",
+      "type": "FullScreenToggle",
+      "name": "hideHintDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the hint fade-out tween."
+    }
+  ]
+}

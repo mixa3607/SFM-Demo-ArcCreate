@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "Notification",
+      "method": "SetContent",
+      "parameterTypes": [
+        "Severity",
+        "string"
+      ],
+      "old": "text",
+      "new": "content",
+      "line": 119
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Notification",
+      "name": "Notification",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Toast-style popup displayed by PopupsService.Notify, fading out after a delay and expanding to full text on pointer hover."
+    },
+    {
+      "target": "field",
+      "type": "Notification",
+      "name": "padding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Vertical padding added above and below the estimated full text height."
+    },
+    {
+      "target": "field",
+      "type": "Notification",
+      "name": "maxHeight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound on the hover popup height, clamping long notification text."
+    },
+    {
+      "target": "field",
+      "type": "Notification",
+      "name": "FadeDelay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds of idle time before the notification begins fading out."
+    },
+    {
+      "target": "method",
+      "type": "Notification",
+      "name": null,
+      "method": "SetContent",
+      "parameterTypes": [
+        "Severity",
+        "string"
+      ],
+      "summary": "Shows the notification with the given severity, sizes the hover panel to the text, and restarts the fade-out sequence."
+    }
+  ]
+}

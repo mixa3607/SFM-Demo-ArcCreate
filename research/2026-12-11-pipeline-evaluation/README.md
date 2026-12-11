@@ -28,7 +28,7 @@ For each stage we record:
 | **Stage 0 — Baseline & Vendor Setup** | `done (except game.local.yaml)` | `2026-12-11T20:24:32+05:00` | `2026-12-11T20:27:42+05:00` | `3m 10s` (active) | 1 orchestrator turn, ~15 tool calls, $0 external API | 1 decision (`fetch.sh` + `.gitignore` vs LFS), ~1 min | `original/fetch.sh`, `original/manifest.json` (69 files / 183 MB), `game.yaml`, 5 core `vendor/*` installed |
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
-| **Stage 2 — Source Loop** | `in_progress (8/9 assemblies Pass 1 done)` | `2026-12-11T21:08:27+05:00` | — | `124m 17s` so far (8/9 assemblies Pass 1) | 11 reconstruct runs (`250/252` passed, `~170M` tok) + 1 polish run | 5 decisions (incl. size-tiered step caps `30`/`50`) | `8/9` assemblies exported (`ArcCreate.Gameplay` `143/145`, `0` compile errors); `ArcCreate.Compose` running |
+| **Stage 2 — Source Loop** | `done` | `2026-12-11T21:08:27+05:00` | `2026-12-12T02:13:00+05:00` | `~5h 04m` (incl. F07/F10/F13/F14/F15 diagnosis & 25m wasted on F14) | 24 reconstruct batches (`540/540` classes: `538` auto + `2` surgical, `313.7M` tok) + 9 polish batches (`654/654` files, `27.0M` clean + `41.2M` wasted pre-F15) | 6 decisions/interventions (`ida-db` gitignore, open-source exclusion, `config/runs/`, `concurrency=16` + RAM bench, step-cap rule, F15 `Sfm.Tools` approval) | All `9/9` assemblies (`654` `.cs`), `0` IL diffs, `0` C# `9.0` syntax/semantic errors |
 | **Hard-Lock #2 — Unity Handoff** | `pending` | — | — | — | — | — | Freeze tag, `unity-project/sources` |
 | **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
 | **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
@@ -194,6 +194,17 @@ Observations are recorded separately from hypotheses and recommendations.
   - `10-ArcCreate.Gameplay-errors-std.yaml` (`110/112` passed, `954s` = `15m 54s` = `7.0` classes/min, `41.11M` tok = `367k` avg/class; 2 step-capped at 30 steps: `ShortNoteGroup<Note>` `1.19M` tok, `ImageController` `1.52M` tok — queued for `14-ArcCreate.Gameplay-retry.yaml`).
   - `11-ArcCreate.Gameplay-errors-large.yaml` (`33/33` passed, `1129s` = `18m 49s`, `58.36M` tok = `1.77M` avg/class for large `>=15 KB` gameplay controllers/services; `polish apply` compile check: `0` errors).
   - Additional notes caught: `CachedBisect.Sort` ↔ `CachedBinarySearch.Sort` generic sharing (added to `icfAliases`), `Math.PI`/`Mathf.PI` stripped from `DummyDll` constants (`JudgementDebug`, `SineChannel`), and `__TargetShadowed` subclass mismatch on `ValueChannel`.
+- Large-assembly wave 2 (`ArcCreate.Compose`, size-tiered `steps=30/50`, `concurrency=16`, `53m 51s` incl. Gameplay retry):
+  - `14-ArcCreate.Gameplay-retry.yaml` (`1/2` passed: `ShortNoteGroup<Note>` passed in `137s`; `ImageController` blocked by inlined private `Controller.isPersistent` setter → closed via `audit-verified/surgical-fix`).
+  - `12-ArcCreate.Compose-errors-std.yaml` (`97/99` passed, `33.46M` tok = `338k`/class; 2 step-capped at 30 steps, both passed in `15-ArcCreate.Compose-retry.yaml`).
+  - `13-ArcCreate.Compose-errors-large.yaml` (`40/40` passed, `27m 22s`, `88.77M` tok).
+- Clean-class wave (`16..24-*-clean.yaml`, `steps=25`, `concurrency=16`, `~29m` total):
+  - Filtered out `22` zero-method POD/const-only types (`Constants`, `Ports`, `20` data structs in `Gameplay`/`Compose`).
+  - `148/149` clean classes auto-passed (`CanvasController` hit the exact same `Controller.isPersistent` bug as `ImageController` → closed via `audit-verified/surgical-fix`).
+- **Stage 2 Grand Totals (`9/9` primary assemblies, `654` `.cs` files)**:
+  - **`class-reconstruct`**: `540/540` classes (`538` auto-passed = `99.63%`, `2` `audit-verified/surgical-fix` + `4` `implicit operator` surgical fixes); `544` worker runs; **`313.72M` tokens** (`23.24M` in + `284.49M` cache read [`90.7%` hit rate] + `4.58M` reasoning + `1.41M` out; `576.7k` avg/run, `~250k` median).
+  - **`class-polish`**: **`654/654` files passed (`100%`)** after F15 fix; `1,162/1,633` renames, `2,607` XML comments; **`26.98M` tokens** (`~41k`/file, `42m 24s` total; plus `41.15M` wasted prior to catching F14/F15).
+  - **`polished-cs/extract.sh` & `lowered-cs/extract.sh`**: `9/9` assemblies materialized with **`0` compile errors, `0` IL diffs, and `0` C# `9.0` syntax/semantic errors**.
 
 ## Skill Development Tracker
 

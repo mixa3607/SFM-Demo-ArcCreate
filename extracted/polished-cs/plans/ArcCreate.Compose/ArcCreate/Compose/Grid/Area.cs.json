@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Area",
+      "name": "Area",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Describes a filled polygon panel drawn on the vertical grid by VerticalGrid.GenerateAreas."
+    },
+    {
+      "target": "field",
+      "type": "Area",
+      "name": "Color",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fill color applied to the generated area mesh via a MaterialPropertyBlock."
+    },
+    {
+      "target": "field",
+      "type": "Area",
+      "name": "Points",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "World-space polygon vertices (at least three, z = 0) produced by LuaVerticalGridSettings.DrawArea."
+    }
+  ]
+}

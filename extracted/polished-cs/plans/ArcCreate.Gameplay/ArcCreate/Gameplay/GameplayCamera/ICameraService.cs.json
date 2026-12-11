@@ -1,0 +1,46 @@
+{
+  "renames": [
+    {
+      "type": "ICameraService",
+      "method": "CalculateDepthSquared",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "old": "vector3",
+      "new": "fromPos",
+      "line": 38
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ICameraService",
+      "name": "ICameraService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Camera service contract for loading, querying, and mutating camera events and for driving the gameplay and overlay cameras each frame."
+    },
+    {
+      "target": "method",
+      "type": "ICameraService",
+      "name": null,
+      "method": "CalculateDepthSquared",
+      "parameterTypes": [
+        "Vector3"
+      ],
+      "summary": "Returns the squared distance between the gameplay camera\u0027s local position and the given point, used to pick the nearest camera event."
+    },
+    {
+      "target": "method",
+      "type": "ICameraService",
+      "name": null,
+      "method": "FindWithinRange",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Enumerates camera events overlapping the timing interval, either fully contained or merely intersecting depending on overlapCompletely."
+    }
+  ]
+}

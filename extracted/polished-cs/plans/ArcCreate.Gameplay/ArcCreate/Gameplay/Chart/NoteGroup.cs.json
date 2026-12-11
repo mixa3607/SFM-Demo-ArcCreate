@@ -1,0 +1,64 @@
+{
+  "renames": [
+    {
+      "type": "NoteGroup",
+      "method": "SetGroupNumber",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "n",
+      "new": "groupNumber",
+      "line": 24
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteGroup",
+      "name": "NoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Abstract container of the notes belonging to one timing group, providing shared add/remove/update plumbing and per-note refresh hooks for short and long note subclasses."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroup",
+      "name": null,
+      "method": "SetGroupNumber",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Assigns every contained note to the given timing group index and clears its timing-group change tracking."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroup",
+      "name": null,
+      "method": "Load",
+      "parameterTypes": [
+        "List\u003CNote\u003E"
+      ],
+      "summary": "Replaces the backing note list and rebuilds the subclass lookup structures."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroup",
+      "name": null,
+      "method": "Add",
+      "parameterTypes": [
+        "IEnumerable\u003CNote\u003E"
+      ],
+      "summary": "Appends notes, recalculates their floor positions, rebuilds lookups, then triggers the subclass add hook plus note rebuild and skin reload."
+    },
+    {
+      "target": "method",
+      "type": "NoteGroup",
+      "name": null,
+      "method": "Update",
+      "parameterTypes": [
+        "IEnumerable\u003CNote\u003E"
+      ],
+      "summary": "Recalculates floor positions of updated notes, refreshes sorted lookups, then runs the subclass update hook plus note rebuild and skin reload."
+    }
+  ]
+}

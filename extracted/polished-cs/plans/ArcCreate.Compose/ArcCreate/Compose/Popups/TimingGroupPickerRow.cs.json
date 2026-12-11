@@ -1,0 +1,75 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingGroupPickerRow",
+      "name": "TimingGroupPickerRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selectable row in TimingGroupPicker that shows a timing group\u0027s name/number and source file, and applies and closes the picker when clicked."
+    },
+    {
+      "target": "field",
+      "type": "TimingGroupPickerRow",
+      "name": "highlight",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Overlay toggled on while this row is the picker\u0027s highlighted/selected entry."
+    },
+    {
+      "target": "field",
+      "type": "TimingGroupPickerRow",
+      "name": "nameField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Label showing the group\u0027s custom name with its number, or \u0022Base group\u0022 for group 0."
+    },
+    {
+      "target": "field",
+      "type": "TimingGroupPickerRow",
+      "name": "fileText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Label showing the timing group\u0027s source file name."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPickerRow",
+      "name": null,
+      "method": "OnPointerClick",
+      "parameterTypes": [
+        "PointerEventData"
+      ],
+      "summary": "Selects this row\u0027s timing group in the owning picker via SetValue and closes the picker window."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPickerRow",
+      "name": null,
+      "method": "RemoveReference",
+      "parameterTypes": [],
+      "summary": "Clears the bound reference and hides all labels and the highlight overlay."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPickerRow",
+      "name": null,
+      "method": "SetInteractable",
+      "parameterTypes": [
+        "Boolean"
+      ],
+      "summary": "Clears the highlight when the row is made non-interactable."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPickerRow",
+      "name": null,
+      "method": "SetReference",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "summary": "Binds the row to the given timing group and refreshes the name/number and file labels."
+    }
+  ]
+}

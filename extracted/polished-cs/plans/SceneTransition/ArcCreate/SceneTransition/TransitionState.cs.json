@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TransitionState",
+      "name": "TransitionState",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lifecycle phase of a scene switch driven by SceneTransitionManager, from Idle through show/load/hide back to Idle."
+    },
+    {
+      "target": "field",
+      "type": "TransitionState",
+      "name": "Starting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The transition cover is being shown before the new scene loads."
+    },
+    {
+      "target": "field",
+      "type": "TransitionState",
+      "name": "Waiting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The cover is shown and the target scene is loading in the background."
+    },
+    {
+      "target": "field",
+      "type": "TransitionState",
+      "name": "Ending",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "The target scene is active and the transition cover is being hidden."
+    }
+  ]
+}

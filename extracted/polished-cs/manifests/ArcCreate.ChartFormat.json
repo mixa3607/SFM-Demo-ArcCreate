@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.ChartFormat",
+  "count": 26,
+  "withEditsCount": 26,
+  "files": [
+    {
+      "relativePath": "ArcCreate/ChartFormat/AffChartFileWriter.cs",
+      "primaryType": "ArcCreate.ChartFormat.AffChartFileWriter",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/AffChartFileWriter.cs.json",
+      "renames": 5,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:54.865Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/AffChartReader.cs",
+      "primaryType": "ArcCreate.ChartFormat.AffChartReader",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/AffChartReader.cs.json",
+      "renames": 6,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:56.485Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartError.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartError",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartError.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:04.095Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartFileErrors.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartFileErrors",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartFileErrors.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:00.122Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartFileWriterFactory.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartFileWriterFactory",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartFileWriterFactory.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:52.415Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartReader.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartReader",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartReader.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:53.889Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartReaderFactory.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartReaderFactory",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartReaderFactory.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:57.724Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/ChartSerializer.cs",
+      "primaryType": "ArcCreate.ChartFormat.ChartSerializer",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/ChartSerializer.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:55.011Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/IChartFileWriter.cs",
+      "primaryType": "ArcCreate.ChartFormat.IChartFileWriter",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/IChartFileWriter.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:55.441Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/IFileAccessWrapper.cs",
+      "primaryType": "ArcCreate.ChartFormat.IFileAccessWrapper",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/IFileAccessWrapper.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:43.246Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/JudgementMap.cs",
+      "primaryType": "ArcCreate.ChartFormat.JudgementMap",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/JudgementMap.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:43.295Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/PhysicalFileAccess.cs",
+      "primaryType": "ArcCreate.ChartFormat.PhysicalFileAccess",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/PhysicalFileAccess.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:41.239Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawArc.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawArc",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawArc.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:05.470Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawArcTap.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawArcTap",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawArcTap.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:59.750Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawCamera.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawCamera",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawCamera.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:57:58.627Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawEvent.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawEvent",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawEvent.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:14.471Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawEventType.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawEventType",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawEventType.cs.json",
+      "renames": 0,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:12.247Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawFragment.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawFragment",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawFragment.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:12.848Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawHold.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawHold",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawHold.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:12.166Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawInclude.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawInclude",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawInclude.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:19.406Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawSceneControl.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawSceneControl",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawSceneControl.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:24.945Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawTap.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawTap",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawTap.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:25.281Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawTiming.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawTiming",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawTiming.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:27.576Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/RawTimingGroup.cs",
+      "primaryType": "ArcCreate.ChartFormat.RawTimingGroup",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/RawTimingGroup.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:28.525Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/SideOverride.cs",
+      "primaryType": "ArcCreate.ChartFormat.SideOverride",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/SideOverride.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:20.076Z"
+    },
+    {
+      "relativePath": "ArcCreate/ChartFormat/VirtualFileAccess.cs",
+      "primaryType": "ArcCreate.ChartFormat.VirtualFileAccess",
+      "planPath": "plans/ArcCreate.ChartFormat/ArcCreate/ChartFormat/VirtualFileAccess.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T19-57-24-673Z-78ae189c",
+      "verifiedAt": "2026-12-11T19:58:17.940Z"
+    }
+  ]
+}

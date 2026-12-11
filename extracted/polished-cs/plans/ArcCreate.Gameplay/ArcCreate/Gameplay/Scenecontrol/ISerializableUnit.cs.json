@@ -1,0 +1,35 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ISerializableUnit",
+      "name": "ISerializableUnit",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol object that round-trips through ScenecontrolSerialization and ScenecontrolDeserialization, addressing referenced units by their integer id."
+    },
+    {
+      "target": "method",
+      "type": "ISerializableUnit",
+      "name": null,
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "summary": "Returns the ordered property payload; nested unit references are registered through ScenecontrolSerialization.AddUnitAndGetId so they serialize as ids."
+    },
+    {
+      "target": "method",
+      "type": "ISerializableUnit",
+      "name": null,
+      "method": "DeserializeProperties",
+      "parameterTypes": [
+        "System.Collections.Generic.List\u003Cobject\u003E",
+        "EnabledFeatures",
+        "ScenecontrolDeserialization"
+      ],
+      "summary": "Rebuilds state from the property payload, resolving referenced unit ids via ScenecontrolDeserialization and gating optional data by the active enabled features."
+    }
+  ]
+}

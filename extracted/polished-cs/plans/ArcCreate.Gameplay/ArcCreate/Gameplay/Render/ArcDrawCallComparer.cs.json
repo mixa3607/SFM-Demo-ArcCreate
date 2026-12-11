@@ -1,0 +1,24 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcDrawCallComparer",
+      "name": "ArcDrawCallComparer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Orders arc draw calls by descending Depth so that far arcs are batched and drawn before near ones (back-to-front painter ordering)."
+    },
+    {
+      "target": "method",
+      "type": "ArcDrawCallComparer",
+      "name": null,
+      "method": "Compare",
+      "parameterTypes": [
+        "ArcDrawCall",
+        "ArcDrawCall"
+      ],
+      "summary": "Returns a reversed Depth comparison, placing larger (farther) depths first in the sorted draw list."
+    }
+  ]
+}

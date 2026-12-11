@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "PopupsService",
+      "method": "ShowHint",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "old": "text",
+      "new": "hintText",
+      "line": 78
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "PopupsService",
+      "name": "PopupsService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Central popup facade registered as Services.Popups, owning the dialog, picker, notification and hint prefabs and forwarding calls to them."
+    },
+    {
+      "target": "method",
+      "type": "PopupsService",
+      "name": null,
+      "method": "ShowHint",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "summary": "Shows a severity-colored hint near the screen position, following the owner rect until the cursor leaves it."
+    }
+  ]
+}

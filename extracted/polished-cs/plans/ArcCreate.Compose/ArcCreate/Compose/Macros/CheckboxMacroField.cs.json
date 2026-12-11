@@ -1,0 +1,32 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CheckboxMacroField",
+      "name": "CheckboxMacroField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dialog field backed by a Toggle that exposes its on/off state to macro scripts as a boolean result."
+    },
+    {
+      "target": "method",
+      "type": "CheckboxMacroField",
+      "name": null,
+      "method": "SetupField",
+      "parameterTypes": [
+        "DialogField",
+        "MacroRequest"
+      ],
+      "summary": "Initializes the toggle from the field\u0027s default value, falling back to Lua truthiness when the default is not a parseable bool string."
+    },
+    {
+      "target": "method",
+      "type": "CheckboxMacroField",
+      "name": null,
+      "method": "UpdateResult",
+      "parameterTypes": [],
+      "summary": "Writes the toggle\u0027s current state into the macro request result under the field key."
+    }
+  ]
+}

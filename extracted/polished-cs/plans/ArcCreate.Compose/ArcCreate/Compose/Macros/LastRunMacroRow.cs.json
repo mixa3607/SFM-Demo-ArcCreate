@@ -1,0 +1,45 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LastRunMacroRow",
+      "name": "LastRunMacroRow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Row widget representing a recently-run macro in the macro panel; clicking it re-invokes that macro through Services.Macros.RunMacro."
+    },
+    {
+      "target": "field",
+      "type": "LastRunMacroRow",
+      "name": "textRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Layout rect of the label, whose left offset is shifted to leave room for the icon when one is shown."
+    },
+    {
+      "target": "field",
+      "type": "LastRunMacroRow",
+      "name": "offsetMinWithIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left offsetMin applied to textRect when the macro has an icon so the label clears the icon."
+    },
+    {
+      "target": "field",
+      "type": "LastRunMacroRow",
+      "name": "offsetMinWithoutIcon",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Left offsetMin applied to textRect when no icon is displayed, letting the label use the full row width."
+    },
+    {
+      "target": "field",
+      "type": "LastRunMacroRow",
+      "name": "macroId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Id of the macro bound to this row, passed to Services.Macros.RunMacro on click."
+    }
+  ]
+}

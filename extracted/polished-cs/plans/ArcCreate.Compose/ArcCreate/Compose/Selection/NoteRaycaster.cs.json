@@ -1,0 +1,140 @@
+{
+  "renames": [
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "h",
+      "new": "crossRayEdge2",
+      "line": 56
+    },
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "s",
+      "new": "originToVertex",
+      "line": 64
+    },
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "u",
+      "new": "barycentricU",
+      "line": 65
+    },
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "q",
+      "new": "crossOriginEdge1",
+      "line": 71
+    },
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "v",
+      "new": "barycentricV",
+      "line": 72
+    },
+    {
+      "type": "NoteRaycaster",
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "old": "t",
+      "new": "rayDistance",
+      "line": 78
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "NoteRaycaster",
+      "name": "NoteRaycaster",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static utility that hits-tests editable notes\u0027 collider meshes against a ray, used by SelectionService to pick notes on screen."
+    },
+    {
+      "target": "field",
+      "type": "NoteRaycaster",
+      "name": "Vertices",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reusable scratch buffer for the current note\u0027s collider mesh vertices, refilled by GenerateColliderTriangles each test."
+    },
+    {
+      "target": "field",
+      "type": "NoteRaycaster",
+      "name": "Triangles",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Reusable scratch buffer of vertex indices (3 per triangle) for the current note\u0027s collider mesh."
+    },
+    {
+      "target": "method",
+      "type": "NoteRaycaster",
+      "name": null,
+      "method": "Raycast",
+      "parameterTypes": [
+        "Ray",
+        "NoteRaycastHit[]",
+        "int"
+      ],
+      "summary": "Collects up to hitResults.Length editable notes intersected by the ray, writing hit point, distance and note, and returns the number of hits."
+    },
+    {
+      "target": "method",
+      "type": "NoteRaycaster",
+      "name": null,
+      "method": "RayHitsNote",
+      "parameterTypes": [
+        "int",
+        "Ray",
+        "Note",
+        "Vector3",
+        "float"
+      ],
+      "summary": "Moller-Trumbore ray-triangle test over the note\u0027s collider mesh, returning the first intersection as a world point and ray-parameter distance."
+    }
+  ]
+}

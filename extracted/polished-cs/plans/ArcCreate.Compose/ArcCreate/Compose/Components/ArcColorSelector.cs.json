@@ -1,0 +1,55 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcColorSelector",
+      "name": "ArcColorSelector",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Palette/inspector widget that previews an arc color as a two-tone swatch and opens the arc color picker popup when pressed."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorSelector",
+      "name": "value",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Selected arc color index; int.MinValue denotes a mixed selection across notes that have no single shared color."
+    },
+    {
+      "target": "field",
+      "type": "ArcColorSelector",
+      "name": "window",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Picker popup opened by this selector, kept so external color changes can be forwarded back into it without re-notifying."
+    },
+    {
+      "target": "property",
+      "type": "ArcColorSelector",
+      "name": "PreviewColor",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bright arc color resolved from the chart color palette, falling back to the gameplay skin\u0027s default arc colors when the chart defines none."
+    },
+    {
+      "target": "property",
+      "type": "ArcColorSelector",
+      "name": "PreviewColorLow",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Dim arc color paired with PreviewColor to form the gradient\u0027s second stop."
+    },
+    {
+      "target": "method",
+      "type": "ArcColorSelector",
+      "name": null,
+      "method": "SetPreview",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Resolves the color index against the chart palette or skin defaults, refreshes the label and gradient, and syncs the open picker without raising OnColorChanged."
+    }
+  ]
+}

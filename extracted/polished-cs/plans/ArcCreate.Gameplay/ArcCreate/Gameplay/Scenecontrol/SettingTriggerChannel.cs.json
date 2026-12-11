@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingTriggerChannel",
+      "name": "SettingTriggerChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Trigger channel that instantly adopts the most recent trigger event\u0027s value, ignoring easing and duration."
+    },
+    {
+      "target": "field",
+      "type": "SettingTriggerChannel",
+      "name": "currentValue",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Latest value dispatched by a trigger, held constant until the next dispatch or reset."
+    },
+    {
+      "target": "method",
+      "type": "SettingTriggerChannel",
+      "name": null,
+      "method": "Dispatch",
+      "parameterTypes": [
+        "TriggerValueDispatchEvent"
+      ],
+      "summary": "Captures the event\u0027s value directly so the channel jumps to it without interpolation."
+    }
+  ]
+}

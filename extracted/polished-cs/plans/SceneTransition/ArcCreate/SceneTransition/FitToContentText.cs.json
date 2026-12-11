@@ -1,0 +1,74 @@
+{
+  "renames": [
+    {
+      "type": "FitToContentText",
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "newText",
+      "line": 28
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FitToContentText",
+      "name": "FitToContentText",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resizes its RectTransform to the text\u0027s preferred size clamped to min/max bounds, and hides the host when the ReactiveText value is empty."
+    },
+    {
+      "target": "field",
+      "type": "FitToContentText",
+      "name": "padding",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Extra horizontal and vertical space added to the text\u0027s preferred size before clamping."
+    },
+    {
+      "target": "field",
+      "type": "FitToContentText",
+      "name": "maxSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Upper bound for the computed width and height."
+    },
+    {
+      "target": "field",
+      "type": "FitToContentText",
+      "name": "minSize",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Lower bound for the computed width and height."
+    },
+    {
+      "target": "field",
+      "type": "FitToContentText",
+      "name": "textRect",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Transform whose horizontal scale is squeezed between 0.25 and 1 to fit text into the clamped width."
+    },
+    {
+      "target": "field",
+      "type": "FitToContentText",
+      "name": "animator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Optional animator whose default size is kept in sync with the computed content size."
+    },
+    {
+      "target": "method",
+      "type": "FitToContentText",
+      "name": null,
+      "method": "OnTextChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Applies the new string, clamps the preferred size plus padding to min/max, then scales the text horizontally to fit."
+    }
+  ]
+}

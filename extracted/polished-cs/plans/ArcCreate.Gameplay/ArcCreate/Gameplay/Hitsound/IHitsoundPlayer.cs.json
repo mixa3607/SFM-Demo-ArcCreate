@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IHitsoundPlayer",
+      "name": "IHitsoundPlayer",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Backend abstraction for hit-sound playback that HitsoundService loads tap/arc clips into, mirrors the effect-audio volume onto, and triggers once per judging event."
+    }
+  ]
+}

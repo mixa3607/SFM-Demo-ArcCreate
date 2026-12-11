@@ -1,0 +1,1078 @@
+{
+  "renames": [
+    {
+      "type": "Easing",
+      "method": "Linear",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "delta",
+      "line": 20
+    },
+    {
+      "type": "Easing",
+      "method": "Linear",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "scaledDelta",
+      "line": 21
+    },
+    {
+      "type": "Easing",
+      "method": "InOutConst",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "flag",
+      "new": "pastMidpoint",
+      "line": 34
+    },
+    {
+      "type": "Easing",
+      "method": "InOutConst",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "flag2",
+      "new": "atMidpoint",
+      "line": 35
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "angle",
+      "line": 45
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "halfAngle",
+      "line": 46
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "cosine",
+      "line": 47
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "delta",
+      "line": 48
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "eased",
+      "line": 49
+    },
+    {
+      "type": "Easing",
+      "method": "InSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "offset",
+      "line": 50
+    },
+    {
+      "type": "Easing",
+      "method": "OutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "angle",
+      "line": 56
+    },
+    {
+      "type": "Easing",
+      "method": "OutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "halfAngle",
+      "line": 57
+    },
+    {
+      "type": "Easing",
+      "method": "OutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "sine",
+      "line": 58
+    },
+    {
+      "type": "Easing",
+      "method": "OutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "delta",
+      "line": 59
+    },
+    {
+      "type": "Easing",
+      "method": "OutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 60
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "angle",
+      "line": 66
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "cosine",
+      "line": 67
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 68
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "eased",
+      "line": 69
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "scaled",
+      "line": 70
+    },
+    {
+      "type": "Easing",
+      "method": "InOutSine",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "offset",
+      "line": 71
+    },
+    {
+      "type": "Easing",
+      "method": "InQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "delta",
+      "line": 77
+    },
+    {
+      "type": "Easing",
+      "method": "InQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "deltaX",
+      "line": 78
+    },
+    {
+      "type": "Easing",
+      "method": "InQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "offset",
+      "line": 79
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "delta",
+      "line": 85
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "invX",
+      "line": 86
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "invXAgain",
+      "line": 87
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "invXSquared",
+      "line": 88
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "eased",
+      "line": 89
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuad",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "offset",
+      "line": 90
+    },
+    {
+      "type": "Easing",
+      "method": "InCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "xSquared",
+      "line": 116
+    },
+    {
+      "type": "Easing",
+      "method": "InCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 117
+    },
+    {
+      "type": "Easing",
+      "method": "InCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "xCubed",
+      "line": 118
+    },
+    {
+      "type": "Easing",
+      "method": "InCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 119
+    },
+    {
+      "type": "Easing",
+      "method": "OutCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "invX",
+      "line": 125
+    },
+    {
+      "type": "Easing",
+      "method": "OutCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "invXCubed",
+      "line": 126
+    },
+    {
+      "type": "Easing",
+      "method": "OutCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "eased",
+      "line": 127
+    },
+    {
+      "type": "Easing",
+      "method": "OutCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "delta",
+      "line": 128
+    },
+    {
+      "type": "Easing",
+      "method": "OutCubic",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 129
+    },
+    {
+      "type": "Easing",
+      "method": "InQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "xSquared",
+      "line": 157
+    },
+    {
+      "type": "Easing",
+      "method": "InQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 158
+    },
+    {
+      "type": "Easing",
+      "method": "InQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "xCubed",
+      "line": 159
+    },
+    {
+      "type": "Easing",
+      "method": "InQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "xQuart",
+      "line": 160
+    },
+    {
+      "type": "Easing",
+      "method": "InQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "offset",
+      "line": 161
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "invX",
+      "line": 167
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "invXQuart",
+      "line": 168
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "eased",
+      "line": 169
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "delta",
+      "line": 170
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuart",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 171
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "xSquared",
+      "line": 200
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "delta",
+      "line": 201
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "xCubed",
+      "line": 202
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "xQuart",
+      "line": 203
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "xQuint",
+      "line": 204
+    },
+    {
+      "type": "Easing",
+      "method": "InQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "offset",
+      "line": 205
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "invX",
+      "line": 211
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "invXQuint",
+      "line": 212
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "eased",
+      "line": 213
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "delta",
+      "line": 214
+    },
+    {
+      "type": "Easing",
+      "method": "OutQuint",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 215
+    },
+    {
+      "type": "Easing",
+      "method": "InExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "delta",
+      "line": 245
+    },
+    {
+      "type": "Easing",
+      "method": "InExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "eased",
+      "line": 246
+    },
+    {
+      "type": "Easing",
+      "method": "InExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "scaledX",
+      "line": 249
+    },
+    {
+      "type": "Easing",
+      "method": "InExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "p",
+      "new": "exponent",
+      "line": 250
+    },
+    {
+      "type": "Easing",
+      "method": "InExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 257
+    },
+    {
+      "type": "Easing",
+      "method": "OutExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "delta",
+      "line": 263
+    },
+    {
+      "type": "Easing",
+      "method": "OutExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "eased",
+      "line": 264
+    },
+    {
+      "type": "Easing",
+      "method": "OutExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "p",
+      "new": "exponent",
+      "line": 267
+    },
+    {
+      "type": "Easing",
+      "method": "OutExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "power",
+      "line": 268
+    },
+    {
+      "type": "Easing",
+      "method": "OutExpo",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "offset",
+      "line": 275
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "xSquared",
+      "line": 319
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "circleTerm",
+      "line": 320
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "root",
+      "line": 321
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "eased",
+      "line": 322
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "delta",
+      "line": 323
+    },
+    {
+      "type": "Easing",
+      "method": "InCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num6",
+      "new": "offset",
+      "line": 324
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "f",
+      "new": "shiftedX",
+      "line": 330
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "shiftedXSquared",
+      "line": 331
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num2",
+      "new": "circleTerm",
+      "line": 332
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num3",
+      "new": "root",
+      "line": 333
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num4",
+      "new": "delta",
+      "line": 334
+    },
+    {
+      "type": "Easing",
+      "method": "OutCirc",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num5",
+      "new": "offset",
+      "line": 335
+    },
+    {
+      "type": "Easing",
+      "method": "InBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "x2",
+      "new": "invX",
+      "line": 552
+    },
+    {
+      "type": "Easing",
+      "method": "InBounce",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "old": "num",
+      "new": "bounced",
+      "line": 553
+    },
+    {
+      "type": "Easing",
+      "method": "FromString",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "s",
+      "new": "easingName",
+      "line": 671
+    },
+    {
+      "type": "Easing",
+      "method": ".cctor",
+      "parameterTypes": [],
+      "old": "dictionary",
+      "new": "mapping",
+      "line": 706
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Easing",
+      "name": "Easing",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Static easing functions with the (start, end, x) signature used by scenecontrol channels and selected by string alias via FromString."
+    },
+    {
+      "target": "field",
+      "type": "Easing",
+      "name": "StringMapping",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maps easing alias strings (e.g. \u0022linear\u0022, \u0022si\u0022, \u00222i\u0022) to their delegates; unknown aliases fall back to Linear."
+    },
+    {
+      "target": "field",
+      "type": "Easing",
+      "name": "Pi",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Single-precision pi used by the sine-based easing formulas."
+    },
+    {
+      "target": "method",
+      "type": "Easing",
+      "name": null,
+      "method": "InOutConst",
+      "parameterTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "summary": "Step easing that holds start until x reaches 0.5, then snaps to end."
+    },
+    {
+      "target": "method",
+      "type": "Easing",
+      "name": null,
+      "method": "FromString",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Resolves an easing alias to its delegate, returning Linear when the alias is null, empty, or unrecognized."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TicksDisplay",
+      "name": "TicksDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Draws timing ruler ticks over the waveform by pooling Tick prefabs for the beats, bars, or timing events visible in the current timeline view."
+    },
+    {
+      "target": "field",
+      "type": "TicksDisplay",
+      "name": "tickCapacity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Number of Tick prefabs pre-allocated in the pool at startup."
+    },
+    {
+      "target": "field",
+      "type": "TicksDisplay",
+      "name": "minDistBetweenTicks",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Minimum pixel gap between neighboring ticks; falling below it makes the display try coarser spacing."
+    },
+    {
+      "target": "field",
+      "type": "TicksDisplay",
+      "name": "timingEventsTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timings of all timing events in the editing timing group, used as the always-visible fallback."
+    },
+    {
+      "target": "field",
+      "type": "TicksDisplay",
+      "name": "beatsTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Beat subdivision timings per BPM segment, the preferred tick set."
+    },
+    {
+      "target": "field",
+      "type": "TicksDisplay",
+      "name": "barsTiming",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bar-boundary timings per BPM segment, used when beats are too dense to show."
+    },
+    {
+      "target": "method",
+      "type": "TicksDisplay",
+      "name": null,
+      "method": "UpdateTicks",
+      "parameterTypes": [],
+      "summary": "Refreshes visible ticks, preferring beats, then coarser bar spacing, then timing events as fallback."
+    },
+    {
+      "target": "method",
+      "type": "TicksDisplay",
+      "name": null,
+      "method": "TryDisplay",
+      "parameterTypes": [
+        "List\u003Cint\u003E",
+        "int",
+        "bool"
+      ],
+      "summary": "Renders the given timings into pooled Tick instances; returns false when spacing is below minDistBetweenTicks unless forced."
+    },
+    {
+      "target": "method",
+      "type": "TicksDisplay",
+      "name": null,
+      "method": "GenerateTickData",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Rebuilds the beat, bar, and timing-event marker lists from the editing timing group up to the given end timing."
+    },
+    {
+      "target": "method",
+      "type": "TicksDisplay",
+      "name": null,
+      "method": "OnChartChangeButCallbackHasAnInt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Refresh handler for value-change events whose int payload is intentionally ignored."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Mirror",
+      "name": "Mirror",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor scope exposing horizontal/vertical mirror actions that clone the current note-modify-target (or selection) notes and apply the change through a single history command."
+    },
+    {
+      "target": "method",
+      "type": "Mirror",
+      "name": null,
+      "method": "MirrorVertical",
+      "parameterTypes": [],
+      "summary": "Mirrors arcs across the vertical center (Y = 1 - Y) and toggles the target\u0027s vertical-mirrored state."
+    },
+    {
+      "target": "method",
+      "type": "Mirror",
+      "name": null,
+      "method": "MirrorHorizontal",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Mirrors taps/holds across lane center (5 - lane) and arcs across X center (1 - X), optionally swapping arc colors 1 and 0."
+    }
+  ]
+}

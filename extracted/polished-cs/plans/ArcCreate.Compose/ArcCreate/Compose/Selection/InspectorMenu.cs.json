@@ -1,0 +1,986 @@
+{
+  "renames": [
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 169
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 173
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "l",
+      "new": "longNote",
+      "line": 174
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "l",
+      "new": "longNote",
+      "line": 175
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "tap",
+      "line": 191
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "hold",
+      "line": 195
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 199
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 200
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 201
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 202
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 203
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 205
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 206
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 207
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "arcTap",
+      "line": 208
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "n",
+      "new": "note",
+      "line": 211
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 220
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 323
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 324
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newTiming",
+      "line": 324
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 334
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 335
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 336
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 346
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 347
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndTimingField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "l",
+      "new": "longNote",
+      "line": 348
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 386
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 387
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newX",
+      "line": 387
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 392
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 393
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 411
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 412
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newY",
+      "line": 412
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 417
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnStartYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 418
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 436
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 437
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newX",
+      "line": 437
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 442
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndXField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 443
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 461
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 462
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newY",
+      "line": 462
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 467
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnEndYField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 468
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcResField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 481
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcResField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 482
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcResField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "v",
+      "new": "newResolution",
+      "line": 482
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "TryParseXY",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "old": "array",
+      "new": "parts",
+      "line": 490
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "TryParseXY",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "old": "str",
+      "new": "yPart",
+      "line": 493
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "TryParseXY",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "old": "flag",
+      "new": "parsed",
+      "line": 494
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcTypeField",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 509
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcTypeField",
+      "parameterTypes": [
+        "ArcLineType"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 510
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcColorField",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "c",
+      "new": "color",
+      "line": 513
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcColorField",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 516
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcColorField",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 517
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcOrTraceButton",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 523
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnArcOrTraceButton",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "arc",
+      "line": 524
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnSfxField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 532
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnSfxField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "a",
+      "new": "arc",
+      "line": 533
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnWidthField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "n",
+      "new": "arcTap",
+      "line": 543
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnWidthField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "n",
+      "new": "arcTap",
+      "line": 544
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "OnWidthField",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "w",
+      "new": "newWidth",
+      "line": 544
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "str",
+      "new": "expression",
+      "line": 580
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 592
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 596
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 597
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 610
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 614
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 615
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 628
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 632
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 633
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 646
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 650
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 651
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 665
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 674
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 675
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 688
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 692
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "old": "n",
+      "new": "note",
+      "line": 693
+    },
+    {
+      "type": "InspectorMenu",
+      "method": "PopulateVars",
+      "parameterTypes": [
+        "T",
+        "Dictionary\u003Cstring, double\u003E"
+      ],
+      "old": "n",
+      "new": "arcEvent",
+      "line": 698
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "InspectorMenu",
+      "name": "InspectorMenu",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Inspector panel that displays and edits the properties shared by the current note selection, recording every edit as an undoable history command."
+    },
+    {
+      "target": "field",
+      "type": "InspectorMenu",
+      "name": "Mixed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Placeholder text shown in a field when the selected notes do not share a common value."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "Rebuild",
+      "parameterTypes": [],
+      "summary": "Toggles the field groups for the selection\u0027s note kinds and fills each field with the common value or the Mixed placeholder."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "ExtractCommonProperty",
+      "parameterTypes": [
+        "Func\u003CNoteType, T\u003E",
+        "T"
+      ],
+      "summary": "Returns whether every selected note of type NoteType yields the same extracted value, which is written to commonValue."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "TryParseXY",
+      "parameterTypes": [
+        "string",
+        "float",
+        "float"
+      ],
+      "summary": "Parses \u0022x,y\u0022 coordinate input, returning false when the text is not exactly two evaluable numbers."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "ModifyNotesFloatProperty",
+      "parameterTypes": [
+        "string",
+        "Func\u003CT, double\u003E",
+        "Action\u003CT, double\u003E",
+        "Func\u003CT, double, bool\u003E",
+        "Func\u003CT, bool\u003E"
+      ],
+      "summary": "Applies a field value to matching notes as a constant, a relative operator (\u002B - * x /) or an evaluator formula using note variables."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "ModifyNotes",
+      "parameterTypes": [
+        "Func\u003CT, bool\u003E",
+        "Action\u003CT\u003E",
+        "Func\u003CT, bool\u003E",
+        "HashSet\u003CNote\u003E"
+      ],
+      "summary": "Clones each matching note, applies modifier, and pushes all changes as a single undoable EventCommand before rebuilding the inspector."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "PopulateVars",
+      "parameterTypes": [
+        "T",
+        "Dictionary\u003Cstring, double\u003E"
+      ],
+      "summary": "Seeds the formula evaluator variables with the note\u0027s timing, group, lane, arc and width properties."
+    },
+    {
+      "target": "method",
+      "type": "InspectorMenu",
+      "name": null,
+      "method": "OnGroupField",
+      "parameterTypes": [
+        "TimingGroup"
+      ],
+      "summary": "Moves the selection (including the arc taps of any selected arc) into the chosen editable timing group."
+    }
+  ]
+}

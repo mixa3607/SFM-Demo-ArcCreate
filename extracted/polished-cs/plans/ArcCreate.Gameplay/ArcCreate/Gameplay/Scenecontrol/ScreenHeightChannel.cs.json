@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScreenHeightChannel",
+      "name": "ScreenHeightChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol channel exposing the gameplay camera\u0027s viewport height in pixels, used by scripts as Context.ScreenHeight."
+    },
+    {
+      "target": "method",
+      "type": "ScreenHeightChannel",
+      "name": null,
+      "method": "ValueAt",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Returns the current gameplay camera pixel height; the value does not depend on the timing argument."
+    }
+  ]
+}

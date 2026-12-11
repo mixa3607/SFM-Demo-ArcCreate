@@ -1,0 +1,66 @@
+{
+  "renames": [
+    {
+      "type": "TextController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "w",
+      "new": "width",
+      "line": 545
+    },
+    {
+      "type": "TextController",
+      "method": "UpdateRect",
+      "parameterTypes": [
+        "float",
+        "float",
+        "Vector2",
+        "Vector2",
+        "Vector2"
+      ],
+      "old": "h",
+      "new": "height",
+      "line": 545
+    },
+    {
+      "type": "TextController",
+      "method": "UpdateText",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "old": "text",
+      "new": "characters",
+      "line": 576
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TextController",
+      "name": "TextController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scene text controller that evaluates its position, rect, color, text and font channels onto a TMP_Text and RectTransform."
+    },
+    {
+      "target": "method",
+      "type": "TextController",
+      "name": null,
+      "method": "UpdateText",
+      "parameterTypes": [
+        "char[]",
+        "int",
+        "int"
+      ],
+      "summary": "Applies the given character buffer slice to the text component without allocating a new string."
+    }
+  ]
+}

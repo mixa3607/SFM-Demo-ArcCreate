@@ -1,0 +1,59 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "SettingsToggle",
+      "name": "SettingsToggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Binds a Unity UI Toggle to a BoolSetting, keeping the toggle\u0027s visual state and the stored setting value in sync in both directions."
+    },
+    {
+      "target": "field",
+      "type": "SettingsToggle",
+      "name": "toggle",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached Toggle component on this GameObject, resolved lazily via GetComponent when null."
+    },
+    {
+      "target": "field",
+      "type": "SettingsToggle",
+      "name": "setting",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Bound boolean setting whose value is mirrored by the toggle; null until Setup is called."
+    },
+    {
+      "target": "method",
+      "type": "SettingsToggle",
+      "name": null,
+      "method": "Setup",
+      "parameterTypes": [
+        "BoolSetting"
+      ],
+      "summary": "Binds this toggle to the given setting and seeds the UI state without firing the setting\u0027s change event."
+    },
+    {
+      "target": "method",
+      "type": "SettingsToggle",
+      "name": null,
+      "method": "OnSettingChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Pushes an external setting change into the toggle without notifying the UI listener."
+    },
+    {
+      "target": "method",
+      "type": "SettingsToggle",
+      "name": null,
+      "method": "OnUIChange",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Writes a user-driven toggle change back into the bound setting, which propagates to other listeners."
+    }
+  ]
+}

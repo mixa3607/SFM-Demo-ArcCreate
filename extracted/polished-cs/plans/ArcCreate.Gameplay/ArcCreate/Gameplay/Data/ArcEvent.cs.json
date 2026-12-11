@@ -1,0 +1,71 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcEvent",
+      "name": "ArcEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base class for all chart events; stores beat timing and tracks which timing group the event belongs to, including a pending move from its previous group."
+    },
+    {
+      "target": "property",
+      "type": "ArcEvent",
+      "name": "TimingGroupChangedFrom",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Group the event was assigned to before an edit moved it; int.MinValue means no group change is pending."
+    },
+    {
+      "target": "property",
+      "type": "ArcEvent",
+      "name": "TimingGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Index of the timing group the event currently belongs to; assigning it records the previous group once so ChartService can relocate the event."
+    },
+    {
+      "target": "property",
+      "type": "ArcEvent",
+      "name": "TimingGroupInstance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Resolves the live TimingGroup object for this event\u0027s group index through Services.Chart."
+    },
+    {
+      "target": "property",
+      "type": "ArcEvent",
+      "name": "NoInput",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the owning timing group\u0027s properties suppress player judgment input for this event."
+    },
+    {
+      "target": "property",
+      "type": "ArcEvent",
+      "name": "TimingGroupChanged",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "True while the event has an unapplied move to a different timing group, as consumed by ChartService.UpdateEvents."
+    },
+    {
+      "target": "method",
+      "type": "ArcEvent",
+      "name": null,
+      "method": "ResetTimingGroupChangedFrom",
+      "parameterTypes": [],
+      "summary": "Clears the recorded previous group once ChartService has finished relocating the event."
+    },
+    {
+      "target": "method",
+      "type": "ArcEvent",
+      "name": null,
+      "method": "Assign",
+      "parameterTypes": [
+        "ArcEvent"
+      ],
+      "summary": "Copies timing and timing-group state from another event, recording the original group so a pending move is detected."
+    }
+  ]
+}

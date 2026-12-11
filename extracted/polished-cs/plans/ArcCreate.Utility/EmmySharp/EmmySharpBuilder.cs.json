@@ -1,0 +1,149 @@
+{
+  "renames": [
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendDoc",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "array",
+      "new": "docLines",
+      "line": 34
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendClassDefinition",
+      "parameterTypes": [
+        "Type",
+        "IEnumerable\u003CEmmySharpValue\u003E"
+      ],
+      "old": "f",
+      "new": "staticValue",
+      "line": 76
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendClassDefinition",
+      "parameterTypes": [
+        "Type",
+        "IEnumerable\u003CEmmySharpValue\u003E"
+      ],
+      "old": "f",
+      "new": "instanceValue",
+      "line": 99
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendTypeName",
+      "parameterTypes": [
+        "Type",
+        "string[]"
+      ],
+      "old": "t",
+      "new": "option",
+      "line": 195
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendType",
+      "parameterTypes": [
+        "Type"
+      ],
+      "old": "t",
+      "new": "propInfo",
+      "line": 275
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendType",
+      "parameterTypes": [
+        "Type"
+      ],
+      "old": "a",
+      "new": "accessor",
+      "line": 275
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendGroup",
+      "parameterTypes": [
+        "Assembly",
+        "string"
+      ],
+      "old": "t",
+      "new": "groupType",
+      "line": 303
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "AppendAssembly",
+      "parameterTypes": [
+        "Assembly"
+      ],
+      "old": "t",
+      "new": "userDataType",
+      "line": 319
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "Build",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text",
+      "new": "vscodeDir",
+      "line": 329
+    },
+    {
+      "type": "EmmySharpBuilder",
+      "method": "Build",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "text2",
+      "new": "workspaceDir",
+      "line": 334
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EmmySharpBuilder",
+      "name": "EmmySharpBuilder",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Fluent builder that emits EmmyLua stub definitions (classes, fields, functions) and writes them to a .vscode workspace library file."
+    },
+    {
+      "target": "method",
+      "type": "EmmySharpBuilder",
+      "name": null,
+      "method": "AppendTypeName",
+      "parameterTypes": [
+        "Type",
+        "string[]"
+      ],
+      "summary": "Maps a CLR type to its EmmyLua annotation, collapsing numeric types to integer/number and arrays, lists and delegates to Lua table/fun forms."
+    },
+    {
+      "target": "method",
+      "type": "EmmySharpBuilder",
+      "name": null,
+      "method": "Build",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Writes the accumulated EmmyLua stub to \u003Cfilepath\u003E/.vscode/workspace/lib.lua, creating the intermediate directories if missing."
+    },
+    {
+      "target": "method",
+      "type": "EmmySharpBuilder",
+      "name": null,
+      "method": "RenameAvoidKeyword",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Prefixes Lua reserved words with an underscore so generated parameter names remain valid identifiers."
+    }
+  ]
+}

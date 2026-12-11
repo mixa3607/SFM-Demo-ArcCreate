@@ -1,0 +1,82 @@
+{
+  "renames": [
+    {
+      "type": "ParticleService",
+      "method": "UpdateParticles",
+      "parameterTypes": [],
+      "old": "pair2",
+      "new": "classicArcPair",
+      "line": 171
+    },
+    {
+      "type": "ParticleService",
+      "method": "UpdateParticles",
+      "parameterTypes": [],
+      "old": "key2",
+      "new": "colorId",
+      "line": 180
+    },
+    {
+      "type": "ParticleService",
+      "method": "UpdateParticles",
+      "parameterTypes": [],
+      "old": "pair3",
+      "new": "holdPair",
+      "line": 186
+    },
+    {
+      "type": "ParticleService",
+      "method": "UpdateParticles",
+      "parameterTypes": [],
+      "old": "key3",
+      "new": "holdReference",
+      "line": 195
+    },
+    {
+      "type": "ParticleService",
+      "method": "OnLateEarlyPositionSettings",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "positionOption",
+      "line": 432
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ParticleService",
+      "name": "ParticleService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Gameplay particle manager that pools arc/hold particles and drives judgement text, tap, and early/late offset displays, registered as Services.Particle."
+    },
+    {
+      "target": "field",
+      "type": "ParticleService",
+      "name": "earlyLateLength",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Duration in seconds of the early/late text slide-and-fade animation after each early or late judgement."
+    },
+    {
+      "target": "field",
+      "type": "ParticleService",
+      "name": "longParticlePersistDuration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds an arc or hold particle keeps playing after its last emitted position before being returned to its pool."
+    },
+    {
+      "target": "method",
+      "type": "ParticleService",
+      "name": null,
+      "method": "OnLateEarlyPositionSettings",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Maps the saved LateEarlyTextPosition option (1 = top, 2 = bottom, anything else = center) to the early/late text anchor height."
+    }
+  ]
+}

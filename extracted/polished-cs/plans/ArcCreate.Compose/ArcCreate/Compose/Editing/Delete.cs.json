@@ -1,0 +1,21 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "Delete",
+      "name": "Delete",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Editor action bound to \u0022d\u0022/Delete that removes the selected notes via a single undoable EventCommand."
+    },
+    {
+      "target": "method",
+      "type": "Delete",
+      "name": null,
+      "method": "Execute",
+      "parameterTypes": [],
+      "summary": "Collects the selection plus dependent arc taps into one EventCommand, also dropping a degenerate parent arc when its last tap is removed."
+    }
+  ]
+}

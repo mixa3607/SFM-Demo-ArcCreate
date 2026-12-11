@@ -1,0 +1,60 @@
+{
+  "renames": [
+    {
+      "type": "AudioService",
+      "method": "SetEnableAutorotation",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "v",
+      "new": "enable",
+      "line": 506
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "AudioService",
+      "name": "AudioService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Drives chart/audio timing from the AudioSource and optional VideoPlayer, exposing pause/resume/resume-returnable playback control to the gameplay manager."
+    },
+    {
+      "target": "field",
+      "type": "AudioService",
+      "name": "stationaryBeforeStart",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, audio timing holds at the start position until the scheduled DSP start time is reached."
+    },
+    {
+      "target": "field",
+      "type": "AudioService",
+      "name": "returnOnPause",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Makes the next pause jump back to onPauseReturnTo instead of keeping the current position."
+    },
+    {
+      "target": "field",
+      "type": "AudioService",
+      "name": "onPauseReturnTo",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Chart timing restored when a returnable resume is followed by a pause."
+    },
+    {
+      "target": "method",
+      "type": "AudioService",
+      "name": null,
+      "method": "Play",
+      "parameterTypes": [
+        "int",
+        "int",
+        "bool"
+      ],
+      "summary": "Starts audio (and video) at the given chart timing after the delay, scheduling against DSP time; delays under 500ms are expanded when video is enabled."
+    }
+  ]
+}

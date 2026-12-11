@@ -1,0 +1,747 @@
+{
+  "renames": [
+    {
+      "type": "ScoreService",
+      "method": "get_CurrentScore",
+      "parameterTypes": [],
+      "old": "a",
+      "new": "unroundedScore",
+      "line": 80
+    },
+    {
+      "type": "ScoreService",
+      "method": "get_CurrentScore",
+      "parameterTypes": [],
+      "old": "num",
+      "new": "roundedScore",
+      "line": 81
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetJudgementCount",
+      "parameterTypes": [
+        "JudgementResult"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 96
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetJudgementCount",
+      "parameterTypes": [
+        "JudgementResult",
+        "int"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 102
+    },
+    {
+      "type": "ScoreService",
+      "method": "ProcessJudgement",
+      "parameterTypes": [
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 109
+    },
+    {
+      "type": "ScoreService",
+      "method": "ProcessJudgement",
+      "parameterTypes": [
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "old": "num",
+      "new": "newCount",
+      "line": 110
+    },
+    {
+      "type": "ScoreService",
+      "method": "ProcessJudgement",
+      "parameterTypes": [
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "old": "num2",
+      "new": "previousMaxCombo",
+      "line": 131
+    },
+    {
+      "type": "ScoreService",
+      "method": "ProcessJudgement",
+      "parameterTypes": [
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "old": "num3",
+      "new": "newCombo",
+      "line": 132
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num",
+      "new": "previousRedmix",
+      "line": 180
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num2",
+      "new": "redmixDecay",
+      "line": 182
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num3",
+      "new": "newRedmix",
+      "line": 183
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num4",
+      "new": "newFullScore",
+      "line": 201
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num5",
+      "new": "newFullCount",
+      "line": 202
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num6",
+      "new": "progress",
+      "line": 208
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num7",
+      "new": "clampedProgress",
+      "line": 209
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num8",
+      "new": "partialScore",
+      "line": 210
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num9",
+      "new": "newPartialCount",
+      "line": 211
+    },
+    {
+      "type": "ScoreService",
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "num10",
+      "new": "newPartialScore",
+      "line": 212
+    },
+    {
+      "type": "ScoreService",
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 242
+    },
+    {
+      "type": "ScoreService",
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "num",
+      "new": "noteCountDouble",
+      "line": 243
+    },
+    {
+      "type": "ScoreService",
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "num2",
+      "new": "scorePerNote",
+      "line": 244
+    },
+    {
+      "type": "ScoreService",
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "num3",
+      "new": "maxScorePerNote",
+      "line": 245
+    },
+    {
+      "type": "ScoreService",
+      "method": "ResetScoreTo",
+      "parameterTypes": [
+        "int",
+        "int"
+      ],
+      "old": "num4",
+      "new": "comboAsDouble",
+      "line": 246
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "lateMissCounts",
+      "line": 281
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array2",
+      "new": "lateGoodCounts",
+      "line": 283
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array3",
+      "new": "latePerfectCounts",
+      "line": 285
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array4",
+      "new": "maxCounts",
+      "line": 287
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array5",
+      "new": "earlyPerfectCounts",
+      "line": 289
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array6",
+      "new": "earlyGoodCounts",
+      "line": 291
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array7",
+      "new": "earlyMissCounts",
+      "line": 293
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array8",
+      "new": "mappedPerfectCounts",
+      "line": 295
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array9",
+      "new": "mappedGoodCounts",
+      "line": 297
+    },
+    {
+      "type": "ScoreService",
+      "method": "GetPlayResult",
+      "parameterTypes": [],
+      "old": "array10",
+      "new": "mappedMissCounts",
+      "line": 299
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num2",
+      "new": "scorePerNote",
+      "line": 314
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num",
+      "new": "noteCountDouble",
+      "line": 317
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num3",
+      "new": "maxScorePerNote",
+      "line": 325
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num4",
+      "new": "baseScore",
+      "line": 326
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num5",
+      "new": "scoreOffset",
+      "line": 328
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num15",
+      "new": "scoreDelta",
+      "line": 334
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 335
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num16",
+      "new": "goodOrMissCount",
+      "line": 336
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "text",
+      "new": "apLabel",
+      "line": 339
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num17",
+      "new": "estimatedScore",
+      "line": 345
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num18",
+      "new": "averageScorePerNote",
+      "line": 352
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num19",
+      "new": "noteCountDouble",
+      "line": 353
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "a",
+      "new": "scaledScore",
+      "line": 354
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num",
+      "new": "roundedEstimate",
+      "line": 355
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "array2",
+      "new": "grades",
+      "line": 359
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "array3",
+      "new": "gradeValues",
+      "line": 364
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num20",
+      "new": "gradeLookup",
+      "line": 366
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num21",
+      "new": "distanceToCandidate",
+      "line": 369
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num22",
+      "new": "distanceToBest",
+      "line": 370
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num23",
+      "new": "absoluteDelta",
+      "line": 392
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "l",
+      "new": "srcIndex",
+      "line": 404
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num24",
+      "new": "roundedOffset",
+      "line": 416
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num25",
+      "new": "absOffset",
+      "line": 417
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "m",
+      "new": "padIndex",
+      "line": 428
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num26",
+      "new": "baseDisplayScore",
+      "line": 439
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "a2",
+      "new": "displayScoreValue",
+      "line": 440
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num27",
+      "new": "roundedDisplayScore",
+      "line": 441
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "n",
+      "new": "padIndex",
+      "line": 444
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num28",
+      "new": "roundedScore",
+      "line": 458
+    },
+    {
+      "type": "ScoreService",
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "old": "num29",
+      "new": "padIndex",
+      "line": 461
+    },
+    {
+      "type": "ScoreService",
+      "method": "Awake",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "counts",
+      "line": 527
+    },
+    {
+      "type": "ScoreService",
+      "method": "OnEnableMaxIndicatorSettings",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "array",
+      "new": "counts",
+      "line": 552
+    },
+    {
+      "type": "ScoreService",
+      "method": ".ctor",
+      "parameterTypes": [],
+      "old": "array",
+      "new": "scoreBuffer",
+      "line": 571
+    },
+    {
+      "type": "ScoreService",
+      "method": ".ctor",
+      "parameterTypes": [],
+      "old": "array2",
+      "new": "comboBuffer",
+      "line": 573
+    },
+    {
+      "type": "ScoreService",
+      "method": ".ctor",
+      "parameterTypes": [],
+      "old": "array3",
+      "new": "judgeCountBuffer",
+      "line": 575
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ScoreService",
+      "name": "ScoreService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tracks combo, per-judgement tallies, delayed score accrual, and score/combo/indicator display for the current play session."
+    },
+    {
+      "target": "field",
+      "type": "ScoreService",
+      "name": "judgeCounts",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Per-judgement tally indexed by the JudgementResult enum; index 3 (Max) holds the max count used for AP/FC indicators."
+    },
+    {
+      "target": "field",
+      "type": "ScoreService",
+      "name": "pendingScoreEvents",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Judgements awaiting the ScoreModifyDelay window before their score is committed and animated into the display."
+    },
+    {
+      "target": "field",
+      "type": "ScoreService",
+      "name": "currentScorePartial",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Portion of the score still animating in from pending score events, added to currentScoreFull for the displayed total."
+    },
+    {
+      "target": "method",
+      "type": "ScoreService",
+      "name": null,
+      "method": "UpdateScore",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Advances the combo-lost flash and migrates score events older than ScoreModifyDelay from partial to full score."
+    },
+    {
+      "target": "method",
+      "type": "ScoreService",
+      "name": null,
+      "method": "SetScore",
+      "parameterTypes": [
+        "double",
+        "double"
+      ],
+      "summary": "Formats the score text for the configured score display mode, including predicted-grade delta and AP/AP\u002B labels."
+    }
+  ]
+}

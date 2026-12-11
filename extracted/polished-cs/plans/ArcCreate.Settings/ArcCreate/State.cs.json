@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "State",
+      "name": "State",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Observable single-value holder that raises OnValueChange whenever Value is assigned."
+    },
+    {
+      "target": "method",
+      "type": "State",
+      "name": null,
+      "method": "SetValueWithoutNotify",
+      "parameterTypes": [
+        "T"
+      ],
+      "summary": "Updates the backing value without raising OnValueChange."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "renames": [
+    {
+      "type": "LuaChartEvent",
+      "method": "SetInstance",
+      "parameterTypes": [
+        "ArcEvent"
+      ],
+      "old": "e",
+      "new": "arcEvent",
+      "line": 63
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaChartEvent",
+      "name": "LuaChartEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base wrapper exposing a chart event to Lua macros, optionally bound to a live ArcEvent instance once committed."
+    },
+    {
+      "target": "property",
+      "type": "LuaChartEvent",
+      "name": "Instance",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Live chart event backing this wrapper; null while the wrapper is still a pending addition."
+    }
+  ]
+}

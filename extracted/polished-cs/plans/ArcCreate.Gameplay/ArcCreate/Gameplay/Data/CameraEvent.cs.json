@@ -1,0 +1,65 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "CameraEvent",
+      "name": "CameraEvent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Timed camera keyframe consumed by CameraService, carrying a move/rotate offset applied over its duration with easing set by CameraType."
+    },
+    {
+      "target": "property",
+      "type": "CameraEvent",
+      "name": "Move",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Position offset in world units, scaled by 1/100 and the eased event progress in CameraService."
+    },
+    {
+      "target": "property",
+      "type": "CameraEvent",
+      "name": "Rotate",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Rotation offset in degrees, applied per axis as the eased event progress accumulates."
+    },
+    {
+      "target": "property",
+      "type": "CameraEvent",
+      "name": "Duration",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Length of the event in timing units; events with zero duration apply instantly."
+    },
+    {
+      "target": "property",
+      "type": "CameraEvent",
+      "name": "IsReset",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether this event resets the camera to the default position/rotation before applying its offsets."
+    },
+    {
+      "target": "method",
+      "type": "CameraEvent",
+      "name": null,
+      "method": "PercentAt",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Returns the easing curve value (per CameraType) for the event\u0027s progress at the given timing, clamped to 0..1."
+    },
+    {
+      "target": "method",
+      "type": "CameraEvent",
+      "name": null,
+      "method": "CompareTo",
+      "parameterTypes": [
+        "CameraEvent"
+      ],
+      "summary": "Orders events by timing, then by duration so simultaneous events stay consistently sorted."
+    }
+  ]
+}

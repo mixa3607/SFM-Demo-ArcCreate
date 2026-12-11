@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "LuaScenecontrol",
+      "name": "LuaScenecontrol",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "MoonSharp userdata wrapper passed to Lua scenecontrol handlers, mirroring a ScenecontrolEvent\u0027s timing, timing group, type name, and arguments."
+    },
+    {
+      "target": "property",
+      "type": "LuaScenecontrol",
+      "name": "Args",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Handler arguments padded with empty strings up to the scenecontrol type\u0027s declared argument count."
+    },
+    {
+      "target": "property",
+      "type": "LuaScenecontrol",
+      "name": "Type",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scenecontrol event\u0027s typename string, exposed to Lua as the command kind."
+    }
+  ]
+}

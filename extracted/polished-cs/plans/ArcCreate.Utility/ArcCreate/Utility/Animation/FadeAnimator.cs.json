@@ -1,0 +1,62 @@
+{
+  "renames": [
+    {
+      "type": "FadeAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "fadeTween",
+      "line": 31
+    },
+    {
+      "type": "FadeAnimator",
+      "method": "GetShowTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 32
+    },
+    {
+      "type": "FadeAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t",
+      "new": "fadeTween",
+      "line": 39
+    },
+    {
+      "type": "FadeAnimator",
+      "method": "GetHideTween",
+      "parameterTypes": [],
+      "old": "t2",
+      "new": "easedTween",
+      "line": 40
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "FadeAnimator",
+      "name": "FadeAnimator",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Scripted animator that fades a CanvasGroup\u0027s alpha between 0 and a registered default value via DOTween."
+    },
+    {
+      "target": "field",
+      "type": "FadeAnimator",
+      "name": "defaultAlpha",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Alpha recorded in RegisterDefaultValues and used as the fully shown state."
+    },
+    {
+      "target": "field",
+      "type": "FadeAnimator",
+      "name": "delay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Seconds inserted before the fade begins; also included in AnimationLength."
+    }
+  ]
+}

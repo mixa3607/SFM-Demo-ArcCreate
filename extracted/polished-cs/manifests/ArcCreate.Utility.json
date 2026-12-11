@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "assembly": "ArcCreate.Utility",
+  "count": 92,
+  "withEditsCount": 89,
+  "files": [
+    {
+      "relativePath": "ArcCreate/Selection/Interface/ClearResultDisplay.cs",
+      "primaryType": "ArcCreate.Selection.Interface.ClearResultDisplay",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Selection/Interface/ClearResultDisplay.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:00.441Z"
+    },
+    {
+      "relativePath": "ArcCreate/Selection/Interface/CreditsView.cs",
+      "primaryType": "ArcCreate.Selection.Interface.CreditsView",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Selection/Interface/CreditsView.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:12.188Z"
+    },
+    {
+      "relativePath": "ArcCreate/Selection/Interface/GradeDisplay.cs",
+      "primaryType": "ArcCreate.Selection.Interface.GradeDisplay",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Selection/Interface/GradeDisplay.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:04.549Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsDropdown.cs",
+      "primaryType": "ArcCreate.SettingsDropdown",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsDropdown.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:06.064Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsEnum.cs",
+      "primaryType": "ArcCreate.SettingsEnum",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsEnum.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:33:56.817Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsInputFieldFloat.cs",
+      "primaryType": "ArcCreate.SettingsInputFieldFloat",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsInputFieldFloat.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:17.088Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsInputFieldInteger.cs",
+      "primaryType": "ArcCreate.SettingsInputFieldInteger",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsInputFieldInteger.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:31.997Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsInputFieldText.cs",
+      "primaryType": "ArcCreate.SettingsInputFieldText",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsInputFieldText.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:36.114Z"
+    },
+    {
+      "relativePath": "ArcCreate/SettingsToggle.cs",
+      "primaryType": "ArcCreate.SettingsToggle",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/SettingsToggle.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:42.419Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/FadeAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.FadeAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/FadeAnimator.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:16.891Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/FadeReverseAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.FadeReverseAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/FadeReverseAnimator.cs.json",
+      "renames": 4,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:18.082Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/PositionAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.PositionAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/PositionAnimator.cs.json",
+      "renames": 4,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:23.387Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/RectSizeAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.RectSizeAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/RectSizeAnimator.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:10.957Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/ScaleAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.ScaleAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/ScaleAnimator.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:26.543Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/ScriptedAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.ScriptedAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/ScriptedAnimator.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:35.231Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/ScriptedAnimatorComponent.cs",
+      "primaryType": "ArcCreate.Utility.Animation.ScriptedAnimatorComponent",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/ScriptedAnimatorComponent.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:27.751Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Animation/ZAnimator.cs",
+      "primaryType": "ArcCreate.Utility.Animation.ZAnimator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Animation/ZAnimator.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:40.065Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/AudioSourceFix.cs",
+      "primaryType": "ArcCreate.Utility.AudioSourceFix",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/AudioSourceFix.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:44.255Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Base62/BitStream.cs",
+      "primaryType": "ArcCreate.Utility.Base62.BitStream",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Base62/BitStream.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:09.925Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Base62/EncodingExtensions.cs",
+      "primaryType": "ArcCreate.Utility.Base62.EncodingExtensions",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Base62/EncodingExtensions.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:09.658Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/CameraExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.CameraExtension",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:50.758Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/CollectionExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.CollectionExtension",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Extension/CollectionExtension.cs.json",
+      "renames": 6,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:04.944Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/ColorExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.ColorExtension",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Extension/ColorExtension.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:02.462Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/InputExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.InputExtension",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Extension/InputExtension.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:13.781Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/LineRendererExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.LineRendererExtension",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:34:57.332Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/MathfExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.MathfExtension",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Extension/MathfExtension.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:09.024Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/TextFormat.cs",
+      "primaryType": "ArcCreate.Utility.Extension.TextFormat",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Extension/TextFormat.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:12.983Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Extension/VectorExtension.cs",
+      "primaryType": "ArcCreate.Utility.Extension.VectorExtension",
+      "planPath": null,
+      "renames": 0,
+      "comments": 0,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:05.758Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ExternalAssets/ExternalAssetsCommon.cs",
+      "primaryType": "ArcCreate.Utility.ExternalAssets.ExternalAssetsCommon",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ExternalAssets/ExternalAssetsCommon.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:16.497Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ExternalAssets/ExternalAudioClip.cs",
+      "primaryType": "ArcCreate.Utility.ExternalAssets.ExternalAudioClip",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ExternalAssets/ExternalAudioClip.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:20.987Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ExternalAssets/ExternalSprite.cs",
+      "primaryType": "ArcCreate.Utility.ExternalAssets.ExternalSprite",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ExternalAssets/ExternalSprite.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:34.445Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ExternalAssets/ExternalSpriteLoaderComponent.cs",
+      "primaryType": "ArcCreate.Utility.ExternalAssets.ExternalSpriteLoaderComponent",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ExternalAssets/ExternalSpriteLoaderComponent.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:28.119Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ExternalAssets/ExternalTexture.cs",
+      "primaryType": "ArcCreate.Utility.ExternalAssets.ExternalTexture",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ExternalAssets/ExternalTexture.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:33.638Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/FastInputField.cs",
+      "primaryType": "ArcCreate.Utility.FastInputField",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/FastInputField.cs.json",
+      "renames": 17,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:35.956Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/FpsCounterMenu.cs",
+      "primaryType": "ArcCreate.Utility.FpsCounterMenu",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/FpsCounterMenu.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:29.593Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/I18nSelector.cs",
+      "primaryType": "ArcCreate.Utility.I18nSelector",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/I18nSelector.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:58.295Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/IconText.cs",
+      "primaryType": "ArcCreate.Utility.IconText",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/IconText.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:44.978Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/InfiniteScroll/Cell.cs",
+      "primaryType": "ArcCreate.Utility.InfiniteScroll.Cell",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/InfiniteScroll/Cell.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:53.941Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/InfiniteScroll/CellData.cs",
+      "primaryType": "ArcCreate.Utility.InfiniteScroll.CellData",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/InfiniteScroll/CellData.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:04.015Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/InfiniteScroll/HierarchyData.cs",
+      "primaryType": "ArcCreate.Utility.InfiniteScroll.HierarchyData",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/InfiniteScroll/HierarchyData.cs.json",
+      "renames": 1,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:15.311Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/InfiniteScroll/InfiniteScroll.cs",
+      "primaryType": "ArcCreate.Utility.InfiniteScroll.InfiniteScroll",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/InfiniteScroll/InfiniteScroll.cs.json",
+      "renames": 3,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:00.885Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/LRUCache/LRUCache.cs",
+      "primaryType": "ArcCreate.Utility.LRUCache.LRUCache",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/LRUCache/LRUCache.cs.json",
+      "renames": 1,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:59.890Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/LRUCache/LRUCacheItem.cs",
+      "primaryType": "ArcCreate.Utility.LRUCache.LRUCacheItem",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/LRUCache/LRUCacheItem.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:52.607Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/LinkButton.cs",
+      "primaryType": "ArcCreate.Utility.LinkButton",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/LinkButton.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:35:52.551Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/Convert.cs",
+      "primaryType": "ArcCreate.Utility.Lua.Convert",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/Convert.cs.json",
+      "renames": 54,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:34.036Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/HSVA.cs",
+      "primaryType": "ArcCreate.Utility.Lua.HSVA",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/HSVA.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:08.054Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/IScriptSetup.cs",
+      "primaryType": "ArcCreate.Utility.Lua.IScriptSetup",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/IScriptSetup.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:11.178Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/InstructionLimitReachedException.cs",
+      "primaryType": "ArcCreate.Utility.Lua.InstructionLimitReachedException",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/InstructionLimitReachedException.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:11.046Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/LuaArithmetic.cs",
+      "primaryType": "ArcCreate.Utility.Lua.LuaArithmetic",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/LuaArithmetic.cs.json",
+      "renames": 3,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:15.363Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/LuaRunner.cs",
+      "primaryType": "ArcCreate.Utility.Lua.LuaRunner",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/LuaRunner.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:19.441Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/RGBA.cs",
+      "primaryType": "ArcCreate.Utility.Lua.RGBA",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/RGBA.cs.json",
+      "renames": 8,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:33.002Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/ScriptLoader.cs",
+      "primaryType": "ArcCreate.Utility.Lua.ScriptLoader",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/ScriptLoader.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:29.644Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/XY.cs",
+      "primaryType": "ArcCreate.Utility.Lua.XY",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/XY.cs.json",
+      "renames": 4,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:38.680Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Lua/XYZ.cs",
+      "primaryType": "ArcCreate.Utility.Lua.XYZ",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Lua/XYZ.cs.json",
+      "renames": 6,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:41.090Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/MatrixUtility.cs",
+      "primaryType": "ArcCreate.Utility.MatrixUtility",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/MatrixUtility.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:37.336Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Parser/Evaluator.cs",
+      "primaryType": "ArcCreate.Utility.Parser.Evaluator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Parser/Evaluator.cs.json",
+      "renames": 11,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:47.796Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Parser/ParsingError.cs",
+      "primaryType": "ArcCreate.Utility.Parser.ParsingError",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Parser/ParsingError.cs.json",
+      "renames": 1,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:56.816Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Parser/StringParser.cs",
+      "primaryType": "ArcCreate.Utility.Parser.StringParser",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Parser/StringParser.cs.json",
+      "renames": 2,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:48.639Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Parser/TextSpan.cs",
+      "primaryType": "ArcCreate.Utility.Parser.TextSpan",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Parser/TextSpan.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:10.206Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/RangeTree/RangeTree.cs",
+      "primaryType": "ArcCreate.Utility.RangeTree.RangeTree",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/RangeTree/RangeTree.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:12.979Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/RangeTree/RangeTreeEnumerator.cs",
+      "primaryType": "ArcCreate.Utility.RangeTree.RangeTreeEnumerator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/RangeTree/RangeTreeEnumerator.cs.json",
+      "renames": 1,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:01.405Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/RangeTree/RangeTreeNode.cs",
+      "primaryType": "ArcCreate.Utility.RangeTree.RangeTreeNode",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/RangeTree/RangeTreeNode.cs.json",
+      "renames": 4,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:21.653Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/RangeTree/RangeValuePair.cs",
+      "primaryType": "ArcCreate.Utility.RangeTree.RangeValuePair",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/RangeTree/RangeValuePair.cs.json",
+      "renames": 1,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:05.144Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/RapidAction.cs",
+      "primaryType": "ArcCreate.Utility.RapidAction",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/RapidAction.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:36:56.731Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/SeparatorText.cs",
+      "primaryType": "ArcCreate.Utility.SeparatorText",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/SeparatorText.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:05.659Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Shell.cs",
+      "primaryType": "ArcCreate.Utility.Shell",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Shell.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:20.547Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/Theme.cs",
+      "primaryType": "ArcCreate.Utility.Theme",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/Theme.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:16.850Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ThemeColor.cs",
+      "primaryType": "ArcCreate.Utility.ThemeColor",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ThemeColor.cs.json",
+      "renames": 1,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:24.628Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ThemeGroup.cs",
+      "primaryType": "ArcCreate.Utility.ThemeGroup",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ThemeGroup.cs.json",
+      "renames": 0,
+      "comments": 9,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:28.286Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/ThemedComponent.cs",
+      "primaryType": "ArcCreate.Utility.ThemedComponent",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/ThemedComponent.cs.json",
+      "renames": 0,
+      "comments": 6,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:32.978Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/UnorderedList.cs",
+      "primaryType": "ArcCreate.Utility.UnorderedList",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/UnorderedList.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:25.688Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/VersionDisplay.cs",
+      "primaryType": "ArcCreate.Utility.VersionDisplay",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/VersionDisplay.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:36.834Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/WaveformGenerator.cs",
+      "primaryType": "ArcCreate.Utility.WaveformGenerator",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/WaveformGenerator.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:41.227Z"
+    },
+    {
+      "relativePath": "ArcCreate/Utility/YamlExtractor.cs",
+      "primaryType": "ArcCreate.Utility.YamlExtractor",
+      "planPath": "plans/ArcCreate.Utility/ArcCreate/Utility/YamlExtractor.cs.json",
+      "renames": 5,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:43.986Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyAliasAttribute.cs",
+      "primaryType": "EmmySharp.EmmyAliasAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyAliasAttribute.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:43.025Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyChoiceAttribute.cs",
+      "primaryType": "EmmySharp.EmmyChoiceAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyChoiceAttribute.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:59.322Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyDeprecatedAttribute.cs",
+      "primaryType": "EmmySharp.EmmyDeprecatedAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyDeprecatedAttribute.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:48.371Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyDocAttribute.cs",
+      "primaryType": "EmmySharp.EmmyDocAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyDocAttribute.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:07.327Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyGroupAttribute.cs",
+      "primaryType": "EmmySharp.EmmyGroupAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyGroupAttribute.cs.json",
+      "renames": 0,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:04.443Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmyHelpers.cs",
+      "primaryType": "EmmySharp.EmmyHelpers",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmyHelpers.cs.json",
+      "renames": 4,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:37:56.733Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmySharpBuilder.cs",
+      "primaryType": "EmmySharp.EmmySharpBuilder",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmySharpBuilder.cs.json",
+      "renames": 10,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:34.397Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmySharpValue.cs",
+      "primaryType": "EmmySharp.EmmySharpValue",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmySharpValue.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:15.763Z"
+    },
+    {
+      "relativePath": "EmmySharp/EmmySingletonAttribute.cs",
+      "primaryType": "EmmySharp.EmmySingletonAttribute",
+      "planPath": "plans/ArcCreate.Utility/EmmySharp/EmmySingletonAttribute.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:00.950Z"
+    },
+    {
+      "relativePath": "Error.cs",
+      "primaryType": "Error",
+      "planPath": "plans/ArcCreate.Utility/Error.cs.json",
+      "renames": 0,
+      "comments": 1,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:20.638Z"
+    },
+    {
+      "relativePath": "I18n.cs",
+      "primaryType": "I18n",
+      "planPath": "plans/ArcCreate.Utility/I18n.cs.json",
+      "renames": 3,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:11.664Z"
+    },
+    {
+      "relativePath": "I18nText.cs",
+      "primaryType": "I18nText",
+      "planPath": "plans/ArcCreate.Utility/I18nText.cs.json",
+      "renames": 0,
+      "comments": 4,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:13.709Z"
+    },
+    {
+      "relativePath": "Option.cs",
+      "primaryType": "Option",
+      "planPath": "plans/ArcCreate.Utility/Option.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:16.313Z"
+    },
+    {
+      "relativePath": "ParticlePool.cs",
+      "primaryType": "ParticlePool",
+      "planPath": "plans/ArcCreate.Utility/ParticlePool.cs.json",
+      "renames": 0,
+      "comments": 7,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:20.105Z"
+    },
+    {
+      "relativePath": "Pool.cs",
+      "primaryType": "Pool",
+      "planPath": "plans/ArcCreate.Utility/Pool.cs.json",
+      "renames": 5,
+      "comments": 8,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:26.410Z"
+    },
+    {
+      "relativePath": "Pools.cs",
+      "primaryType": "Pools",
+      "planPath": "plans/ArcCreate.Utility/Pools.cs.json",
+      "renames": 0,
+      "comments": 5,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:21.509Z"
+    },
+    {
+      "relativePath": "Result.cs",
+      "primaryType": "Result",
+      "planPath": "plans/ArcCreate.Utility/Result.cs.json",
+      "renames": 2,
+      "comments": 2,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:51.740Z"
+    },
+    {
+      "relativePath": "SplashWorkaround.cs",
+      "primaryType": "SplashWorkaround",
+      "planPath": "plans/ArcCreate.Utility/SplashWorkaround.cs.json",
+      "renames": 0,
+      "comments": 3,
+      "model": "opencode-go/deepseek-v4.1-flash#low",
+      "run": "2026-12-11T20-33-31-078Z-8dd65b80",
+      "verifiedAt": "2026-12-11T20:38:24.026Z"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ISceneController",
+      "name": "ISceneController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for scene-controllable objects that ScenecontrolService ticks with chart timing and cleans when the scene is torn down or reset."
+    },
+    {
+      "target": "property",
+      "type": "ISceneController",
+      "name": "SerializedType",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Type discriminator written to scenecontrol save data so deserialization can reconstruct the concrete controller."
+    },
+    {
+      "target": "method",
+      "type": "ISceneController",
+      "name": null,
+      "method": "UpdateController",
+      "parameterTypes": [
+        "int"
+      ],
+      "summary": "Evaluates the active channel and every enabled module at the given chart timing and applies the resulting transform and visual state."
+    },
+    {
+      "target": "method",
+      "type": "ISceneController",
+      "name": null,
+      "method": "CleanController",
+      "parameterTypes": [],
+      "summary": "Destroys non-persistent controllers, or resets persistent ones back to their default channel values."
+    }
+  ]
+}

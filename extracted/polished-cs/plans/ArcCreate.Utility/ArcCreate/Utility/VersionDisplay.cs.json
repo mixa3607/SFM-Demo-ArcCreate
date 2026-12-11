@@ -1,0 +1,13 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "VersionDisplay",
+      "name": "VersionDisplay",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Populates its required TMP_Text with the localized \u0022Compose.UI.Startup.Version\u0022 string formatted from Application.version at startup."
+    }
+  ]
+}

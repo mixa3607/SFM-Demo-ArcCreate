@@ -1,0 +1,29 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "EditTimingGroupProperitesCommand",
+      "name": "EditTimingGroupProperitesCommand",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Undoable history command that swaps a timing group\u0027s GroupProperties between the snapshot captured at construction and the new value supplied by the Events Editor group table."
+    },
+    {
+      "target": "field",
+      "type": "EditTimingGroupProperitesCommand",
+      "name": "oldProperties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Properties recorded before the edit, restored by Undo."
+    },
+    {
+      "target": "field",
+      "type": "EditTimingGroupProperitesCommand",
+      "name": "newProperties",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Edited properties applied by Execute (and re-applied on redo)."
+    }
+  ]
+}

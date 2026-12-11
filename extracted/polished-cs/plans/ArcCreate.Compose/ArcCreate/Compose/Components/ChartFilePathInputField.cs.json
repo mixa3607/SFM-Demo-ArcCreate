@@ -1,0 +1,68 @@
+{
+  "renames": [
+    {
+      "type": "ChartFilePathInputField",
+      "method": "Awake",
+      "parameterTypes": [],
+      "old": "e",
+      "new": "option",
+      "line": 28
+    },
+    {
+      "type": "ChartFilePathInputField",
+      "method": "ReloadOptions",
+      "parameterTypes": [],
+      "old": "e",
+      "new": "option",
+      "line": 36
+    },
+    {
+      "type": "ChartFilePathInputField",
+      "method": "OnToggleCustom",
+      "parameterTypes": [
+        "bool"
+      ],
+      "old": "val",
+      "new": "isCustom",
+      "line": 46
+    },
+    {
+      "type": "ChartFilePathInputField",
+      "method": "OnPresetSelect",
+      "parameterTypes": [
+        "int"
+      ],
+      "old": "val",
+      "new": "selectedIndex",
+      "line": 56
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChartFilePathInputField",
+      "name": "ChartFilePathInputField",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "UI component that fills a chart file path from a difficulty preset dropdown or a custom text input, switching between the two via a toggle."
+    },
+    {
+      "target": "field",
+      "type": "ChartFilePathInputField",
+      "name": "Options",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Ordered (path prefix, localized label) pairs indexed by dropdown value; localized labels are rebuilt on locale change."
+    },
+    {
+      "target": "method",
+      "type": "ChartFilePathInputField",
+      "name": null,
+      "method": "OnToggleCustom",
+      "parameterTypes": [
+        "bool"
+      ],
+      "summary": "Switches between the custom text input and the preset dropdown, copying the current preset prefix into the field when leaving custom mode."
+    }
+  ]
+}

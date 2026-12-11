@@ -1,0 +1,104 @@
+{
+  "renames": [
+    {
+      "type": "TimingGroupPicker",
+      "method": "OnNumberFieldDeselect",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 166
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "OnNumberFieldEndEdit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "arg0",
+      "new": "inputText",
+      "line": 180
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "OnNumberFieldChange",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 185
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "OnNumberFieldSubmit",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "val",
+      "new": "inputText",
+      "line": 194
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "BuildTable",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "list",
+      "new": "editableGroups",
+      "line": 207
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "BuildTable",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "item",
+      "new": "timingGroup",
+      "line": 209
+    },
+    {
+      "type": "TimingGroupPicker",
+      "method": "BuildTable",
+      "parameterTypes": [
+        "string"
+      ],
+      "old": "list2",
+      "new": "matchingGroups",
+      "line": 220
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "TimingGroupPicker",
+      "name": "TimingGroupPicker",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Floating table popup for picking a timing group by number or name, notifying listeners of selection changes."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPicker",
+      "name": null,
+      "method": "OnNumberFieldDeselect",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Closes the window on deselect unless the pointer is still over the popup."
+    },
+    {
+      "target": "method",
+      "type": "TimingGroupPicker",
+      "name": null,
+      "method": "BuildTable",
+      "parameterTypes": [
+        "string"
+      ],
+      "summary": "Filters editable timing groups by numeric group number or name substring, then syncs the selection."
+    }
+  ]
+}

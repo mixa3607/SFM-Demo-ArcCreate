@@ -1,0 +1,48 @@
+{
+  "renames": [
+    {
+      "type": "ChromaticAberrationController",
+      "method": "SerializeProperties",
+      "parameterTypes": [
+        "ScenecontrolSerialization"
+      ],
+      "old": "list",
+      "new": "serializedProperties",
+      "line": 31
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ChromaticAberrationController",
+      "name": "ChromaticAberrationController",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Serializable scenecontrol controller driving the post-process Chromatic Aberration effect from an Intensity channel and a fast-mode flag."
+    },
+    {
+      "target": "property",
+      "type": "ChromaticAberrationController",
+      "name": "Intensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Channel supplying the effect intensity sampled each update; defaults to a constant from DefaultIntensity."
+    },
+    {
+      "target": "property",
+      "type": "ChromaticAberrationController",
+      "name": "DefaultIntensity",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captured intensity value restored when the controller is reset."
+    },
+    {
+      "target": "property",
+      "type": "ChromaticAberrationController",
+      "name": "DefaultFastMode",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Captured fast-mode value restored when the controller is reset."
+    }
+  ]
+}

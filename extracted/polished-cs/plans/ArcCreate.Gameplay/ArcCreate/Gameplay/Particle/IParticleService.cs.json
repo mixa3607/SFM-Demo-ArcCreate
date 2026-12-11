@@ -1,0 +1,82 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IParticleService",
+      "name": "IParticleService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for spawning judgement/arc/hold particles and applying their skins, implemented by ParticleService and resolved through Services."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "UpdateParticles",
+      "parameterTypes": [],
+      "summary": "Drives the early/late text fade and returns long-note particles whose expiry has passed to their pools."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "PlayTapParticle",
+      "parameterTypes": [
+        "Vector3",
+        "JudgementResult",
+        "bool"
+      ],
+      "summary": "Returns early on a miss, otherwise emits the tap or SFX tap particle at the camera-projected position so it draws in front of gameplay."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "PlayTextParticle",
+      "parameterTypes": [
+        "Vector3",
+        "JudgementResult",
+        "Option\u003Cint\u003E"
+      ],
+      "summary": "Filters by the judgement display settings, emits the matching MAX/PERFECT/GOOD/MISS text particle, and shows the EARLY/LATE indicator or the millisecond offset."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "PlayArcParticle",
+      "parameterTypes": [
+        "int",
+        "LongNote",
+        "Vector3"
+      ],
+      "summary": "Spawns or refreshes an arc particle keyed by color id when the classic arc particle setting is on, and by the note reference otherwise."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "PlayHoldParticle",
+      "parameterTypes": [
+        "LongNote",
+        "Vector3"
+      ],
+      "summary": "Gets or refreshes the hold particle bound to the note and extends its expiry by the persist duration."
+    },
+    {
+      "target": "method",
+      "type": "IParticleService",
+      "name": null,
+      "method": "SetHoldParticleSkin",
+      "parameterTypes": [
+        "Color",
+        "Color",
+        "Gradient",
+        "Gradient",
+        "Color"
+      ],
+      "summary": "Applies the hold/classic-arc particle colors and gradients, then rebuilds both pools and clears their active schedules."
+    }
+  ]
+}

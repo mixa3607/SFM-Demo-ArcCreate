@@ -1,0 +1,81 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcTap",
+      "name": "ArcTap",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Tap note attached to an Arc, judged early/late by offset thresholds of \u00B125, \u00B150 and \u00B1100 ms via IArcTapJudgementReceiver."
+    },
+    {
+      "target": "field",
+      "type": "ArcTap",
+      "name": "judgementRequestSent",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether a judgement request has already been registered with IJudgementService for this note."
+    },
+    {
+      "target": "field",
+      "type": "ArcTap",
+      "name": "isSfx",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Cached check of whether Arc.Sfx names a real sound effect rather than an empty value or \u0022none\u0022."
+    },
+    {
+      "target": "field",
+      "type": "ArcTap",
+      "name": "sfxPlayed",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Whether the arc tap hitsound has already been played for the current playthrough/seek state."
+    },
+    {
+      "target": "field",
+      "type": "ArcTap",
+      "name": "texture",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Arc tap sprite fetched from ISkinService, lazily loaded on the first render or on ReloadSkin."
+    },
+    {
+      "target": "property",
+      "type": "ArcTap",
+      "name": "Width",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Horizontal hit-width multiplier, defaulting to 1 and applied to the mesh scale during rendering and collider generation."
+    },
+    {
+      "target": "property",
+      "type": "ArcTap",
+      "name": "ConnectedTaps",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Taps within \u00B11 ms of this note, linked by ArcTapNoteGroup so the tap can draw connection lines to this arc tap."
+    },
+    {
+      "target": "method",
+      "type": "ArcTap",
+      "name": null,
+      "method": "ResetJudgeTo",
+      "parameterTypes": [
+        "Int32"
+      ],
+      "summary": "Marks the note as already judged and sfx-played when seeking past it, keeping judge state consistent after a jump."
+    },
+    {
+      "target": "method",
+      "type": "ArcTap",
+      "name": null,
+      "method": "RequestJudgement",
+      "parameterTypes": [
+        "GroupProperties"
+      ],
+      "summary": "Registers an ArcTapJudgementRequest that auto-judges the note at its own timing and expires 120 ms later."
+    }
+  ]
+}

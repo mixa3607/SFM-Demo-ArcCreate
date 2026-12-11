@@ -1,0 +1,42 @@
+{
+  "renames": [
+    {
+      "type": "IPopupsService",
+      "method": "ShowHint",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "old": "text",
+      "new": "hintText",
+      "line": 22
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "IPopupsService",
+      "name": "IPopupsService",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Contract for compose popups: color/arc-type/timing-group pickers, text dialogs, notifications, and hint labels."
+    },
+    {
+      "target": "method",
+      "type": "IPopupsService",
+      "name": null,
+      "method": "ShowHint",
+      "parameterTypes": [
+        "Vector2",
+        "Severity",
+        "string",
+        "RectTransform",
+        "Camera"
+      ],
+      "summary": "Displays a hint label near the given screen position while the cursor stays inside the owner rect."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "renames": [
+    {
+      "type": "ExpChannel",
+      "method": ".ctor",
+      "parameterTypes": [
+        "ValueChannel",
+        "ValueChannel"
+      ],
+      "old": "num",
+      "new": "baseValue",
+      "line": 20
+    }
+  ],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ExpChannel",
+      "name": "ExpChannel",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "ValueChannel that evaluates one channel raised to the power of another (pow(num, exp)) at a given timing."
+    },
+    {
+      "target": "field",
+      "type": "ExpChannel",
+      "name": "num",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Base channel (the mantissa) of the exponentiation."
+    },
+    {
+      "target": "field",
+      "type": "ExpChannel",
+      "name": "exp",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Exponent channel applied to the base channel."
+    }
+  ]
+}

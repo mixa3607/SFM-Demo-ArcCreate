@@ -1,0 +1,37 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "KeybindHintAttribute",
+      "name": "KeybindHintAttribute",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Marks an editor action method with display-hint settings that NavigationService applies to the keybinds it registers for that action or its sub-actions."
+    },
+    {
+      "target": "property",
+      "type": "KeybindHintAttribute",
+      "name": "Priority",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Sort weight for hint list ordering; higher values are shown first by NavigationService."
+    },
+    {
+      "target": "property",
+      "type": "KeybindHintAttribute",
+      "name": "Exclude",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "When set, NavigationService omits this action\u0027s keybinds from the on-screen hint list."
+    },
+    {
+      "target": "property",
+      "type": "KeybindHintAttribute",
+      "name": "SubActionId",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Id of the SubAction this hint targets; null or empty targets the action itself."
+    }
+  ]
+}

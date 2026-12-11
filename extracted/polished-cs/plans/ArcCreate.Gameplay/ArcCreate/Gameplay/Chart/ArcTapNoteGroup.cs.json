@@ -1,0 +1,23 @@
+{
+  "renames": [],
+  "comments": [
+    {
+      "target": "type",
+      "type": "ArcTapNoteGroup",
+      "name": "ArcTapNoteGroup",
+      "method": null,
+      "parameterTypes": null,
+      "summary": "Maintains bidirectional links between arc taps and lane taps whose timings differ by at most 1ms, rebuilding taps so connection lines render."
+    },
+    {
+      "target": "method",
+      "type": "ArcTapNoteGroup",
+      "name": null,
+      "method": "SetupConnection",
+      "parameterTypes": [
+        "ArcTap"
+      ],
+      "summary": "Clears any stale links, then pairs the arc tap with lane taps within a \u00B11ms timing window and rebuilds them."
+    }
+  ]
+}

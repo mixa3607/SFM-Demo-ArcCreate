@@ -1,10 +1,194 @@
 unityProjectBootstrap:
-  packages: {}
-  localAssemblies: []
-  externalPlugins: []
-  rebindPlugins: []
-  removePlugins: []
-  unpackPackageResources: []
+  primaryAssembly: null
+  packages:
+    com.unity.ugui: "1.0.0"
+    com.unity.textmeshpro: "3.0.6"
+    com.unity.postprocessing: "3.4.0"
+    com.unity.nuget.newtonsoft-json: "3.2.1"
+    com.cysharp.unitask: "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.9"
+    com.yasirkula.dynamicpanels: "https://github.com/yasirkula/UnityDynamicPanels.git#v1.3.3"
+    com.yasirkula.simplefilebrowser: "https://github.com/yasirkula/UnitySimpleFileBrowser.git#v1.7.8"
+    com.yasirkula.nativefilepicker: "https://github.com/yasirkula/UnityNativeFilePicker.git#v1.4.4"
+    com.tayx.graphy: "https://github.com/Tayx94/graphy.git#v3.0.5"
+  externalPlugins:
+    - source: vendor/unity-plugins/install/ultralitedb/UltraLiteDB.dll
+      dest: Assets/Plugins/UltraLiteDB.dll
+      preserveMeta: true
+    - source: vendor/unity-plugins/install/naudio/NAudio.dll
+      dest: Assets/Plugins/NAudio.dll
+      preserveMeta: true
+    - source: vendor/unity-plugins/install/moonsharp/MoonSharp.Interpreter.dll
+      dest: Assets/Plugins/MoonSharp.Interpreter.dll
+      preserveMeta: true
+    - source: vendor/unity-plugins/install/yamldotnet/YamlDotNet.dll
+      dest: Assets/Plugins/YamlDotNet.dll
+      preserveMeta: true
+    - source: vendor/unity-plugins/install/jace/Jace.dll
+      dest: Assets/Plugins/Jace.dll
+      preserveMeta: true
+    - source: vendor/unity-plugins/install/dotween/DOTween/DOTween.dll
+      dest: Assets/Plugins/DOTween.dll
+      preserveMeta: true
+  localAssemblies:
+    # Open-source non-UPM script assemblies
+    - name: Demigiant.DOTween
+      sourceDir: vendor/unity-plugins/install/local-src/Demigiant.DOTween
+      destDir: Assets/Plugins/ThirdParty/Demigiant.DOTween
+      stubDll: Assets/Plugins/Demigiant.DOTween.dll
+      references:
+        - UnityEngine.UI
+    - name: MaterialIcon
+      sourceDir: vendor/unity-plugins/install/local-src/MaterialIcon
+      destDir: Assets/Plugins/ThirdParty/MaterialIcon
+      stubDll: Assets/Plugins/MaterialIcon.dll
+      references:
+        - UnityEngine.UI
+    - name: UIGradient
+      sourceDir: vendor/unity-plugins/install/local-src/UIGradient
+      destDir: Assets/Plugins/ThirdParty/UIGradient
+      stubDll: Assets/Plugins/UIGradient.dll
+      references:
+        - UnityEngine.UI
+    - name: ColorPicker
+      sourceDir: vendor/unity-plugins/install/local-src/ColorPicker
+      destDir: Assets/Plugins/ThirdParty/ColorPicker
+      stubDll: Assets/Plugins/ColorPicker.dll
+      references:
+        - UnityEngine.UI
+    - name: Kyub.EmojiSearch
+      sourceDir: vendor/unity-plugins/install/local-src/Kyub.EmojiSearch
+      destDir: Assets/Plugins/ThirdParty/Kyub.EmojiSearch
+      stubDll: Assets/Plugins/Kyub.EmojiSearch.dll
+      references:
+        - UnityEngine.UI
+        - Unity.TextMeshPro
+    - name: ShellFileDialogs
+      sourceDir: vendor/unity-plugins/install/local-src/ShellFileDialogs
+      destDir: Assets/Plugins/ThirdParty/ShellFileDialogs
+      stubDll: Assets/Plugins/ShellFileDialogs.dll
+      references: []
+    - name: SFB.Runtime
+      sourceDir: vendor/unity-plugins/install/local-src/SFB.Runtime
+      destDir: Assets/Plugins/ThirdParty/SFB.Runtime
+      stubDll: Assets/Plugins/SFB.Runtime.dll
+      references:
+        - ShellFileDialogs
+    # Reconstructed first-party ArcCreate assemblies
+    - name: ArcCreate.Data
+      destDir: Assets/Scripts/ArcCreate.Data
+      stubDll: Assets/Plugins/ArcCreate.Data.dll
+      references: []
+    - name: ArcCreate.Remote.Common
+      destDir: Assets/Scripts/ArcCreate.Remote.Common
+      stubDll: Assets/Plugins/ArcCreate.Remote.Common.dll
+      references:
+        - UniTask
+    - name: ArcCreate.Settings
+      destDir: Assets/Scripts/ArcCreate.Settings
+      stubDll: Assets/Plugins/ArcCreate.Settings.dll
+      references: []
+    - name: ArcCreate.Utility
+      destDir: Assets/Scripts/ArcCreate.Utility
+      stubDll: Assets/Plugins/ArcCreate.Utility.dll
+      references:
+        - UniTask
+        - Unity.TextMeshPro
+        - UnityEngine.UI
+        - ArcCreate.Settings
+        - ArcCreate.Data
+        - SFB.Runtime
+        - Demigiant.DOTween
+    - name: ArcCreate.ChartFormat
+      destDir: Assets/Scripts/ArcCreate.ChartFormat
+      stubDll: Assets/Plugins/ArcCreate.ChartFormat.dll
+      references:
+        - ArcCreate.Utility
+    - name: SceneTransition
+      destDir: Assets/Scripts/SceneTransition
+      stubDll: Assets/Plugins/SceneTransition.dll
+      references:
+        - UniTask
+        - Unity.TextMeshPro
+        - UnityEngine.UI
+        - ArcCreate.Utility
+        - ArcCreate.Settings
+        - Demigiant.DOTween
+    - name: ArcCreate.Gameplay
+      destDir: Assets/Scripts/ArcCreate.Gameplay
+      stubDll: Assets/Plugins/ArcCreate.Gameplay.dll
+      references:
+        - ArcCreate.Data
+        - ArcCreate.Settings
+        - ArcCreate.ChartFormat
+        - ArcCreate.Utility
+        - SceneTransition
+        - UniTask
+        - UnityEngine.UI
+        - Unity.TextMeshPro
+        - Unity.Postprocessing.Runtime
+    - name: ArcCreate.Storage
+      destDir: Assets/Scripts/ArcCreate.Storage
+      stubDll: Assets/Plugins/ArcCreate.Storage.dll
+      references:
+        - UniTask
+        - UnityEngine.UI
+        - Unity.TextMeshPro
+        - ArcCreate.Data
+        - ArcCreate.Settings
+        - ArcCreate.Utility
+        - ArcCreate.ChartFormat
+        - SceneTransition
+        - ArcCreate.Gameplay
+    - name: ArcCreate.Compose
+      destDir: Assets/Scripts/ArcCreate.Compose
+      stubDll: Assets/Plugins/ArcCreate.Compose.dll
+      references:
+        - UniTask
+        - UnityEngine.UI
+        - Unity.TextMeshPro
+        - ArcCreate.Data
+        - ArcCreate.Settings
+        - ArcCreate.Utility
+        - ArcCreate.ChartFormat
+        - ArcCreate.Remote.Common
+        - SceneTransition
+        - ArcCreate.Gameplay
+        - ArcCreate.Storage
+        - DynamicPanels.Runtime
+        - SimpleFileBrowser.Runtime
+        - UIGradient
+        - ColorPicker
+        - MaterialIcon
+        - Demigiant.DOTween
+  rebindPlugins:
+    - dll: Assets/Plugins/UnityEngine.UI.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/Unity.TextMeshPro.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/Unity.Postprocessing.Runtime.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/Newtonsoft.Json.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/UniTask.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/DynamicPanels.Runtime.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/SimpleFileBrowser.Runtime.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/NativeFilePicker.Runtime.dll
+      allowUnresolved: true
+    - dll: Assets/Plugins/Tayx.Graphy.dll
+      allowUnresolved: true
+  removePlugins:
+    - Assets/Plugins/__Generated.dll
+    - Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll
+  unpackPackageResources:
+    - packagePrefix: com.unity.textmeshpro
+      unitypackageGlob: Package Resources/TMP Essential Resources.unitypackage
+      includePrefix: Assets/TextMesh Pro/Shaders
+  remapShaders: true
+  dummyShaderDirs:
+    - Assets/Shader
   dedupDummyShaders: false
   fixSerializeRefV1: false
   urpMaterialVersion: null

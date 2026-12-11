@@ -7,7 +7,7 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 - [x] `original/files/` verified with `original/manifest.json` (`./original/check.sh`)
 - [x] `game.yaml` configured (`game.name`, `game.version`, `game.exeName`, `game.dataDir`, `game.unityVersion`)
-- [ ] Local providers and secrets configured in gitignored `game.local.yaml`
+- [x] Local providers and secrets configured in gitignored `game.local.yaml`
 
 ## Stage 1 — Static Extraction (Soft-Lock)
 
@@ -29,8 +29,8 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Hard-Lock #2 — Unity Handoff
 
-- [ ] Static pipeline frozen at baseline Git tag
-- [ ] Standalone Unity Editor repository bootstrapped and pinned at `unity-project/sources`
+- [x] Static pipeline frozen at baseline Git tag (`unity-baseline-v1.2.68`)
+- [x] Standalone Unity Editor repository bootstrapped (`0` compile errors on `2022.3.62f3`, orphan branch `unity-project` at `unityProject.localDir`)
 
 > [!IMPORTANT]
 > Once Unity Handoff is completed, Stages 0–2 are hard-locked for the Unity project. Do not regenerate `extracted/` expecting changes to flow into `unity-project/sources`; ongoing Unity fixes belong directly in the standalone Unity repository.

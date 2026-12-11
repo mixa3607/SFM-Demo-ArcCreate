@@ -29,7 +29,7 @@ For each stage we record:
 | **Stage 1a — Binary & Code Extraction** | `done` | `2026-12-11T20:34:59+05:00` | `2026-12-11T20:56:13+05:00` | `21m 14s` (dominated by `ida-db` `18m 29s`) | 3 orchestrator turns, 4 script fixes (`Assembly-CSharp` -> `UnityEngine.CoreModule`), $0 external API | 2 decisions (`UnityEngine.CoreModule` smoke checks; keep `Sfm.Tools` unchanged) + 1 interactive `game.local.yaml` questionnaire (`2m 17s`) | `il2cpp.sqlite` (11,651 types), `GameAssembly.dll.i64` (903 MiB), `cpp2il` (26,607/26,607 methods), `decompiled-cs` (655 first-party `.cs`) |
 | **Stage 1b — Independent Extracts** | `done` (overlapped with 1a) | `2026-12-11T20:35:09+05:00` | `2026-12-11T20:43:52+05:00` | `42s` compute (`BepInEx` 8s + `unity-assets` 8s + `bepinex-libs` 26s; 1m45s lost to F04 before NTFS fix) | Included in Stage 1a | 1 critical alarm (F04: `profiles.localDir` on NTFS mandatory) | `unity-assets.sqlite` (902 assets, 122 shaders), `bepinex-libs` (112 interop + 32 core DLLs) |
 | **Stage 2 — Source Loop** | `done` | `2026-12-11T21:08:27+05:00` | `2026-12-12T02:13:00+05:00` | `~5h 04m` (incl. F07/F10/F13/F14/F15 diagnosis & 25m wasted on F14) | 24 reconstruct batches (`540/540` classes: `538` auto + `2` surgical, `313.7M` tok) + 9 polish batches (`654/654` files, `27.0M` clean + `41.2M` wasted pre-F15) | 6 decisions/interventions (`ida-db` gitignore, open-source exclusion, `config/runs/`, `concurrency=16` + RAM bench, step-cap rule, F15 `Sfm.Tools` approval) | All `9/9` assemblies (`654` `.cs`), `0` IL diffs, `0` C# `9.0` syntax/semantic errors |
-| **Hard-Lock #2 — Unity Handoff** | `pending` | — | — | — | — | — | Freeze tag, `unity-project/sources` |
+| **Hard-Lock #2 — Unity Handoff** | `done (Unity initial commit awaiting >50 MB approval)` | `2026-12-12T02:14:00+05:00` | `2026-12-12T02:32:00+05:00` | `~18m` (incl. acquiring 13 third-party plugins, patching bootstrap for `primaryAssembly: null`, 2 compile fix iterations) | 2 orchestrator turns, 3 bootstrap/compile runs (`2m 51s` + `5s` + `37s`), $0 external API | 1 decision (orphan branch + Git LFS on NTFS + pull open-source plugins) | Tag `unity-baseline-v1.2.68`, `0` C# compile errors (`16` local + `9` UPM + `6` DLLs), `0` missing scripts in all 5 Windows scenes |
 | **Stage 3a — Unity Project Recovery** | `pending` | — | — | — | — | — | Shaders, assets, scenes, Windows x64 build |
 | **Stage 3b — Runtime Mods & Profiles** | `pending` | — | — | — | — | — | Live BepInEx mod + layered profile |
 
@@ -135,6 +135,27 @@ Observations are recorded separately from hypotheses and recommendations.
 - **Impact**: Hard-blocks both `class-polish` and `extracted/lowered-cs/extract.sh` on any Unity game using `System.Uri` or `System.Net.IPAddress` across assemblies or via `UnityWebRequest`. Requires normalizing `Version=0.0.0.0, PublicKeyToken=null` BCL refs (or a custom `AssemblyIdentityComparer`) in `Sfm.Tools`.
 - **Resolution in this run**: Added `CandidateCompiler.NormalizeBclAssemblyReferences(ModuleDefinition)` and wired it in both `Polish/ProjectLoader.cs` and `Lower/CSharpLowerService.cs` (plus skipped `DummyDll/System.dll` in `CSharpLowerService.cs`), and restored real `public static implicit operator` on `Option.cs`, `Result.cs`, and `TextSpan.cs` (`audit-verified/surgical-fix`).
 
+### F16 — `unity-project-bootstrap` hardcoded non-null `primaryAssembly` and overwrote upstream `.asmdef` files (Hard-Lock #2)
+- **Observation**: Pure-`.asmdef` games have no `Assembly-CSharp` primary assembly, and non-UPM open-source script plugins staged via `localAssemblies` need custom `sourceDir` paths and preserved upstream `.asmdef` `versionDefines` (e.g. `Kyub.EmojiSearch.asmdef` defines `TMP_1_4_0_OR_NEWER`..`TMP_3_0_4_OR_NEWER`).
+- **Evidence**: `bootstrapSectionSchema` rejected `primaryAssembly: null`, `installLocalAssembly` only read from `loweredRoot/<name>`, and overwriting `Kyub.EmojiSearch.asmdef` with `versionDefines: []` caused 6 compile errors (`CS0115`/`CS0122`) against `com.unity.textmeshpro@3.0.6`.
+- **Resolution in this run**: Updated `tools/deno/unity-project-bootstrap/{config.ts,prepare_phase.ts}` to allow `primaryAssembly: null`, support optional `sourceDir` per local assembly, and preserve `${spec.name}.asmdef` when provided in `sourceDir`.
+
+### F17 — `vendor/unity-plugins/fetch.ts` supports only raw single-file downloads (Hard-Lock #2)
+- **Observation**: Real Unity games rely on NuGet `.nupkg` archives (`UltraLiteDB`, `NAudio`, `MoonSharp`, `YamlDotNet`, `Jace`), Asset Store `.zip` bundles (`DOTween`), and non-UPM GitHub script repos (`MaterialIcon`, `UIGradient`, `ColorPicker`, `Kyub.EmojiSearch`, `ShellFileDialogs`, `StandaloneFileBrowser`), whereas `vendor/unity-plugins/fetch.ts` downloads only single files directly.
+- **Resolution in this run**: Staged the 6 binary DLLs and 7 open-source script trees under gitignored `vendor/unity-plugins/install/` directly; full archive/git support in `fetch.ts` is deferred to the later toolkit backport pass.
+
+### F18 — `unity-project-bootstrap/test/bootstrap_test.ts` asserts empty template values on live `config/unity-project-bootstrap.yaml` (Hard-Lock #2)
+- **Observation**: `bootstrap_test.ts:168-179` parses the repository's live `config/unity-project-bootstrap.yaml` and asserts `unpackPackageResources == []`, causing `deno task test` to fail as soon as the operator configures a real game.
+- **Resolution in this run**: Split the assertion so template defaults are verified against `appsettings.yaml` while `config/unity-project-bootstrap.yaml` is verified to parse validly (`10/10` tests pass).
+
+### F19 — Open-source plugin version drift and game-specific edits surface at first Unity compile (Hard-Lock #2)
+- **Observation**: Even after `0` errors across all 9 reconstructed ArcCreate assemblies, first Unity compile uncovered 3 minor third-party deltas:
+  1. `com.yasirkula.dynamicpanels` switched from `BinaryFormatter` (`SerializeCanvasToArray`) to JSON in `v1.3.4+` → pinned to `v1.3.3` (matching `extracted/decompiled-cs/output/cpp2il/DynamicPanels.Runtime/`).
+  2. `ColorPicker` had a 5-line custom helper `SetColorWithoutNotify(Color)` added by ArcCreate → restored from decompiled `ColorPicker.cs`.
+  3. Unstripped `YamlDotNet 12.3.1` introduced `YamlDotNet.Serialization.Settings`, causing `CS0104` ambiguity in `ArcCreate.Utility/I18n.cs(60,26)` → qualified `ArcCreate.Settings`.
+  4. `Assembly-CSharp-firstpass/Crystal/SafeArea.cs` remained an empty AssetRipper stub → restored real `Crystal.SafeArea` logic.
+  5. `audit` flagged 38 missing scripts across `Select` (33), `Remote` (4), and `Result` (1) — confirmed via `asset-ripper.log` and `DummyDll/` to be mobile-only assemblies (`ArcCreate.Selection`, `ArcCreate.Remote`) absent from the Windows desktop build; all 5 Windows Compose scenes (`Boot`, `Greeting`, `Storage`, `Compose`, `Gameplay`) have `0` missing scripts.
+
 ## Stage Notes
 
 ### Stage 0 — Baseline & Vendor Setup
@@ -206,6 +227,18 @@ Observations are recorded separately from hypotheses and recommendations.
   - **`class-polish`**: **`654/654` files passed (`100%`)** after F15 fix; `1,162/1,633` renames, `2,607` XML comments; **`26.98M` tokens** (`~41k`/file, `42m 24s` total; plus `41.15M` wasted prior to catching F14/F15).
   - **`polished-cs/extract.sh` & `lowered-cs/extract.sh`**: `9/9` assemblies materialized with **`0` compile errors, `0` IL diffs, and `0` C# `9.0` syntax/semantic errors**.
 
+### Hard-Lock #2 — Unity Handoff
+- Freeze tag: `unity-baseline-v1.2.68` on `76d8e1b`.
+- Standalone Unity repo initialized on NTFS at `/mnt/d/SFM/mixa3607--SFM-Demo-ArcCreate/unity-project` (orphan branch `unity-project`, Git LFS enabled locally; `~89 MiB` tracked-candidate size across `Assets/`, `Packages/`, `ProjectSettings/`, `Tools/`).
+- `unity-project-bootstrap` run:
+  - Phase 1 (`prepare`): synced `ExportedProject` + `template/`, installed `16` `localAssemblies` (`7` OSS + `9` ArcCreate), replaced `6` external binary DLLs, removed `2` zero-ref stub DLLs, rebound all `16` local stub DLLs with **`0` unresolved script GUIDs**.
+  - Phase 2 (`resolve-packages`): resolved `42` packages in `Library/PackageCache` (`9` configured UPM/Git packages).
+  - Phase 3 (`rebind`): unpacked `17` TMP shaders, rebound `9` UPM stub DLLs (**`3,390` scripts remapped, `0` unresolved**; **`57` shaders remapped**).
+  - Phase 4 (`verify-compile`): after fixing `ShellFileDialogs/Properties`, `Kyub.EmojiSearch.asmdef` `versionDefines`, `I18n.cs` `CS0104`, `UnityDynamicPanels` `v1.3.3`, and `ColorPicker.SetColorWithoutNotify`, Unity `2022.3.62f3` compiled cleanly with **`unityExitCode=0, errors=0`** (`37s`).
+- Post-bootstrap diagnostics:
+  - `./Tools/unity.sh audit`: `99` materials (`0` broken shaders), `0` missing scripts in all 5 Windows scenes (`Boot`, `Greeting`, `Storage`, `Compose`, `Gameplay`), `38` expected missing scripts in mobile-only scenes (`Select`, `Result`, `Remote`), plus `TMP_FontAsset.m_AtlasTextures` `MissingReferenceException` logged for Stage 3a.
+  - `./Tools/unity.sh verify-shaders`: `86` shaders compiled (`0` errors); `73` AssetRipper `DummyShader` stubs remain in `Assets/Shader/` (`30` package/built-in/OSS + `43` custom shaders) for Stage 3a recovery.
+
 ## Skill Development Tracker
 
 | Skill | Target Stage | Status | Notes |
@@ -213,8 +246,7 @@ Observations are recorded separately from hypotheses and recommendations.
 | `sfm-pipeline` | Entry point / orchestrator | `drafted` | `.agents/skills/sfm-pipeline/SKILL.md` |
 | `sfm-stage0-onboarding` | Stage 0 | `refined` | `.agents/skills/sfm-stage0-onboarding/SKILL.md` (added interactive `game.local.yaml` questionnaire + NTFS requirement) |
 | `sfm-stage1-extraction` | Stage 1a + 1b | `refined` | `.agents/skills/sfm-stage1-extraction/SKILL.md` (4-wave schedule, IDA exclusivity, NTFS guard, LFS vs gitignore+`.bak`, `.asmdef` triage) |
-| `sfm-stage2-source-loop` | Stage 2 | `drafted` | `.agents/skills/sfm-stage2-source-loop/SKILL.md` (open-source exclusion vs full run, `300k`/class budget warning, `config/runs/`, `measure.py` + `dotnet build` errors-first loop) |
-| `sfm-stage2-source-loop` | Stage 2 | `planned` | `class-reconstruct`, `icfAliases`, `class-polish`, `lowered-cs` |
-| `sfm-unity-handoff` | Hard-Lock #2 | `planned` | Freeze tag, `unity-project-bootstrap`, submodule pin, first Unity compile |
-| `sfm-stage3-unity-recovery` | Stage 3a | `planned` | Shaders (`3dmigoto`), assets/scenes, parity audit, `StandaloneWindows64` build |
+| `sfm-stage2-source-loop` | Stage 2 | `refined` | `.agents/skills/sfm-stage2-source-loop/SKILL.md` (open-source exclusion vs full run, `300k`/class budget, `config/runs/`, `measure.py`, RAM sizing, size-tiered step caps, `notes.jsonl` audit) |
+| `sfm-unity-handoff` | Hard-Lock #2 | `drafted` | `.agents/skills/sfm-unity-handoff/SKILL.md` (submodule vs orphan branch, LFS toggle, `primaryAssembly: null`, OSS plugin staging, compile + audit baseline) |
+| `sfm-stage3-unity-recovery` | Stage 3a | `planned` | Shaders (`3dmigoto`), `TMP_FontAsset`, assets/scenes, parity audit, `StandaloneWindows64` build |
 | `sfm-stage3-mods` | Stage 3b | `planned` | BepInEx mods (`mods/`) and layered `profiles/` |

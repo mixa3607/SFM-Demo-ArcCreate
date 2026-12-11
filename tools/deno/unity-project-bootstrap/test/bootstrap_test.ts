@@ -169,14 +169,17 @@ Deno.test("bootstrapSectionSchema parses template defaults and explicit bootstra
     await Deno.readTextFile(join(repoRoot, "config", "unity-project-bootstrap.yaml")),
   ) as { unityProjectBootstrap: Record<string, unknown> };
 
-  const parsedTemplate = bootstrapSectionSchema.parse({
+  const parsedDefaults = bootstrapSectionSchema.parse(baseYaml.unityProjectBootstrap);
+  assertEquals(parsedDefaults.dedupDummyShaders, false);
+  assertEquals(parsedDefaults.fixSerializeRefV1, false);
+  assertEquals(parsedDefaults.urpMaterialVersion, null);
+  assertEquals(parsedDefaults.unpackPackageResources, []);
+
+  const parsedRepoConfig = bootstrapSectionSchema.parse({
     ...baseYaml.unityProjectBootstrap,
     ...templateYaml.unityProjectBootstrap,
   });
-  assertEquals(parsedTemplate.dedupDummyShaders, false);
-  assertEquals(parsedTemplate.fixSerializeRefV1, false);
-  assertEquals(parsedTemplate.urpMaterialVersion, null);
-  assertEquals(parsedTemplate.unpackPackageResources, []);
+  assertEquals(typeof parsedRepoConfig.remapShaders, "boolean");
 
   const configured = bootstrapSectionSchema.parse({
     ...baseYaml.unityProjectBootstrap,

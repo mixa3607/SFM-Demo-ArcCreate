@@ -1,0 +1,36 @@
+using EmmySharp;
+using MoonSharp.Interpreter;
+
+namespace ArcCreate.Gameplay.Scenecontrol;
+
+[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-11T17-51-59-025Z-f720e296", Notes = 0)]
+[MoonSharpUserData]
+[EmmySingleton]
+[EmmyAlias("TriggerChannel")]
+[EmmyDoc("Class for creating different trigger channels")]
+public class TriggerChannelBuilder
+{
+	[EmmyDoc("Creates an accumulating trigger channel. Ongoing trigger event will be halted upon a new one arrives.")]
+	public static AccumulatingTriggerChannel Accumulate(params Trigger[] triggers)
+	{
+		return new AccumulatingTriggerChannel(triggers);
+	}
+
+	[EmmyDoc("Creates a looping trigger channel. Channel's value will be reset once a trigger event arrives.")]
+	public static LoopingTriggerChannel Loop(params Trigger[] triggers)
+	{
+		return new LoopingTriggerChannel(triggers);
+	}
+
+	[EmmyDoc("Creates a stacking trigger channel. Similar to accumulating channels, but new trigger event will not halt ongoing ones")]
+	public static StackingTriggerChannel Stack(params Trigger[] triggers)
+	{
+		return new StackingTriggerChannel(triggers);
+	}
+
+	[EmmyDoc("Creates a trigger channel that instantly set it's value to the trigger event's value, ignoring duration.")]
+	public static SettingTriggerChannel SetTo(params Trigger[] triggers)
+	{
+		return new SettingTriggerChannel(triggers);
+	}
+}

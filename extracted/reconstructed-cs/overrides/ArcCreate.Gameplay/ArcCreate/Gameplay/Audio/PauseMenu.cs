@@ -1,0 +1,241 @@
+using System;
+using ArcCreate.Gameplay.Audio.Practice;
+using ArcCreate.SceneTransition;
+using ArcCreate.Utility.Extension;
+using Cysharp.Threading.Tasks;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace ArcCreate.Gameplay.Audio;
+
+[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-11T18-07-53-137Z-f93affff", Notes = 0)]
+public class PauseMenu : MonoBehaviour
+{
+	[SerializeField]
+	private StringSO retryCount;
+
+	[SerializeField]
+	private GameplayData gameplayData;
+
+	[SerializeField]
+	private PauseButton pauseButton;
+
+	[SerializeField]
+	private RectTransform pauseButtonRect;
+
+	[SerializeField]
+	private Camera uiCamera;
+
+	[SerializeField]
+	private GameObject pauseScreen;
+
+	[SerializeField]
+	private Button[] playButtons;
+
+	[SerializeField]
+	private Button[] retryButtons;
+
+	[SerializeField]
+	private Button[] returnButtons;
+
+	[SerializeField]
+	private PracticeMenu practiceMenu;
+
+	[SerializeField]
+	private PracticeTimingControl practiceTimingControl;
+
+	[SerializeField]
+	private GameObject pauseControl;
+
+	[SerializeField]
+	private GameObject normalLayout;
+
+	[SerializeField]
+	private GameObject reversedLayout;
+
+	[SerializeField]
+	private GameObject promptAudioConfigChange;
+
+	private TransitionSequence retryTransition;
+
+	private void Awake()
+	{
+		pauseButton.OnActivation.AddListener(OnPauseButton);
+		foreach (Button button in playButtons)
+		{
+			button.onClick.AddListener(OnPlayButton);
+		}
+
+		foreach (Button button in retryButtons)
+		{
+			button.onClick.AddListener(OnRetryButton);
+		}
+
+		foreach (Button button in returnButtons)
+		{
+			button.onClick.AddListener(OnReturnButton);
+		}
+
+		Application.focusChanged += OnFocusChange;
+		gameplayData.EnablePracticeMode.OnValueChange += SetPracticeMode;
+
+		bool enablePracticeMode = gameplayData.EnablePracticeMode.Value;
+		practiceMenu.gameObject.SetActive(enablePracticeMode);
+		practiceTimingControl.gameObject.SetActive(enablePracticeMode);
+		pauseControl.SetActive(!enablePracticeMode);
+
+		Settings.SwitchResumeAndRetryPosition.OnValueChanged.AddListener(OnSwitchLayoutSettings);
+		bool reversed = Settings.SwitchResumeAndRetryPosition.Value;
+		normalLayout.SetActive(!reversed);
+		reversedLayout.SetActive(reversed);
+
+		retryTransition = new TransitionSequence()
+			.OnShow()
+			.AddTransition(new SoundTransition(TransitionScene.Sound.Retry))
+			.OnBoth()
+			.AddTransition(new TriangleTileTransition())
+			.AddTransition(new PlayRetryCountTransition())
+			.AddTransition(new DecorationTransition());
+
+		RuntimePlatform platform = Application.platform;
+		if (platform == RuntimePlatform.IPhonePlayer || platform == RuntimePlatform.Android)
+		{
+			AudioSettings.OnAudioConfigurationChanged += OnAudioConfig;
+		}
+	}
+
+	private void OnSwitchLayoutSettings(bool reversed)
+	{
+		normalLayout.SetActive(!reversed);
+		reversedLayout.SetActive(reversed);
+	}
+
+	private void OnDestroy()
+	{
+		pauseButton.OnActivation.RemoveListener(OnPauseButton);
+		foreach (Button button in playButtons)
+		{
+			button.onClick.RemoveListener(OnPlayButton);
+		}
+
+		foreach (Button button in retryButtons)
+		{
+			button.onClick.RemoveListener(OnRetryButton);
+		}
+
+		foreach (Button button in returnButtons)
+		{
+			button.onClick.RemoveListener(OnReturnButton);
+		}
+
+		Application.focusChanged -= OnFocusChange;
+		gameplayData.EnablePracticeMode.OnValueChange -= SetPracticeMode;
+
+		RuntimePlatform platform = Application.platform;
+		if (platform == RuntimePlatform.IPhonePlayer || platform == RuntimePlatform.Android)
+		{
+			AudioSettings.OnAudioConfigurationChanged -= OnAudioConfig;
+		}
+	}
+
+	private void OnAudioConfig(bool deviceWasChanged)
+	{
+		if (deviceWasChanged)
+		{
+			Services.Audio.Pause();
+			promptAudioConfigChange.SetActive(true);
+		}
+	}
+
+	private void OnFocusChange(bool focused)
+	{
+		OnPauseButton();
+	}
+
+	private void OnPauseButton()
+	{
+		if (!Values.EnablePauseMenu)
+		{
+			return;
+		}
+
+		if (!Services.Audio.IsPlayingAndNotStationary)
+		{
+			int audioTiming = Services.Audio.AudioTiming;
+			int audioLength = Services.Audio.AudioLength;
+			if (audioTiming < audioLength - 1000)
+			{
+				return;
+			}
+		}
+
+		int touchCount = Input.touchCount;
+		for (int i = 0; i < touchCount; i++)
+		{
+			Touch touch = Input.GetTouch(i);
+			if (!RectTransformUtility.RectangleContainsScreenPoint(pauseButtonRect, touch.position, uiCamera))
+			{
+				return;
+			}
+		}
+
+		pauseScreen.SetActive(true);
+		Services.Audio.Pause();
+	}
+
+	private void OnPlayButton()
+	{
+		pauseScreen.SetActive(false);
+		Services.Audio.ResumeWithDelay(Values.DelayBeforeAudioResume, resetJudge: false);
+		Services.Judgement.RefreshInputHandler();
+		DisablePauseButton().Forget();
+	}
+
+	private void OnRetryButton()
+	{
+		Values.RetryCount++;
+		retryCount.Value = TextFormat.FormatRetryCount(Values.RetryCount + 1);
+		pauseScreen.SetActive(false);
+		Services.Judgement.RefreshInputHandler();
+		StartRetry().Forget();
+	}
+
+	private async UniTask StartRetry()
+	{
+		await retryTransition.Show();
+		Services.Audio.AudioTiming = -2000;
+		await retryTransition.Hide();
+		if (!pauseScreen.activeInHierarchy)
+		{
+			Services.Audio.PlayWithDelay(0, Values.DelayBeforeAudioStart);
+		}
+
+		await DisablePauseButton();
+	}
+
+	private async UniTask DisablePauseButton()
+	{
+		pauseButton.Interactable = false;
+		await UniTask.Delay(1000);
+		pauseButton.Interactable = true;
+	}
+
+	private void OnReturnButton()
+	{
+		TransitionSequence transition = new TransitionSequence()
+			.OnShow()
+			.AddTransition(new TriangleTileTransition())
+			.OnBoth()
+			.AddTransition(new DecorationTransition());
+
+		SceneTransitionManager.Instance.SetTransition(transition);
+		SceneTransitionManager.Instance.SwitchScene("Select", null, null).Forget();
+	}
+
+	private void SetPracticeMode(bool enable)
+	{
+		practiceMenu.gameObject.SetActive(enable);
+		practiceTimingControl.gameObject.SetActive(enable);
+		pauseControl.SetActive(!enable);
+	}
+}

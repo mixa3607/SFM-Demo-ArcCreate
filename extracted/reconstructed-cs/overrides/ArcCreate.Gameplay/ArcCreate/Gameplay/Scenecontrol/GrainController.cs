@@ -1,0 +1,104 @@
+using System.Collections.Generic;
+using MoonSharp.Interpreter;
+using UnityEngine.Rendering.PostProcessing;
+
+namespace ArcCreate.Gameplay.Scenecontrol;
+
+[Sfm.Reconstruction(Model = "opencode-go/deepseek-v4.1-flash#high", Run = "2026-12-11T17-51-59-025Z-f720e296", Notes = 0)]
+[MoonSharpUserData]
+public class GrainController : PostProcessingController<Grain>
+{
+	public ValueChannel Intensity { get; set; }
+
+	public ValueChannel Size { get; set; }
+
+	public ValueChannel LumContrib { get; set; }
+
+	public bool DefaultColored { get; set; }
+
+	public float DefaultIntensity { get; set; }
+
+	public float DefaultSize { get; set; }
+
+	public float DefaultLumContrib { get; set; }
+
+	public override void EnableEffect(string[] effects)
+	{
+		TargetEffect.enabled.Override(true);
+		for (int i = 0; i < effects.Length; i++)
+		{
+			switch (effects[i].ToLower())
+			{
+			case "intensity":
+				TargetEffect.intensity.overrideState = true;
+				break;
+			case "size":
+				TargetEffect.size.overrideState = true;
+				break;
+			case "lumcontrib":
+				TargetEffect.lumContrib.overrideState = true;
+				break;
+			}
+		}
+	}
+
+	public void SetColored(bool colored)
+	{
+		TargetEffect.colored.Override(colored);
+	}
+
+	public override void UpdateController(int timing)
+	{
+		TargetEffect.intensity.value = Intensity.ValueAt(timing);
+		TargetEffect.size.value = Size.ValueAt(timing);
+		TargetEffect.lumContrib.value = LumContrib.ValueAt(timing);
+	}
+
+	public override List<object> SerializeProperties(ScenecontrolSerialization serialization)
+	{
+		List<object> list = new List<object>();
+		list.Add(TargetEffect.enabled.value);
+		list.Add(TargetEffect.intensity.overrideState);
+		list.Add(TargetEffect.size.overrideState);
+		list.Add(TargetEffect.lumContrib.overrideState);
+		list.Add(serialization.AddUnitAndGetId(Intensity));
+		list.Add(serialization.AddUnitAndGetId(Size));
+		list.Add(serialization.AddUnitAndGetId(LumContrib));
+		return list;
+	}
+
+	public override void DeserializeProperties(List<object> properties, EnabledFeatures features, ScenecontrolDeserialization deserialization)
+	{
+		TargetEffect.enabled.Override((bool)properties[0] && !Settings.DisableAdvancedGraphics.Value);
+		TargetEffect.intensity.overrideState = (bool)properties[1];
+		TargetEffect.size.overrideState = (bool)properties[2];
+		TargetEffect.lumContrib.overrideState = (bool)properties[3];
+		Intensity = deserialization.GetUnitFromId<ValueChannel>(properties[4]);
+		Size = deserialization.GetUnitFromId<ValueChannel>(properties[5]);
+		LumContrib = deserialization.GetUnitFromId<ValueChannel>(properties[6]);
+	}
+
+	protected override void SetupDefault()
+	{
+		DefaultColored = TargetEffect.colored.value;
+		DefaultIntensity = TargetEffect.intensity.value;
+		DefaultSize = TargetEffect.size.value;
+		DefaultLumContrib = TargetEffect.lumContrib.value;
+	}
+
+	protected override void Reset()
+	{
+		Intensity = new ConstantChannel(DefaultIntensity);
+		Size = new ConstantChannel(DefaultSize);
+		LumContrib = new ConstantChannel(DefaultLumContrib);
+		TargetEffect.colored.overrideState = false;
+		TargetEffect.intensity.overrideState = false;
+		TargetEffect.size.overrideState = false;
+		TargetEffect.lumContrib.overrideState = false;
+		TargetEffect.colored.value = DefaultColored;
+	}
+
+	public GrainController()
+	{
+	}
+}

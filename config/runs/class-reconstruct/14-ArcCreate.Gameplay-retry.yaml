@@ -1,0 +1,7 @@
+classReconstruct:
+  assembly: ArcCreate.Gameplay
+  concurrency: 2
+  steps: 60
+  types:
+    - ArcCreate.Gameplay.Chart.ShortNoteGroup<Note>
+    - ArcCreate.Gameplay.Scenecontrol.ImageController

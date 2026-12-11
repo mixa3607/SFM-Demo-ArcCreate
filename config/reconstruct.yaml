@@ -18,3 +18,7 @@ reconstruct:
       aliases:
         - AsyncOperationAwaiter.get_IsCompleted
       reason: MSVC /OPT:ICF folds AsyncOperationAwaiter.get_IsCompleted and UnityWebRequestAsyncOperationAwaiter.get_IsCompleted at 0x1819F3DE0
+    - native: CachedBisect.Sort
+      aliases:
+        - CachedBinarySearch.Sort
+      reason: IL2CPP generic sharing folds CachedBinarySearch<T, int>.Sort into CachedBisect<object, int>.Sort

@@ -9,6 +9,22 @@
   portability, or compatibility infrastructure for other game versions or games.
 - The environment is fixed: WSL and Windows. Prefer Linux tools.
 
+## Clean-room reverse-engineering boundary
+
+- This repository is a clean-room reverse-engineering demo/workshop targeting the
+  compiled IL2CPP build of *Chop Chop* (`original/files/`). Although *Chop Chop*
+  originates from an open-source Unity project (`Arcthesia/ArcCreate`),
+  **never read, search, fetch, reference, or otherwise inspect its original
+  upstream source code** — whether on local disks (for example under
+  `D:\PROJECTS\...`, `~/REPOS/...`, or any other local checkout), via GitHub/web
+  search, or via MCP tools.
+- All analysis, decompilation, reconstruction, polishing, asset recovery, and
+  modding must derive strictly from the compiled baseline in `original/files/`
+  and artifacts generated inside this repository (`extracted/`, `unity-project/`,
+  `mods/`, `research/`).
+- If a task genuinely requires touching the upstream source repository, stop and
+  require explicit user confirmation first.
+
 ## Structure
 
 - Change the repository structure only when clearly necessary and approved by

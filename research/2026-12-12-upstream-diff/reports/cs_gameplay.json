@@ -1,0 +1,2733 @@
+{
+  "assembly_stats": {
+    "ArcCreate.Gameplay": {
+      "total_files": 234,
+      "extra_pipeline_files": [
+        "Scripts/ArcCreate.Gameplay/SfmReconstructionAttribute.cs"
+      ],
+      "recovered_only_nested_types": [
+        "ArcCreate.Gameplay.Scenecontrol.Scene+GetSpriteStateMachine",
+        "ArcCreate.Gameplay.Scenecontrol.Scene+WaitForTasksCompleteStateMachine"
+      ],
+      "upstream_only_types": [
+        "ArcCreate.Gameplay.Hitsound.NativeAudioHitsoundPlayer (#if USE_NATIVE_AUDIO, Android/iOS only)"
+      ],
+      "by_D": {
+        "D0": 44,
+        "D1": 180,
+        "D2": 4,
+        "D3": 6,
+        "D4": 0
+      },
+      "by_P": {
+        "P0": 187,
+        "P1": 39,
+        "P2": 2,
+        "P3": 6,
+        "P4": 0
+      },
+      "matrix_D_x_P": {
+        "D0_P0": 44,
+        "D1_P0": 143,
+        "D1_P1": 37,
+        "D2_P1": 2,
+        "D2_P2": 1,
+        "D2_P3": 1,
+        "D3_P2": 1,
+        "D3_P3": 5
+      },
+      "by_subsystem": {
+        "Audio": {
+          "total": 13,
+          "D0": 2,
+          "D1": 11,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Camera": {
+          "total": 2,
+          "D0": 1,
+          "D1": 1,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Chart": {
+          "total": 15,
+          "D0": 2,
+          "D1": 13,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Core": {
+          "total": 9,
+          "D0": 6,
+          "D1": 2,
+          "D2": 1,
+          "D3": 0,
+          "D4": 0
+        },
+        "Data": {
+          "total": 23,
+          "D0": 4,
+          "D1": 18,
+          "D2": 1,
+          "D3": 0,
+          "D4": 0
+        },
+        "Hitsound": {
+          "total": 4,
+          "D0": 2,
+          "D1": 1,
+          "D2": 1,
+          "D3": 0,
+          "D4": 0
+        },
+        "InputFeedback": {
+          "total": 2,
+          "D0": 1,
+          "D1": 1,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Judgement": {
+          "total": 23,
+          "D0": 12,
+          "D1": 9,
+          "D2": 0,
+          "D3": 2,
+          "D4": 0
+        },
+        "Particle": {
+          "total": 4,
+          "D0": 2,
+          "D1": 2,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Render": {
+          "total": 6,
+          "D0": 2,
+          "D1": 4,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Scenecontrol": {
+          "total": 106,
+          "D0": 5,
+          "D1": 96,
+          "D2": 1,
+          "D3": 4,
+          "D4": 0
+        },
+        "Score": {
+          "total": 5,
+          "D0": 2,
+          "D1": 3,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Skin": {
+          "total": 14,
+          "D0": 3,
+          "D1": 11,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        },
+        "Utility": {
+          "total": 8,
+          "D0": 0,
+          "D1": 8,
+          "D2": 0,
+          "D3": 0,
+          "D4": 0
+        }
+      }
+    },
+    "ArcCreate.Remote.Gameplay": {
+      "status": "upstream_only_platform_excluded",
+      "upstream_files": [
+        "Scripts/Remote/GameplayControl/RemoteDeviceRow.cs",
+        "Scripts/Remote/GameplayControl/RemoteGameplayControl.cs",
+        "Scripts/Remote/GameplayControl/RemoteManager.cs"
+      ],
+      "total_upstream_files": 3,
+      "asmdef_include_platforms": [
+        "Android",
+        "Editor",
+        "iOS"
+      ],
+      "note": "Excluded from Windows Standalone x64 builds by Unity asmdef platform filter; never present in original/files/."
+    }
+  },
+  "findings": [
+    {
+      "id": "CGP-01",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/TouchInputHandler.cs",
+      "upstream_file": "Scripts/Gameplay/Judgement/Input/TouchInputHandler.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "judgement-timing-field-swap",
+      "is_systemic": false,
+      "summary": "HandleTapRequests uses ExpireAtTiming instead of AutoAtTiming for LaneTapJudgementRequest, shifting all manual Touch and Mouse lane tap judgements by -120 ms.",
+      "evidence": "TouchInputHandler.HandleTapRequests (recovered L56, L89, L149 vs upstream L53, L72, L115): computes `timingDiff = request.ExpireAtTiming - currentTiming`, stores `laneTiming = request.ExpireAtTiming`, and passes `currentTiming - laneTiming` into `ProcessLaneTapJudgement`. Because Tap sets `AutoAtTiming = Timing` and `ExpireAtTiming = Timing + 120` (MissJudgeWindow), an on-time manual tap is judged as -120 ms (Early Miss), and Tap-vs-ArcTap tie-breaking is biased by +120 ms (and Hold unlock tie-breaking by `EndTiming + 100 - Timing`). MouseInputHandler inherits HandleTapRequests directly, so both Touch and Mouse gameplay are broken."
+    },
+    {
+      "id": "CGP-02",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/AutoInputHandler.cs",
+      "upstream_file": "Scripts/Gameplay/Judgement/Input/AutoInputHandler.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "judgement-timing-field-swap",
+      "is_systemic": false,
+      "summary": "HandleTapRequests checks ExpireAtTiming instead of AutoAtTiming for both lane taps and arc taps, delaying all Autoplay/AutoController Tap & ArcTap hits by 120 ms and delaying Hold unlocks until after EndTiming + 100 ms.",
+      "evidence": "AutoInputHandler.HandleTapRequests (recovered L20, L29 vs upstream L19, L29): compares `currentTiming >= request.ExpireAtTiming` instead of `request.AutoAtTiming` for both `laneTapRequests` and `arcTapRequests` (while HandleHoldRequests L43 and HandleArcRequests L57 correctly use `AutoAtTiming`). As a result, Autoplay, AutoControllerInputHandler (which inherits HandleTapRequests), and Autoplay timing groups fire Tap/ArcTap hitsounds, particles, and judgements 120 ms late and never unlock Hold notes until `EndTiming + 100`. Recovered XML doc on L14 also rationalizes the erroneous field."
+    },
+    {
+      "id": "CGP-03",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Controller.cs",
+      "upstream_file": "Scripts/Gameplay/Scenecontrol/Controllers/Controller.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "scenecontrol-deserialization-ordering",
+      "is_systemic": false,
+      "summary": "DeserializeProperties assigns all 10 Enable*Module flags BEFORE setting each module's channel properties, causing concrete property setters to unconditionally force every module back to true on JSON import.",
+      "evidence": "Controller.DeserializeProperties (recovered L677-804 vs upstream L623-746): upstream saves `bool enable = (bool)properties[offset++];` (and `drEnable` on L693), assigns every channel property, and writes `Enable*Module = enable` AFTERWARD because concrete controllers (Canvas/Image/Sprite/Text/NoteGroup/Camera/Track/HUD) unconditionally set `Enable*Module = true` inside each channel setter. Recovered code assigns `EnablePositionModule`, `EnableColorModule`, `EnableLayerModule`, `EnableTextModule`, `EnableNoteGroupModule`, `EnableDropRateModule`, `EnableCameraModule`, `EnableRectModule`, `EnableTextureModule`, and `EnableTrackModule` FIRST (L679, L694, L707, L716, L727, L750, L763, L771, L785, L795), then invokes the channel setters, leaving all modules enabled on every deserialized controller in `ScenecontrolService.Import`. Note `CopyAllChannelsFrom` (L99-209) preserved the correct post-assignment order."
+    },
+    {
+      "id": "CGP-04",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueToTextChannel.cs",
+      "upstream_file": "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/ValueToTextChannel.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "json-unboxing-invalidcast",
+      "is_systemic": false,
+      "summary": "DeserializeProperties unboxes JSON integer properties directly as (int) instead of (long)/(int)(long), throwing InvalidCastException when importing any scenecontrol JSON containing a ValueToTextChannel.",
+      "evidence": "ValueToTextChannel.DeserializeProperties (recovered L48-49 vs upstream L39-40): writes `new char[(int)properties[1]]` and `precision = (int)properties[2]` instead of `new char[(long)properties[1]]` and `precision = (int)(long)properties[2]`. Newtonsoft.Json deserializes integer tokens in `List<object>` (`SerializedUnit.Properties`) as boxed `System.Int64` (`long`), so direct unboxing to `System.Int32` throws `InvalidCastException` at runtime."
+    },
+    {
+      "id": "CGP-05",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/FloorPositionChannel.cs",
+      "upstream_file": "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/FloorPositionChannel.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "json-unboxing-invalidcast",
+      "is_systemic": false,
+      "summary": "DeserializeProperties unboxes properties[0] directly as (int) instead of (int)(long), throwing InvalidCastException when importing any scenecontrol JSON containing a FloorPositionChannel.",
+      "evidence": "FloorPositionChannel.DeserializeProperties (recovered L28 vs upstream L23): writes `Services.Chart.GetTimingGroup((int)properties[0])` instead of `int tg = (int)(long)properties[0]; group = Services.Chart.GetTimingGroup(tg);`. Because Newtonsoft.Json boxes JSON integers in `List<object>` as `System.Int64`, unboxing directly to `int` throws `InvalidCastException`."
+    },
+    {
+      "id": "CGP-06",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyChannel.cs",
+      "upstream_file": "Scripts/Gameplay/Scenecontrol/Channels/EffectChannels/KeyChannel.cs",
+      "D": 3,
+      "P": 2,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "scenecontrol-cache-corruption",
+      "is_systemic": false,
+      "summary": "RemoveKeyAtTiming calls keySearch.Search(timing) instead of keySearch.Sort() after keys.RemoveAt(index), leaving CachedBinarySearch.count stale and causing ArgumentOutOfRangeException on end-of-list or empty-list queries.",
+      "evidence": "KeyChannel.RemoveKeyAtTiming (recovered L149-160 vs upstream L157-167): after `keys.RemoveAt(index)`, L158 calls `keySearch.Search(timing)` instead of `keySearch.Sort()`. Because `CachedBinarySearch<Key, int>` caches `count = list.Count` only inside `Sort()` (CachedBinarySearch.cs L64), `count` remains `keys.Count + 1` and checkpoints are not reset; any subsequent query reaching the last element (`cachedIndex == keys.Count - 1 < count - 1`) indexes `list[cachedIndex + 1]` in `RecalculateCheckpoints()` (L132) and throws `ArgumentOutOfRangeException` (and removing the final key crashes immediately on `list[0]`). Additionally, `AddKey` (L115, L142-144) calls an extra `keySearch.Sort()` before lookup and allocates a throwaway `new CachedBisect<Key, int>(keys, ...)` + `bisect.Sort()` on every insert. Sibling `KeyStringChannel` and `KeyTextChannel` correctly call `keySearch.Sort()`."
+    },
+    {
+      "id": "CGP-07",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/HitsoundService.cs",
+      "upstream_file": "Scripts/Gameplay/Hitsound/HitsoundService.cs",
+      "D": 2,
+      "P": 3,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "missing-exception-handling",
+      "is_systemic": false,
+      "summary": "LoadCustomSfx dropped the try/catch around UnityWebRequestMultimedia.GetAudioClip, allowing a single missing or malformed custom SFX .wav to fault UniTask.WhenAll and permanently stall GameplayManager.IsLoaded.",
+      "evidence": "HitsoundService.LoadCustomSfx (recovered L173-195 vs upstream L140-159): upstream wraps `UnityWebRequestMultimedia.GetAudioClip` / `await req.SendWebRequest()` in `try { ... } catch { }` so a failed custom hitsound is silently skipped. Recovered code omits the try/catch; if any custom `.wav` fails to load or throws `UnityWebRequestException`, `await UniTask.WhenAll(tasks)` in `LoadCustomSfxs` (L156) faults before `IsLoaded = true` (L157), leaving `GameplayManager.IsLoaded` (`Services.Hitsound.IsLoaded`) permanently false and freezing gameplay update."
+    },
+    {
+      "id": "CGP-08",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Scene.cs",
+      "upstream_file": "Scripts/Gameplay/Scenecontrol/Controllers/Scene.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "exception-handling-and-cleanup-drift",
+      "is_systemic": false,
+      "summary": "GetNoteGroup omits try/catch (throwing into Lua instead of returning null), WaitForTasksCompleteStateMachine omits Services.Scenecontrol.Clean() on sprite load fault, and async methods are materialized as manual IAsyncStateMachine structs.",
+      "evidence": "Scene.cs: (1) `GetNoteGroup(int tg)` (recovered L948-967 vs upstream L541-563) drops `try { ... } catch { return null; }`, so an invalid timing group index throws into Lua instead of returning `nil`. (2) `WaitForTasksCompleteStateMachine.MoveNext` (recovered L220-228 vs upstream `WaitForTasksComplete` L626-635) catches exceptions and logs them but omits `Services.Scenecontrol.Clean()` (upstream L633), leaking spawned scenecontrol controllers on load failure. (3) `GetSpriteStateMachine.MoveNext` (recovered L55-168 vs upstream `GetSprite` L856-909) moves the `WaitForCache` loop inside `try/catch` and retains compiler-lowered `GetSpriteStateMachine` / `WaitForTasksCompleteStateMachine` structs (the 2 recovered-only nested types). (4) `CreateSprite` (L832 vs upstream L441) assigns `SpriteRenderer.sharedMaterial` instead of `SpriteRenderer.material` (runtime-equivalent setter in Unity, minor idiom drift)."
+    },
+    {
+      "id": "CGP-09",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayManager.cs",
+      "upstream_file": "Scripts/Gameplay/GameplayManager.cs",
+      "D": 2,
+      "P": 1,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "async-exception-boundary-and-doc-drift",
+      "is_systemic": false,
+      "summary": "Lowered ImportTestChartAndroid calls awaiter.GetResult() outside FinishImportTestChartAndroid's try/catch on the Android direct-boot test path, and OnNoBootScene XML doc mislabels InputMode.Mouse (4) as keyboard input.",
+      "evidence": "GameplayManager.ImportTestChartAndroid (recovered L159-204 vs upstream L99-118): manual `UniTaskCompletionSource` lowering calls `awaiter.GetResult()` at L167 and inside `UnsafeOnCompleted` at L174 BEFORE entering `FinishImportTestChartAndroid`'s `try/catch` (L183-203), so a `UnityWebRequestException` escapes unhandled rather than faulting `completionSource` (Android-only direct-boot test scene path). Additionally, L131 XML summary claims `OnNoBootScene` 'forces keyboard input mode', whereas `Settings.InputMode.Value = 4` (L143) is `InputMode.Mouse`. Note: Stage 3a null-guard edits in `SetCameraViewportRect`/`SetCameraEnabled` (L101-125) are clean and strictly safer than upstream."
+    },
+    {
+      "id": "CGP-10",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Hold.cs",
+      "upstream_file": "Scripts/Gameplay/Data/Events/Hold.cs",
+      "D": 2,
+      "P": 1,
+      "stage_origin": "Stage 2 (class-reconstruct)",
+      "category": "wrong-symbolic-constant-alias",
+      "is_systemic": false,
+      "summary": "RequestTapJudgement uses Values.HoldParticlePersistDuration instead of Values.GoodJudgeWindow for ExpireAtTiming; both equal 100 in the pinned baseline, so runtime is identical but modders tuning either constant get coupled behavior.",
+      "evidence": "Hold.RequestTapJudgement (recovered L295 vs upstream L296): sets `ExpireAtTiming = EndTiming + Values.HoldParticlePersistDuration` instead of `EndTiming + Values.GoodJudgeWindow`. Both `Values.HoldParticlePersistDuration` and `Values.GoodJudgeWindow` are `const int = 100` in `Values.cs`, so IL/native code was indistinguishable, producing identical runtime behavior on v1.2.68 but misleading constant semantics if modded."
+    },
+    {
+      "id": "CGP-S01",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "(systemic: ~32 files incl. Values.cs, ArcFormula.cs, ArcMeshGenerator.cs, Tap.cs, ArcTap.cs, Arc.cs, ArcColorLogic.cs, ScoreService.cs, PauseMenu.cs, PracticeTimingControl.cs)",
+      "upstream_file": "(systemic across ArcCreate.Gameplay)",
+      "D": 1,
+      "P": 1,
+      "stage_origin": "Stage 1/2 (C# const folding in IL2CPP binary)",
+      "category": "constant-and-enum-inlining",
+      "is_systemic": true,
+      "summary": "Compile-time constants (Values.*, Constants.*, SceneNames.*, Mathf.PI/Deg2Rad) and enum casts ((int)InputMode, (int)ScoreDisplayMode, (int)FrPmPosition, (int)EarlyLateTextPosition) are inlined as raw literals.",
+      "evidence": "Because C# `const` fields and enum values are folded at compile time into IL/native immediates, reconstruction emits raw literals such as `53.5f` (`Values.TrackLengthBackward`), `100`/`120`/`25`/`50` (judge windows), `200`/`2000` (`DelayBeforeAudioResume`/`DelayBeforeAudioStart`), `\"Select\"` (`SceneNames.SelectScene`), `0.0174532924f` (`Mathf.Deg2Rad`), and `4`/`2` (`InputMode.Mouse`/`InputMode.Touch`). Runtime values are exact; mildly slows modding when retuning shared constants."
+    },
+    {
+      "id": "CGP-S02",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "(systemic: ~40 files incl. Easing.cs, Scene.cs, AudioService.cs, ParticleService.cs, GameplayData.cs, ScenecontrolSerialization.cs, ScenecontrolDeserialization.cs)",
+      "upstream_file": "(systemic across ArcCreate.Gameplay)",
+      "D": 1,
+      "P": 1,
+      "stage_origin": "Stage 2 (IL2CPP/Cpp2IL lowering + class-reconstruct)",
+      "category": "lowered-control-flow-and-async-machines",
+      "is_systemic": true,
+      "summary": "Compiler-lowered control flow, inlined helpers (Mathf.Lerp/Clamp/RoundToInt, OutBounce), string.Format expansions, switch-to-if-else chains, and manual UniTaskCompletionSource / IAsyncStateMachine structs.",
+      "evidence": "Examples: `Easing.cs` expands `InBounce`/`InOutBounce` by inlining `OutBounce` and intermediate temporaries (`sim=0.094`, exact float32 math); `Scene.cs` materializes `GetSpriteStateMachine` and `WaitForTasksCompleteStateMachine` (the 2 recovered-only nested structs) with `goto` labels; `GameplayData.cs`, `AudioService.cs`, `ParticleService.cs`, and `GameplayManager.cs` lower selected `async UniTask` methods into manual `UniTaskCompletionSource` callbacks; `ScenecontrolSerialization.cs` lowers type switches into `if/else` chains; interpolated strings (`$\"\"`) lower to `string.Format`."
+    },
+    {
+      "id": "CGP-S03",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "(systemic: 16 files: 14 split from 3 upstream files + 2 merged partials Arc.cs, TimingGroup.cs)",
+      "upstream_file": "Interfaces.cs (10 types), NoiseChannel.cs (2 types), TriggerValueDispatch.cs (2 types); Arc.*.cs (3 partials), TimingGroup.*.cs (3 partials)",
+      "D": 1,
+      "P": 0,
+      "stage_origin": "Stage 2 (one-type-per-file emission)",
+      "category": "file-layout-splits-and-merges",
+      "is_systemic": true,
+      "summary": "Pipeline emits one file per CLR type, splitting 3 multi-type upstream files into 14 files and merging 2 multi-file partial classes into single files.",
+      "evidence": "Splits: `Interfaces.cs` -> 10 controller interface files (`IController.cs`, `ICameraController.cs`, `IColorController.cs`, `ILayerController.cs`, `INoteGroupController.cs`, `IPositionController.cs`, `IRectController.cs`, `ITextController.cs`, `ITextureController.cs`, `ITrackController.cs`); `NoiseChannel.cs` -> `NoiseChannel.cs` + `Perlin.cs` (257-element `perm` table verified 100% identical); `TriggerValueDispatch.cs` -> `TriggerValueDispatch.cs` + `TriggerValueDispatchEvent.cs`. Merges: `Arc.cs` + `Arc.Judgement.cs` + `Arc.Rendering.cs` -> `Arc.cs`; `TimingGroup.cs` + `TimingGroup.Judgement.cs` + `TimingGroup.Rendering.cs` -> `TimingGroup.cs`. Zero runtime impact."
+    },
+    {
+      "id": "CGP-S04",
+      "assembly": "ArcCreate.Gameplay",
+      "file": "(systemic: 176 files + SfmReconstructionAttribute.cs)",
+      "upstream_file": "(N/A \u2014 pipeline provenance metadata)",
+      "D": 1,
+      "P": 0,
+      "stage_origin": "Stage 2 (class-reconstruct / class-polish)",
+      "category": "sfm-reconstruction-attributes-and-docs",
+      "is_systemic": true,
+      "summary": "176 reconstructed classes/structs carry [Sfm.Reconstruction(...)] provenance attributes (defined in extra file SfmReconstructionAttribute.cs) and synthesized XML doc summaries.",
+      "evidence": "176 of 234 matched files carry `[Sfm.Reconstruction(Model = ..., Run = ..., Notes = ...)]` backed by `SfmReconstructionAttribute.cs` (13 lines, `internal sealed class ReconstructionAttribute`), plus generated XML `<summary>` comments. Purely metadata with zero runtime effect (except occasional inaccurate doc comments noted in CGP-02 and CGP-09)."
+    },
+    {
+      "id": "CGP-S05",
+      "assembly": "ArcCreate.Gameplay / ArcCreate.Remote.Gameplay",
+      "file": "(absent from Windows x64 baseline)",
+      "upstream_file": "Scripts/Gameplay/Hitsound/NativeAudioHitsoundPlayer.cs; Scripts/Remote/GameplayControl/{RemoteDeviceRow.cs,RemoteGameplayControl.cs,RemoteManager.cs}",
+      "D": 1,
+      "P": 0,
+      "stage_origin": "Upstream build configuration (Windows x64 IL2CPP platform stripping)",
+      "category": "platform-stripped-types-and-assembly",
+      "is_systemic": true,
+      "summary": "NativeAudioHitsoundPlayer (wrapped in #if USE_NATIVE_AUDIO for Android/iOS) and the entire ArcCreate.Remote.Gameplay assembly (includePlatforms: Android, Editor, iOS) were compiled out of the Windows x64 baseline.",
+      "evidence": "`NativeAudioHitsoundPlayer.cs` is guarded by `#if USE_NATIVE_AUDIO` and only referenced in `HitsoundService.Awake` under `#if (UNITY_ANDROID || UNITY_IOS) && USE_NATIVE_AUDIO && !UNITY_EDITOR`. `ArcCreate.Remote.Gameplay.asmdef` explicitly restricts `\"includePlatforms\": [\"Android\", \"Editor\", \"iOS\"]`, excluding `RemoteDeviceRow.cs` (48L), `RemoteGameplayControl.cs` (397L), and `RemoteManager.cs` (406L) from StandaloneWindows64 builds. Neither is recoverable from `original/files/` and neither affects Windows x64 gameplay."
+    }
+  ],
+  "stage3_fixes_evaluated": [
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Utility/Easing.cs",
+      "upstream_file": "Scripts/Gameplay/Utility/Easing.cs",
+      "method": "InConst(float start, float end, float x)",
+      "lowered_cs_state": "Unimplemented stub: `public static extern float InConst(float start, float end, float x);` (L28) \u2014 D4/P4 compile/runtime blocker (`DllImport` missing, fails C# compilation / EntryPointNotFound).",
+      "unity_project_state": "Implemented body (L28-31): `public static float InConst(float start, float end, float x) { return start; }` \u2014 D1/P1 overall for the file (due to lowered temporaries & inlined `OutBounce` in other methods; `InConst` itself is D0/P0).",
+      "upstream_state": "Exact match (upstream L112-115): `public static float InConst(float start, float end, float x) { return start; }`.",
+      "verdict": "exact_match",
+      "notes": "Stage 3a fix resolved the sole D4/P4 stub in ArcCreate.Gameplay with 100% fidelity to upstream. All remaining easing curves and `StringMapping` (including upstream's own `\"bnb\" -> OutBounce` mapping) match upstream to float32 precision."
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayManager.cs",
+      "upstream_file": "Scripts/Gameplay/GameplayManager.cs",
+      "method": "SetCameraViewportRect(Rect rect) & SetCameraEnabled(bool enable)",
+      "lowered_cs_state": "Direct field access without null checks (L103-112): `backgroundCamera.rect = rect; overlayCamera.rect = rect; Values.ScreenSize = ...` and `backgroundCamera.enabled = enable; overlayCamera.enabled = enable;` \u2014 identical to upstream L51-62.",
+      "unity_project_state": "Added defensive null checks `if (backgroundCamera != null)` and `if (overlayCamera != null)` around camera assignments and `Values.ScreenSize` update (L101-125).",
+      "upstream_state": "No null guards (upstream L51-62): accesses `backgroundCamera` and `overlayCamera` directly.",
+      "verdict": "defensive_superset",
+      "notes": "Strictly safer than upstream when cameras are unassigned during scene transitions/editor inspection; zero behavioral divergence when both cameras are wired as in normal gameplay."
+    }
+  ],
+  "file_classifications": [
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/ArcColorLogic.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/ArcColorLogic.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.637
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/ArcFormula.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/ArcFormula.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.433
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/AudioService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/AudioService.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.584
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/DoubleClickPauseHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/DoubleClickPauseHandler.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.701
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/HoldPauseHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/HoldPauseHandler.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.832
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/IAudioService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/IAudioService.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/IPauseButtonHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/IPauseButtonHandler.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.88
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/NoOpPauseHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/NoOpPauseHandler.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.667
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/PauseButton.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/PauseButton.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.768
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/PauseMenu.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/PauseMenu.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.88
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeMenu.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Practice/PracticeMenu.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.848
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeTimeline.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Practice/PracticeTimeline.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.544
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/PracticeTimingControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Practice/PracticeTimingControl.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.637
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/Practice/SpeedSlider.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Practice/SpeedSlider.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.578
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Audio/SingleClickPauseHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Audio/Pausing/SingleClickPauseHandler.cs"
+      ],
+      "subsystem": "Audio",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.743
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/CachedBinarySearch.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/CachedBinarySearch.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.84
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/CachedBisect.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/CachedBisect.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.712
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ArcNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/ArcNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.468
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ArcTapNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/ArcTapNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.823
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/Beatline.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/Beatline.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.662
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/BeatlineBehaviour.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/BeatlineBehaviour.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.759
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/BeatlineDisplay.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/BeatlineDisplay.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.658
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ChartService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/ChartService.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.704
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/GameplayBeatlineGenerator.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/GameplayBeatlineGenerator.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.555
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/HoldNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/HoldNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.833
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/IBeatlineGenerator.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/IBeatlineGenerator.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/IChartService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/IChartService.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/LongNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/LongNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.762
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/NoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/NoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.893
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/ShortNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/ShortNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.687
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/TapNoteGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/NoteGroup/TapNoteGroup.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.851
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Chart/TimingGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Chart/TimingGroup.Dispatch.cs",
+        "Scripts/Gameplay/Chart/TimingGroup.Timing.cs"
+      ],
+      "subsystem": "Chart",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.725
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Arc.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/Arc.Judgement.cs",
+        "Scripts/Gameplay/Data/Events/Arc.Rendering.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.348
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcChart.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/ArcChart.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.433
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/ArcEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.739
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcLineType.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/ArcLineType.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcLineTypeConvert.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/ArcLineTypeConvert.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.673
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcSegmentData.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/ArcSegmentData.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.353
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ArcTap.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/ArcTap.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.564
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/CameraEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.817
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraType.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/CameraType.cs"
+      ],
+      "subsystem": "Data",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/CameraTypeConvert.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/CameraTypeConvert.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.828
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ChartTimingGroup.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/ChartTimingGroup.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.69
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ColliderTriangle.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/ColliderTriangle.cs"
+      ],
+      "subsystem": "Data",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/FragmentEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/FragmentEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.788
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/GroupProperties.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/GroupProperties.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.361
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Hold.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/Hold.cs"
+      ],
+      "subsystem": "Data",
+      "D": 2,
+      "P": 1,
+      "similarity": 0.676
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ILongNote.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/ILongNote.cs"
+      ],
+      "subsystem": "Data",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.875
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/INote.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/INote.cs"
+      ],
+      "subsystem": "Data",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/IncludeEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/IncludeEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.788
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/LongNote.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/LongNote.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.65
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Note.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/Note.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.847
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/ScenecontrolEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/ScenecontrolEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.853
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/Tap.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/Tap.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.558
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Data/TimingEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Data/Events/TimingEvent.cs"
+      ],
+      "subsystem": "Data",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.765
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayCamera/CameraService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Camera/CameraService.cs"
+      ],
+      "subsystem": "Camera",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.639
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayCamera/ICameraService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Camera/ICameraService.cs"
+      ],
+      "subsystem": "Camera",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.99
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayData.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/GameplayData.cs"
+      ],
+      "subsystem": "Core",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.653
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/GameplayManager.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/GameplayManager.cs"
+      ],
+      "subsystem": "Core",
+      "D": 2,
+      "P": 1,
+      "similarity": 0.806
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/HitsoundService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Hitsound/HitsoundService.cs"
+      ],
+      "subsystem": "Hitsound",
+      "D": 2,
+      "P": 3,
+      "similarity": 0.806
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/IHitsoundPlayer.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Hitsound/IHitsoundPlayer.cs"
+      ],
+      "subsystem": "Hitsound",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/IHitsoundService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Hitsound/IHitsoundService.cs"
+      ],
+      "subsystem": "Hitsound",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Hitsound/UnityHitsoundPlayer.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Hitsound/UnityHitsoundPlayer.cs"
+      ],
+      "subsystem": "Hitsound",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.781
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/IAudioControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/IAudioControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.99
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/ICameraControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/ICameraControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/IChartControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/IChartControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/IGameplayControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/IGameplayControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/IScenecontrolControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/IScenecontrolControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/ISkinControl.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/ISkinControl.cs"
+      ],
+      "subsystem": "Core",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.981
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/InputFeedback/IInputFeedbackService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/InputFeedback/IInputFeedbackService.cs"
+      ],
+      "subsystem": "InputFeedback",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/InputFeedback/InputFeedbackService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/InputFeedback/InputFeedbackService.cs"
+      ],
+      "subsystem": "InputFeedback",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.757
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ArcJudgementRequest.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/ArcJudgementRequest.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ArcTapJudgementRequest.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/ArcTapJudgementRequest.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IArcJudgementReceiver.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/IArcJudgementReceiver.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IArcTapJudgementReceiver.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/IArcTapJudgementReceiver.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IJudgementDebug.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Debug/IJudgementDebug.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.964
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/IJudgementService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/IJudgementService.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ILaneHoldJudgementReceiver.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/ILaneHoldJudgementReceiver.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/ILaneTapJudgementReceiver.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/ILaneTapJudgementReceiver.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/AutoControllerInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/AutoControllerInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.562
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/AutoInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/AutoInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 3,
+      "P": 3,
+      "similarity": 0.771
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/ControllerInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/ControllerInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.865
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/IInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/IInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/IdleInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/IdleInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.865
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/MouseInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/MouseInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.502
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/TouchInput.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/TouchInput.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.786
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/Input/TouchInputHandler.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Input/TouchInputHandler.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 3,
+      "P": 3,
+      "similarity": 0.531
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementDebug.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Debug/JudgementDebug.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.729
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementResult.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/JudgementResult.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementResultExtension.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/JudgementResultExtension.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.705
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/JudgementService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/JudgementService.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.715
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/LaneHoldJudgementRequest.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/LaneHoldJudgementRequest.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/LaneTapJudgementRequest.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Request/LaneTapJudgementRequest.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Judgement/NoOpJudgementDebug.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Judgement/Debug/NoOpJudgementDebug.cs"
+      ],
+      "subsystem": "Judgement",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.871
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/IParticleService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Particle/IParticleService.cs"
+      ],
+      "subsystem": "Particle",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/Particle.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Particle/Particle.cs"
+      ],
+      "subsystem": "Particle",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.855
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/ParticleSchedule.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Particle/ParticleSchedule.cs"
+      ],
+      "subsystem": "Particle",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Particle/ParticleService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Particle/ParticleService.cs"
+      ],
+      "subsystem": "Particle",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.678
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Projection.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/Projection.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.651
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/ArcDrawCall.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/Properties/ArcDrawCall.cs"
+      ],
+      "subsystem": "Render",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/ArcDrawCallComparer.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/Properties/ArcDrawCallComparer.cs"
+      ],
+      "subsystem": "Render",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.788
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/IRenderService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/IRenderService.cs"
+      ],
+      "subsystem": "Render",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.988
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/InstancedRendererPool.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/InstancedRenderer/InstancedRendererPool.cs"
+      ],
+      "subsystem": "Render",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.819
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Render/RenderService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/RenderService.cs"
+      ],
+      "subsystem": "Render",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.701
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/AccumulatingTriggerChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannels/AccumulatingTriggerChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.759
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/AutoExposureController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/AutoExposureController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.878
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BPMChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/BPMChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.87
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BeatlinesController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/BeatlinesController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.913
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/BloomController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/BloomController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.807
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CameraController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/CameraController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.943
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CanvasController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Common/CanvasController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.92
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ChromaticAberrationController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/ChromaticAberrationController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.759
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ClampChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ClampChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.777
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ColorGradingController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/ColorGradingController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.687
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ComposerController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/ComposerController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.87
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConcatTextChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/ConcatTextChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.701
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConditionalChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ConditionalChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.649
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConstantChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ConstantChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.85
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ConstantTextChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/ConstantTextChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.768
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Context.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Context.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.863
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Controller.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Controller.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 3,
+      "P": 3,
+      "similarity": 0.43
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CosChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/CosChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.825
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentComboChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/CurrentComboChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.864
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentScoreChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/CurrentScoreChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.864
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/CurrentTimingChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/CurrentTimingChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.865
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DepthOfFieldController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/DepthOfFieldController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.739
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DifficultyController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/DifficultyController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.836
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DivisorChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/DivisorChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.851
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/DropRateChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/DropRateChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.84
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/EnabledFeatures.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/EnabledFeatures.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.737
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ExpChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ExpChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.829
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/FFTChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/EffectChannels/FFTChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.63
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/FloorPositionChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/FloorPositionChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 3,
+      "P": 3,
+      "similarity": 0.857
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlobalOffsetChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/GlobalOffsetChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.879
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlowingSprite.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/GlowingSprite.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.729
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GlowingSpriteController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/GlowingSpriteController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.83
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/GrainController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/GrainController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.833
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/HUDController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/HUDController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.83
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ICameraController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.114
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IColorController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.185
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.057
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ILayerController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.157
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/INoteGroupController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.316
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IPositionController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.245
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IPostProcessing.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/IPostProcessing.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IRectController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.257
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ISceneController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/ISceneController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IScenecontrolService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IScenecontrolService.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.988
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ISerializableUnit.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/ISerializableUnit.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITextController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.212
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITextureController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.161
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ITrackController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Interfaces.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.216
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ImageController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Common/ImageController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.926
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/InfoPanelController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/InfoPanelController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.701
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/InverseChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/InverseChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.862
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/IsMirrorOnChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/IsMirrorOnChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.85
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/JudgementTrigger.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/JudgementTrigger.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.868
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Key.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/EffectChannels/Key.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.768
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/EffectChannels/KeyChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 3,
+      "P": 2,
+      "similarity": 0.729
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyStringChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/StringChannels/KeyStringChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.657
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/KeyTextChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/KeyTextChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.719
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/LensDistortionController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/LensDistortionController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.805
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/LoopingTriggerChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannels/LoopingTriggerChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.758
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MaxChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/MaxChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.82
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MinChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/MinChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.783
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ModuloChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ModuloChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.777
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/MotionBlurController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/MotionBlurController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.797
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NegateChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/NegateChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.862
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NoiseChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/NoiseChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.261
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/NoteGroupController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/NoteGroupController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.957
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ObserveTrigger.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/ObserveTrigger.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.871
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Perlin.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/NoiseChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.212
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/PostProcessing.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/PostProcessing.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.778
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/PostProcessingController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/PostProcessingController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.911
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ProductChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/ProductChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.863
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/RandomChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/RandomChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.893
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SawChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/SawChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.708
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Scene.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Scene.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 2,
+      "P": 2,
+      "similarity": 0.436
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolDeserialization.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/ScenecontrolDeserialization.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.311
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolSerialization.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/ScenecontrolSerialization.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.596
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/ScenecontrolService.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.753
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScenecontrolVersioning.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/ScenecontrolVersioning.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.825
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenHeightChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/ScreenHeightChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.871
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenIs16By9Channel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/ScreenIs16By9Channel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.742
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ScreenWidthChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ContextChannels/ScreenWidthChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.852
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SerializedUnit.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/IO/SerializedUnit.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SettingTriggerChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannels/SettingTriggerChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.887
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SineChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/SineChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.85
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SpriteController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Common/SpriteController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.88
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StackingTriggerChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannels/StackingTriggerChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.772
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StringChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/StringChannels/StringChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.893
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StringChannelBuilder.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/StringChannels/StringChannelBuilder.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.846
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/StringKey.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/StringChannels/StringKey.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.566
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/SumChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/MathChannels/SumChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.871
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/TextChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.912
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextChannelBuilder.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/TextChannelBuilder.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.888
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Common/TextController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.925
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TextKey.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/TextKey.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.618
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TitleController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/TitleController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.804
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TrackController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Controllers/Internal/TrackController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.723
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/Trigger.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/Trigger.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.833
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerBuilder.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/TriggerBuilder.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.821
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannels/TriggerChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.857
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerChannelBuilder.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TriggerChannelBuilder.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.931
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatch.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/TriggerValueDispatch.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.725
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/TriggerValueDispatchEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/Triggers/TriggerValueDispatch.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.725
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ValueChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.45
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueChannelBuilder.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/ValueChannelBuilder.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.875
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/ValueToTextChannel.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/Channels/TextChannels/ValueToTextChannel.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 3,
+      "P": 3,
+      "similarity": 0.476
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Scenecontrol/VignetteController.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Scenecontrol/PostProcessing/VignetteController.cs"
+      ],
+      "subsystem": "Scenecontrol",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.788
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/IScoreService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Score/IScoreService.cs"
+      ],
+      "subsystem": "Score",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreElementsDisplay.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Score/ScoreElementsDisplay.cs"
+      ],
+      "subsystem": "Score",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.662
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreEvent.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Score/ScoreEvent.cs"
+      ],
+      "subsystem": "Score",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/ScoreService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Score/ScoreService.cs"
+      ],
+      "subsystem": "Score",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.468
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Score/StatisticCalculator.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Score/StatisticCalculator.cs"
+      ],
+      "subsystem": "Score",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.721
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Services.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Services.cs"
+      ],
+      "subsystem": "Core",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.961
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/AccentOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/AccentOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.92
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/AlignmentOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/AlignmentOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.93
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/GamemodeNoteSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/Note/GamemodeNodeSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.922
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/INoteSkinProvider.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/Note/INoteSkinProvider.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.968
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/ISkinService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/ISkinService.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 0,
+      "P": 0,
+      "similarity": 0.896
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/JoyconNoteSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/Note/JoyconNoteSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.85
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/NoteSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/NoteSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.788
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/NoteSkinOverride.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/NoteSkinOverride.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 0,
+      "P": 0,
+      "similarity": 1.0
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/ParticleSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/ParticleSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.93
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SingleLineOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/SingleLineOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.897
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SkinApplier.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/SkinApplier.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.959
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/SkinService.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/SkinService.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.737
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/TouchNoteSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/Note/TouchNoteSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.856
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Skin/TrackSkinOption.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Skin/Options/TrackSkinOption.cs"
+      ],
+      "subsystem": "Skin",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.909
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Utility/ArcMeshGenerator.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/ArcMeshGenerator.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.26
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Gameplay/Values.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/Values.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.81
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/ArcCreate/Utility/Easing.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Utility/Easing.cs"
+      ],
+      "subsystem": "Utility",
+      "D": 1,
+      "P": 1,
+      "similarity": 0.094
+    },
+    {
+      "file": "Scripts/ArcCreate.Gameplay/InstancedRenderer.cs",
+      "upstream_files": [
+        "Scripts/Gameplay/Render/InstancedRenderer/InstancedRenderer.cs"
+      ],
+      "subsystem": "Render",
+      "D": 1,
+      "P": 0,
+      "similarity": 0.848
+    }
+  ]
+}

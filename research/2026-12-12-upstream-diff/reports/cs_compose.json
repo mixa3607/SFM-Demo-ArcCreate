@@ -1,0 +1,3103 @@
+{
+  "audit_scope": {
+    "upstream_repo": "/mnt/d/SFM/Arcthesia--ArcCreate",
+    "upstream_ref": "tag 1.2.68 (commit 2843612f)",
+    "recovered_repo": "/mnt/d/SFM/mixa3607--SFM-Demo-ArcCreate/unity-project",
+    "recovered_ref": "tag unity-clean-room-cutoff-v1.2.68 (commit 40bd16a)",
+    "lowered_cs_dir": "/home/mixa3607/REPOS/mixa3607/SFM-Demo-ArcCreate/extracted/lowered-cs/output/ArcCreate.Compose"
+  },
+  "assembly_stats": {
+    "ArcCreate.Compose": {
+      "total_files": 230,
+      "extra_generated_files": [
+        "Scripts/ArcCreate.Compose/SfmReconstructionAttribute.cs"
+      ],
+      "upstream_types_common": 246,
+      "upstream_only_types": 0,
+      "recovered_only_types": [
+        "ArcCreate.Compose.Components.UnityWebRequestAsyncOperationAwaitable",
+        "Sfm.ReconstructionAttribute"
+      ],
+      "by_D": {
+        "D0": 25,
+        "D1": 192,
+        "D2": 10,
+        "D3": 3,
+        "D4": 0
+      },
+      "by_P": {
+        "P0": 219,
+        "P1": 3,
+        "P2": 7,
+        "P3": 1,
+        "P4": 0
+      },
+      "by_subsystem": {
+        "(root)": {
+          "total_files": 6,
+          "by_D": {
+            "D0": 1,
+            "D1": 5,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 6,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Components": {
+          "total_files": 34,
+          "by_D": {
+            "D0": 1,
+            "D1": 31,
+            "D2": 2,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 33,
+            "P1": 1,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Cursor": {
+          "total_files": 2,
+          "by_D": {
+            "D0": 1,
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 2,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Editing": {
+          "total_files": 8,
+          "by_D": {
+            "D0": 0,
+            "D1": 8,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 8,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "EventsEditor": {
+          "total_files": 23,
+          "by_D": {
+            "D0": 3,
+            "D1": 19,
+            "D2": 0,
+            "D3": 1,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 21,
+            "P1": 1,
+            "P2": 1,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Grid": {
+          "total_files": 14,
+          "by_D": {
+            "D0": 5,
+            "D1": 7,
+            "D2": 2,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 13,
+            "P1": 0,
+            "P2": 1,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "History": {
+          "total_files": 8,
+          "by_D": {
+            "D0": 2,
+            "D1": 6,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 8,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Macros": {
+          "total_files": 42,
+          "by_D": {
+            "D0": 2,
+            "D1": 38,
+            "D2": 2,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 40,
+            "P1": 0,
+            "P2": 2,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Navigation": {
+          "total_files": 29,
+          "by_D": {
+            "D0": 5,
+            "D1": 24,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 29,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Popups": {
+          "total_files": 16,
+          "by_D": {
+            "D0": 1,
+            "D1": 15,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 16,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Project": {
+          "total_files": 26,
+          "by_D": {
+            "D0": 2,
+            "D1": 23,
+            "D2": 1,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 25,
+            "P1": 1,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Remote": {
+          "total_files": 2,
+          "by_D": {
+            "D0": 0,
+            "D1": 1,
+            "D2": 0,
+            "D3": 1,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 1,
+            "P1": 0,
+            "P2": 1,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Rendering": {
+          "total_files": 5,
+          "by_D": {
+            "D0": 0,
+            "D1": 2,
+            "D2": 2,
+            "D3": 1,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 3,
+            "P1": 0,
+            "P2": 1,
+            "P3": 1,
+            "P4": 0
+          }
+        },
+        "Selection": {
+          "total_files": 6,
+          "by_D": {
+            "D0": 1,
+            "D1": 4,
+            "D2": 1,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 5,
+            "P1": 0,
+            "P2": 1,
+            "P3": 0,
+            "P4": 0
+          }
+        },
+        "Timeline": {
+          "total_files": 9,
+          "by_D": {
+            "D0": 1,
+            "D1": 8,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "by_P": {
+            "P0": 9,
+            "P1": 0,
+            "P2": 0,
+            "P3": 0,
+            "P4": 0
+          }
+        }
+      }
+    },
+    "ArcCreate.Selection": {
+      "upstream_only": true,
+      "upstream_file_count": 64,
+      "excluded_from_windows_build": true,
+      "evidence": "Assets/Scripts/Selection/ArcCreate.Selection.asmdef explicitly sets excludePlatforms: [LinuxStandalone64, macOSStandalone, WindowsStandalone32, WindowsStandalone64]. Assets/Scripts/SceneTransition/SceneNames.cs sets DefaultScene = ComposeScene and RequiredScenes = [] under #elif UNITY_STANDALONE. Although EditorBuildSettings.asset retains Select/Result/Greeting/Storage scenes for shared mobile/desktop CI (release_public.yml), Unity excludes ArcCreate.Selection.dll from WindowsStandalone64 IL2CPP builds; it does not exist in original/files/."
+    }
+  },
+  "findings": [
+    {
+      "id": "CCM-01",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/FrameRenderer.cs",
+      "upstream_file": "Scripts/Compose/Rendering/FrameRenderer.cs",
+      "D": 3,
+      "P": 3,
+      "stage_origin": "stage2_class_reconstruct_polish",
+      "category": "missing_property_assignment",
+      "summary": "Missing ProcessStartInfo.RedirectStandardOutput = true before BeginOutputReadLine() breaks video export completely.",
+      "evidence": "Upstream GetFFmpegProcess (U304) sets RedirectStandardOutput = true on ProcessStartInfo before calling ffmpegProcess.BeginOutputReadLine() (U314). Recovered GetFFmpegProcess (R266-286) sets RedirectStandardInput and RedirectStandardError (R270-271) but omits RedirectStandardOutput = true while still calling process.BeginOutputReadLine() (R285), which unconditionally throws InvalidOperationException at ffmpeg startup and aborts every RenderVideo() run."
+    },
+    {
+      "id": "CCM-02",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/ScenecontrolLuaEnvironment.cs",
+      "upstream_file": "Scripts/Compose/EventsEditor/Scenecontrol/ScenecontrolLuaEnvironment.cs",
+      "D": 3,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch fallback in AddScenecontrol breaks numeric argument-count overload in Lua scenecontrol scripts.",
+      "evidence": "Upstream AddScenecontrol (U112-127) tries argNames.Table.Values.Select(val => val.String).ToArray() and catches to fall back to (int)Math.Round(argNames.Number) generating argument names '1'..count. Recovered AddScenecontrol (R90) unconditionally accesses argNames.Table.Values with no try/catch fallback, throwing NullReferenceException whenever a Lua scenecontrol passes a numeric arg count instead of a table."
+    },
+    {
+      "id": "CCM-03",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Remote/RemoteService.cs",
+      "upstream_file": "Scripts/Compose/Remote/RemoteService.cs",
+      "D": 3,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch around channel.SetupSender in StartSession leaves manual-IP UI locked and leaks channel on connection failure.",
+      "evidence": "Upstream StartSession (U187-198) wraps await channel.SetupSender(ipAddress, Ports.Gameplay, code) in try/catch (Exception e) that logs, notifies Remote.Exception.InvalidIP, disposes channel, resets SetState(RemoteState.Idle), and returns. Recovered StartSession (R217) omits try/catch; if SetupSender fails, manualIPButton/manualIPField remain stuck at interactable=false (set in R176-177), channel is leaked, and an unobserved UniTask exception escapes."
+    },
+    {
+      "id": "CCM-04",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroLuaEnvironment.cs",
+      "upstream_file": "Scripts/Compose/Macros/MacroLuaEnvironment.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped finally block in RunMacro leaves picker.Selected stuck when a Lua macro throws an exception.",
+      "evidence": "Upstream RunMacro (U175-178) clears picker.Selected = null inside finally so it always runs even when catch (Exception e) rethrows (U173). Recovered RunMacro (R195-200) places picker.Selected = null after the try/catch, so a throwing macro exits at R197 without clearing picker.Selected."
+    },
+    {
+      "id": "CCM-05",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Persistent.cs",
+      "upstream_file": "Scripts/Compose/Macros/API/Persistent.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch in Persistent.Get fails to wrap deserialization errors as ScriptRuntimeException for Lua pcall/xpcall.",
+      "evidence": "Upstream Persistent.Get (U96-104) wraps script.DoString(\"return \" + row.Value) in try/catch (Exception e) { throw new ScriptRuntimeException(e.ToString()); } so Lua callers can catch corrupted persisted values with pcall/xpcall (as documented in [EmmyDoc]). Recovered Persistent.Get (R111-112) calls script.DoString(code) directly without try/catch."
+    },
+    {
+      "id": "CCM-06",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/LuaVerticalGridSettings.cs",
+      "upstream_file": "Scripts/Compose/Grid/Vertical/LuaVerticalGridSettings.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch in LuaVerticalGridSettings constructor fails to convert InstructionLimitReachedException into ComposeException.",
+      "evidence": "Upstream constructor (U15-23) catches InstructionLimitReachedException and rethrows new ComposeException(e.Message) so GridService handles infinite-loop grid scripts gracefully. Recovered constructor (R34-38) omits try/catch, letting InstructionLimitReachedException propagate unwrapped."
+    },
+    {
+      "id": "CCM-07",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/InspectorMenu.cs",
+      "upstream_file": "Scripts/Compose/Selection/InspectorMenu.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch in ModifyNotesFloatProperty skips Rebuild() when an invalid Inspector formula throws.",
+      "evidence": "Upstream ModifyNotesFloatProperty (U543-662) wraps expression evaluation in try { ... } catch { Rebuild(); throw; } so invalid formulas reset input fields to current note values. Recovered R564-703 omits the try/catch, leaving invalid expression text in the Inspector field on Evaluator.Calculate errors."
+    },
+    {
+      "id": "CCM-08",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/RenderSetting.cs",
+      "upstream_file": "Scripts/Compose/Rendering/RenderSetting.cs",
+      "D": 2,
+      "P": 2,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch in RenderSetting.LoadSettings fails to fall back to DefaultSettings on malformed PlayerPrefs JSON.",
+      "evidence": "Upstream LoadSettings (U78-85) catches JSON deserialization exceptions and resets settings = DefaultSettings. Recovered LoadSettings (R79-83) calls JsonConvert.DeserializeObject without try/catch, causing VideoRenderService.Awake() to throw if Compose.RenderSettings.DefaultSettings contains malformed JSON."
+    },
+    {
+      "id": "CCM-09",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/Startup.cs",
+      "upstream_file": "Scripts/Compose/Project/Startup/Startup.cs",
+      "D": 2,
+      "P": 1,
+      "stage_origin": "stage1_cpp2il_eh_loss",
+      "category": "dropped_exception_handler",
+      "summary": "Dropped try/catch in Startup.AssignRecentProjects allows malformed Startup.RecentProjects PlayerPrefs JSON to throw on Awake().",
+      "evidence": "Upstream AssignRecentProjects (U78-98) wraps JsonConvert.DeserializeObject<List<string>> and button population in try/catch {}. Recovered AssignRecentProjects (R86-103) omits the try/catch."
+    },
+    {
+      "id": "CCM-10",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/PanelLayoutManager.cs",
+      "upstream_file": "Scripts/Compose/Components/PanelLayoutManager.cs",
+      "D": 2,
+      "P": 1,
+      "stage_origin": "stage1_eh_loss_and_stage3a_fix",
+      "category": "stage3_fix_and_dropped_eh",
+      "summary": "Dropped try/catch in LoadCustomLayouts (malformed JSON still throws), combined with intentional Stage 3a fixes over genuine upstream bugs (missing return false in IsValidName, null fresh-install return, OnDestroy shutdown guards).",
+      "evidence": "Upstream LoadCustomLayouts (U172-182) had try/catch returning empty dictionary; both lowered-cs and unity-project omit try/catch, though Stage 3a replaced null return with empty dictionary and null-checked serializedLayouts (R210-218). Upstream IsValidName (U31-40) genuinely omitted return false after setting DuplicateError; lowered-cs reproduced it, Stage 3a fixed it (R64). Stage 3a also added isQuitting + null guards in OnDestroy/SaveLayoutForNextSession (R129-145, R195-200). Stage 2 also emitted an extra pre-clear of TMP_InputField in OnSaveLayoutButton (R180-184) from IL2CPP inlining SaveItemNameDialog.Open."
+    },
+    {
+      "id": "CCM-11",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/TimingGrid.cs",
+      "upstream_file": "Scripts/Compose/Grid/Timing/TimingGrid.cs",
+      "D": 2,
+      "P": 0,
+      "stage_origin": "stage3a_intentional_fix",
+      "category": "stage3_fix_upstream_bug",
+      "summary": "Stage 3a intentionally fixed a real upstream event-leak typo (+= instead of -=) in TimingGrid.OnDestroy().",
+      "evidence": "Upstream OnDestroy (U190) has gameplayData.AudioClip.OnValueChange += OnAudioChange; lowered-cs faithfully reproduced +=; Stage 3a corrected R190 to -= OnAudioChange. Strictly improves runtime lifecycle with zero negative pain."
+    },
+    {
+      "id": "CCM-12",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/GameplayViewport.cs",
+      "upstream_file": "Scripts/Compose/Components/GameplayViewport.cs",
+      "D": 2,
+      "P": 0,
+      "stage_origin": "stage3a_intentional_fix",
+      "category": "stage3_fix_lifecycle",
+      "summary": "Stage 3a added HasLiveGameplay destroyed-object guard around Services.Gameplay interface reference.",
+      "evidence": "Upstream U19/U46/U56 and lowered-cs check Services.Gameplay == null (or != null). Stage 3a added HasLiveGameplay (R27-28: Services.Gameplay != null && (!(Services.Gameplay is UnityEngine.Object unityObj) || unityObj != null)) in Update, OnEnable, and OnDisable to prevent MissingReferenceException during scene unload."
+    },
+    {
+      "id": "CCM-13",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/VideoRenderService.cs",
+      "upstream_file": "Scripts/Compose/Rendering/VideoRenderService.cs",
+      "D": 2,
+      "P": 0,
+      "stage_origin": "stage2_inlining_artifact",
+      "category": "redundant_inlined_code",
+      "summary": "Redundant PlayerPrefs write of RenderSetting.DefaultSettings immediately before RenderSetting.SaveSettings() in OnDestroy().",
+      "evidence": "Upstream OnDestroy (U230) calls only RenderSetting.SaveSettings(). Recovered R271-274 first serializes RenderSetting.DefaultSettings to Compose.RenderSettings.DefaultSettings and writes LastUsedSetting, then immediately calls RenderSetting.SaveSettings() on R274 which overwrites both keys with the real settings. Net persisted data is identical."
+    },
+    {
+      "id": "CCM-SYS-01",
+      "assembly": "ArcCreate.Compose",
+      "file": "Scripts/ArcCreate.Compose/SfmReconstructionAttribute.cs (+ 197/230 files)",
+      "upstream_file": "(none)",
+      "D": 1,
+      "P": 0,
+      "is_systemic": true,
+      "stage_origin": "stage2_class_polish",
+      "category": "provenance_attribute",
+      "summary": "Stage 2 adds [Sfm.Reconstruction(Model=..., Run=..., Notes=...)] provenance attribute and XML doc comments to 197/230 files (plus SfmReconstructionAttribute.cs).",
+      "evidence": "197 of 230 recovered files carry [Sfm.Reconstruction(...)]; 33 simple interfaces/enums/structs omit it (25 of which are pure D0)."
+    },
+    {
+      "id": "CCM-SYS-02",
+      "assembly": "ArcCreate.Compose",
+      "file": "14 split files + Navigation/KeybindUtils.cs",
+      "upstream_file": "6 multi-type upstream files + KeybindUtils.{Keys,Parse}.cs",
+      "D": 1,
+      "P": 0,
+      "is_systemic": true,
+      "stage_origin": "stage1_cpp2il_layout",
+      "category": "file_type_layout",
+      "summary": "6 multi-type upstream files split into 14 single-type recovered files, and 2 partial files merged into KeybindUtils.cs.",
+      "evidence": "Split: DialogField.cs -> {DialogField, DialogFieldType}; MacroBuilder.cs -> {Folder, Macro, FolderBuilder, MacroBuilder}; Keybind.cs -> {Keybind, KeybindResponse}; Notification.cs -> {Notification, Severity}; ButtonSetting.cs -> {ButtonSetting, ButtonColor}; SelectionService.cs -> {SelectionService, SelectionMode}. Merged: KeybindUtils.Keys.cs + KeybindUtils.Parse.cs -> KeybindUtils.cs (1417L with expanded Dictionary.Add calls)."
+    },
+    {
+      "id": "CCM-SYS-03",
+      "assembly": "ArcCreate.Compose",
+      "file": "58+ files (notably CameraTable.cs, TimingGrid.cs, LuaTimingGroup.cs, Editing/*, Navigation/*)",
+      "upstream_file": "multiple",
+      "D": 1,
+      "P": 1,
+      "is_systemic": true,
+      "stage_origin": "il2cpp_compiler_lowering",
+      "category": "const_folding_inlining_lowering",
+      "summary": "C#/IL2CPP constant folding, method inlining, and syntax lowering (interpolated strings -> string.Format/concat, switch -> if/else, Mathf.Round expanded 6x in CameraTable.BeginFreeCamera, LuaTimingGroup.Delete dead-branch -> throw null).",
+      "evidence": "Priority sums folded (5000+1->5001, 4000+1->4001, etc.); Gameplay.Values.* and Ports.* folded to literals; CameraTable.BeginFreeCamera R223-410 expands 6 Mathf.Round calls into ~180 lines of manual banker's rounding (D1/P1 readability pain); LuaTimingGroup.Delete R262-265 reproduces upstream's own NRE bug (`if (Instance == null && Instance.GroupNumber != 0)`) as `if (Instance == null) throw null;`."
+    },
+    {
+      "id": "CCM-SYS-04",
+      "assembly": "ArcCreate.Compose",
+      "file": "32 files (23 IEventSystemHandler, 5 IScenecontrolType, 4 [CompilerGenerated])",
+      "upstream_file": "multiple",
+      "D": 1,
+      "P": 0,
+      "is_systemic": true,
+      "stage_origin": "stage1_cpp2il_metadata",
+      "category": "explicit_transitive_interfaces_and_attrs",
+      "summary": "IL2CPP metadata explicitly lists transitive interfaces (IEventSystemHandler, IScenecontrolType) and retains [CompilerGenerated] on 4 files.",
+      "evidence": "23 Unity UI handler classes add IEventSystemHandler; 5 built-in scenecontrol classes add IScenecontrolType; Table.cs, Row.cs, ColorInputField.cs, MarkerRange.cs retain [CompilerGenerated] on auto-property/event accessors."
+    },
+    {
+      "id": "CCM-SYS-05",
+      "assembly": "ArcCreate.Compose",
+      "file": "Cursor/CursorService.cs, EventsEditor/ScenecontrolLuaEnvironment.cs, Macros/MacroLuaEnvironment.cs, Rendering/FrameRenderer.cs",
+      "upstream_file": "same",
+      "D": 1,
+      "P": 0,
+      "is_systemic": true,
+      "stage_origin": "upstream_windows_release_build",
+      "category": "stripped_conditional_compilation",
+      "summary": "Upstream #if UNITY_EDITOR test actions, #else non-Windows path branch, and Release-stripped Profiler.BeginSample/EndSample are absent from the Windows x64 IL2CPP baseline.",
+      "evidence": "CursorService.TestCursor (#if UNITY_EDITOR, U102-124); ScenecontrolLuaEnvironment [EditorScope('TestLua')]/ctor/TestReimport (#if UNITY_EDITOR, U15-44); MacroLuaEnvironment.MacroDefFolder non-Windows persistentDataPath branch (#if UNITY_STANDALONE_WIN, U36-40); FrameRenderer Profiler.BeginSample/EndSample (U161, U171)."
+    },
+    {
+      "id": "CCM-SYS-06",
+      "assembly": "ArcCreate.Compose",
+      "file": "Components/ImageFileSelectField.cs, Remote/RemoteService.cs",
+      "upstream_file": "Scripts/Compose/Components/Fields/ImageFileSelectField.cs, Scripts/Compose/Remote/RemoteService.cs",
+      "D": 1,
+      "P": 0,
+      "is_systemic": true,
+      "stage_origin": "stage2_unitask_lowering",
+      "category": "synthetic_awaitable_wrapper",
+      "summary": "Two synthetic UniTask awaitable adapters wrap extension-method awaiters with 100% behavioral equivalence.",
+      "evidence": "ImageFileSelectField.cs defines private readonly struct UnityWebRequestAsyncOperationAwaitable : ICriticalNotifyCompletion (R67-103) delegating to UnityAsyncExtensions.GetAwaiter(operation) (equivalent to upstream U51 `await request.SendWebRequest()`). RemoteService.cs defines SwitchToMainThreadAsync() (R297-307) wrapping UniTask.SwitchToMainThread().GetAwaiter() via UniTaskCompletionSource (equivalent to upstream `await UniTask.SwitchToMainThread()`)."
+    }
+  ],
+  "stage3_fixes_evaluated": [
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/GameplayViewport.cs",
+      "upstream_file": "Scripts/Compose/Components/GameplayViewport.cs",
+      "lowered_cs_state": "Faithfully matched upstream: checked `if (Services.Gameplay != null)` in Update (R30), OnEnable (R46), and OnDisable (R54).",
+      "unity_project_change": "Added `private static bool HasLiveGameplay => Services.Gameplay != null && (!(Services.Gameplay is UnityEngine.Object unityObj) || unityObj != null);` and used it in Update, OnEnable, and OnDisable.",
+      "upstream_comparison": "Upstream U19/U46/U56 uses plain `if (Services.Gameplay == null)` (standard C# null check on `IGameplayControl` interface, which does not invoke Unity's destroyed-object `==` operator).",
+      "verdict": "Beneficial lifecycle hardening (prevents MissingReferenceException when Gameplay scene unloads while Compose viewport is still alive). Strictly safer than upstream during teardown, identical during active use (D2/P0)."
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/PanelLayoutManager.cs",
+      "upstream_file": "Scripts/Compose/Components/PanelLayoutManager.cs",
+      "lowered_cs_state": "Faithfully reproduced upstream's missing `return false;` bug in IsValidName (R60-66), lacked `try/catch` in LoadCustomLayouts (dropped in Stage 1/2) while returning `null` when PlayerPrefs key was absent, and had unguarded OnDestroy calls.",
+      "unity_project_change": "1) Added `return false;` in IsValidName (R64); 2) Changed LoadCustomLayouts to check `!string.IsNullOrEmpty(json)`, null-check `serializedLayouts`, and return `new Dictionary<string, byte[]>()` instead of `null`; 3) Added `isQuitting` flag and null guards on `canvas`, `canvas.RectTransform`, `customLayouts`, buttons, and `layoutLockToggle` in OnDestroy/SaveLayoutForNextSession.",
+      "upstream_comparison": "Upstream U31-40 genuinely had the missing `return false;` bug (duplicate layout names were never rejected!). Upstream U164-183 returned `null` if `data == null`, relying on `try/catch` to return an empty dictionary when `PlayerPrefs.GetString(key, null)` returned `\"\"` \u2014 Stage 2's dropped `try/catch` exposed that crash, and Stage 3a fixed empty/null handling cleanly (though malformed non-empty JSON still lacks a `try/catch`). OnDestroy null/`isQuitting` guards fix real shutdown exceptions.",
+      "verdict": "Fixes two genuine bugs (1 upstream bug in IsValidName + 1 Stage 1/2-exposed fresh-install crash in LoadCustomLayouts) plus shutdown NREs. Residual minor gap: malformed JSON in PlayerPrefs still throws because `try/catch` was not restored (D2/P1)."
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/TimingGrid.cs",
+      "upstream_file": "Scripts/Compose/Grid/Timing/TimingGrid.cs",
+      "lowered_cs_state": "Faithfully reproduced upstream's `gameplayData.AudioClip.OnValueChange += OnAudioChange;` inside OnDestroy (R190).",
+      "unity_project_change": "Changed R190 from `+=` to `-=` (`gameplayData.AudioClip.OnValueChange -= OnAudioChange;`).",
+      "upstream_comparison": "Upstream U190 literally has the exact `+=` typo (`gameplayData.AudioClip.OnValueChange += OnAudioChange;`) inside `OnDestroy()`! (Both upstream and recovered still omit unsubscribing `Values.BeatlineDensity.OnValueChange`.)",
+      "verdict": "Fixes a genuine upstream event subscription leak / destroyed-object callback bug faithfully recovered by Stage 2 (D2/P0)."
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ImageFileSelectField.cs",
+      "upstream_file": "Scripts/Compose/Components/Fields/ImageFileSelectField.cs",
+      "lowered_cs_state": "Already contained synthetic `private readonly struct UnityWebRequestAsyncOperationAwaitable : ICriticalNotifyCompletion` (identical to unity-project; NOT modified in Stage 3a).",
+      "unity_project_change": "None (byte-identical to `lowered-cs`).",
+      "upstream_comparison": "Upstream U51 uses UniTask's extension method directly (`await request.SendWebRequest();`). Recovered R53 wraps it in `await new UnityWebRequestAsyncOperationAwaitable(request.SendWebRequest());` delegating all `ICriticalNotifyCompletion` methods straight to `UnityAsyncExtensions.GetAwaiter(operation)`.",
+      "verdict": "Zero-overhead, 100% semantically identical Stage 2 compile-compatibility wrapper; no runtime drift (D1/P0)."
+    }
+  ],
+  "file_classifications": [
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ArcColorInputField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ArcColorInputField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.798,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ArcColorSelector.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ArcColorSelector.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.458,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ArcTypeSelector.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ArcTypeSelector.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.708,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ChartFilePathInputField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ChartFilePathInputField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.476,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ColorInputField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ColorInputField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.779,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/CreditsDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/CreditsDialog.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.986,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/Dialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Dialog.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.854,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/FilePath.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/FilePath.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.543,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/FileSelectField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/FileSelectField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.688,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/FullScreenToggle.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/FullScreenToggle.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.848,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/GameplayViewport.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/GameplayViewport.cs"
+      ],
+      "subsystem": "Components",
+      "D": 2,
+      "P": 0,
+      "tok_sim": 0.631,
+      "note": "CCM-12"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/IItemNameDialogConsumer.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/IItemNameDialogConsumer.cs"
+      ],
+      "subsystem": "Components",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ImageFileSelectField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/ImageFileSelectField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.65,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/NumberInputField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/NumberInputField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.915,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/OnFullscreen.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/OnFullscreen.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.716,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/Option.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/Option.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.933,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/OptionsPanel.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/OptionsPanel.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.634,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/PanelLayoutManager.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/PanelLayoutManager.cs"
+      ],
+      "subsystem": "Components",
+      "D": 2,
+      "P": 1,
+      "tok_sim": 0.735,
+      "note": "CCM-10"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/PanelLayoutRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/PanelLayoutRow.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.958,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/RebuildLayoutOnEnable.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/RebuildLayoutOnEnable.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.872,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/Row.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Table/Row.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.951,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/SaveItemNameDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/SaveItemNameDialog.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.879,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ScrollDetector.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Scroll/ScrollDetector.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.981,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ScrollReceiver.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Scroll/ScrollReceiver.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ScrollSensitivity.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Scroll/ScrollSensitivity.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.983,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ScrollSensitivityInputField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Scroll/ScrollSensitivityInputField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.98,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/SettingFields.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/SettingFields.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.918,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/ShutterPreview.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/ShutterPreview.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.972,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/SliderRange.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/SliderRange.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.603,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/Table.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Table/Table.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.567,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/TimingGroupField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Fields/TimingGroupField.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.689,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/VerticalSplitter.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/VerticalSplitter.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/Window.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Window/Window.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.593,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Components/WindowDragHandler.cs",
+      "upstream_files": [
+        "Scripts/Compose/Components/Window/WindowDragHandler.cs"
+      ],
+      "subsystem": "Components",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.863,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/ComposeException.cs",
+      "upstream_files": [
+        "Scripts/Compose/ComposeException.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.963,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/ComposeManager.cs",
+      "upstream_files": [
+        "Scripts/Compose/ComposeManager.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.814,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/CreateNoteMode.cs",
+      "upstream_files": [
+        "Scripts/Compose/Utility/CreateNoteMode.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 0.978,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Cursor/CursorService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Cursor/CursorService.cs"
+      ],
+      "subsystem": "Cursor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.653,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Cursor/ICursorService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Cursor/ICursorService.cs"
+      ],
+      "subsystem": "Cursor",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 0.981,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EasterEggs.cs",
+      "upstream_files": [
+        "Scripts/Compose/Utility/EasterEggs.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.238,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/Clipboard.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/Clipboard.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.4,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/Delete.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/Delete.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.642,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/Dragging.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/Dragging.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.458,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/Measurer.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/Measurer.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.73,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/Mirror.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/Mirror.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.561,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/NoteCreation.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/NoteCreation.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.7,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/NoteModifyTarget.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/NoteModifyTarget.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.135,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Editing/NotePallete.cs",
+      "upstream_files": [
+        "Scripts/Compose/Editing/NotePallete.cs"
+      ],
+      "subsystem": "Editing",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.546,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/CameraRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Camera/CameraRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.939,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/CameraTable.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Camera/CameraTable.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 1,
+      "tok_sim": 0.444,
+      "note": "Inlined Mathf.Round (6x ~30-line manual banker's rounding blocks in BeginFreeCamera)"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/CameraViewProperty.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Camera/CameraViewProperty.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/CameraViewRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Camera/CameraViewRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.964,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/CameraViews.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Camera/CameraViews.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.968,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/EnwidenCameraType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/EnwidenCameraType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.659,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/EnwidenLanesType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/EnwidenLanesType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.672,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/EventsEditor.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/EventsEditor.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.894,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/GroupAlphaType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/GroupAlphaType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.738,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/GroupRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Group/GroupRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.715,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/GroupTable.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Group/GroupTable.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.72,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/HideGroupType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/HideGroupType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.842,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/IBuiltInScenecontrolType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/IBuiltInScenecontrolType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/IScenecontrolType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/IScenecontrolType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/LuaScenecontrol.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/LuaScenecontrol.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/LuaScenecontrolType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/LuaScenecontrolType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.794,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/ParametersRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/ParametersRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.628,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/ScenecontrolLuaEnvironment.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/ScenecontrolLuaEnvironment.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 3,
+      "P": 2,
+      "tok_sim": 0.725,
+      "note": "CCM-02"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/ScenecontrolRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/ScenecontrolRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.775,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/ScenecontrolTable.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/ScenecontrolTable.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.781,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/TimingRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Timing/TimingRow.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.909,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/TimingTable.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Timing/TimingTable.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.75,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/EventsEditor/TrackDisplayType.cs",
+      "upstream_files": [
+        "Scripts/Compose/EventsEditor/Scenecontrol/CommandTypes/TrackDisplayType.cs"
+      ],
+      "subsystem": "EventsEditor",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.797,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/Area.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/Area.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/BeatlineColorSetting.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Timing/BeatlineColorSetting.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/DefaultVerticalGridSettings.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/DefaultVerticalGridSettings.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.923,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/EditorBeatlineGenerator.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Timing/EditorBeatlineGenerator.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.807,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/GridService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/GridService.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.831,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/GridSettings.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/GridSettings.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.075,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/IGridService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/IGridService.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 0.963,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/IVerticalGridSettings.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/IVerticalGridSettings.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/Line.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/Line.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/LuaVerticalGridSettings.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/LuaVerticalGridSettings.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 2,
+      "P": 2,
+      "tok_sim": 0.502,
+      "note": "CCM-06"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/MeshBuilder.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/MeshBuilder.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.335,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/TimingGrid.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Timing/TimingGrid.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 2,
+      "P": 0,
+      "tok_sim": 0.621,
+      "note": "CCM-11"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/VerticalGrid.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/VerticalGrid.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.62,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Grid/VerticalGridHelper.cs",
+      "upstream_files": [
+        "Scripts/Compose/Grid/Vertical/VerticalGridHelper.cs"
+      ],
+      "subsystem": "Grid",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.266,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/AddTimingGroupCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/Commands/AddTimingGroupCommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.855,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/CombinedCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/Commands/CombinedCommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.812,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/EditTimingGroupProperitesCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/Commands/EditTimingGroupProperitesCommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.896,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/EventCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/Commands/EventCommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.911,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/HistoryService.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/HistoryService.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.789,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/ICommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/ICommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/IHistoryService.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/IHistoryService.cs"
+      ],
+      "subsystem": "History",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/History/RemoveTimingGroupCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/History/Commands/RemoveTimingGroupCommand.cs"
+      ],
+      "subsystem": "History",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.759,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/BaseField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/BaseField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.96,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/CheckboxMacroField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/CheckboxMacroField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.802,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Command.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/Command.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.632,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/DescriptionMacroField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/DescriptionMacroField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.961,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/DialogField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/DialogField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.857,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/DialogFieldType.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/DialogField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.097,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/DialogInput.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/DialogInput.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.902,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/DropdownMacroField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/DropdownMacroField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.852,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Event.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Event.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.669,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/EventSelectionConstraint.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Constraints/EventSelectionConstraint.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.395,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/EventSelectionInput.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/EventSelectionInput.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.757,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/EventSelectionRequest.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/EventSelectionRequest.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.876,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/FieldConstraint.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Constraints/FieldConstraint.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.604,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Folder.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/MacroBuilder.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.223,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/FolderBuilder.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/MacroBuilder.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.359,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/IMacroService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/IMacroService.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/IRequest.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/IRequest.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LastRunMacroRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/Select/LastRunMacroRow.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.829,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LastRunMacroTable.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/Select/LastRunMacroTable.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaArc.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaArc.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.751,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaArcTap.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaArcTap.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.915,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaCamera.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaCamera.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.65,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaChartCommand.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaChartCommand.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.603,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaChartEvent.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaChartEvent.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.756,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaHold.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaHold.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.748,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaScenecontrol.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaScenecontrol.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.881,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaTap.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaTap.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.78,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaTiming.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaTiming.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.82,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/LuaTimingGroup.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Types/LuaTimingGroup.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.444,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Macro.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/MacroBuilder.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.23,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroBuilder.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/MacroBuilder.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.134,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroCell.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/Select/MacroCell.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.819,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroContext.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/MacroContext.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.633,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroDefinition.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/MacroDefinition.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.733,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/MacroDialog.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.887,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroLuaEnvironment.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/MacroLuaEnvironment.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 2,
+      "P": 2,
+      "tok_sim": 0.766,
+      "note": "CCM-04"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroPicker.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/Select/MacroPicker.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroRequest.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/MacroRequest.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.734,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/MacroService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/MacroService.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.757,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/Persistent.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/Persistent.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 2,
+      "P": 2,
+      "tok_sim": 0.749,
+      "note": "CCM-05"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/TextMacroField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/UI/TextMacroField.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.779,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Macros/TrackInput.cs",
+      "upstream_files": [
+        "Scripts/Compose/Macros/API/InputMethods/TrackInput.cs"
+      ],
+      "subsystem": "Macros",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.504,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/CompositeAction.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/CompositeAction.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.785,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/ContextMenu.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/ContextMenu/ContextMenu.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.682,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/ContextMenuButton.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/ContextMenu/ContextMenuButton.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.953,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/ContextMenuCategory.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/ContextMenu/ContextMenuCategory.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.977,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/ContextRequirementAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/ContextRequirementAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/EditorAction.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/EditorAction.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.537,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/EditorActionAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/EditorActionAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.682,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/EditorScope.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/EditorScope.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.654,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/EditorScopeAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/EditorScopeAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.787,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/IAction.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/IAction.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/IContextRequirement.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/IContextRequirement.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/INavigationService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/INavigationService.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/Keybind.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Keybind/Keybind.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.606,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindDisplay.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/KeybindDisplay/KeybindDisplay.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.72,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindHintAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/KeybindHintAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.559,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindHintList.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/KeybindDisplay/KeybindHintList.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.423,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindPriorities.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/KeybindPriorities.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindResponse.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Keybind/Keybind.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.194,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindState.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Keybind/KeybindState.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 0.973,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeybindUtils.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Keybind/KeybindUtils.Keys.cs",
+        "Scripts/Compose/Navigation/Keybind/KeybindUtils.Parse.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.614,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/Keystroke.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Keybind/Keystroke.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.516,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeystrokeDisplay.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/KeybindDisplay/KeystrokeDisplay.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.744,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/KeystrokeSprites.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/KeybindDisplay/KeystrokeSprites.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/MacroAction.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/MacroAction.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.857,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/NavigationService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/NavigationService.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.701,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/RequireGameplayLoadedAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/CommonRequirements/RequireGameplayLoadedAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.8,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/SubAction.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Actions/SubAction.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.633,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/SubActionAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/SubActionAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.674,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Navigation/WhitelistScopesAttribute.cs",
+      "upstream_files": [
+        "Scripts/Compose/Navigation/Attributes/WhitelistScopesAttribute.cs"
+      ],
+      "subsystem": "Navigation",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.653,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ArcColorPickerRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/ArcColorPickerRow.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.768,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ArcColorPickerWindow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/ArcColorPickerWindow.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.55,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ArcTypePickerWindow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/ArcTypePickerWindow.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.697,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ButtonColor.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/TextDialog/ButtonSetting.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.69,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ButtonSetting.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/TextDialog/ButtonSetting.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.794,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ColorPickerWindow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/ColorPickerWindow.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.659,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/ColorSetting.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/ColorSetting.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/Hint.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Hint/Hint.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.616,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/IPopupsService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/IPopupsService.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 0.992,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/Notification.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Notification/Notification.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.759,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/PopupsService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/PopupsService.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.969,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/Severity.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Notification/Notification.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.066,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/TextDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/TextDialog/TextDialog.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.726,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/TextDialogButton.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/TextDialog/TextDialogButton.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.936,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/TimingGroupPicker.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/TimingGroupPicker.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.774,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Popups/TimingGroupPickerRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Popups/Picker/TimingGroupPickerRow.cs"
+      ],
+      "subsystem": "Popups",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.652,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/AutosaveHelper.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/AutosaveHelper.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.933,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/BackupHelper.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/BackupHelper.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.828,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartAnalyzer.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Analysis/ChartAnalyzer.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.608,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartColorsUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartColorsUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.771,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartFault.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Analysis/ChartFault.cs"
+      ],
+      "subsystem": "Project",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartFilesUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartFilesUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.762,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartInformationUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartInformationUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.469,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartMetadataUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartMetadataUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.962,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartPicker.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartPicker.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.983,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartPickerRow.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartPickerRow.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.829,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ChartSkinUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/ChartSkinUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.957,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ExportUI.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/Export/ExportUI.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.733,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/Exporter.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/Export/Exporter.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.789,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/FaultNavigation.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Component/FaultNavigation.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.696,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/IProjectService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/IProjectService.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.841,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/LineHighlightComponent.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Component/LineHighlightComponent.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.68,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/NewChartDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/NewChartDialog.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.91,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/NewProjectDialog.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/UI/NewProjectDialog.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.64,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/NewProjectInfo.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/NewProjectInfo.cs"
+      ],
+      "subsystem": "Project",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ProjectService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/ProjectService.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.707,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/RawEditor.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/RawEditor.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.693,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/RawEditorFileAccess.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Analysis/RawEditorFileAccess.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.969,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/RawEventsBuilder.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEventsBuilder.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.71,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/RecentProjectButton.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/Startup/RecentProjectButton.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.86,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/ScrollHighlightComponent.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/RawEditor/Component/ScrollHighlightComponent.cs"
+      ],
+      "subsystem": "Project",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.614,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Project/Startup.cs",
+      "upstream_files": [
+        "Scripts/Compose/Project/Startup/Startup.cs"
+      ],
+      "subsystem": "Project",
+      "D": 2,
+      "P": 1,
+      "tok_sim": 0.638,
+      "note": "CCM-09"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Remote/RemoteDataSender.cs",
+      "upstream_files": [
+        "Scripts/Compose/Remote/RemoteDataSender.cs"
+      ],
+      "subsystem": "Remote",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.674,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Remote/RemoteService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Remote/RemoteService.cs"
+      ],
+      "subsystem": "Remote",
+      "D": 3,
+      "P": 2,
+      "tok_sim": 0.837,
+      "note": "CCM-03"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/AudioRenderer.cs",
+      "upstream_files": [
+        "Scripts/Compose/Rendering/AudioRenderer.cs"
+      ],
+      "subsystem": "Rendering",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.438,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/CrfField.cs",
+      "upstream_files": [
+        "Scripts/Compose/Rendering/CrfField.cs"
+      ],
+      "subsystem": "Rendering",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.723,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/FrameRenderer.cs",
+      "upstream_files": [
+        "Scripts/Compose/Rendering/FrameRenderer.cs"
+      ],
+      "subsystem": "Rendering",
+      "D": 3,
+      "P": 3,
+      "tok_sim": 0.736,
+      "note": "CCM-01"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/RenderSetting.cs",
+      "upstream_files": [
+        "Scripts/Compose/Rendering/RenderSetting.cs"
+      ],
+      "subsystem": "Rendering",
+      "D": 2,
+      "P": 2,
+      "tok_sim": 0.799,
+      "note": "CCM-08"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Rendering/VideoRenderService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Rendering/VideoRenderService.cs"
+      ],
+      "subsystem": "Rendering",
+      "D": 2,
+      "P": 0,
+      "tok_sim": 0.797,
+      "note": "CCM-13"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/ISelectionService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/ISelectionService.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.824,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/InspectorMenu.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/InspectorMenu.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 2,
+      "P": 2,
+      "tok_sim": 0.731,
+      "note": "CCM-07"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/NoteRaycastHit.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/NoteRaycastHit.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/NoteRaycaster.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/NoteRaycaster.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.671,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/SelectionMode.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/SelectionService.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.015,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Selection/SelectionService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Selection/SelectionService.cs"
+      ],
+      "subsystem": "Selection",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.036,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Services.cs",
+      "upstream_files": [
+        "Scripts/Compose/Services.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/ITimelineService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/ITimelineService.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 0,
+      "P": 0,
+      "tok_sim": 1.0,
+      "note": "Exact 1:1 match"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/Marker.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/Marker.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.604,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/MarkerRange.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/MarkerRange.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.711,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/Tick.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/Tick.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.787,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/TicksDisplay.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/TicksDisplay.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.079,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/TimelineService.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/TimelineService.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.808,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/TimestampDisplay.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/TimestampDisplay.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.874,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/TimestampMarker.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/Annotations/TimestampMarker.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.548,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Timeline/WaveformDisplay.cs",
+      "upstream_files": [
+        "Scripts/Compose/Timeline/WaveformDisplay.cs"
+      ],
+      "subsystem": "Timeline",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.684,
+      "note": "Cosmetic/structural lowering only"
+    },
+    {
+      "file": "Scripts/ArcCreate.Compose/ArcCreate/Compose/Values.cs",
+      "upstream_files": [
+        "Scripts/Compose/Utility/Values.cs"
+      ],
+      "subsystem": "(root)",
+      "D": 1,
+      "P": 0,
+      "tok_sim": 0.602,
+      "note": "Cosmetic/structural lowering only"
+    }
+  ]
+}

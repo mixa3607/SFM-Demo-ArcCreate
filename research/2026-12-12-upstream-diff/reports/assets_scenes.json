@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "upstream_repo": "/mnt/d/SFM/Arcthesia--ArcCreate/Assets/",
+    "upstream_tag": "1.2.68",
+    "upstream_commit": "2843612f",
+    "recovered_repo": "/mnt/d/SFM/mixa3607--SFM-Demo-ArcCreate/unity-project/Assets/",
+    "recovered_tag": "unity-clean-room-cutoff-v1.2.68",
+    "recovered_commit": "40bd16a"
+  },
+  "category_summary": {
+    "scenes": {
+      "upstream_count": 8,
+      "recovered_count": 8,
+      "overall_D": 2,
+      "overall_P": 2,
+      "notes": "All 5 active Windows Compose scenes (Boot, Compose, Gameplay, Greeting, Storage) have 0 missing scripts, 0 dangling asset references, exact Camera/Canvas/CanvasScaler/RenderSettings parity, and exact PostProcessing Profile wiring. Systemic D1/P2 authoring regression from AssetRipper flattening all 278 PrefabInstance links (240 in Compose, 35 in Select, 2 in Storage, 1 [Graphy] in Boot) into raw GameObjects, plus 8 generated LightingData.asset files. The 3 mobile-only scenes (Select, Result, Remote — excluded from Windows via ArcCreate.Selection.asmdef excludePlatforms and ArcCreate.Remote.Gameplay.asmdef includePlatforms) have 38 missing MonoBehaviour scripts (33/1/4) because Unity stripped those assemblies from the Windows IL2CPP build."
+    },
+    "prefabs": {
+      "upstream_count": 89,
+      "recovered_count": 58,
+      "overall_D": 2,
+      "overall_P": 2,
+      "notes": "57/57 runtime-instantiated prefabs plus 1 duplicate-stem disambiguation (GroupRow_0) recovered with 0 dangling references; all 4 Resources/ prefabs (DynamicPanel*, SimpleFileBrowserCanvas) match GameObject and MonoBehaviour counts 1:1. 30 upstream prefabs (21 Editor UI, 3 Selection UI, [Graphy], and 5 unused/internal plugin prefabs) were never referenced by script fields—only placed as scene/prefab PrefabInstances—so Unity baked them into scenes/parent prefabs and they cannot be recovered as standalone prefabs. All 16 nested PrefabInstance links across 11 upstream prefabs were flattened. 7 mobile-only recovered prefabs have 10 missing scripts from stripped mobile assemblies."
+    },
+    "materials": {
+      "upstream_count": 74,
+      "recovered_count": 86,
+      "overall_D": 1,
+      "overall_P": 1,
+      "notes": "71/71 active materials match upstream 100% on assigned Shader (including all 6 Graphy materials resolved via com.tayx.graphy UPM), m_CustomRenderQueue, m_EnableInstancingVariants, colors, and active texture assignments. 13 recovered-only .mat files are externalized TMP font/sprite sub-asset materials. 3 upstream-only materials (ArcHighlight, Background, FadeMiddlle) have 0 references in upstream (stripped unused). 13 materials with ETC1_EXTERNAL_ALPHA or _COLOROVERLAY_ON/_EMISSION diffs merely had stale unused keywords moved to Unity 2022 m_InvalidKeywords."
+    },
+    "textures_sprites": {
+      "upstream_count": 234,
+      "recovered_count": 289,
+      "overall_D": 3,
+      "overall_P": 2,
+      "notes": "Highest density of real D2/D3 defects. Commit 40bd16a remapped 63 tight-trimmed sprites to native Texture2D sprites (leaving 110 non-tight sprites in Assets/Sprite/*.asset with exact integer borders/pivots), but copied tight-mesh-relative m_Border and m_Pivot onto full-canvas TextureImporter metadata without re-adding textureRectOffset—shrinking 9-slice borders by 1-12 px on 6 sprites (4 active in Gameplay) and shifting pivots (>0.005) on 22 active + 14 mobile sprites. Application icons (Logo.png, LogoDesktop.png) are missing and ProjectSettings m_BuildTargetIcons is empty. All 202 matched textures changed textureCompression (including 23 SimpleFileBrowser icons degraded from Uncompressed to Compressed); 25 lost maxTextureSize caps (VideoFileIcon permanently downscaled 64x80->51x64); 36 gameplay textures downgraded from Sprite to Default (harmless, Texture2D-referenced); 7 multi-sprite sheets lost sub-sprite slices (harmless, Grid UVModule)."
+    },
+    "fonts_tmp": {
+      "upstream_count": 29,
+      "recovered_count": 26,
+      "overall_D": 2,
+      "overall_P": 1,
+      "notes": "Count combines font binaries (.ttf/.otf: 16 upstream vs 13 recovered) and TMP_FontAssets (13 upstream vs 13 recovered). All 13/13 recovered .ttf/.otf binaries are SHA256 byte-for-byte identical, all 13/13 TMP_FontAssets match upstream on popMode (10 dynamic, 3 static), atlas size, padding, render mode, point size, glyph counts, and source font links, and TMP Settings.asset is 100% semantically identical (default font + all 6 fallback fonts + EmojiData_v14_google_apple). 3 source font binaries are missing (Saira-Medium.ttf, Saira-Regular.ttf, NORTHWEST-B.otf) because Saira SDF fonts were already static in upstream—zero runtime impact, but prevents regenerating Saira SDF atlases with new glyphs."
+    },
+    "scriptable_objects": {
+      "upstream_count": 68,
+      "recovered_count": 66,
+      "overall_D": 2,
+      "overall_P": 0,
+      "notes": "65/65 active ScriptableObjects (62 ArcCreate SOs, DOTweenSettings, DarkSkin, PostProcessing Profile with all 10 effect sub-docs) are 100% semantically identical to upstream. Apparent YAML diffs in KeystrokeSprites and NoteJoycon*/NoteTouch* were verified to be dead/removed legacy fields in upstream YAML whose C# fields and texture GUIDs no longer exist in upstream 1.2.68. 5 ParticleSkinOption assets only add Unity 2022 Gradient.m_ColorSpace=-1. 3 unused/mobile SOs were stripped (ThemeColor/Grid, SimpleFileBrowser/LightSkin, NativeFilePickerCustomTypes)."
+    },
+    "audio": {
+      "upstream_count": 11,
+      "recovered_count": 10,
+      "overall_D": 2,
+      "overall_P": 2,
+      "notes": "10/10 active AudioClips recovered with exact channel count, sample rate (44.1/48 kHz), and duration to 0.0001s. However, all 8 lossless .wav sources (including 32-bit float IEEE PCM hitsounds Arc.wav and Tap.wav) were lossily transcoded to .ogg Vorbis, and AudioImporter quality dropped from 1.0 to 0.75 (preloadAudioData omitted), causing double-lossy Vorbis re-encoding at lower quality on rebuild. 1 unused clip (SongStartPostLoadAlt.wav, 0 upstream refs) was stripped."
+    },
+    "meshes": {
+      "upstream_count": 5,
+      "recovered_count": 14,
+      "overall_D": 2,
+      "overall_P": 2,
+      "notes": "All 14 referenced sub-meshes from the 5 upstream .fbx files (ArcDecorations, ArcTaps, ConnectionLine, Hold, Tap) were recovered 1:1 as standalone Unity .asset Mesh files (including Arctap_0.asset for Hold.fbx's Arctap sub-mesh used by Compose.unity), with 3 unreferenced sub-meshes in Hold.fbx stripped. Runtime rendering is identical, but loss of editable .fbx DCC sources imposes moderate authoring pain for 3D mesh modding."
+    },
+    "streaming_resources": {
+      "upstream_count": 35,
+      "recovered_count": 38,
+      "overall_D": 2,
+      "overall_P": 1,
+      "notes": "All 21/21 Assets/StreamingAssets/ files (10 Locales/*.yml, locale_list.yml, 9 Macros/**/*.lua, credits.txt) are SHA256 byte-for-byte identical (D0/P0); upstream 1.2.68 ships no default.arcpkg. All 14 runtime Resources/ assets are present (consolidated into Assets/Resources/ plus 3 extracted LiberationSans atlas/material files). AssetRipper lowercased TMP resource subdirectories (fonts & materials, sprite assets, style sheets) vs Title Case configured in TMP Settings.asset—works on case-insensitive Windows NTFS but breaks case-sensitive platforms."
+    }
+  },
+  "findings": [
+    {
+      "id": "AST-01",
+      "category": "scenes",
+      "asset": "All 8 Scenes (especially Compose.unity, Boot.unity, Storage.unity, Select.unity)",
+      "upstream_path": "Assets/Scenes/*.unity",
+      "recovered_path": "Assets/Scenes/*.unity",
+      "D": 1,
+      "P": 2,
+      "summary": "All 278 scene PrefabInstance links permanently flattened into unpacked raw GameObjects",
+      "evidence": "Upstream contains 278 PrefabInstance documents across scenes (Compose: 240, Select: 35, Storage: 2, Boot: 1 [Graphy]); recovered has 0 PrefabInstances in all 8 scenes. Compose.unity expanded from 719 direct GOs (+172 stripped) / 1,117 MBs to 2,056 raw GOs / 2,923 MBs; Boot.unity expanded from 47 GOs / 1 Canvas to 99 GOs / 2 Canvases (unpacked [Graphy]). Runtime hierarchy is identical, but bulk UI edits in Unity Editor require modifying dozens of duplicated objects individually."
+    },
+    {
+      "id": "AST-02",
+      "category": "scenes",
+      "asset": "Select.unity, Result.unity, Remote.unity (mobile-only scenes)",
+      "upstream_path": "Assets/Scenes/{Select,Result,Remote}.unity",
+      "recovered_path": "Assets/Scenes/{Select,Result,Remote}.unity",
+      "D": 3,
+      "P": 1,
+      "summary": "38 missing MonoBehaviour scripts across the 3 mobile-only scenes (still enabled in EditorBuildSettings)",
+      "evidence": "Confirmed mobile-only in upstream via ArcCreate.Selection.asmdef (excludePlatforms: Windows/Linux/macOS), ArcCreate.Remote.Gameplay.asmdef (includePlatforms: Android/iOS/Editor), and SceneNames.cs (#elif UNITY_STANDALONE defaults to ComposeScene). Because Unity stripped both assemblies from the Windows IL2CPP build, recovered Select.unity has 33 unresolved MBs (27 ArcCreate.Selection scripts), Result.unity has 1 (ResultScreen), and Remote.unity has 4 (3 ArcCreate.Remote.Gameplay scripts). All 5 active Windows scenes have 0 unresolved scripts and 0 dangling references; however Select/Result/Remote remain enabled=1 in EditorBuildSettings.asset."
+    },
+    {
+      "id": "AST-03",
+      "category": "scenes",
+      "asset": "Assets/Scenes/<Scene>/LightingData.asset (8 files)",
+      "upstream_path": "(none; m_LightingDataAsset={fileID: 0})",
+      "recovered_path": "Assets/Scenes/*/LightingData.asset",
+      "D": 1,
+      "P": 0,
+      "summary": "AssetRipper generated and linked 8 LightingData.asset files absent in upstream",
+      "evidence": "Upstream LightmapSettings.m_LightingDataAsset is {fileID: 0} in all scenes; recovered links generated Assets/Scenes/<Scene>/LightingData.asset files in all 8 scenes. RenderSettings diffs are empty ({}) across all 5 active scenes."
+    },
+    {
+      "id": "AST-04",
+      "category": "prefabs",
+      "asset": "30 missing upstream-only prefabs (21 Editor UI, 3 Selection UI, 6 Graphy)",
+      "upstream_path": "Assets/Prefabs/Editor/**, Assets/Prefabs/Selection/**, Assets/Plugins/Graphy/Prefab/**",
+      "recovered_path": "(baked into scenes/parent prefabs or stripped)",
+      "D": 2,
+      "P": 2,
+      "summary": "30 of 89 upstream prefabs absent as standalone .prefab assets due to Unity build-time scene baking",
+      "evidence": "Verified that 25 of the 30 missing prefabs (21 Editor UI prefabs like NumberInputField/Toggle/Dropdown/InputField/TextIconButton/Marker/MarkerRange, 3 Selection UI prefabs, and [Graphy].prefab) were exclusively referenced via PrefabInstance (m_SourcePrefab) and never by C# script fields for runtime Instantiate(); the remaining 5 (TextIconButtonSquare, [Graphy] VR, and 4 internal Graphy module prefabs) had 0 direct scene references. Runtime behavior is unaffected, but UI authoring/modding loses reusable component templates."
+    },
+    {
+      "id": "AST-05",
+      "category": "prefabs",
+      "asset": "11 prefabs with 16 nested PrefabInstance links",
+      "upstream_path": "Assets/Prefabs/Editor/{ChartRow,CustomLayoutRow,Fields/ArcColorInputField,Macros/CheckboxMacroField,Macros/DropdownMacroField,Tables/CameraRow,Timeline/MarkerRange}.prefab (+4 more)",
+      "recovered_path": "Assets/GameObject/*.prefab",
+      "D": 1,
+      "P": 2,
+      "summary": "All 16 nested PrefabInstance links across 11 prefabs flattened into inline child hierarchies",
+      "evidence": "Upstream has 11 prefabs containing 16 nested PrefabInstance documents (e.g., ChartRow/CustomLayoutRow/ArcColorInputField nesting IconButton; CheckboxMacroField nesting Toggle; DropdownMacroField nesting Dropdown; CameraRow nesting ColumnName). Recovered prefabs have 0 nested PrefabInstance documents."
+    },
+    {
+      "id": "AST-06",
+      "category": "prefabs",
+      "asset": "7 mobile-only recovered prefabs",
+      "upstream_path": "Assets/Prefabs/{Selection,Remote}/*.prefab",
+      "recovered_path": "Assets/GameObject/{DifficultyCell,GroupRow_0,LevelRow,LocaleCell,PackCell,PlayResultDisplay,RemoteDeviceRow}.prefab",
+      "D": 3,
+      "P": 1,
+      "summary": "10 missing MonoBehaviour scripts across 7 mobile-only prefabs (0 missing across 51 active prefabs)",
+      "evidence": "DifficultyCell (1), GroupRow_0 (1), LevelRow (3), LocaleCell (1), PackCell (2), and PlayResultDisplay (1) reference stripped ArcCreate.Selection scripts (guid e0687ced86540671127f83e25d4431aa); RemoteDeviceRow (1) references stripped ArcCreate.Remote.Gameplay (guid 52abd243cdf9bca9bef70b55b9bbb477). All 51 active Windows prefabs (including all 4 Resources/ prefabs) have 0 unresolved scripts and 0 dangling references."
+    },
+    {
+      "id": "AST-07",
+      "category": "materials",
+      "asset": "ArcHighlight.mat, Background.mat, FadeMiddlle.mat",
+      "upstream_path": "Assets/Materials/Gameplay/Note/ArcHighlight.mat; Assets/Materials/Selection/{Background,FadeMiddlle}.mat",
+      "recovered_path": "(stripped)",
+      "D": 2,
+      "P": 0,
+      "summary": "3 unreferenced upstream materials stripped from compiled build",
+      "evidence": "GUID scan across all upstream Assets/Scenes, Assets/Prefabs, and Assets/ScriptableObjects confirmed 0 references to ArcHighlight.mat (6db1f268...), Background.mat (9cec7aaa...), and FadeMiddlle.mat (13b53af1...)."
+    },
+    {
+      "id": "AST-08",
+      "category": "materials",
+      "asset": "11 TMP font atlas materials + 2 TextMeshPro_Sprite materials",
+      "upstream_path": "(embedded sub-assets inside Assets/Fonts/*.asset and Assets/TextMesh Pro/Resources/**)",
+      "recovered_path": "Assets/Material/*Atlas Material.mat, Assets/Material/TextMeshPro_Sprite*.mat, Assets/Resources/fonts & materials/LiberationSans SDF Material*.mat",
+      "D": 1,
+      "P": 1,
+      "summary": "13 embedded TMP sub-asset materials extracted as standalone .mat files; flat Assets/Material/ folder",
+      "evidence": "AssetRipper extracted embedded TMP Material sub-assets to standalone .mat files and flattened Assets/Materials/** into Assets/Material/. All shader assignments, render queues, colors, and _MainTex links match upstream (dynamic fonts point to embedded dynamic atlases; static Saira/LiberationSans point to extracted atlas PNGs)."
+    },
+    {
+      "id": "AST-09",
+      "category": "textures_sprites",
+      "asset": "6 remapped tight-mesh 9-sliced UI sprites + TrianglePattern.png",
+      "upstream_path": "Assets/Textures/{Gameplay/HUD/InfoLight,Selection/Dialogs/{Button,ButtonSymmetrical,Dialog Background,Setup Button (Calibration)},Selection/Buttons/Settings Panel Background,Selection/TrianglePattern}.png",
+      "recovered_path": "Assets/Texture2D/{InfoLight,Button,ButtonSymmetrical,Dialog Background,Setup Button (Calibration),Settings Panel Background,TrianglePattern}.png",
+      "D": 3,
+      "P": 2,
+      "summary": "9-slice spriteBorder shrunk by 1-12 px (with fractional pixels) on 6 tight-mesh sprites during Sprite->Texture2D remapping",
+      "evidence": "In Unity, tight-mesh sprites (spriteMeshType=1) store compiled m_Border relative to the alpha-cropped textureRect. Remapping to full-canvas TextureImporter.spriteBorder without adding back textureRectOffset shrank borders: Dialog Background (6 Select refs, 14px alpha margin) {221,189,835,380}->{208.92,189,822.92,380} (-12.08px); Setup Button (Calibration) (1 Gameplay + 9 Select refs, 5px margin) {27,9,27,9}->{23.92,5.92,23.92,5.92} (-3.08px); InfoLight (3 active Gameplay/SO + 4 Select refs) {113,0,0,0}->{111.95,0,0,0}; Button (4 Gameplay + 14 Select refs) {93,0,93,0}->{92.92,0,91.92,0}; ButtonSymmetrical (2 Gameplay refs) {57,0,59,0}->{56.92,0,57.92,0}; Settings Panel Background {0,0,831,0}->{0,0,830.92,0}; unreferenced TrianglePattern {0,13,0,0}->{0,0,0,0}."
+    },
+    {
+      "id": "AST-10",
+      "category": "textures_sprites",
+      "asset": "63 tight-mesh remapped Texture2D sprites (22 active + 14 mobile with >0.005 pivot shift)",
+      "upstream_path": "Assets/Textures/{Compose/Axis*,Compose/Pallete*,Compose/KofiLogo,Gameplay/HUD/Pause*,Result/*,Selection/*}.png; Assets/Plugins/SimpleFileBrowser/Sprites/*",
+      "recovered_path": "Assets/Texture2D/*.png.meta",
+      "D": 2,
+      "P": 2,
+      "summary": "Tight-mesh spritePivot drift up to ±0.072 on 84 matched textures (22 active Windows sprite refs >0.005 delta)",
+      "evidence": "Same tight-crop offset root cause as AST-09: compiled tight-mesh m_Pivot was written verbatim to full-rect TextureImporter.spritePivot. Active Windows examples (all upstream {0.5, 0.5}): DropdownArrow -> {0.4545, 0.5722}, PalleteSky -> {0.4953, 0.4341}, Checkmark -> {0.4997, 0.5560}, KofiLogo -> {0.4500, 0.5349}, SimpleFileBrowserMoreOptions -> {0.5461, 0.4827}, AxisB..AxisSoSo (8 icons, 26 Compose refs) -> ~{0.466, 0.465}, PauseLight/PauseConflict -> {0.5267, 0.4673}. UI Image anchoring hides most impact in Compose, but pivot-dependent transforms/SetNativeSize/world-space sprites are off-center."
+    },
+    {
+      "id": "AST-11",
+      "category": "textures_sprites",
+      "asset": "Logo.png, LogoDesktop.png (and LogoBack.png, LogoTransparent.png)",
+      "upstream_path": "Assets/Textures/Logos/{Logo,LogoDesktop,LogoBack,LogoTransparent}.png; ProjectSettings/ProjectSettings.asset",
+      "recovered_path": "(missing; ProjectSettings m_BuildTargetIcons=[])",
+      "D": 3,
+      "P": 2,
+      "summary": "Application icon textures missing and ProjectSettings m_BuildTargetIcons cleared",
+      "evidence": "Upstream ProjectSettings.asset m_BuildTargetIcons binds Logo.png (1aeac32e...) and LogoDesktop.png (38227a62...). Because Windows app icons are baked into ArcCreate.exe Win32 resources rather than Unity asset bundles, AssetRipper did not extract them and recovered m_BuildTargetIcons is empty [], causing rebuilt executables to ship with the default Unity icon."
+    },
+    {
+      "id": "AST-12",
+      "category": "textures_sprites",
+      "asset": "All 202 matched textures (especially 23 SimpleFileBrowser UI icons & VideoFileIcon.png)",
+      "upstream_path": "Assets/Textures/**/*.meta; Assets/Plugins/SimpleFileBrowser/Sprites/**/*.meta",
+      "recovered_path": "Assets/Texture2D/*.png.meta",
+      "D": 2,
+      "P": 2,
+      "summary": "Systemic TextureImporter compression/maxSize drift: 23 Uncompressed UI icons re-compressed; VideoFileIcon permanently downscaled 64x80->51x64",
+      "evidence": "Across 202 matched textures, textureCompression changed on 202/202: 178 changed Normal(1)->HighQuality(2), 23 SimpleFileBrowser crisp UI icons/sliced backgrounds changed Uncompressed(0)->HighQuality(2) (introducing BC7/DXT compression artifacts on 32-64px UI sprites), and 1 (ResizeCursor) changed 1->0. 25 textures lost maxTextureSize (32/64/512->2048); VideoFileIcon.png was baked at maxTextureSize=64 so recovered PNG is permanently 51x64 with PPU=79.6875 vs upstream 64x80 PPU=100."
+    },
+    {
+      "id": "AST-13",
+      "category": "textures_sprites",
+      "asset": "36 gameplay note/particle/track textures (ArcBody, ArcCap*, ArcTap*, Hold*, Tap*, TapSfx, Banner, etc.)",
+      "upstream_path": "Assets/Textures/Gameplay/**/*.png.meta",
+      "recovered_path": "Assets/Texture2D/*.png.meta",
+      "D": 2,
+      "P": 1,
+      "summary": "36 textures downgraded from textureType=Sprite(8) to Default(0) (including ArcCap* pivot {0.5, 0.3}->{0.5, 0.5})",
+      "evidence": "Upstream imported 36 gameplay textures as Sprite (textureType=8), including ArcCapBlue/Green/Red/Unknown with custom pivot {0.5, 0.3}, but all runtime SOs (NoteJoycon*, NoteTouch*, Particle*) and materials reference them solely as Texture2D (fileID=2800000), never as Sprite. AssetRipper therefore imported them as Default Texture2D (0). Zero runtime impact."
+    },
+    {
+      "id": "AST-14",
+      "category": "textures_sprites",
+      "asset": "7 multi-sprite sheets (TapColorless, TapConflict, TapLight, TapMiraiConflict, TapMiraiLight, TapSfx, EmojiOne)",
+      "upstream_path": "Assets/Textures/Gameplay/Particles/Tap*.png.meta; Assets/TextMesh Pro/Sprites/EmojiOne.png.meta",
+      "recovered_path": "Assets/Texture2D/{Tap*,EmojiOne}.png.meta",
+      "D": 2,
+      "P": 1,
+      "summary": "Sprite Editor sub-sprite slice tables lost on all 7 multi-sprite sheets (0 runtime impact)",
+      "evidence": "Upstream defines 16 sub-sprites on each of the 5 Tap* particle sheets, 29 on TapSfx, and 15 on EmojiOne; recovered has spriteSheet.sprites=[] on all 7 (and TapSfx/EmojiOne reverted to spriteMode=1). Verified zero runtime impact: TapParticle.prefab (4x4) and TapSfxParticle.prefab (6x5) use ParticleSystem UVModule Grid mode (mode=0) on Texture2D, and EmojiOne uses TMP_SpriteAsset glyph rects."
+    },
+    {
+      "id": "AST-15",
+      "category": "textures_sprites",
+      "asset": "110 standalone Assets/Sprite/*.asset files (316 references)",
+      "upstream_path": "Assets/Textures/**/*.png (sub-asset fileID 21300000)",
+      "recovered_path": "Assets/Sprite/*.asset (110 files)",
+      "D": 1,
+      "P": 2,
+      "summary": "Hybrid sprite architecture: 110 non-tight sprites remain standalone AssetRipper .asset files while 63 tight sprites were remapped to Texture2D",
+      "evidence": "Commit 40bd16a remapped the 63 tight-trimmed sprites (229 refs) to Texture2D sub-assets (fileID 21300000), leaving 110 non-tight sprites (316 refs across active/mobile scenes, zero overlap) as standalone Assets/Sprite/*.asset files. All 110 preserve exact integer m_Border, m_Pivot, and m_PixelsToUnits matching upstream, but split sprite editing across two workflows in Unity Editor."
+    },
+    {
+      "id": "AST-16",
+      "category": "textures_sprites",
+      "asset": "19 unused/editor-only upstream textures + 87 extracted package/built-in textures",
+      "upstream_path": "Assets/Plugins/{DynamicPanels/Cursors,DOTween/Editor/Imgs,Graphy/Textures}/*; Assets/Textures/{Gameplay/PauseScreen,Selection/LevelRow,Result}/*",
+      "recovered_path": "Assets/Texture2D/{LDR_LLL1_*,AreaTex,SearchTex,EmojiData_v14_google_64,*SDF Atlas,Splash Screen Unity Logo,*_0}.png",
+      "D": 2,
+      "P": 0,
+      "summary": "19 unreferenced/editor-only textures stripped; 87 package/built-in/disambiguated textures materialized in Assets/Texture2D/",
+      "evidence": "Stripped upstream-only textures (beyond the 4 Logo* in AST-11) are 4 unused DynamicPanels cursor PSDs (PanelCursorHandler not present in Compose.unity), 5 DOTween editor icons, 4 Graphy editor logos, and 6 unused UI sprites (0 references). Recovered-only textures are 66 PostProcessing LUT/blue-noise textures (LDR_LLL1_*, AreaTex, SearchTex), EmojiData_v14_google_64.png (from com.kyub.emojisearch), 3 static TMP atlas PNGs, Splash Screen Unity Logo, and 8 duplicate-stem disambiguations (Button_0, Difficulty_0, Rank*_0 matching upstream ClearResult vs ClearResultShort)."
+    },
+    {
+      "id": "AST-17",
+      "category": "fonts_tmp",
+      "asset": "Saira-Medium.ttf, Saira-Regular.ttf, NORTHWEST-B.otf",
+      "upstream_path": "Assets/Fonts/FontFiles/{Saira-Medium,Saira-Regular}.ttf; Assets/Plugins/Graphy/Font/Northwest-Bold/NORTHWEST-B.otf",
+      "recovered_path": "(missing from Assets/Font/)",
+      "D": 2,
+      "P": 2,
+      "summary": "3 source font binaries absent because Saira SDF assets were already static (popMode=0) in upstream",
+      "evidence": "13/13 recovered .ttf/.otf files match upstream SHA256 identically, and all 13/13 TMP_FontAssets match upstream settings (popMode, atlas size, padding, point size, glyph counts, fallbacks). Upstream Saira-Medium SDF and Saira-Regular SDF were already static (popMode=0, 661 glyphs, m_SourceFontFile=null), so Unity never bundled Saira-Medium.ttf/Saira-Regular.ttf; NORTHWEST-B.otf was unused in Boot.unity. Zero runtime impact, but modders cannot regenerate Saira SDF atlases with additional glyphs without re-acquiring Saira TTFs."
+    },
+    {
+      "id": "AST-18",
+      "category": "fonts_tmp",
+      "asset": "SourceCodePro-Regular SDF.asset",
+      "upstream_path": "Assets/Fonts/SourceCodePro-Regular SDF.asset",
+      "recovered_path": "Assets/MonoBehaviour/SourceCodePro-Regular SDF.asset",
+      "D": 2,
+      "P": 0,
+      "summary": "2 stray cached dynamic glyphs serialized into SourceCodePro-Regular SDF.asset",
+      "evidence": "Upstream has m_GlyphTable=[] (0 glyphs, 0 chars) in dynamic popMode=1; recovered commit 40bd16a serialized 2 cached glyphs/chars during Editor import. All other parameters (1024x1024, pad=9, pt=89, SourceCodePro-Regular.otf) are identical; harmless at runtime."
+    },
+    {
+      "id": "AST-19",
+      "category": "scriptable_objects",
+      "asset": "ThemeColor/Grid.asset, SimpleFileBrowser/LightSkin.asset, NativeFilePickerCustomTypes.asset",
+      "upstream_path": "Assets/ScriptableObjects/Themes/SceneTransition/Grid.asset; Assets/Plugins/SimpleFileBrowser/Skins/LightSkin.asset; Assets/Plugins/NativeFilePicker/NativeFilePickerCustomTypes.asset",
+      "recovered_path": "(stripped; NativeFilePicker provided by UPM package)",
+      "D": 2,
+      "P": 0,
+      "summary": "3 unreferenced/mobile ScriptableObjects stripped; all 65 active SOs are 100% semantically identical",
+      "evidence": "Grid.asset has 0 references in upstream scenes/prefabs/SOs; LightSkin.asset is unused (Compose uses DarkSkin); NativeFilePickerCustomTypes is mobile-only. All 62 active ArcCreate SOs, DOTweenSettings, DarkSkin, and PostProcessing Profile (10/10 effect sub-docs) match upstream field-for-field once dead legacy YAML fields in upstream KeystrokeSprites and NoteJoycon*/NoteTouch* (removed from upstream C# scripts prior to 1.2.68) and Unity 2022 Gradient.m_ColorSpace=-1 are accounted for."
+    },
+    {
+      "id": "AST-20",
+      "category": "audio",
+      "asset": "All 10 recovered AudioClips (8 .wav->.ogg transcodes + 2 .ogg re-encodes)",
+      "upstream_path": "Assets/AudioClips/{Arc,Tap,Retry,SongSelect,SongStartEditor,SongStartGameplay,SongStartPostLoad}.wav; {Calibrate,ResultScreen,vineboom}.ogg",
+      "recovered_path": "Assets/AudioClip/*.ogg (10 files + .meta)",
+      "D": 2,
+      "P": 2,
+      "summary": "8 lossless WAV sources (incl. 32-bit float hitsounds Arc/Tap) lossily converted to OGG Vorbis, with AudioImporter quality lowered 1.0->0.75",
+      "evidence": "All 10 clips match upstream channels (stereo), sample rate (44100/48000 Hz), and exact duration to 0.0001s, but upstream's 8 .wav files (Arc.wav & Tap.wav are IEEE float PCM format 3; 6 others are PCM16) became Vorbis .ogg, and AudioImporter.defaultSettings.quality dropped from 1.0 to 0.75 (preloadAudioData dropped from 1 to default) across all 10 .meta files, causing generational double-lossy Vorbis re-encoding at lower bitrate when rebuilding the Windows player."
+    },
+    {
+      "id": "AST-21",
+      "category": "audio",
+      "asset": "SongStartPostLoadAlt.wav",
+      "upstream_path": "Assets/AudioClips/SongStartPostLoadAlt.wav",
+      "recovered_path": "(stripped)",
+      "D": 2,
+      "P": 0,
+      "summary": "1 unreferenced upstream AudioClip stripped from compiled build",
+      "evidence": "GUID scan across all upstream Assets/Scenes, Assets/Prefabs, and Assets/ScriptableObjects confirmed 0 references to SongStartPostLoadAlt.wav (bd0a9fbe..., 630,146 bytes, 3.5714s)."
+    },
+    {
+      "id": "AST-22",
+      "category": "meshes",
+      "asset": "5 upstream .fbx models -> 14 serialized Unity .asset Mesh blobs",
+      "upstream_path": "Assets/Meshes/{ArcDecorations,ArcTaps,ConnectionLine,Hold,Tap}.fbx",
+      "recovered_path": "Assets/Mesh/{Arc,ArcCap,ArcCapController,ArcHead,Arctap,Arctap_0,ArctapSfx,ArctapShadow,ConnectionLine,HeightIndicator,Hold,Tap,Trace,TraceHead}.asset",
+      "D": 2,
+      "P": 2,
+      "summary": "Editable .fbx DCC source models baked into 14 standalone Unity .asset Mesh objects (1:1 sub-mesh runtime parity)",
+      "evidence": "All 14 referenced sub-meshes map 1:1 to upstream FBX models (ArcDecorations: 3, ArcTaps: 3, ConnectionLine: 1, Hold: 6 incl. Arctap_0 for Compose.unity, Tap: 1; 3 unused sub-meshes in Hold.fbx stripped). Runtime geometry is exact, but 3D mesh modding loses direct Blender/FBX round-trip editing and ModelImporter controls."
+    },
+    {
+      "id": "AST-23",
+      "category": "streaming_resources",
+      "asset": "Assets/Resources/{fonts & materials,sprite assets,style sheets}/",
+      "upstream_path": "Assets/TextMesh Pro/Resources/{Fonts & Materials,Sprite Assets,Style Sheets}/",
+      "recovered_path": "Assets/Resources/{fonts & materials,sprite assets,style sheets}/",
+      "D": 2,
+      "P": 1,
+      "summary": "Lowercased TMP Resources/ subdirectory names mismatch Title Case paths in TMP Settings.asset",
+      "evidence": "TMP Settings.asset configures m_defaultFontAssetPath='Fonts & Materials/', m_defaultSpriteAssetPath='Sprite Assets/', and references Default Style Sheet; AssetRipper exported these folders in lowercase under Assets/Resources/. Works on case-insensitive Windows NTFS, but breaks Resources.Load() on case-sensitive platforms (Linux/Android/macOS). All 21/21 Assets/StreamingAssets/ files are SHA256 byte-for-byte identical (D0/P0)."
+    }
+  ]
+}

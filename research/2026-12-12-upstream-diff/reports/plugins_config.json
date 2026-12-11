@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "upstream_repo": "/mnt/d/SFM/Arcthesia--ArcCreate",
+    "upstream_ref": "1.2.68 (commit 2843612f)",
+    "recovered_repo": "/mnt/d/SFM/mixa3607--SFM-Demo-ArcCreate/unity-project",
+    "recovered_ref": "unity-clean-room-cutoff-v1.2.68 (commit 40bd16a)",
+    "scope": [
+      "Packages/manifest.json & packages-lock.json",
+      "Assets/Plugins/ (third-party source & binary plugins)",
+      "Assembly Definitions (.asmdef)",
+      "ProjectSettings/"
+    ]
+  },
+  "category_summary": {
+    "packages": {
+      "overall_D": 2,
+      "overall_P": 1,
+      "notes": "35/37 common packages match exact versions. Minor version drift on TextMeshPro (3.0.9 vs 3.0.6) and UniTask (2.3.3 vs 2.5.9). Structural UPM-vs-vendored inversions on com.kyub.emojisearch (used in Windows Compose/Gameplay; 3/3 runtime .cs files identical, 6 editor scripts omitted), com.tayx.graphy (3.0.2 vendored -> 3.0.5 UPM with matching GraphyManager GUID in Boot.unity), and com.yasirkula.nativefilepicker (1.3.0 vendored -> 1.4.4 UPM, mobile-only). Upstream IDE/test-framework/Linux-toolchain packages omitted."
+    },
+    "plugins": {
+      "overall_D": 3,
+      "overall_P": 2,
+      "notes": "Strong core binary/source recovery (MoonSharp.Interpreter.dll, NAudio.dll, UltraLiteDB.dll byte-identical; SimpleFileBrowser 15/16 byte-identical; Crystal.SafeArea 1:1 reconstructed; ColorPicker near-1:1 runtime parity; UIGradient semantically identical). Two material D3/P2 fork/platform divergences: (1) DynamicPanels PanelManager.cs missed ArcCreate's fork patch disabling tab detachment into floating panels and sizing drag preview to tab rect; (2) StandaloneFileBrowser.cs checks UNITY_STANDALONE_WIN before UNITY_EDITOR (triggering Win32 COM dialogs in Windows Editor) and fails to compile on macOS/Linux due to omitted Mac/Linux wrappers. Additional D2/P1 drift in YamlDotNet (pre-v5 Unity source port -> NuGet 12.3.1 DLL), DOTween (1.2.705 + DOTweenEditor.dll -> 1.2.825 runtime-only), PanelTab.cs sizeDelta.x vs .y, StandaloneFileBrowserWindows.cs filter/save-path nuances, and missing Editor plugin inspectors. Forensic resolution of F22: MoonSharp.Interpreter.dll is byte-identical; F22 was caused by a duplicate LuaArithmetic.SetupForBaseType<ValueChannel>() call in recovered ScenecontrolTable.Awake()."
+    },
+    "asmdef": {
+      "overall_D": 2,
+      "overall_P": 2,
+      "notes": "28 upstream vs 19 recovered .asmdef files. Runtime assembly boundaries and core plugin .asmdef files (DynamicPanels.Runtime, SimpleFileBrowser.Runtime, ArcCreate.Remote.Common) match accurately, and mobile-only assemblies (ArcCreate.Selection, ArcCreate.Remote.Gameplay) plus empty/replaced plugin asmdefs are cleanly accounted for. Main pain (D2/P2) is loss of ArcCreate.Editor (9 custom inspectors/build scripts), Tests.asmdef, and third-party Editor assemblies (DynamicPanels.Editor, MaterialIcon.Editor). Five runtime game asmdefs relaxed overrideReferences from true to false, and ArcCreate.Compose dropped desktop-only includePlatforms."
+    },
+    "project_settings": {
+      "overall_D": 3,
+      "overall_P": 2,
+      "notes": "High fidelity on core runtime invariants: ProjectVersion.txt (2022.3.62f3), TagManager.asset (byte-identical tags/layers/8 sorting layers), TimeManager.asset (120Hz fixed timestep), InputManager.asset (18/18 axes), AudioManager.asset (512 DSP buffer/sample rate/voice counts), Gamma color space, Legacy Input Manager, 1280x720 windowed, Standalone UNITY_POST_PROCESSING_STACK_V2, 8 build scenes in exact order, and Standalone Ultra quality default. Material D3/P2 gap: GraphicsSettings.asset m_InstancingStripping is 0 (Strip Unused) vs upstream 2 (Keep All), risking stripping of INSTANCING_ON variants for the 7 GPU-instanced gameplay note shaders drawn dynamically via Graphics.DrawMeshInstanced. Secondary D2/P1 gaps: missing app icons (m_BuildTargetIcons: []), bloated m_AlwaysIncludedShaders (36 incl. 2 duplicates vs 9) + non-automatic m_TierSettings, AudioManager.m_EnableOutputSuspension (0 vs 1), missing default TextureImporter.preset (mipmaps off), and PlayerSettings packaging/batching/compression/unsafe flags."
+    }
+  },
+  "findings": [
+    {
+      "id": "CFG-01",
+      "category": "plugins",
+      "component": "DynamicPanels (PanelManager.cs)",
+      "upstream_path": "Assets/Plugins/DynamicPanels/Scripts/PanelManager.cs",
+      "recovered_path": "Assets/Plugins/ThirdParty/DynamicPanels/Scripts/PanelManager.cs",
+      "D": 3,
+      "P": 2,
+      "summary": "Missed ArcCreate fork patch that disables detaching panel tabs into floating unanchored windows and sizes drag preview to tab rect.",
+      "evidence": "Upstream PanelManager.cs replaces stock detachment with a single `targetAnchor?.Execute(panelTab, draggingPointer);` and sets `previewPanel.sizeDelta = ((RectTransform)panelTab.transform).rect.size;`. Recovered kept stock yasirkula DynamicPanels code (`if (targetAnchor == null || !targetAnchor.Execute(...)) { Panel detachedPanel = DetachPanelTab(...); ... detachedPanel.MoveTo(...); }` and `previewPanel.sizeDelta = panelTab.Panel.FloatingSize;`), allowing Compose tabs to detach into unanchored floating panels contrary to ArcCreate's docked-only UX."
+    },
+    {
+      "id": "CFG-02",
+      "category": "plugins",
+      "component": "StandaloneFileBrowser (StandaloneFileBrowser.cs)",
+      "upstream_path": "Assets/Plugins/StandaloneFileBrowser/StandaloneFileBrowser.cs",
+      "recovered_path": "Assets/Plugins/ThirdParty/SFB.Runtime/StandaloneFileBrowser.cs",
+      "D": 3,
+      "P": 2,
+      "summary": "Reversed #if platform guard order invokes Win32 COM dialogs inside Windows Editor and breaks compilation on macOS/Linux.",
+      "evidence": "Upstream checks `#if UNITY_EDITOR` first (`new StandaloneFileBrowserEditor()`), then `#elif UNITY_STANDALONE_WIN`, `#elif UNITY_STANDALONE_OSX`, `#elif UNITY_STANDALONE_LINUX`. Recovered checks `#if UNITY_STANDALONE_OSX` / `#elif UNITY_STANDALONE_WIN` / `#elif UNITY_STANDALONE_LINUX` before `#elif UNITY_EDITOR`. Because Unity defines `UNITY_STANDALONE_WIN` alongside `UNITY_EDITOR` when StandaloneWindows64 is active, Windows Editor Play-mode executes `StandaloneFileBrowserWindows` (raw Win32 COM `ShellFileDialogs`) instead of `EditorUtility`. Furthermore, `StandaloneFileBrowserMac.cs` and `StandaloneFileBrowserLinux.cs` are omitted while still referenced in `#if`/`#elif` branches."
+    },
+    {
+      "id": "CFG-03",
+      "category": "project_settings",
+      "component": "GraphicsSettings.asset (m_InstancingStripping)",
+      "upstream_path": "ProjectSettings/GraphicsSettings.asset",
+      "recovered_path": "ProjectSettings/GraphicsSettings.asset",
+      "D": 3,
+      "P": 2,
+      "summary": "GPU Instancing shader variant stripping changed from Keep All (2) to Strip Unused (0) despite dynamic DrawMeshInstanced gameplay rendering.",
+      "evidence": "Upstream sets `m_InstancingStripping: 2` (Keep All) while recovered sets `m_InstancingStripping: 0` (Strip Unused). ArcCreate renders all gameplay notes/arcs dynamically via `InstancedRenderer.Draw()` (`Graphics.DrawMeshInstanced`) using 7 shaders with `#pragma multi_compile_instancing` (`Arc`, `ArcTap`, `HoldNote`, `InstancedSprite`, `Shadow`, `TapNote`, `Trace`). Under Strip Unused, Unity may strip `INSTANCING_ON` variants in builds for materials without static scene MeshRenderers or custom modded materials."
+    },
+    {
+      "id": "CFG-04",
+      "category": "packages",
+      "component": "com.unity.textmeshpro",
+      "upstream_path": "Packages/manifest.json",
+      "recovered_path": "Packages/manifest.json",
+      "D": 2,
+      "P": 1,
+      "summary": "TextMeshPro pinned 3 patch versions behind upstream (3.0.6 vs 3.0.9).",
+      "evidence": "packages-lock.json shows `com.unity.textmeshpro`: upstream `3.0.9` vs recovered `3.0.6`. TMP 3.0.7-3.0.9 include Unity 2022.3 bugfixes for RichText parsing, dynamic SDF atlases, and TMP_InputField edge cases."
+    },
+    {
+      "id": "CFG-05",
+      "category": "packages",
+      "component": "com.cysharp.unitask",
+      "upstream_path": "Packages/packages-lock.json",
+      "recovered_path": "Packages/packages-lock.json",
+      "D": 2,
+      "P": 0,
+      "summary": "UniTask upgraded from 2.3.3 (unpinned git HEAD) to 2.5.9 (pinned tag).",
+      "evidence": "Upstream resolves `com.cysharp.unitask` to commit `c7eedf85c79e` (`version: 2.3.3`); recovered pins `#2.5.9` (`27a0c06ede7b`). API-compatible with all ArcCreate async workflows; pinning avoids upstream's floating-branch drift."
+    },
+    {
+      "id": "CFG-06",
+      "category": "packages",
+      "component": "com.kyub.emojisearch",
+      "upstream_path": "Packages/manifest.json (com.kyub.emojisearch@aac0902ef4)",
+      "recovered_path": "Assets/Plugins/ThirdParty/Kyub.EmojiSearch/",
+      "D": 1,
+      "P": 1,
+      "summary": "Actively used in Windows Compose & Gameplay scenes; vendored runtime-only with 100% identical runtime C# but missing 6 Editor scripts.",
+      "evidence": "`TMP_EmojiTextUGUI` is attached in both `Assets/Scenes/Compose.unity` and `Assets/Scenes/Gameplay.unity` in both repos. All 3 runtime scripts (`TMP_EmojiSearchEngine.cs` 469L, `TMP_EmojiSpriteAsset.cs` 110L, `TMP_EmojiTextUGUI.cs` 477L) are 100% line-for-line identical (`diff_lines=0`) to upstream's `com.kyub.emojisearch@aac0902ef4`, but 6 Editor scripts (`TMP_EmojiTextUGUIEditor`, `TMP_EmojiSpriteAssetEditor`, `TMP_EmojiSpriteAssetImporter`, `CharsInTTFWindow`, `EmojiDataConversorUtility`, `SimpleJsonParser`) were not included."
+    },
+    {
+      "id": "CFG-07",
+      "category": "packages",
+      "component": "com.tayx.graphy & com.yasirkula.nativefilepicker (UPM vs vendored)",
+      "upstream_path": "Assets/Plugins/Graphy/ & Assets/Plugins/NativeFilePicker/",
+      "recovered_path": "Packages/manifest.json (com.tayx.graphy#v3.0.5, com.yasirkula.nativefilepicker#v1.4.4)",
+      "D": 1,
+      "P": 0,
+      "summary": "Graphy (3.0.2 -> 3.0.5) and NativeFilePicker (1.3.0 -> 1.4.4) moved from vendored Assets/Plugins/ to UPM with full scene GUID preservation.",
+      "evidence": "Upstream vendors Graphy v3.0.2 (`[Graphy].prefab` instantiated in `Scenes/Boot.unity`) and NativeFilePicker v1.3.0 (used only under `#if UNITY_IOS || UNITY_ANDROID` in `FileImportManager.cs`). Recovered installs both via UPM (`v3.0.5` and `v1.4.4`); `GraphyManager` GUID `c80e6d63202cef44ca3ffdaccec693be` matches identically in recovered `Scenes/Boot.unity`."
+    },
+    {
+      "id": "CFG-08",
+      "category": "packages",
+      "component": "Upstream IDE, Test Framework & Linux Toolchain packages",
+      "upstream_path": "Packages/manifest.json",
+      "recovered_path": "Packages/manifest.json",
+      "D": 1,
+      "P": 1,
+      "summary": "Omitted com.unity.test-framework (1.1.33), com.unity.ide.visualstudio (2.0.22), com.unity.ide.vscode (1.2.5), and com.unity.toolchain.linux-x86_64 (2.0.4).",
+      "evidence": "Zero runtime impact on StandaloneWindows64 builds, but omitting `com.unity.test-framework` prevents running Unity Test Runner tests and omitting IDE packages degrades out-of-the-box `.csproj` generation in VS/VS Code until added."
+    },
+    {
+      "id": "CFG-09",
+      "category": "plugins",
+      "component": "DynamicPanels (PanelTab.cs & missing DynamicPanels.Editor)",
+      "upstream_path": "Assets/Plugins/DynamicPanels/Scripts/Helpers/PanelTab.cs & Editor/DynamicPanelsCanvasEditor.cs",
+      "recovered_path": "Assets/Plugins/ThirdParty/DynamicPanels/Scripts/Helpers/PanelTab.cs",
+      "D": 2,
+      "P": 1,
+      "summary": "All 4 ArcCreate PanelTab fork fields restored; recovered fixes upstream rect.sizeDelta.x typo to .y and adds null guards, while omitting DynamicPanelsCanvasEditor.",
+      "evidence": "14/18 runtime files are 100% semantically identical. In `PanelTab.cs`, recovered accurately restored `TMP_Text nameHolder`, `MaterialIcon materialIconHolder`, `activeWidth`/`inactiveWidth`, and `materialIconCode`, but writes `new Vector2(activeWidth, rect.sizeDelta.y)` where upstream had `new Vector2(activeWidth, rect.sizeDelta.x)` (likely an upstream typo masked by layout groups). `PanelNotificationCenter.cs` adds `[RuntimeInitializeOnLoadMethod(SubsystemRegistration)] ResetStatics()`, and `PanelUtils.cs` uses `FindAnyObjectByType`. Missing `DynamicPanelsCanvasEditor.cs` removes custom Inspector editing for `DynamicPanelsCanvas`."
+    },
+    {
+      "id": "CFG-10",
+      "category": "plugins",
+      "component": "StandaloneFileBrowserWindows.cs & ShellFileDialogs",
+      "upstream_path": "Assets/Plugins/StandaloneFileBrowser/StandaloneFileBrowserWindows.cs & Plugins/ShellFileDialogs.dll",
+      "recovered_path": "Assets/Plugins/ThirdParty/SFB.Runtime/StandaloneFileBrowserWindows.cs & Assets/Plugins/ThirdParty/ShellFileDialogs/",
+      "D": 2,
+      "P": 1,
+      "summary": "ShellFileDialogs reconstructed as 34 C# source files instead of precompiled DLL; subtle filter formatting and SaveFilePanel default-path/cancel-return differences.",
+      "evidence": "Upstream passes `defaultFileName: string.Empty, selectedFilterZeroBasedIndex: null` to `FileOpenDialog`, prepends `GetDirectoryPath(directory)` onto `finalFilename` in `SaveFilePanel`, and returns `null` on cancel. Recovered passes `null` and `0` to `FileOpenDialog`, adds a default `Filter(\"All Files\", \"*\")`, passes clean `fileName` (without prepending directory) to `FileSaveDialog.ShowDialog`, and returns `string.Empty` on cancel. Upstream's `Ookii.Dialogs.dll` (133 KB) has 0 code references and was safely omitted."
+    },
+    {
+      "id": "CFG-11",
+      "category": "plugins",
+      "component": "YamlDotNet (vendored source port vs NuGet 12.3.1 DLL)",
+      "upstream_path": "Assets/Plugins/YamlDotNet/ (189 .cs files)",
+      "recovered_path": "Assets/Plugins/YamlDotNet.dll (v12.3.1)",
+      "D": 2,
+      "P": 1,
+      "summary": "Replaced vendored legacy YamlDotNet Unity source port (2008-2014 era) with precompiled NuGet YamlDotNet.dll v12.3.1.",
+      "evidence": "Upstream vendors Fredrik Ludvigsen's YamlDotNet Unity port (189 `.cs` files, `YamlDotNet.asmdef`, `YamlDotNet.license.txt` copyright 2008-2014). Recovered uses `YamlDotNet.dll` v12.3.1 (237,056 B). Compiles and runs cleanly under Mono, though major-version YAML edge cases (strict quoting, alias/anchor limits, IL2CPP AOT preservation) could subtly differ."
+    },
+    {
+      "id": "CFG-12",
+      "category": "plugins",
+      "component": "DOTween (DOTween.dll 1.2.705 vs 1.2.825 & missing DOTweenEditor.dll)",
+      "upstream_path": "Assets/Plugins/DOTween/",
+      "recovered_path": "Assets/Plugins/DOTween.dll & Assets/Plugins/ThirdParty/Demigiant.DOTween/",
+      "D": 2,
+      "P": 1,
+      "summary": "DOTween runtime DLL bumped from 1.2.705 to 1.2.825 with modern module defines; DOTweenEditor.dll omitted; DOTweenSettings.asset is 100% identical.",
+      "evidence": "Upstream ships `DOTween.dll` v1.2.705 (174,592 B) + `DOTweenEditor.dll` (66,560 B) + 8 module `.cs` files (`#if true`). Recovered ships `DOTween.dll` v1.2.825 (177,664 B) + 9 module `.cs` files (`#if !DOTWEEN_NO*` + `DOTweenModuleUIToolkit.cs`) and omits `DOTweenEditor.dll` (losing DOTween Utility Panel in Unity Editor). `Assets/Resources/DOTweenSettings.asset` matches field-for-field."
+    },
+    {
+      "id": "CFG-13",
+      "category": "plugins",
+      "component": "MaterialIcons (MaterialIcon.cs & missing MaterialIcon.Editor)",
+      "upstream_path": "Assets/Plugins/MaterialIcons/",
+      "recovered_path": "Assets/Plugins/ThirdParty/MaterialIcon/MaterialIcon.cs",
+      "D": 2,
+      "P": 1,
+      "summary": "Runtime MaterialIcon.cs adds harmless _fontScale=1f property from newer upstream release, but 3 Editor inspector/picker scripts are missing.",
+      "evidence": "Recovered `MaterialIcon.cs` adds `[SerializeField, Range(0f, 10f)] private float _fontScale = 1f;` (defaults to `1f`, producing identical `fontSize` at runtime), while omitting `MaterialIconEditor.cs`, `MaterialIconSelectionWindow.cs`, `MenuOptions.cs`, and `MaterialIcon.Editor.asmdef`, removing the visual Material Icon picker window in Unity Editor."
+    },
+    {
+      "id": "CFG-14",
+      "category": "plugins",
+      "component": "ColorPicker (ColorPicker.cs & ColorPreview.cs)",
+      "upstream_path": "Assets/Plugins/ColorPicker/",
+      "recovered_path": "Assets/Plugins/ThirdParty/ColorPicker/",
+      "D": 2,
+      "P": 0,
+      "summary": "Phase A reconstruction achieves near-1:1 runtime parity with upstream's custom ColorPicker; minor ColorPreview field visibility and Awake v-init differences.",
+      "evidence": "Recovered `ColorPicker.cs` matches upstream's `SetColorWithoutNotify(Color)` and direct `image.material.SetVector(_HSV, ...)` (avoiding the buggy `IMaterialModifier` pattern), adding null/zero-height guards and omitting only explicit `v = 0` in `Awake()` (already `0f` by field init). `ColorPreview.cs` changed `public Graphic previewGraphic; public ColorPicker colorPicker;` to `[SerializeField, FormerlySerializedAs(...)] private` (serialization-compatible; no ArcCreate script accesses them directly)."
+    },
+    {
+      "id": "CFG-15",
+      "category": "plugins",
+      "component": "MoonSharp.Interpreter.dll (F22 op_UnaryPlus root-cause audit)",
+      "upstream_path": "Assets/Plugins/MoonSharp.Interpreter.dll",
+      "recovered_path": "Assets/Plugins/MoonSharp.Interpreter.dll",
+      "D": 0,
+      "P": 0,
+      "summary": "MoonSharp.Interpreter.dll is byte-for-byte identical; Stage 3a F22 op_UnaryPlus bug was caused by a duplicate SetupForBaseType call in recovered ScenecontrolTable.Awake(), not MoonSharp.",
+      "evidence": "Both repos ship identical `MoonSharp.Interpreter.dll` (366,592 B, SHA-256 `1db76110f2169863`). Upstream `LuaArithmetic.cs` lacks `HasMember()` guard and never throws because `ScenecontrolTable.Awake()` only invokes `new ScenecontrolLuaEnvironment(this)` (which calls `LuaArithmetic.SetupForBaseType<ValueChannel>()` once). Recovered `ScenecontrolTable.Awake()` (`L197-200`) calls `new ScenecontrolLuaEnvironment(this)` AND redundantly calls `LuaArithmetic.SetupForBaseType<ValueChannel>()` a second time (inlined-ctor artifact from IL2CPP disassembly), triggering the duplicate `op_UnaryPlus` exception. Upstream's `MoonSharp.VsCodeDebugger.dll` has 0 code references."
+    },
+    {
+      "id": "CFG-16",
+      "category": "plugins",
+      "component": "SimpleFileBrowser, Jace.dll, UIGradient, SafeArea, & omitted mobile/test plugins",
+      "upstream_path": "Assets/Plugins/{SimpleFileBrowser,Jace.dll,UIGradient,SafeAreaHelper,FuzzySharp.dll,Native Audio,NSubstitute.dll,Castle.Core.dll,Android/}",
+      "recovered_path": "Assets/Plugins/{ThirdParty/SimpleFileBrowser,Jace.dll,ThirdParty/UIGradient,Assembly-CSharp-firstpass/Crystal/SafeArea.cs}",
+      "D": 1,
+      "P": 0,
+      "summary": "High-fidelity recovery of remaining Windows plugins and clean omission of mobile-only and unit-test-only plugins.",
+      "evidence": "`NAudio.dll` (1.8.4.0) and `UltraLiteDB.dll` (1.4.2) are byte-identical. `Jace.dll` has identical size (57,344 B) and FileVersion (1.0.0.0) with different packaging SHA (`28ffb25f91aaf5e3` vs `41d23f373768a2b3`). `SimpleFileBrowser` v1.6.6 has 15/16 runtime `.cs` byte-identical and only 3 macOS `#if` lines differing in `FileBrowser.cs` (3 Android files omitted). `UIGradient` (6/6 `.cs`) and `Crystal.SafeArea` (complete SimDevice + NSA_* reconstruction, NOT an empty stub) are 100% semantically equivalent. Omitted upstream plugins are strictly non-Windows or test-only: `FuzzySharp.dll` (mobile-only `ArcCreate.Selection`), `E7.NativeAudio` (0 `.cs` files in upstream, `#if USE_NATIVE_AUDIO` unset), `Android/ArcCreateHelper.java` + `.aar`/`.mm`/`.so`/`.jslib`, and `NSubstitute.dll`/`Castle.Core.dll`/`System.Threading.Tasks.Extensions.dll`/`System.Runtime.CompilerServices.Unsafe.dll` (`Tests.asmdef` only, plus 2 unused `using NSubstitute;` directives in upstream Compose)."
+    },
+    {
+      "id": "CFG-17",
+      "category": "asmdef",
+      "component": "Omitted Editor & Test .asmdef assemblies (ArcCreate.Editor, Tests, DynamicPanels.Editor, MaterialIcon.Editor)",
+      "upstream_path": "Assets/Editor/ArcCreate.Editor.asmdef, Assets/Tests/Tests.asmdef, Assets/Plugins/*/Editor/*.asmdef",
+      "recovered_path": "Assets/Editor/Sfm.Editor.asmdef",
+      "D": 2,
+      "P": 2,
+      "summary": "Missing upstream's 9 custom ArcCreate Editor scripts, unit test suite, and plugin Editor inspectors.",
+      "evidence": "Because Editor/Test assemblies are stripped from compiled IL2CPP player builds, recovered omits `ArcCreate.Editor` (9 scripts: `AnimatorEditor`, `AudioServiceEditor`, `EffectServiceEditor`, `EmmyTest`, `EntitlementsPostprocessStep`, `I18nTextEditor`, `ScriptBatch`, `StorageEditor`, `WaveformDisplayEditor`), `Tests` (NUnit/NSubstitute suite), `DynamicPanels.Editor`, and `MaterialIcon.Editor`, replacing `Assets/Editor/` with `Sfm.Editor.asmdef` (SFM audit/font-fix utilities). Zero runtime impact, moderate Editor authoring/testing pain."
+    },
+    {
+      "id": "CFG-18",
+      "category": "asmdef",
+      "component": "Runtime .asmdef reference & platform constraints (overrideReferences, includePlatforms, mobile assemblies)",
+      "upstream_path": "Assets/Scripts/*/*.asmdef",
+      "recovered_path": "Assets/Scripts/*/*.asmdef",
+      "D": 1,
+      "P": 0,
+      "summary": "Core runtime asmdef graph matches; mobile-only assemblies omitted, overrideReferences relaxed from true to false, and ArcCreate.Compose dropped desktop-only includePlatforms.",
+      "evidence": "`DynamicPanels.Runtime`, `SimpleFileBrowser.Runtime`, and `ArcCreate.Remote.Common` have 100% identical references/settings. Mobile-only `ArcCreate.Selection` (excludes Windows/Linux/macOS) and `ArcCreate.Remote.Gameplay` (Android/Editor/iOS) are expectedly absent. Five game `.asmdef`s (`ArcCreate.ChartFormat`, `ArcCreate.Data`, `ArcCreate.Storage`, `ArcCreate.Utility`, `SceneTransition`) changed `overrideReferences: true` + explicit `precompiledReferences` to `false` (auto-referencing all `Assets/Plugins/*.dll`). `ArcCreate.Compose.asmdef` changed `includePlatforms` from desktop+Editor to `[]` (all platforms). Upstream's dead `Schwarzer.I18n` ref in `ArcCreate.ChartFormat` and `E7.NativeAudio` ref in `ArcCreate.Gameplay` were cleanly dropped."
+    },
+    {
+      "id": "CFG-19",
+      "category": "project_settings",
+      "component": "ProjectSettings.asset (m_BuildTargetIcons)",
+      "upstream_path": "ProjectSettings/ProjectSettings.asset",
+      "recovered_path": "ProjectSettings/ProjectSettings.asset",
+      "D": 2,
+      "P": 1,
+      "summary": "Application icons unassigned (m_BuildTargetIcons: []), so rebuilt Windows executable ships with the default Unity icon.",
+      "evidence": "Upstream binds `Assets/Textures/Logos/Logo.png` (128x128 default) and `Assets/Textures/Logos/LogoDesktop.png` (1024x1024 Standalone). Recovered leaves `m_BuildTargetIcons: []`."
+    },
+    {
+      "id": "CFG-20",
+      "category": "project_settings",
+      "component": "GraphicsSettings.asset (m_AlwaysIncludedShaders & m_TierSettings)",
+      "upstream_path": "ProjectSettings/GraphicsSettings.asset",
+      "recovered_path": "ProjectSettings/GraphicsSettings.asset",
+      "D": 2,
+      "P": 1,
+      "summary": "m_AlwaysIncludedShaders bloated from 9 to 36 entries (including duplicate fileIDs 16000/16001) and m_TierSettings hardcoded with m_Automatic: 0.",
+      "evidence": "Upstream includes 9 built-in shaders (`7, 15104, 15105, 15106, 10753, 10770, 16000, 16001, 17000`) and `m_TierSettings: []`. Recovered appends 27 additional built-in shaders (including duplicate `16000` and `16001`) and explicitly serializes 3 `m_BuildTarget: 1` tiers with `m_Automatic: 0`, mildly increasing build/warmup shader work."
+    },
+    {
+      "id": "CFG-21",
+      "category": "project_settings",
+      "component": "AudioManager.asset (m_EnableOutputSuspension)",
+      "upstream_path": "ProjectSettings/AudioManager.asset",
+      "recovered_path": "ProjectSettings/AudioManager.asset",
+      "D": 2,
+      "P": 1,
+      "summary": "Audio output suspension disabled in recovered (0) vs enabled in upstream (1); all DSP buffer/voice/sample-rate settings match exactly.",
+      "evidence": "`m_DSPBufferSize: 512`, `m_RequestedDSPBufferSize: 512`, `m_SampleRate: 0`, `m_RealVoiceCount: 32`, `m_VirtualVoiceCount: 512`, `Default Speaker Mode: 2` are identical. Only `m_EnableOutputSuspension` differs (`1` upstream vs `0` recovered), keeping FMOD mixer active during silence/background."
+    },
+    {
+      "id": "CFG-22",
+      "category": "project_settings",
+      "component": "PresetManager.asset (default TextureImporter.preset)",
+      "upstream_path": "ProjectSettings/PresetManager.asset",
+      "recovered_path": "ProjectSettings/PresetManager.asset",
+      "D": 2,
+      "P": 1,
+      "summary": "Missing default TextureImporter preset (m_EnableMipMap: 0) for newly imported textures.",
+      "evidence": "Upstream binds `Assets/Textures/TextureImporter.preset` (`guid: e51ba7266110ab540a3d8f7d3d4fb602`, `m_EnableMipMap: 0`) for NativeTypeID 1006 (TextureImporter). Recovered has `m_DefaultPresets: {}`, so new textures added by modders default to mipmaps enabled."
+    },
+    {
+      "id": "CFG-23",
+      "category": "project_settings",
+      "component": "ProjectSettings.asset (build/rendering/compilation flags)",
+      "upstream_path": "ProjectSettings/ProjectSettings.asset",
+      "recovered_path": "ProjectSettings/ProjectSettings.asset",
+      "D": 2,
+      "P": 1,
+      "summary": "Multiple PlayerSettings defaults drifted: m_BuildTargetBatching=[], VertexChannelCompressionMask=0, m_RenderingPath=0, allowUnsafeCode=1, empty applicationIdentifier, stripEngineCode=0, useDeterministicCompilation=0.",
+      "evidence": "Upstream sets `m_BuildTargetBatching` (`Standalone: StaticBatching=1, DynamicBatching=0`), `VertexChannelCompressionMask: 4054`, `m_RenderingPath: 1` (Forward; mitigated by `GraphicsSettings.m_DefaultRenderingPath: 1`), `allowUnsafeCode: 0`, `applicationIdentifier.Standalone: com.Arcthesia.ArcCreate`, `stripEngineCode: 1`, `useDeterministicCompilation: 1`, and `bundleVersion: 0.1` (repo placeholder; recovered's `1.2.68` actually matches the shipped binary). Both resolve Standalone API compatibility to `.NET Framework` (`3`), `m_ActiveColorSpace: 0` (Gamma), `activeInputHandler: 0`, `1280x720` windowed, `runInBackground: 1`, and `UNITY_POST_PROCESSING_STACK_V2`."
+    },
+    {
+      "id": "CFG-24",
+      "category": "project_settings",
+      "component": "Unity 2022 schema migrations & benign ProjectSettings diffs (EditorBuildSettings, QualitySettings, InputManager, DynamicsManager, Physics2DSettings, EditorSettings, VFXManager, NavMeshAreas)",
+      "upstream_path": "ProjectSettings/*",
+      "recovered_path": "ProjectSettings/*",
+      "D": 1,
+      "P": 0,
+      "summary": "Identical runtime semantics across remaining ProjectSettings files; diffs are Unity 2022.3 serialization upgrades, regenerated scene GUIDs, or dangling upstream config refs.",
+      "evidence": "`TagManager.asset`, `TimeManager.asset`, `ProjectVersion.txt`, `ClusterInputManager.asset`, `MemorySettings.asset`, `UnityConnectSettings.asset`, `VersionControlSettings.asset` are byte-identical. `EditorBuildSettings.asset` has the exact same 8 enabled scenes in identical order; upstream's `m_configObjects.com.unity.input.settings` (`4a4aa0a19760cec59b251eaa60906889`) is a dangling GUID with 0 matching files (and `activeInputHandler: 0`). `InputManager.asset` matches 18/18 axes (`Cancel` adds `m_UsePhysicalKeys: 1`). `QualitySettings.asset` matches all 6 quality levels and `Standalone: 5` (Ultra), differing only in editor active preview (`0` vs `5`) and v3 schema fields. `DynamicsManager`/`Physics2DSettings` `m_AutoSimulation: 1` -> `m_SimulationMode: 0` is semantically identical. Upstream-only `boot.config` is empty and `BurstAotSettings_*.json` are defaults."
+    }
+  ]
+}

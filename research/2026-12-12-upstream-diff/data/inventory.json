@@ -1,0 +1,1868 @@
+{
+  "upstream_commit": "2843612f (tag: 1.2.68)",
+  "recovered_unity_commit": "40bd16a (tag: unity-clean-room-cutoff-v1.2.68)",
+  "recovered_main_commit": "5ef892e (tag: clean-room-cutoff-v1.2.68)",
+  "upstream_asmdefs": {
+    "ArcCreate.Editor": {
+      "path": "Editor/ArcCreate.Editor.asmdef",
+      "dir": "Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:90e3d095a2e0078458a68d742741768c",
+        "GUID:00705dc9c9c277bae831342040e6da62",
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:4709eae0bce2b1286873892d12330120",
+        "GUID:e057305c1554d8e5a97137707ec8777e",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23"
+      ]
+    },
+    "Demigiant.DOTween": {
+      "path": "Plugins/DOTween/Demigiant.DOTween.asmdef",
+      "dir": "Plugins/DOTween",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "DynamicPanels.Runtime": {
+      "path": "Plugins/DynamicPanels/DynamicPanels.Runtime.asmdef",
+      "dir": "Plugins/DynamicPanels",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:4955ea543c7d37317adad658f64728fc",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+      ]
+    },
+    "DynamicPanels.Editor": {
+      "path": "Plugins/DynamicPanels/Editor/DynamicPanels.Editor.asmdef",
+      "dir": "Plugins/DynamicPanels/Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "DynamicPanels.Runtime"
+      ]
+    },
+    "Tayx.Graphy.Editor": {
+      "path": "Plugins/Graphy/Editor/Tayx.Graphy.Editor.asmdef",
+      "dir": "Plugins/Graphy/Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:18e5109d897e1b244ab2dfeaf5482c7b"
+      ]
+    },
+    "Tayx.Graphy": {
+      "path": "Plugins/Graphy/Runtime/Tayx.Graphy.asmdef",
+      "dir": "Plugins/Graphy/Runtime",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+      ]
+    },
+    "MaterialIcon.Editor": {
+      "path": "Plugins/MaterialIcons/Editor/MaterialIcon.Editor.asmdef",
+      "dir": "Plugins/MaterialIcons/Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:4955ea543c7d37317adad658f64728fc"
+      ]
+    },
+    "E7.NativeAudio": {
+      "path": "Plugins/Native Audio/Runtime/E7.NativeAudio.asmdef",
+      "dir": "Plugins/Native Audio/Runtime",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "NativeFilePicker.Editor": {
+      "path": "Plugins/NativeFilePicker/Editor/NativeFilePicker.Editor.asmdef",
+      "dir": "Plugins/NativeFilePicker/Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "SFB.Runtime": {
+      "path": "Plugins/StandaloneFileBrowser/SFB.Runtime.asmdef",
+      "dir": "Plugins/StandaloneFileBrowser",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "YamlDotNet": {
+      "path": "Plugins/YamlDotNet/YamlDotNet.asmdef",
+      "dir": "Plugins/YamlDotNet",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "ArcCreate.ChartFormat": {
+      "path": "Scripts/ChartFormat/ArcCreate.ChartFormat.asmdef",
+      "dir": "Scripts/ChartFormat",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "Schwarzer.I18n",
+        "ArcCreate.Utility"
+      ]
+    },
+    "ArcCreate.Compose": {
+      "path": "Scripts/Compose/ArcCreate.Compose.asmdef",
+      "dir": "Scripts/Compose",
+      "includePlatforms": [
+        "Editor",
+        "LinuxStandalone64",
+        "macOSStandalone",
+        "WindowsStandalone32",
+        "WindowsStandalone64"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:90e3d095a2e0078458a68d742741768c",
+        "GUID:bc9459cff53879146aae30bc07a3bf9b",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:a4865fc28ed398642afb08af630e5025",
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:0dd229e6bf7e239b59d8bf0a85760fc6",
+        "GUID:e057305c1554d8e5a97137707ec8777e",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:505c05c7c26cd8ae38f045b896fe6237",
+        "GUID:f730c3c07ef64a264b4893f1fb637d1d",
+        "GUID:4955ea543c7d37317adad658f64728fc",
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438",
+        "GUID:2236a98d74e6674839d907b723722dc8",
+        "GUID:47588e3d37f573d458b0eaa6cc8109c2",
+        "GUID:c685d05731421f64287ad6d13be5af0e"
+      ]
+    },
+    "ArcCreate.Data": {
+      "path": "Scripts/Data/ArcCreate.Data.asmdef",
+      "dir": "Scripts/Data",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438"
+      ]
+    },
+    "ArcCreate.Gameplay": {
+      "path": "Scripts/Gameplay/ArcCreate.Gameplay.asmdef",
+      "dir": "Scripts/Gameplay",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:bc9459cff53879146aae30bc07a3bf9b",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:a4865fc28ed398642afb08af630e5025",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:d60799ab2a985554ea1a39cd38695018",
+        "GUID:6e1ceb5b6422b434084667bb46a254f6",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "ArcCreate.Remote.Common": {
+      "path": "Scripts/Remote/Common/ArcCreate.Remote.Common.asmdef",
+      "dir": "Scripts/Remote/Common",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:f51ebe6a0ceec4240a699833d6309b23"
+      ]
+    },
+    "ArcCreate.Remote.Gameplay": {
+      "path": "Scripts/Remote/GameplayControl/ArcCreate.Remote.Gameplay.asmdef",
+      "dir": "Scripts/Remote/GameplayControl",
+      "includePlatforms": [
+        "Android",
+        "Editor",
+        "iOS"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:90e3d095a2e0078458a68d742741768c",
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:bc9459cff53879146aae30bc07a3bf9b",
+        "GUID:0dd229e6bf7e239b59d8bf0a85760fc6",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:a4865fc28ed398642afb08af630e5025",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "SceneTransition": {
+      "path": "Scripts/SceneTransition/ArcCreate.SceneTransition.asmdef",
+      "dir": "Scripts/SceneTransition",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:2236a98d74e6674839d907b723722dc8",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "ArcCreate.Selection": {
+      "path": "Scripts/Selection/ArcCreate.Selection.asmdef",
+      "dir": "Scripts/Selection",
+      "includePlatforms": [],
+      "excludePlatforms": [
+        "LinuxStandalone64",
+        "macOSStandalone",
+        "WindowsStandalone32",
+        "WindowsStandalone64"
+      ],
+      "references": [
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:e057305c1554d8e5a97137707ec8777e",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:90e3d095a2e0078458a68d742741768c",
+        "GUID:a4865fc28ed398642afb08af630e5025",
+        "GUID:f730c3c07ef64a264b4893f1fb637d1d",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438",
+        "GUID:4955ea543c7d37317adad658f64728fc",
+        "GUID:2236a98d74e6674839d907b723722dc8",
+        "GUID:250e096504da3aa4f851a4df12262950",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "ArcCreate.Settings": {
+      "path": "Scripts/Settings/ArcCreate.Settings.asmdef",
+      "dir": "Scripts/Settings",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "ArcCreate.Storage": {
+      "path": "Scripts/Storage/ArcCreate.Storage.asmdef",
+      "dir": "Scripts/Storage",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "GUID:01ac7ee8347a8dc4ab295317e5a85380",
+        "GUID:5a90b6a42fe02ee42b9280a92e2fb82d",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:b3f49edfedc855a48aa1a9e5d3cba438",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:2236a98d74e6674839d907b723722dc8",
+        "GUID:a4865fc28ed398642afb08af630e5025",
+        "GUID:90e3d095a2e0078458a68d742741768c",
+        "GUID:869a4ec1c1c9fb295a863974e9daf3aa",
+        "GUID:bc9459cff53879146aae30bc07a3bf9b",
+        "GUID:250e096504da3aa4f851a4df12262950",
+        "GUID:487fec7a34e3d5e99b05a90f30225ba2"
+      ]
+    },
+    "ArcCreate.Utility": {
+      "path": "Scripts/Utility/ArcCreate.Utility.asmdef",
+      "dir": "Scripts/Utility",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "SFB.Runtime",
+        "Unity.TextMeshPro",
+        "UniTask",
+        "YamlDotNet",
+        "ArcCreate.Settings",
+        "Demigiant.DOTween",
+        "ArcCreate.Data"
+      ]
+    },
+    "Tests": {
+      "path": "Tests/Tests.asmdef",
+      "dir": "Tests",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "ArcCreate.ChartFormat",
+        "ArcCreate.Gameplay",
+        "ArcCreate.Utility",
+        "UniTask",
+        "ArcCreate.Remote.Common"
+      ]
+    }
+  },
+  "recovered_asmdefs": {
+    "Sfm.Editor": {
+      "path": "Editor/Sfm.Editor.asmdef",
+      "dir": "Editor",
+      "includePlatforms": [
+        "Editor"
+      ],
+      "excludePlatforms": [],
+      "references": [
+        "Unity.TextMeshPro",
+        "Unity.Addressables",
+        "Unity.Addressables.Editor",
+        "Unity.Localization"
+      ]
+    },
+    "ColorPicker": {
+      "path": "Plugins/ThirdParty/ColorPicker/ColorPicker.asmdef",
+      "dir": "Plugins/ThirdParty/ColorPicker",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UnityEngine.UI"
+      ]
+    },
+    "Demigiant.DOTween": {
+      "path": "Plugins/ThirdParty/Demigiant.DOTween/Demigiant.DOTween.asmdef",
+      "dir": "Plugins/ThirdParty/Demigiant.DOTween",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UnityEngine.UI"
+      ]
+    },
+    "Kyub.EmojiSearch": {
+      "path": "Plugins/ThirdParty/Kyub.EmojiSearch/Kyub.EmojiSearch.asmdef",
+      "dir": "Plugins/ThirdParty/Kyub.EmojiSearch",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "Unity.TextMeshPro"
+      ]
+    },
+    "MaterialIcon": {
+      "path": "Plugins/ThirdParty/MaterialIcon/MaterialIcon.asmdef",
+      "dir": "Plugins/ThirdParty/MaterialIcon",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UnityEngine.UI"
+      ]
+    },
+    "SFB.Runtime": {
+      "path": "Plugins/ThirdParty/SFB.Runtime/SFB.Runtime.asmdef",
+      "dir": "Plugins/ThirdParty/SFB.Runtime",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "ShellFileDialogs"
+      ]
+    },
+    "ShellFileDialogs": {
+      "path": "Plugins/ThirdParty/ShellFileDialogs/ShellFileDialogs.asmdef",
+      "dir": "Plugins/ThirdParty/ShellFileDialogs",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "UIGradient": {
+      "path": "Plugins/ThirdParty/UIGradient/UIGradient.asmdef",
+      "dir": "Plugins/ThirdParty/UIGradient",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UnityEngine.UI"
+      ]
+    },
+    "ArcCreate.ChartFormat": {
+      "path": "Scripts/ArcCreate.ChartFormat/ArcCreate.ChartFormat.asmdef",
+      "dir": "Scripts/ArcCreate.ChartFormat",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "ArcCreate.Utility"
+      ]
+    },
+    "ArcCreate.Compose": {
+      "path": "Scripts/ArcCreate.Compose/ArcCreate.Compose.asmdef",
+      "dir": "Scripts/ArcCreate.Compose",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "ArcCreate.Data",
+        "ArcCreate.Settings",
+        "ArcCreate.Utility",
+        "ArcCreate.ChartFormat",
+        "ArcCreate.Remote.Common",
+        "SceneTransition",
+        "ArcCreate.Gameplay",
+        "ArcCreate.Storage",
+        "DynamicPanels.Runtime",
+        "SimpleFileBrowser.Runtime",
+        "UIGradient",
+        "ColorPicker",
+        "MaterialIcon",
+        "Demigiant.DOTween"
+      ]
+    },
+    "ArcCreate.Data": {
+      "path": "Scripts/ArcCreate.Data/ArcCreate.Data.asmdef",
+      "dir": "Scripts/ArcCreate.Data",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "ArcCreate.Gameplay": {
+      "path": "Scripts/ArcCreate.Gameplay/ArcCreate.Gameplay.asmdef",
+      "dir": "Scripts/ArcCreate.Gameplay",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "ArcCreate.Data",
+        "ArcCreate.Settings",
+        "ArcCreate.ChartFormat",
+        "ArcCreate.Utility",
+        "SceneTransition",
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.Postprocessing.Runtime"
+      ]
+    },
+    "ArcCreate.Remote.Common": {
+      "path": "Scripts/ArcCreate.Remote.Common/ArcCreate.Remote.Common.asmdef",
+      "dir": "Scripts/ArcCreate.Remote.Common",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UniTask"
+      ]
+    },
+    "ArcCreate.Settings": {
+      "path": "Scripts/ArcCreate.Settings/ArcCreate.Settings.asmdef",
+      "dir": "Scripts/ArcCreate.Settings",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": []
+    },
+    "ArcCreate.Storage": {
+      "path": "Scripts/ArcCreate.Storage/ArcCreate.Storage.asmdef",
+      "dir": "Scripts/ArcCreate.Storage",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "ArcCreate.Data",
+        "ArcCreate.Settings",
+        "ArcCreate.Utility",
+        "ArcCreate.ChartFormat",
+        "SceneTransition",
+        "ArcCreate.Gameplay"
+      ]
+    },
+    "ArcCreate.Utility": {
+      "path": "Scripts/ArcCreate.Utility/ArcCreate.Utility.asmdef",
+      "dir": "Scripts/ArcCreate.Utility",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "ArcCreate.Settings",
+        "ArcCreate.Data",
+        "SFB.Runtime",
+        "Demigiant.DOTween"
+      ]
+    },
+    "SceneTransition": {
+      "path": "Scripts/SceneTransition/SceneTransition.asmdef",
+      "dir": "Scripts/SceneTransition",
+      "includePlatforms": [],
+      "excludePlatforms": [],
+      "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "ArcCreate.Utility",
+        "ArcCreate.Settings",
+        "Demigiant.DOTween"
+      ]
+    }
+  },
+  "upstream_extra_cs": {
+    "Editor": {
+      "files": 9,
+      "code_lines": 306
+    },
+    "Tests": {
+      "files": 6,
+      "code_lines": 1098
+    },
+    "Plugins": {
+      "files": 288,
+      "code_lines": 30036
+    }
+  },
+  "recovered_extra_cs": {
+    "Editor": {
+      "files": 5,
+      "code_lines": 737
+    },
+    "Plugins": {
+      "files": 95,
+      "code_lines": 13769
+    }
+  },
+  "lowered_vs_unity_scripts_diffs": [
+    {
+      "key": [
+        "ArcCreate.Compose",
+        "GameplayViewport.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 70,
+      "unity_loc": 72
+    },
+    {
+      "key": [
+        "ArcCreate.Compose",
+        "PanelLayoutManager.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 184,
+      "unity_loc": 199
+    },
+    {
+      "key": [
+        "ArcCreate.Compose",
+        "TimingGrid.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 219,
+      "unity_loc": 219
+    },
+    {
+      "key": [
+        "ArcCreate.Gameplay",
+        "Easing.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 844,
+      "unity_loc": 847
+    },
+    {
+      "key": [
+        "ArcCreate.Gameplay",
+        "GameplayManager.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 190,
+      "unity_loc": 202
+    },
+    {
+      "key": [
+        "ArcCreate.Storage",
+        "FileImportManager.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 585,
+      "unity_loc": 585
+    },
+    {
+      "key": [
+        "ArcCreate.Storage",
+        "StorageData.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 460,
+      "unity_loc": 456
+    },
+    {
+      "key": [
+        "ArcCreate.Utility",
+        "I18n.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 288,
+      "unity_loc": 288
+    },
+    {
+      "key": [
+        "ArcCreate.Utility",
+        "LuaArithmetic.cs"
+      ],
+      "status": "modified_in_unity",
+      "lowered_loc": 34,
+      "unity_loc": 37
+    }
+  ],
+  "assembly_comparison": {
+    "ArcCreate.ChartFormat": {
+      "upstream_files": 27,
+      "upstream_total_lines": 2322,
+      "upstream_code_lines": 1861,
+      "upstream_types": 27,
+      "recovered_files": 27,
+      "recovered_total_lines": 2345,
+      "recovered_code_lines": 2034,
+      "recovered_types": 28,
+      "common_types": 27,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Compose": {
+      "upstream_files": 223,
+      "upstream_total_lines": 27902,
+      "upstream_code_lines": 23573,
+      "upstream_types": 246,
+      "recovered_files": 231,
+      "recovered_total_lines": 31850,
+      "recovered_code_lines": 27021,
+      "recovered_types": 248,
+      "common_types": 246,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "ArcCreate.Compose.Components.UnityWebRequestAsyncOperationAwaitable",
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Data": {
+      "upstream_files": 9,
+      "upstream_total_lines": 562,
+      "upstream_code_lines": 446,
+      "upstream_types": 11,
+      "recovered_files": 12,
+      "recovered_total_lines": 674,
+      "recovered_code_lines": 535,
+      "recovered_types": 12,
+      "common_types": 11,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Gameplay": {
+      "upstream_files": 226,
+      "upstream_total_lines": 25322,
+      "upstream_code_lines": 20488,
+      "upstream_types": 239,
+      "recovered_files": 235,
+      "recovered_total_lines": 29687,
+      "recovered_code_lines": 24538,
+      "recovered_types": 241,
+      "common_types": 238,
+      "upstream_only_types": [
+        "ArcCreate.Gameplay.Hitsound.NativeAudioHitsoundPlayer"
+      ],
+      "recovered_only_types": [
+        "ArcCreate.Gameplay.Scenecontrol.GetSpriteStateMachine",
+        "ArcCreate.Gameplay.Scenecontrol.WaitForTasksCompleteStateMachine",
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Remote.Common": {
+      "upstream_files": 10,
+      "upstream_total_lines": 649,
+      "upstream_code_lines": 567,
+      "upstream_types": 11,
+      "recovered_files": 11,
+      "recovered_total_lines": 716,
+      "recovered_code_lines": 595,
+      "recovered_types": 12,
+      "common_types": 11,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Remote.Gameplay": {
+      "upstream_files": 3,
+      "upstream_total_lines": 851,
+      "upstream_code_lines": 740,
+      "upstream_types": 3,
+      "recovered_files": 0,
+      "recovered_total_lines": 0,
+      "recovered_code_lines": 0,
+      "recovered_types": 0,
+      "common_types": 0,
+      "upstream_only_types": [
+        "ArcCreate.Remote.Gameplay.RemoteDeviceRow",
+        "ArcCreate.Remote.Gameplay.RemoteGameplayControl",
+        "ArcCreate.Remote.Gameplay.RemoteManager"
+      ],
+      "recovered_only_types": []
+    },
+    "ArcCreate.Selection": {
+      "upstream_files": 64,
+      "upstream_total_lines": 4558,
+      "upstream_code_lines": 3955,
+      "upstream_types": 69,
+      "recovered_files": 0,
+      "recovered_total_lines": 0,
+      "recovered_code_lines": 0,
+      "recovered_types": 0,
+      "common_types": 0,
+      "upstream_only_types": [
+        "ArcCreate.Selection.Interface.AudioPreview",
+        "ArcCreate.Selection.Interface.ChartScoreComparer",
+        "ArcCreate.Selection.Interface.DetailModulesDisplay",
+        "ArcCreate.Selection.Interface.Dialog",
+        "ArcCreate.Selection.Interface.DifficultyCell",
+        "ArcCreate.Selection.Interface.GroupByCharter",
+        "ArcCreate.Selection.Interface.GroupByDifficulty",
+        "ArcCreate.Selection.Interface.GroupByGrade",
+        "ArcCreate.Selection.Interface.GroupByRank",
+        "ArcCreate.Selection.Interface.GroupByRating",
+        "ArcCreate.Selection.Interface.GroupCell",
+        "ArcCreate.Selection.Interface.GroupCellData",
+        "ArcCreate.Selection.Interface.GroupStrategyButton",
+        "ArcCreate.Selection.Interface.HistoryDisplay",
+        "ArcCreate.Selection.Interface.IGroupStrategy",
+        "ArcCreate.Selection.Interface.ISortPackStrategy",
+        "ArcCreate.Selection.Interface.ISortStrategy",
+        "ArcCreate.Selection.Interface.InfoDisplay",
+        "ArcCreate.Selection.Interface.InterfaceUtility",
+        "ArcCreate.Selection.Interface.LevelCell",
+        "ArcCreate.Selection.Interface.LevelCellData",
+        "ArcCreate.Selection.Interface.LevelList",
+        "ArcCreate.Selection.Interface.LevelListBuilder",
+        "ArcCreate.Selection.Interface.LevelListOptions",
+        "ArcCreate.Selection.Interface.LocaleCell",
+        "ArcCreate.Selection.Interface.LocaleCellData",
+        "ArcCreate.Selection.Interface.LocaleSection",
+        "ArcCreate.Selection.Interface.ModifierDisplay",
+        "ArcCreate.Selection.Interface.Module",
+        "ArcCreate.Selection.Interface.NoGroup",
+        "ArcCreate.Selection.Interface.OffsetCalibrateDialog",
+        "ArcCreate.Selection.Interface.PackCell",
+        "ArcCreate.Selection.Interface.PackCellData",
+        "ArcCreate.Selection.Interface.PackList",
+        "ArcCreate.Selection.Interface.PlayResultItem",
+        "ArcCreate.Selection.Interface.PlayResultList",
+        "ArcCreate.Selection.Interface.RapidButton",
+        "ArcCreate.Selection.Interface.Relocatable",
+        "ArcCreate.Selection.Interface.ResultScreen",
+        "ArcCreate.Selection.Interface.ScoreDisplayPreviewItem",
+        "ArcCreate.Selection.Interface.SettingsDialog",
+        "ArcCreate.Selection.Interface.SortByAddedDate",
+        "ArcCreate.Selection.Interface.SortByCharter",
+        "ArcCreate.Selection.Interface.SortByComposer",
+        "ArcCreate.Selection.Interface.SortByDifficulty",
+        "ArcCreate.Selection.Interface.SortByGrade",
+        "ArcCreate.Selection.Interface.SortByPlayCount",
+        "ArcCreate.Selection.Interface.SortByRating",
+        "ArcCreate.Selection.Interface.SortByScore",
+        "ArcCreate.Selection.Interface.SortByTitle",
+        "ArcCreate.Selection.Interface.SortPackByAddedDate",
+        "ArcCreate.Selection.Interface.SortPackByName",
+        "ArcCreate.Selection.Interface.SortPackByPublisher",
+        "ArcCreate.Selection.Interface.SortPackStrategyButton",
+        "ArcCreate.Selection.Interface.SortStrategyButton",
+        "ArcCreate.Selection.Interface.StarRating",
+        "ArcCreate.Selection.Interface.StarRatingDialog",
+        "ArcCreate.Selection.Select.DeleteConfirmation",
+        "ArcCreate.Selection.Select.ISelectService",
+        "ArcCreate.Selection.Select.SelectService",
+        "ArcCreate.Selection.Select.SelectableStorage",
+        "ArcCreate.Selection.Select.SubAssetDeleteConfirmation",
+        "ArcCreate.Selection.SelectionManager",
+        "ArcCreate.Selection.Services",
+        "ArcCreate.Selection.SoundEffect.ISoundEffectService",
+        "ArcCreate.Selection.SoundEffect.PlaySoundButton",
+        "ArcCreate.Selection.SoundEffect.Sound",
+        "ArcCreate.Selection.SoundEffect.SoundEffectDefinition",
+        "ArcCreate.Selection.SoundEffect.SoundEffectService"
+      ],
+      "recovered_only_types": []
+    },
+    "ArcCreate.Settings": {
+      "upstream_files": 8,
+      "upstream_total_lines": 376,
+      "upstream_code_lines": 312,
+      "upstream_types": 14,
+      "recovered_files": 14,
+      "recovered_total_lines": 561,
+      "recovered_code_lines": 433,
+      "recovered_types": 15,
+      "common_types": 14,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Storage": {
+      "upstream_files": 16,
+      "upstream_total_lines": 2023,
+      "upstream_code_lines": 1680,
+      "upstream_types": 18,
+      "recovered_files": 16,
+      "recovered_total_lines": 2118,
+      "recovered_code_lines": 1729,
+      "recovered_types": 20,
+      "common_types": 18,
+      "upstream_only_types": [],
+      "recovered_only_types": [
+        "ArcCreate.Storage.UnityWebRequestAwaiter",
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "ArcCreate.Utility": {
+      "upstream_files": 92,
+      "upstream_total_lines": 6917,
+      "upstream_code_lines": 5364,
+      "upstream_types": 100,
+      "recovered_files": 93,
+      "recovered_total_lines": 7503,
+      "recovered_code_lines": 6316,
+      "recovered_types": 100,
+      "common_types": 99,
+      "upstream_only_types": [
+        "ArcCreate.Utility.FastInputFieldEditor"
+      ],
+      "recovered_only_types": [
+        "Sfm.ReconstructionAttribute"
+      ]
+    },
+    "SceneTransition": {
+      "upstream_files": 22,
+      "upstream_total_lines": 1488,
+      "upstream_code_lines": 1225,
+      "upstream_types": 27,
+      "recovered_files": 24,
+      "recovered_total_lines": 1855,
+      "recovered_code_lines": 1483,
+      "recovered_types": 28,
+      "common_types": 26,
+      "upstream_only_types": [
+        "SceneNames"
+      ],
+      "recovered_only_types": [
+        "ArcCreate.SceneTransition.SceneNames",
+        "Sfm.ReconstructionAttribute"
+      ]
+    }
+  },
+  "shaders": {
+    "upstream_Assets_Shaders": [
+      {
+        "rel": "Assets/Shaders/Arc.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Arc",
+        "total_lines": 96,
+        "code_lines": 81,
+        "bytes": 2234
+      },
+      {
+        "rel": "Assets/Shaders/ArcJudge.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ArcJudge",
+        "total_lines": 72,
+        "code_lines": 59,
+        "bytes": 2238
+      },
+      {
+        "rel": "Assets/Shaders/ArcTap.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ArcTap",
+        "total_lines": 85,
+        "code_lines": 73,
+        "bytes": 1906
+      },
+      {
+        "rel": "Assets/Shaders/ClassicArcParticle.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ClassicArcParticle",
+        "total_lines": 64,
+        "code_lines": 54,
+        "bytes": 1971
+      },
+      {
+        "rel": "Assets/Shaders/Grid.shader",
+        "ext": ".shader",
+        "shader_name": "Particles/Grid",
+        "total_lines": 77,
+        "code_lines": 69,
+        "bytes": 1718
+      },
+      {
+        "rel": "Assets/Shaders/HoldJudge.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/HoldJudge",
+        "total_lines": 111,
+        "code_lines": 93,
+        "bytes": 3601
+      },
+      {
+        "rel": "Assets/Shaders/HoldNote.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/HoldNote",
+        "total_lines": 92,
+        "code_lines": 77,
+        "bytes": 2174
+      },
+      {
+        "rel": "Assets/Shaders/InstancedSprite.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/InstancedSprite",
+        "total_lines": 80,
+        "code_lines": 69,
+        "bytes": 1563
+      },
+      {
+        "rel": "Assets/Shaders/Masked.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/Masked",
+        "total_lines": 84,
+        "code_lines": 76,
+        "bytes": 1789
+      },
+      {
+        "rel": "Assets/Shaders/NotePreview.shader",
+        "ext": ".shader",
+        "shader_name": "Compose/NotePreview",
+        "total_lines": 66,
+        "code_lines": 57,
+        "bytes": 964
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/ColorBurn.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/ColorBurn",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1477
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/ColorDodge.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/ColorDodge",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1482
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Darken.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Darken",
+        "total_lines": 89,
+        "code_lines": 76,
+        "bytes": 1759
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Default.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/DefaultSC",
+        "total_lines": 94,
+        "code_lines": 81,
+        "bytes": 1852
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Difference.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Difference",
+        "total_lines": 80,
+        "code_lines": 68,
+        "bytes": 1608
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Exclusion.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Exclusion",
+        "total_lines": 85,
+        "code_lines": 72,
+        "bytes": 1736
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/FastAdd.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastAdd",
+        "total_lines": 95,
+        "code_lines": 82,
+        "bytes": 1839
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/FastDarken.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastDarken",
+        "total_lines": 96,
+        "code_lines": 83,
+        "bytes": 1852
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/FastLighten.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastLighten",
+        "total_lines": 96,
+        "code_lines": 83,
+        "bytes": 1853
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/FastMultiply.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastMultiply",
+        "total_lines": 95,
+        "code_lines": 82,
+        "bytes": 1857
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/FastScreen.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastScreen",
+        "total_lines": 95,
+        "code_lines": 82,
+        "bytes": 1850
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/HardLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/HardLight",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1480
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Lighten.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Lighten",
+        "total_lines": 89,
+        "code_lines": 76,
+        "bytes": 1767
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/LinearBurn.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearBurn",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1482
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/LinearDodge.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearDodge",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1487
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/LinearLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearLight",
+        "total_lines": 95,
+        "code_lines": 81,
+        "bytes": 2054
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Mesh.shader",
+        "ext": ".shader",
+        "shader_name": "Unlit/Mesh",
+        "total_lines": 65,
+        "code_lines": 55,
+        "bytes": 1634
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Multiply.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Multiply",
+        "total_lines": 85,
+        "code_lines": 72,
+        "bytes": 1693
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Overlay.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Overlay",
+        "total_lines": 76,
+        "code_lines": 65,
+        "bytes": 1467
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/PatternOverlaySC.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/PatternOverlaySC",
+        "total_lines": 135,
+        "code_lines": 113,
+        "bytes": 3563
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Screen.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Screen",
+        "total_lines": 94,
+        "code_lines": 80,
+        "bytes": 1896
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/SoftLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/SoftLight",
+        "total_lines": 96,
+        "code_lines": 82,
+        "bytes": 2036
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/Subtract.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Subtract",
+        "total_lines": 80,
+        "code_lines": 68,
+        "bytes": 1589
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/VividLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/VividLight",
+        "total_lines": 95,
+        "code_lines": 81,
+        "bytes": 2046
+      },
+      {
+        "rel": "Assets/Shaders/Shadow.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Shadow",
+        "total_lines": 85,
+        "code_lines": 72,
+        "bytes": 2045
+      },
+      {
+        "rel": "Assets/Shaders/SingleLine.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/SingleLine",
+        "total_lines": 70,
+        "code_lines": 63,
+        "bytes": 1294
+      },
+      {
+        "rel": "Assets/Shaders/TapNote.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/TapNote",
+        "total_lines": 81,
+        "code_lines": 69,
+        "bytes": 1722
+      },
+      {
+        "rel": "Assets/Shaders/Trace.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Trace",
+        "total_lines": 93,
+        "code_lines": 78,
+        "bytes": 2183
+      },
+      {
+        "rel": "Assets/Shaders/Track.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Track",
+        "total_lines": 94,
+        "code_lines": 84,
+        "bytes": 2289
+      },
+      {
+        "rel": "Assets/Shaders/UI/FadeMiddle.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FadeMiddle",
+        "total_lines": 80,
+        "code_lines": 71,
+        "bytes": 1614
+      },
+      {
+        "rel": "Assets/Shaders/UI/PatternOverlay.shader",
+        "ext": ".shader",
+        "shader_name": "UI/PatternOverlay",
+        "total_lines": 150,
+        "code_lines": 124,
+        "bytes": 4791
+      },
+      {
+        "rel": "Assets/Shaders/UI/PracticeWaveform.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Waveform",
+        "total_lines": 114,
+        "code_lines": 93,
+        "bytes": 2705
+      },
+      {
+        "rel": "Assets/Shaders/UI/TriangleTile.shader",
+        "ext": ".shader",
+        "shader_name": "UI/TriangleTile",
+        "total_lines": 73,
+        "code_lines": 61,
+        "bytes": 2138
+      },
+      {
+        "rel": "Assets/Shaders/UI/Waveform.shader",
+        "ext": ".shader",
+        "shader_name": "Compose/Waveform",
+        "total_lines": 106,
+        "code_lines": 81,
+        "bytes": 2687
+      },
+      {
+        "rel": "Assets/Shaders/ColorSpace.cginc",
+        "ext": ".cginc",
+        "shader_name": "",
+        "total_lines": 18,
+        "code_lines": 16,
+        "bytes": 707
+      },
+      {
+        "rel": "Assets/Shaders/Scenecontrol/BlendModes.cginc",
+        "ext": ".cginc",
+        "shader_name": "",
+        "total_lines": 112,
+        "code_lines": 91,
+        "bytes": 2637
+      }
+    ],
+    "upstream_Assets_Plugins_shaders": [
+      {
+        "rel": "Assets/Plugins/ColorPicker/ColorPickerShader.shader",
+        "ext": ".shader",
+        "shader_name": "UI/ColorPicker",
+        "total_lines": 228,
+        "code_lines": 160,
+        "bytes": 5724
+      },
+      {
+        "rel": "Assets/Plugins/Graphy/Shaders/GraphMobile.shader",
+        "ext": ".shader",
+        "shader_name": "Graphy/Graph Mobile",
+        "total_lines": 189,
+        "code_lines": 140,
+        "bytes": 5426
+      },
+      {
+        "rel": "Assets/Plugins/Graphy/Shaders/GraphStandard.shader",
+        "ext": ".shader",
+        "shader_name": "Graphy/Graph Standard",
+        "total_lines": 188,
+        "code_lines": 140,
+        "bytes": 5428
+      }
+    ],
+    "recovered_Assets_Shader": [
+      {
+        "rel": "Assets/Shader/Compose_NotePreview.shader",
+        "ext": ".shader",
+        "shader_name": "Compose/NotePreview",
+        "total_lines": 72,
+        "code_lines": 62,
+        "bytes": 1458
+      },
+      {
+        "rel": "Assets/Shader/Compose_Waveform.shader",
+        "ext": ".shader",
+        "shader_name": "Compose/Waveform",
+        "total_lines": 104,
+        "code_lines": 91,
+        "bytes": 3123
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_ColorBurn.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/ColorBurn",
+        "total_lines": 81,
+        "code_lines": 68,
+        "bytes": 2100
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_ColorDodge.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/ColorDodge",
+        "total_lines": 81,
+        "code_lines": 68,
+        "bytes": 2100
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Darken.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Darken",
+        "total_lines": 70,
+        "code_lines": 58,
+        "bytes": 1658
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Difference.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Difference",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1763
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Exclusion.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Exclusion",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1779
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_HardLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/HardLight",
+        "total_lines": 83,
+        "code_lines": 70,
+        "bytes": 2158
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Lighten.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Lighten",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1750
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_LinearBurn.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearBurn",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1774
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_LinearDodge.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearDodge",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1772
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_LinearLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/LinearLight",
+        "total_lines": 83,
+        "code_lines": 70,
+        "bytes": 2182
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Multiply.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Multiply",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1750
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Overlay.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Overlay",
+        "total_lines": 83,
+        "code_lines": 70,
+        "bytes": 2141
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Screen.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Screen",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1764
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_SoftLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/SoftLight",
+        "total_lines": 83,
+        "code_lines": 70,
+        "bytes": 2200
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_Subtract.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/Subtract",
+        "total_lines": 72,
+        "code_lines": 60,
+        "bytes": 1750
+      },
+      {
+        "rel": "Assets/Shader/Custom_BlendModes_VividLight.shader",
+        "ext": ".shader",
+        "shader_name": "Custom/BlendModes/VividLight",
+        "total_lines": 93,
+        "code_lines": 78,
+        "bytes": 2526
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_Arc.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Arc",
+        "total_lines": 129,
+        "code_lines": 112,
+        "bytes": 3887
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_ArcJudge.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ArcJudge",
+        "total_lines": 71,
+        "code_lines": 62,
+        "bytes": 1710
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_ArcTap.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ArcTap",
+        "total_lines": 112,
+        "code_lines": 95,
+        "bytes": 3310
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_ClassicArcParticle.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/ClassicArcParticle",
+        "total_lines": 70,
+        "code_lines": 61,
+        "bytes": 1637
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_HoldJudge.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/HoldJudge",
+        "total_lines": 115,
+        "code_lines": 97,
+        "bytes": 2720
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_HoldNote.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/HoldNote",
+        "total_lines": 113,
+        "code_lines": 95,
+        "bytes": 3373
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_InstancedSprite.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/InstancedSprite",
+        "total_lines": 83,
+        "code_lines": 73,
+        "bytes": 2145
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_Shadow.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Shadow",
+        "total_lines": 95,
+        "code_lines": 81,
+        "bytes": 2715
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_SingleLine.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/SingleLine",
+        "total_lines": 74,
+        "code_lines": 65,
+        "bytes": 1748
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_TapNote.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/TapNote",
+        "total_lines": 103,
+        "code_lines": 87,
+        "bytes": 2976
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_Trace.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Trace",
+        "total_lines": 122,
+        "code_lines": 105,
+        "bytes": 3691
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_Track.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Track",
+        "total_lines": 120,
+        "code_lines": 109,
+        "bytes": 3278
+      },
+      {
+        "rel": "Assets/Shader/Gameplay_Waveform.shader",
+        "ext": ".shader",
+        "shader_name": "Gameplay/Waveform",
+        "total_lines": 131,
+        "code_lines": 114,
+        "bytes": 3834
+      },
+      {
+        "rel": "Assets/Shader/Particles_Grid.shader",
+        "ext": ".shader",
+        "shader_name": "Particles/Grid",
+        "total_lines": 84,
+        "code_lines": 72,
+        "bytes": 2286
+      },
+      {
+        "rel": "Assets/Shader/Sprites_DefaultSC.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/DefaultSC",
+        "total_lines": 75,
+        "code_lines": 66,
+        "bytes": 1876
+      },
+      {
+        "rel": "Assets/Shader/Sprites_FastAdd.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastAdd",
+        "total_lines": 75,
+        "code_lines": 66,
+        "bytes": 1861
+      },
+      {
+        "rel": "Assets/Shader/Sprites_FastDarken.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastDarken",
+        "total_lines": 76,
+        "code_lines": 67,
+        "bytes": 1879
+      },
+      {
+        "rel": "Assets/Shader/Sprites_FastLighten.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastLighten",
+        "total_lines": 76,
+        "code_lines": 67,
+        "bytes": 1880
+      },
+      {
+        "rel": "Assets/Shader/Sprites_FastMultiply.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastMultiply",
+        "total_lines": 75,
+        "code_lines": 66,
+        "bytes": 1879
+      },
+      {
+        "rel": "Assets/Shader/Sprites_FastScreen.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/FastScreen",
+        "total_lines": 75,
+        "code_lines": 66,
+        "bytes": 1872
+      },
+      {
+        "rel": "Assets/Shader/Sprites_Masked.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/Masked",
+        "total_lines": 80,
+        "code_lines": 71,
+        "bytes": 2090
+      },
+      {
+        "rel": "Assets/Shader/Sprites_PatternOverlaySC.shader",
+        "ext": ".shader",
+        "shader_name": "Sprites/PatternOverlaySC",
+        "total_lines": 125,
+        "code_lines": 109,
+        "bytes": 4144
+      },
+      {
+        "rel": "Assets/Shader/UI_ColorPicker.shader",
+        "ext": ".shader",
+        "shader_name": "UI/ColorPicker",
+        "total_lines": 229,
+        "code_lines": 161,
+        "bytes": 6602
+      },
+      {
+        "rel": "Assets/Shader/UI_PatternOverlay.shader",
+        "ext": ".shader",
+        "shader_name": "UI/PatternOverlay",
+        "total_lines": 156,
+        "code_lines": 131,
+        "bytes": 5094
+      },
+      {
+        "rel": "Assets/Shader/UI_TriangleTile.shader",
+        "ext": ".shader",
+        "shader_name": "UI/TriangleTile",
+        "total_lines": 93,
+        "code_lines": 79,
+        "bytes": 2653
+      }
+    ],
+    "recovered_Assets_Plugins_shaders": []
+  },
+  "asset_tree_counts": {
+    "upstream": {
+      "AudioClips": {
+        "total": 11,
+        "by_ext": {
+          ".ogg": 3,
+          ".wav": 8
+        }
+      },
+      "Editor": {
+        "total": 10,
+        "by_ext": {
+          ".asmdef": 1,
+          ".cs": 9
+        }
+      },
+      "Fonts": {
+        "total": 26,
+        "by_ext": {
+          ".asset": 11,
+          ".mat": 4,
+          ".otf": 5,
+          ".ttf": 6
+        }
+      },
+      "Materials": {
+        "total": 61,
+        "by_ext": {
+          ".mat": 61
+        }
+      },
+      "Meshes": {
+        "total": 5,
+        "by_ext": {
+          ".fbx": 5
+        }
+      },
+      "Plugins": {
+        "total": 426,
+        "by_ext": {
+          ".aar": 2,
+          ".asmdef": 15,
+          ".asset": 3,
+          ".cs": 288,
+          ".dll": 14,
+          ".guiskin": 1,
+          ".java": 1,
+          ".jpg": 1,
+          ".jslib": 1,
+          ".json": 1,
+          ".mat": 7,
+          ".md": 1,
+          ".mm": 1,
+          ".otf": 1,
+          ".pdf": 1,
+          ".plist": 1,
+          ".png": 22,
+          ".prefab": 12,
+          ".psd": 21,
+          ".shader": 3,
+          ".so": 1,
+          ".spriteatlas": 1,
+          ".ttf": 3,
+          ".txt": 11,
+          ".unity": 1,
+          ".xml": 8,
+          "<noext>": 4
+        }
+      },
+      "Prefabs": {
+        "total": 77,
+        "by_ext": {
+          ".prefab": 77
+        }
+      },
+      "Resources": {
+        "total": 1,
+        "by_ext": {
+          ".asset": 1
+        }
+      },
+      "Scenes": {
+        "total": 9,
+        "by_ext": {
+          ".asset": 1,
+          ".unity": 8
+        }
+      },
+      "ScriptableObjects": {
+        "total": 63,
+        "by_ext": {
+          ".asset": 63
+        }
+      },
+      "Scripts": {
+        "total": 711,
+        "by_ext": {
+          ".asmdef": 11,
+          ".cs": 700
+        }
+      },
+      "Shaders": {
+        "total": 46,
+        "by_ext": {
+          ".cginc": 2,
+          ".shader": 44
+        }
+      },
+      "StreamingAssets": {
+        "total": 21,
+        "by_ext": {
+          ".lua": 9,
+          ".txt": 1,
+          ".yml": 11
+        }
+      },
+      "Tests": {
+        "total": 7,
+        "by_ext": {
+          ".asmdef": 1,
+          ".cs": 6
+        }
+      },
+      "TextMesh Pro": {
+        "total": 32,
+        "by_ext": {
+          ".asset": 5,
+          ".cginc": 4,
+          ".json": 1,
+          ".mat": 2,
+          ".pdf": 1,
+          ".png": 1,
+          ".shader": 13,
+          ".ttf": 1,
+          ".txt": 4
+        }
+      },
+      "Textures": {
+        "total": 190,
+        "by_ext": {
+          ".jpg": 5,
+          ".png": 184,
+          ".preset": 1
+        }
+      }
+    },
+    "recovered": {
+      "AudioClip": {
+        "total": 10,
+        "by_ext": {
+          ".ogg": 10
+        }
+      },
+      "Editor": {
+        "total": 6,
+        "by_ext": {
+          ".asmdef": 1,
+          ".cs": 5
+        }
+      },
+      "Font": {
+        "total": 13,
+        "by_ext": {
+          ".otf": 5,
+          ".ttf": 8
+        }
+      },
+      "GameObject": {
+        "total": 54,
+        "by_ext": {
+          ".prefab": 54
+        }
+      },
+      "Material": {
+        "total": 82,
+        "by_ext": {
+          ".mat": 82
+        }
+      },
+      "Mesh": {
+        "total": 14,
+        "by_ext": {
+          ".asset": 14
+        }
+      },
+      "MonoBehaviour": {
+        "total": 77,
+        "by_ext": {
+          ".asset": 77
+        }
+      },
+      "Plugins": {
+        "total": 110,
+        "by_ext": {
+          ".asmdef": 9,
+          ".cs": 95,
+          ".dll": 6
+        }
+      },
+      "Resources": {
+        "total": 17,
+        "by_ext": {
+          ".asset": 6,
+          ".mat": 4,
+          ".png": 1,
+          ".prefab": 4,
+          ".txt": 2
+        }
+      },
+      "Scenes": {
+        "total": 16,
+        "by_ext": {
+          ".asset": 8,
+          ".unity": 8
+        }
+      },
+      "Scripts": {
+        "total": 672,
+        "by_ext": {
+          ".asmdef": 9,
+          ".cs": 663
+        }
+      },
+      "Shader": {
+        "total": 43,
+        "by_ext": {
+          ".shader": 43
+        }
+      },
+      "Sprite": {
+        "total": 110,
+        "by_ext": {
+          ".asset": 110
+        }
+      },
+      "StreamingAssets": {
+        "total": 21,
+        "by_ext": {
+          ".lua": 9,
+          ".txt": 1,
+          ".yml": 11
+        }
+      },
+      "TextMesh Pro": {
+        "total": 17,
+        "by_ext": {
+          ".cginc": 4,
+          ".shader": 13
+        }
+      },
+      "Texture2D": {
+        "total": 288,
+        "by_ext": {
+          ".png": 288
+        }
+      }
+    }
+  }
+}

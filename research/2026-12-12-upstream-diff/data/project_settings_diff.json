@@ -1,0 +1,39 @@
+{
+  "upstream_only": [
+    "BurstAotSettings_Android.json",
+    "BurstAotSettings_StandaloneLinux64.json",
+    "BurstAotSettings_StandaloneWindows.json",
+    "BurstAotSettings_iOS.json",
+    "DeviceSimulatorSettings.asset",
+    "PackageManagerSettings.asset",
+    "SceneTemplateSettings.json",
+    "XRSettings.asset",
+    "boot.config"
+  ],
+  "recovered_only": [
+    "DelayedCallManager.asset",
+    "RuntimeInitializeOnLoadManager.asset",
+    "StreamingManager.asset"
+  ],
+  "common": [
+    "AudioManager.asset",
+    "ClusterInputManager.asset",
+    "DynamicsManager.asset",
+    "EditorBuildSettings.asset",
+    "EditorSettings.asset",
+    "GraphicsSettings.asset",
+    "InputManager.asset",
+    "MemorySettings.asset",
+    "NavMeshAreas.asset",
+    "Physics2DSettings.asset",
+    "PresetManager.asset",
+    "ProjectSettings.asset",
+    "ProjectVersion.txt",
+    "QualitySettings.asset",
+    "TagManager.asset",
+    "TimeManager.asset",
+    "UnityConnectSettings.asset",
+    "VFXManager.asset",
+    "VersionControlSettings.asset"
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "summary": {
+    "total_matched": 43,
+    "by_D": {
+      "D0": 12,
+      "D1": 23,
+      "D2": 8,
+      "D3": 0,
+      "D4": 0
+    },
+    "by_P": {
+      "P0": 27,
+      "P1": 16,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0
+    },
+    "upstream_only": 2,
+    "upstream_only_plugins_resolved_via_upm": 2,
+    "upstream_cginc_inlined": 2
+  },
+  "shaders": [
+    {
+      "shader_name": "Compose/NotePreview",
+      "upstream": "Assets/Shaders/NotePreview.shader",
+      "recovered": "Assets/Shader/Compose_NotePreview.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math, Properties, Tags, Cull [_Cull], ZWrite On, ZTest Always, Blend SrcAlpha OneMinusSrcAlpha, and Stencil (Ref 0 / Comp Equal / Pass IncrSat). Structural diffs only: adds `#pragma target 3.0`, moves Stencil from Pass to SubShader with explicit Unity default masks/ops (`ReadMask 255`, `WriteMask 255`, `Fail Keep`, `ZFail Keep`), explicit default `ColorMask RGBA`, omits fixed-function no-op `Lighting Off`."
+    },
+    {
+      "shader_name": "Compose/Waveform",
+      "upstream": "Assets/Shaders/UI/Waveform.shader",
+      "recovered": "Assets/Shader/Compose_Waveform.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (including faithfully reproducing upstream's buggy `clamp(0, 1, pow(edge*2, 4))` which evaluates to `min(1.0, t^4)` in HLSL). Structural/inspector diffs only: `_FromSample`/`_ToSample` declared `Float` instead of `Int` in `Properties` (CGPROGRAM still uses `int`), inlined `SampleAt`, adds `#pragma target 3.0`, explicit default `ZTest LEqual` and `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Custom/BlendModes/ColorBurn",
+      "upstream": "Assets/Shaders/Scenecontrol/ColorBurn.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_ColorBurn.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendColorBurnf`) instead of `#include \"BlendModes.cginc\"`. All Properties, Tags, GrabPass (`_ColorBurnGrabTex`), render states (`Cull Off`, `ZWrite Off`, `ZTest Always`), `_Modify` UV transform, and ColorBurn formula are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/ColorDodge",
+      "upstream": "Assets/Shaders/Scenecontrol/ColorDodge.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_ColorDodge.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendColorDodgef`) instead of `#include \"BlendModes.cginc\"`. All Properties, Tags, GrabPass (`_ColorDodgeGrabTex`), render states, `_Modify` UV transform, and ColorDodge formula are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Darken",
+      "upstream": "Assets/Shaders/Scenecontrol/Darken.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Darken.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1 (upstream did not include `BlendModes.cginc`). GrabPass (`_DarkenGrabTex`), render states, and `min(base, blend.rgb)` blend match exactly. Notably reproduces upstream's dead-code quirk: upstream modified `i.uv` *after* sampling `_MainTex`, so FXC stripped `_Modify` from `frag`; recovered keeps `_Modify` in `Properties` and omits the dead UV transform in `frag`."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Difference",
+      "upstream": "Assets/Shaders/Scenecontrol/Difference.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Difference.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_DifferenceGrabTex`), render states, `_Modify` UV transform, and `abs(base - blend.rgb)` blend formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Exclusion",
+      "upstream": "Assets/Shaders/Scenecontrol/Exclusion.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Exclusion.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_ExclusionGrabTex`), render states, `_Modify` UV transform, and `base + blend - 2*base*blend` formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/HardLight",
+      "upstream": "Assets/Shaders/Scenecontrol/HardLight.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_HardLight.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendHardLightf`, matching upstream's swapped `blendOverlay(blend, base)` with `blend < 0.5`). Properties, Tags, GrabPass (`_HardLightGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Lighten",
+      "upstream": "Assets/Shaders/Scenecontrol/Lighten.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Lighten.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_LightenGrabTex`), render states, `_Modify` UV transform, and `max(base, blend.rgb)` formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearBurn",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearBurn.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearBurn.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`max(base + blend.rgb - 1.0, 0.0)`). Properties, Tags, GrabPass (`_LinearBurnGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearDodge",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearDodge.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearDodge.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`min(base + blend.rgb, 1.0)`). Properties, Tags, GrabPass (`_LinearDodgeGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearLight",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearLight.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearLight.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendLinearLightf` combining LinearBurn/LinearDodge). Properties, Tags, GrabPass (`_LinearLightGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Multiply",
+      "upstream": "Assets/Shaders/Scenecontrol/Multiply.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Multiply.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_MultiplyGrabTex`), render states, `_Modify` UV transform, and `base * blend.rgb` formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Overlay",
+      "upstream": "Assets/Shaders/Scenecontrol/Overlay.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Overlay.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendOverlayf` with `base < 0.5`). Properties, Tags, GrabPass (`_OverlayGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Screen",
+      "upstream": "Assets/Shaders/Scenecontrol/Screen.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Screen.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_ScreenGrabTex`), render states, `_Modify` UV transform, and `1 - (1 - base)*(1 - blend)` formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/SoftLight",
+      "upstream": "Assets/Shaders/Scenecontrol/SoftLight.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_SoftLight.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Even preserves upstream's anomalous GrabPass name `\"_GrabTexture\"` (instead of `\"_SoftLightGrabTex\"`). Pegtop/Photoshop SoftLight piecewise formula (`sqrt(base)` branch for `blend >= 0.5`) matches exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/Subtract",
+      "upstream": "Assets/Shaders/Scenecontrol/Subtract.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_Subtract.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, GrabPass (`_SubtractGrabTex`), render states, `_Modify` UV transform, and `base - blend.rgb` formula match exactly."
+    },
+    {
+      "shader_name": "Custom/BlendModes/VividLight",
+      "upstream": "Assets/Shaders/Scenecontrol/VividLight.shader",
+      "recovered": "Assets/Shader/Custom_BlendModes_VividLight.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `BlendModes.cginc` (`BlendColorBurnf` + `BlendColorDodgef` + `BlendVividLightf`). Properties, Tags, GrabPass (`_VividLightGrabTex`), render states, and `_Modify` UV transform are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/Arc",
+      "upstream": "Assets/Shaders/Arc.shader",
+      "recovered": "Assets/Shader/Gameplay_Arc.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb`, clamping `hsv.yz = saturate(hsv.yz)` at the call site \u2014 mathematically identical). Properties, Tags, render states, `#pragma multi_compile_instancing`, `Props` buffer (`_Color`, `_Properties`), `worldPos.z` clip (`>50 || <-90`), highlight UV offset `(uv.x + props.y) * 0.5`, 3-branch HSV highlight (`r<0.5`, `s<1`, else `v-=0.2`), and `col.a *= 0.9` are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/ArcJudge",
+      "upstream": "Assets/Shaders/ArcJudge.shader",
+      "recovered": "Assets/Shader/Gameplay_ArcJudge.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (`2 * i.color * _TintColor * tex`, `col.rgb = saturate(col.rgb + saturate(tex.a - 0.7) * 7.0)`), Properties, Tags, and render states (`ZTest Off`, `Blend SrcAlpha OneMinusSrcAlpha`). Structural diffs only: unwraps `Category` into `SubShader`, omits `#pragma target 2.0` and dead `cola` variable, adds explicit default `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Gameplay/ArcTap",
+      "upstream": "Assets/Shaders/ArcTap.shader",
+      "recovered": "Assets/Shader/Gameplay_ArcTap.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb` with `hsv.yz = saturate(hsv.yz)`). Properties, Tags, `Cull Back`, `ZTest Always`, `#pragma multi_compile_instancing`, `worldPos.z < -90` clip, `Selected` hue shift (`hsv.x += 0.4`), and forced `tex.a = 1.0` before multiplying `_Color` are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/ClassicArcParticle",
+      "upstream": "Assets/Shaders/ClassicArcParticle.shader",
+      "recovered": "Assets/Shader/Gameplay_ClassicArcParticle.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (`1.25 * i.color * _TintColor * tex`, `col.r *= 2.0/3.0` == `col.r /= 1.5f`, `saturate(col.a)`), Properties, Tags, and additive blend (`Blend SrcAlpha One`, `ZTest Off`). Structural diffs only: unwraps `Category`, omits `#pragma target 2.0`, adds explicit default `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Gameplay/HoldJudge",
+      "upstream": "Assets/Shaders/HoldJudge.shader",
+      "recovered": "Assets/Shader/Gameplay_HoldJudge.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "Both passes 1:1 \u2014 Pass 1 (`Blend Zero SrcColor`, `lerp(1, col, col.a)` with `col.a *= 1.25`) and Pass 2 (`Blend SrcAlpha One`, `2.0 * i.color * _TintColor * tex`, `saturate(col.a * 1.25)`). Structural diffs only: unwraps `Category`, omits `#pragma target 2.0`, omits unused `_TintColor` decl in Pass 1, explicit default `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Gameplay/HoldNote",
+      "upstream": "Assets/Shaders/HoldNote.shader",
+      "recovered": "Assets/Shader/Gameplay_HoldNote.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb` with `hsv.yz = saturate(hsv.yz)`) and omits dead `int _Selected;`. Properties, Tags, states, `#pragma multi_compile_instancing`, `i.uv.y < props.y || worldPos.z > 50 || worldPos.z < -100` clip, highlight UV `(uv.x + props.z) * 0.5`, and `Selected` HSV shift (`h+=0.4, v+=0.25`) are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/InstancedSprite",
+      "upstream": "Assets/Shaders/InstancedSprite.shader",
+      "recovered": "Assets/Shader/Gameplay_InstancedSprite.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (`tex * instanced _Color * i.color * _Tint`), Properties, Tags, states, and `#pragma multi_compile_instancing`. Structural diffs only: adds `#pragma target 3.0` and explicit default `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Gameplay/Shadow",
+      "upstream": "Assets/Shaders/Shadow.shader",
+      "recovered": "Assets/Shader/Gameplay_Shadow.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (quad-corner `pos.x` vertex offset via instanced `_Properties`, `worldPos.z` clip, `_ShadowColor` with `alpha *= _Color.a * 0.7`), Properties, and `#pragma multi_compile_instancing`. Structural diffs only: adds `\"PreviewType\" = \"Plane\"` inspector tag and `#pragma target 3.0`, omits unused `#include \"ColorSpace.cginc\"` and default `AlphaToMask Off`."
+    },
+    {
+      "shader_name": "Gameplay/SingleLine",
+      "upstream": "Assets/Shaders/SingleLine.shader",
+      "recovered": "Assets/Shader/Gameplay_SingleLine.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (`fmod((i.uv + _Modify.xy) * _Modify.zw, 1.0)` + `_Offset`, `col.a *= 0.75`), Properties, Tags, and additive `Blend SrcAlpha One`. Structural diffs only: adds `#pragma target 3.0` and explicit default `ColorMask RGBA`."
+    },
+    {
+      "shader_name": "Gameplay/TapNote",
+      "upstream": "Assets/Shaders/TapNote.shader",
+      "recovered": "Assets/Shader/Gameplay_TapNote.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb` with `hsv.yz = saturate(hsv.yz)`). Properties, Tags, states, `#pragma multi_compile_instancing`, and `Selected` hue shift (`hsv.x += 0.4`) are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/Trace",
+      "upstream": "Assets/Shaders/Trace.shader",
+      "recovered": "Assets/Shader/Gameplay_Trace.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb` with `hsv.yz = saturate(hsv.yz)`). Properties (`_TraceColor`, `_Color`, `_Properties`), Tags, states, `#pragma multi_compile_instancing`, `worldPos.z` clip (`>50 || <-90`), and exact 2-branch `Highlight` (`r<0.5` -> `h+=0.1`, else `s+=1.2`) are 1:1."
+    },
+    {
+      "shader_name": "Gameplay/Track",
+      "upstream": "Assets/Shaders/Track.shader",
+      "recovered": "Assets/Shader/Gameplay_Track.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. All 15 Properties (including exact names, labels, and defaults), Tags, render states, `fmod` + `_Offset` UV math, and 6-region lane alpha boundary selection (`_BoundaryL1`..`_Boundary4R`) match exactly."
+    },
+    {
+      "shader_name": "Gameplay/Waveform",
+      "upstream": "Assets/Shaders/UI/PracticeWaveform.shader",
+      "recovered": "Assets/Shader/Gameplay_Waveform.shader",
+      "D": 1,
+      "P": 0,
+      "notes": "1:1 GPU math (4-tap `tex2Dlod` waveform sampling, `height >= yDist`, `_Color`/`_HighlightColor`, 0.4 `_RepeatColor` blend, `_Background`), even preserving upstream's quirky `_CurrentTimingSample` (Properties) vs `_CurrentSample` (CGPROGRAM) mismatch. Structural/inspector diffs only: 4 integer properties declared `Float` in `Properties` (CGPROGRAM still uses `int`), manually unrolled 4-tap loop, adds `#pragma target 3.0`."
+    },
+    {
+      "shader_name": "Particles/Grid",
+      "upstream": "Assets/Shaders/Grid.shader",
+      "recovered": "Assets/Shader/Particles_Grid.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, `Blend SrcAlpha One`, screen-space tiled `_GridTex` UV, radial vignette `max(0, 1 - dot(p,p)*1.25)` (identical to upstream `clamp(..., 0, 1)` since `dot(p,p) >= 0`), and `lerp(1, i.color, grid.r * fade) * 0.5` match exactly."
+    },
+    {
+      "shader_name": "Sprites/DefaultSC",
+      "upstream": "Assets/Shaders/Scenecontrol/Default.shader",
+      "recovered": "Assets/Shader/Sprites_DefaultSC.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path), which is compiled out on Windows DX11. All Properties, Tags, states, `PIXELSNAP_ON`, `_Modify` UV transform, and Windows runtime rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/FastAdd",
+      "upstream": "Assets/Shaders/Scenecontrol/FastAdd.shader",
+      "recovered": "Assets/Shader/Sprites_FastAdd.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path). All Properties, Tags, `Blend SrcAlpha One`, `PIXELSNAP_ON`, `_Modify`, and Windows rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/FastDarken",
+      "upstream": "Assets/Shaders/Scenecontrol/FastDarken.shader",
+      "recovered": "Assets/Shader/Sprites_FastDarken.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path). All Properties, Tags, `BlendOp Min` + `Blend One One`, `PIXELSNAP_ON`, `_Modify`, and Windows rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/FastLighten",
+      "upstream": "Assets/Shaders/Scenecontrol/FastLighten.shader",
+      "recovered": "Assets/Shader/Sprites_FastLighten.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path). All Properties, Tags, `BlendOp Max` + `Blend One One`, `PIXELSNAP_ON`, `_Modify`, and Windows rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/FastMultiply",
+      "upstream": "Assets/Shaders/Scenecontrol/FastMultiply.shader",
+      "recovered": "Assets/Shader/Sprites_FastMultiply.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path). All Properties, Tags, `Blend DstColor OneMinusSrcAlpha`, `PIXELSNAP_ON`, `_Modify`, and Windows rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/FastScreen",
+      "upstream": "Assets/Shaders/Scenecontrol/FastScreen.shader",
+      "recovered": "Assets/Shader/Sprites_FastScreen.shader",
+      "D": 2,
+      "P": 0,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled` Android ETC1 split-alpha path). All Properties, Tags, `Blend One OneMinusSrcColor`, `PIXELSNAP_ON`, `_Modify`, and Windows rendering are 1:1."
+    },
+    {
+      "shader_name": "Sprites/Masked",
+      "upstream": "Assets/Shaders/Masked.shader",
+      "recovered": "Assets/Shader/Sprites_Masked.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, states, `#pragma multi_compile _ PIXELSNAP_ON` (unused in `vert` in upstream too), `fmod((v.texcoord + _Modify.xy) * _Modify.zw, 1.0)` mask UV (omitting upstream's cancelling `*_MainTex_TexelSize.xy / _MainTex_TexelSize.xy`), and `_Cutoff` alpha threshold match exactly."
+    },
+    {
+      "shader_name": "Sprites/PatternOverlaySC",
+      "upstream": "Assets/Shaders/Scenecontrol/PatternOverlaySC.shader",
+      "recovered": "Assets/Shader/Sprites_PatternOverlaySC.shader",
+      "D": 2,
+      "P": 1,
+      "notes": "Omits `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex`/`_AlphaSplitEnabled` Android ETC1 path) and inlines `ColorSpace.cginc`. All Properties, Tags, states, `PIXELSNAP_ON` (correctly applied after `ComputeScreenPos`), `_TextureSampleAdd`, 2-layer `samplePattern` (`1.0`/`1.7`), and HSV shift math are 1:1 on Windows."
+    },
+    {
+      "shader_name": "UI/ColorPicker",
+      "upstream": "Assets/Plugins/ColorPicker/ColorPickerShader.shader",
+      "recovered": "Assets/Shader/UI_ColorPicker.shader",
+      "D": 2,
+      "P": 1,
+      "notes": "Adds `color.a *= IN.color.a;` in `frag` (from upstream third-party ColorPicker plugin; absent in ArcCreate's vendored copy where `IN.color` was computed in `vert` but unused in `frag`) and bumps `#pragma target 2.0` to `3.0`. Identical in steady-state `Compose.unity` (`Image.color = (1,1,1,1)` and `_Color = (1,1,1,1)`), but differs if `CanvasGroup.alpha < 1` or `Image.color.a < 1` (recovered respects alpha fade). All HSV ring/SV square/selector math, `Stencil`, `UNITY_UI_CLIP_RECT`, `UNITY_UI_ALPHACLIP`, and `GammaToLinearSpace` are 1:1."
+    },
+    {
+      "shader_name": "UI/PatternOverlay",
+      "upstream": "Assets/Shaders/UI/PatternOverlay.shader",
+      "recovered": "Assets/Shader/UI_PatternOverlay.shader",
+      "D": 1,
+      "P": 1,
+      "notes": "Inlines `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb` with `hsv.y`/`hsv.z` clamped via `saturate`), omits `#pragma target 2.0`, and omits unused VR Single-Pass stereo macros (`UNITY_VERTEX_INPUT_INSTANCE_ID`/`UNITY_VERTEX_OUTPUT_STEREO`). All Properties, Stencil, `ZTest [unity_GUIZTestMode]`, `UNITY_UI_CLIP_RECT`, `UNITY_UI_ALPHACLIP`, `_TextureSampleAdd`, 2-layer `samplePattern` (`1.0`/`1.7`), and HSV shift math are 1:1."
+    },
+    {
+      "shader_name": "UI/TriangleTile",
+      "upstream": "Assets/Shaders/UI/TriangleTile.shader",
+      "recovered": "Assets/Shader/UI_TriangleTile.shader",
+      "D": 0,
+      "P": 0,
+      "notes": "Semantically 1:1. Properties, Tags, render states (explicit default `ZTest LEqual` and no-op `Lighting Off`), `ComputeScreenPos`, triangular grid axial coords (`ix`/`iz` swapped symmetrically wrt upstream `a`/`c`), parity test, falloff, and `_Progress` lerp match exactly."
+    }
+  ],
+  "upstream_only_shaders": [
+    {
+      "shader_name": "Sprites/FadeMiddle",
+      "upstream": "Assets/Shaders/UI/FadeMiddle.shader",
+      "status": "dead_upstream_stripped",
+      "P": 0,
+      "notes": "Referenced solely by orphaned material `Assets/Materials/Selection/FadeMiddlle.mat` (note double-'l' typo), which has 0 references in any scene, prefab, asset, script, or `GraphicsSettings.asset`. Stripped by Unity from the compiled 1.2.68 Windows build."
+    },
+    {
+      "shader_name": "Unlit/Mesh",
+      "upstream": "Assets/Shaders/Scenecontrol/Mesh.shader",
+      "status": "dead_upstream_stripped",
+      "P": 0,
+      "notes": "0 references anywhere in upstream (`Assets/` or `ProjectSettings/GraphicsSettings.asset`). Dead shader stripped by Unity from the compiled 1.2.68 Windows build."
+    }
+  ],
+  "upstream_only_plugin_shaders": [
+    {
+      "shader_name": "Graphy/Graph Mobile",
+      "upstream": "Assets/Plugins/Graphy/Shaders/GraphMobile.shader",
+      "status": "resolved_via_upm",
+      "P": 0,
+      "notes": "Supplied via UPM package `com.tayx.graphy` (`v3.0.5`) in recovered `Packages/manifest.json` instead of vendored under `Assets/Plugins/Graphy/`."
+    },
+    {
+      "shader_name": "Graphy/Graph Standard",
+      "upstream": "Assets/Plugins/Graphy/Shaders/GraphStandard.shader",
+      "status": "resolved_via_upm",
+      "P": 0,
+      "notes": "Supplied via UPM package `com.tayx.graphy` (`v3.0.5`) in recovered `Packages/manifest.json` instead of vendored under `Assets/Plugins/Graphy/`."
+    }
+  ],
+  "findings": [
+    {
+      "id": "SHD-01",
+      "shader_name": "UI/ColorPicker",
+      "upstream_file": "Assets/Plugins/ColorPicker/ColorPickerShader.shader",
+      "recovered_file": "Assets/Shader/UI_ColorPicker.shader",
+      "D": 2,
+      "P": 1,
+      "category": "fragment-alpha-behavior",
+      "summary": "Recovered UI/ColorPicker multiplies output alpha by vertex/tint color alpha (`color.a *= IN.color.a`), whereas ArcCreate's vendored copy ignores `IN.color` in `frag`.",
+      "evidence": "Upstream `ColorPickerShader.shader:214-218` skips `IN.color` completely after `color = mix(color, svSelector);`, while recovered `UI_ColorPicker.shader:208` adds `color.a *= IN.color.a;` (also bumps `#pragma target 2.0` -> `3.0`). In `Assets/Scenes/Compose.unity` the ColorPicker `Image` has `m_Color: {r:1, g:1, b:1, a:1}` and `ColorPickerMaterial._Color` is `(1,1,1,1)`, so steady-state rendering is identical; difference only manifests under `CanvasGroup.alpha < 1` or `Image.color.a < 1` (where recovered properly fades)."
+    },
+    {
+      "id": "SHD-02",
+      "shader_name": "Sprites/*SC (7 shaders: DefaultSC, FastAdd, FastDarken, FastLighten, FastMultiply, FastScreen, PatternOverlaySC)",
+      "upstream_file": "Assets/Shaders/Scenecontrol/*.shader",
+      "recovered_file": "Assets/Shader/Sprites_*SC.shader, Assets/Shader/Sprites_Fast*.shader",
+      "D": 2,
+      "P": 0,
+      "category": "platform-macro-omitted",
+      "summary": "All 7 Scenecontrol sprite shaders omit `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED` (`_AlphaTex` / `_AlphaSplitEnabled`) Android ETC1 external-alpha sampling.",
+      "evidence": "Upstream `SampleSpriteTexture` checks `#if UNITY_TEXTURE_ALPHASPLIT_ALLOWED if (_AlphaSplitEnabled) color.a = tex2D(_AlphaTex, uv).r; #endif`. Because the compiled baseline in `original/files/` is a Windows x64 DX11 build where `UNITY_TEXTURE_ALPHASPLIT_ALLOWED == 0`, FXC preprocessed this branch out completely before DXBC emission. Zero runtime effect on Windows (`P0`; `P1` on `PatternOverlaySC` due to also inlining `ColorSpace.cginc`)."
+    },
+    {
+      "id": "SHD-03",
+      "shader_name": "Custom/BlendModes/* (8 shaders: ColorBurn, ColorDodge, HardLight, LinearBurn, LinearDodge, LinearLight, Overlay, VividLight)",
+      "upstream_file": "Assets/Shaders/Scenecontrol/BlendModes.cginc",
+      "recovered_file": "Assets/Shader/Custom_BlendModes_*.shader",
+      "D": 1,
+      "P": 1,
+      "category": "inlined-cginc",
+      "summary": "Shared `BlendModes.cginc` helper include was inlined into each of the 8 dependent GrabPass blend-mode shaders.",
+      "evidence": "DXBC decompilation operates per compiled pass and cannot recover `#include` file boundaries; each shader defines its own `Blend*f` helper with 100% identical math and GrabPass texture names."
+    },
+    {
+      "id": "SHD-04",
+      "shader_name": "Gameplay/{Arc,ArcTap,HoldNote,TapNote,Trace}, Sprites/PatternOverlaySC, UI/PatternOverlay (7 shaders)",
+      "upstream_file": "Assets/Shaders/ColorSpace.cginc",
+      "recovered_file": "Assets/Shader/Gameplay_*.shader, Assets/Shader/Sprites_PatternOverlaySC.shader, Assets/Shader/UI_PatternOverlay.shader",
+      "D": 1,
+      "P": 1,
+      "category": "inlined-cginc",
+      "summary": "Shared `ColorSpace.cginc` (`rgb2hsv`/`hsv2rgb`) was inlined into all 7 HSV-shifting shaders (and omitted where unused in `Gameplay/Shadow`).",
+      "evidence": "All 7 shaders inline identical `rgb2hsv`/`hsv2rgb` functions and clamp `hsv.yz` via `saturate(...)` before `hsv2rgb`, matching upstream `ColorSpace.cginc:14` (`c = float3(c.x, clamp(c.yz, 0.0, 1.0))`) exactly. Slight maintenance duplication (`P1`)."
+    },
+    {
+      "id": "SHD-05",
+      "shader_name": "Compose/Waveform, Gameplay/Waveform (2 shaders)",
+      "upstream_file": "Assets/Shaders/UI/Waveform.shader, Assets/Shaders/UI/PracticeWaveform.shader",
+      "recovered_file": "Assets/Shader/Compose_Waveform.shader, Assets/Shader/Gameplay_Waveform.shader",
+      "D": 1,
+      "P": 0,
+      "category": "property-type-inspector",
+      "summary": "Integer sample-index properties (`_FromSample`, `_ToSample`, `_CurrentTimingSample`, `_AudioLength`, `_RepeatSampleFrom`, `_RepeatSampleTo`) use `Float` instead of `Int` in the `Properties` block.",
+      "evidence": "Unity's serialized shader binary metadata stores legacy `Int` properties with float backing; CGPROGRAM uniforms remain `int` in both shaders and all runtime scripts set them via `Material.SetInt`, so GPU behavior is 100% identical."
+    },
+    {
+      "id": "SHD-06",
+      "shader_name": "Multiple shaders (11 shaders: NotePreview, Compose/Waveform, ArcJudge, ClassicArcParticle, HoldJudge, InstancedSprite, Shadow, SingleLine, Gameplay/Waveform, UI/ColorPicker, UI/PatternOverlay)",
+      "upstream_file": "Various",
+      "recovered_file": "Various",
+      "D": 1,
+      "P": 0,
+      "category": "pragma-target-and-boilerplate",
+      "summary": "Minor `#pragma target` shifts (adding `#pragma target 3.0` on 6 shaders, bumping `2.0->3.0` on `UI/ColorPicker`, omitting `2.0` on 4 shaders), `Category` unwrapping on 3 particle shaders, extra `PreviewType=Plane` tag on `Gameplay/Shadow`, and omitted unused VR stereo macros on `UI/PatternOverlay`.",
+      "evidence": "All Windows D3D11 targets compile to Shader Model 4.0+ regardless of `#pragma target 2.0/2.5/3.0`. `Category` unwrapping and explicit Unity default states (`ColorMask RGBA`, `ZTest LEqual`, default Stencil masks) compile to identical pass state."
+    }
+  ]
+}

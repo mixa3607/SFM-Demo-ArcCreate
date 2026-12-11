@@ -1,0 +1,359 @@
+{
+  "matched": [
+    {
+      "shader_name": "Compose/NotePreview",
+      "upstream": "Assets/Shaders/NotePreview.shader",
+      "upstream_lines": 57,
+      "recovered": "Assets/Shader/Compose_NotePreview.shader",
+      "recovered_lines": 62
+    },
+    {
+      "shader_name": "Compose/Waveform",
+      "upstream": "Assets/Shaders/UI/Waveform.shader",
+      "upstream_lines": 81,
+      "recovered": "Assets/Shader/Compose_Waveform.shader",
+      "recovered_lines": 91
+    },
+    {
+      "shader_name": "Custom/BlendModes/ColorBurn",
+      "upstream": "Assets/Shaders/Scenecontrol/ColorBurn.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_ColorBurn.shader",
+      "recovered_lines": 68
+    },
+    {
+      "shader_name": "Custom/BlendModes/ColorDodge",
+      "upstream": "Assets/Shaders/Scenecontrol/ColorDodge.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_ColorDodge.shader",
+      "recovered_lines": 68
+    },
+    {
+      "shader_name": "Custom/BlendModes/Darken",
+      "upstream": "Assets/Shaders/Scenecontrol/Darken.shader",
+      "upstream_lines": 76,
+      "recovered": "Assets/Shader/Custom_BlendModes_Darken.shader",
+      "recovered_lines": 58
+    },
+    {
+      "shader_name": "Custom/BlendModes/Difference",
+      "upstream": "Assets/Shaders/Scenecontrol/Difference.shader",
+      "upstream_lines": 68,
+      "recovered": "Assets/Shader/Custom_BlendModes_Difference.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/Exclusion",
+      "upstream": "Assets/Shaders/Scenecontrol/Exclusion.shader",
+      "upstream_lines": 72,
+      "recovered": "Assets/Shader/Custom_BlendModes_Exclusion.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/HardLight",
+      "upstream": "Assets/Shaders/Scenecontrol/HardLight.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_HardLight.shader",
+      "recovered_lines": 70
+    },
+    {
+      "shader_name": "Custom/BlendModes/Lighten",
+      "upstream": "Assets/Shaders/Scenecontrol/Lighten.shader",
+      "upstream_lines": 76,
+      "recovered": "Assets/Shader/Custom_BlendModes_Lighten.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearBurn",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearBurn.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearBurn.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearDodge",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearDodge.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearDodge.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/LinearLight",
+      "upstream": "Assets/Shaders/Scenecontrol/LinearLight.shader",
+      "upstream_lines": 81,
+      "recovered": "Assets/Shader/Custom_BlendModes_LinearLight.shader",
+      "recovered_lines": 70
+    },
+    {
+      "shader_name": "Custom/BlendModes/Multiply",
+      "upstream": "Assets/Shaders/Scenecontrol/Multiply.shader",
+      "upstream_lines": 72,
+      "recovered": "Assets/Shader/Custom_BlendModes_Multiply.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/Overlay",
+      "upstream": "Assets/Shaders/Scenecontrol/Overlay.shader",
+      "upstream_lines": 65,
+      "recovered": "Assets/Shader/Custom_BlendModes_Overlay.shader",
+      "recovered_lines": 70
+    },
+    {
+      "shader_name": "Custom/BlendModes/Screen",
+      "upstream": "Assets/Shaders/Scenecontrol/Screen.shader",
+      "upstream_lines": 80,
+      "recovered": "Assets/Shader/Custom_BlendModes_Screen.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/SoftLight",
+      "upstream": "Assets/Shaders/Scenecontrol/SoftLight.shader",
+      "upstream_lines": 82,
+      "recovered": "Assets/Shader/Custom_BlendModes_SoftLight.shader",
+      "recovered_lines": 70
+    },
+    {
+      "shader_name": "Custom/BlendModes/Subtract",
+      "upstream": "Assets/Shaders/Scenecontrol/Subtract.shader",
+      "upstream_lines": 68,
+      "recovered": "Assets/Shader/Custom_BlendModes_Subtract.shader",
+      "recovered_lines": 60
+    },
+    {
+      "shader_name": "Custom/BlendModes/VividLight",
+      "upstream": "Assets/Shaders/Scenecontrol/VividLight.shader",
+      "upstream_lines": 81,
+      "recovered": "Assets/Shader/Custom_BlendModes_VividLight.shader",
+      "recovered_lines": 78
+    },
+    {
+      "shader_name": "Gameplay/Arc",
+      "upstream": "Assets/Shaders/Arc.shader",
+      "upstream_lines": 81,
+      "recovered": "Assets/Shader/Gameplay_Arc.shader",
+      "recovered_lines": 112
+    },
+    {
+      "shader_name": "Gameplay/ArcJudge",
+      "upstream": "Assets/Shaders/ArcJudge.shader",
+      "upstream_lines": 59,
+      "recovered": "Assets/Shader/Gameplay_ArcJudge.shader",
+      "recovered_lines": 62
+    },
+    {
+      "shader_name": "Gameplay/ArcTap",
+      "upstream": "Assets/Shaders/ArcTap.shader",
+      "upstream_lines": 73,
+      "recovered": "Assets/Shader/Gameplay_ArcTap.shader",
+      "recovered_lines": 95
+    },
+    {
+      "shader_name": "Gameplay/ClassicArcParticle",
+      "upstream": "Assets/Shaders/ClassicArcParticle.shader",
+      "upstream_lines": 54,
+      "recovered": "Assets/Shader/Gameplay_ClassicArcParticle.shader",
+      "recovered_lines": 61
+    },
+    {
+      "shader_name": "Gameplay/HoldJudge",
+      "upstream": "Assets/Shaders/HoldJudge.shader",
+      "upstream_lines": 93,
+      "recovered": "Assets/Shader/Gameplay_HoldJudge.shader",
+      "recovered_lines": 97
+    },
+    {
+      "shader_name": "Gameplay/HoldNote",
+      "upstream": "Assets/Shaders/HoldNote.shader",
+      "upstream_lines": 77,
+      "recovered": "Assets/Shader/Gameplay_HoldNote.shader",
+      "recovered_lines": 95
+    },
+    {
+      "shader_name": "Gameplay/InstancedSprite",
+      "upstream": "Assets/Shaders/InstancedSprite.shader",
+      "upstream_lines": 69,
+      "recovered": "Assets/Shader/Gameplay_InstancedSprite.shader",
+      "recovered_lines": 73
+    },
+    {
+      "shader_name": "Gameplay/Shadow",
+      "upstream": "Assets/Shaders/Shadow.shader",
+      "upstream_lines": 72,
+      "recovered": "Assets/Shader/Gameplay_Shadow.shader",
+      "recovered_lines": 81
+    },
+    {
+      "shader_name": "Gameplay/SingleLine",
+      "upstream": "Assets/Shaders/SingleLine.shader",
+      "upstream_lines": 63,
+      "recovered": "Assets/Shader/Gameplay_SingleLine.shader",
+      "recovered_lines": 65
+    },
+    {
+      "shader_name": "Gameplay/TapNote",
+      "upstream": "Assets/Shaders/TapNote.shader",
+      "upstream_lines": 69,
+      "recovered": "Assets/Shader/Gameplay_TapNote.shader",
+      "recovered_lines": 87
+    },
+    {
+      "shader_name": "Gameplay/Trace",
+      "upstream": "Assets/Shaders/Trace.shader",
+      "upstream_lines": 78,
+      "recovered": "Assets/Shader/Gameplay_Trace.shader",
+      "recovered_lines": 105
+    },
+    {
+      "shader_name": "Gameplay/Track",
+      "upstream": "Assets/Shaders/Track.shader",
+      "upstream_lines": 84,
+      "recovered": "Assets/Shader/Gameplay_Track.shader",
+      "recovered_lines": 109
+    },
+    {
+      "shader_name": "Gameplay/Waveform",
+      "upstream": "Assets/Shaders/UI/PracticeWaveform.shader",
+      "upstream_lines": 93,
+      "recovered": "Assets/Shader/Gameplay_Waveform.shader",
+      "recovered_lines": 114
+    },
+    {
+      "shader_name": "Particles/Grid",
+      "upstream": "Assets/Shaders/Grid.shader",
+      "upstream_lines": 69,
+      "recovered": "Assets/Shader/Particles_Grid.shader",
+      "recovered_lines": 72
+    },
+    {
+      "shader_name": "Sprites/DefaultSC",
+      "upstream": "Assets/Shaders/Scenecontrol/Default.shader",
+      "upstream_lines": 81,
+      "recovered": "Assets/Shader/Sprites_DefaultSC.shader",
+      "recovered_lines": 66
+    },
+    {
+      "shader_name": "Sprites/FastAdd",
+      "upstream": "Assets/Shaders/Scenecontrol/FastAdd.shader",
+      "upstream_lines": 82,
+      "recovered": "Assets/Shader/Sprites_FastAdd.shader",
+      "recovered_lines": 66
+    },
+    {
+      "shader_name": "Sprites/FastDarken",
+      "upstream": "Assets/Shaders/Scenecontrol/FastDarken.shader",
+      "upstream_lines": 83,
+      "recovered": "Assets/Shader/Sprites_FastDarken.shader",
+      "recovered_lines": 67
+    },
+    {
+      "shader_name": "Sprites/FastLighten",
+      "upstream": "Assets/Shaders/Scenecontrol/FastLighten.shader",
+      "upstream_lines": 83,
+      "recovered": "Assets/Shader/Sprites_FastLighten.shader",
+      "recovered_lines": 67
+    },
+    {
+      "shader_name": "Sprites/FastMultiply",
+      "upstream": "Assets/Shaders/Scenecontrol/FastMultiply.shader",
+      "upstream_lines": 82,
+      "recovered": "Assets/Shader/Sprites_FastMultiply.shader",
+      "recovered_lines": 66
+    },
+    {
+      "shader_name": "Sprites/FastScreen",
+      "upstream": "Assets/Shaders/Scenecontrol/FastScreen.shader",
+      "upstream_lines": 82,
+      "recovered": "Assets/Shader/Sprites_FastScreen.shader",
+      "recovered_lines": 66
+    },
+    {
+      "shader_name": "Sprites/Masked",
+      "upstream": "Assets/Shaders/Masked.shader",
+      "upstream_lines": 76,
+      "recovered": "Assets/Shader/Sprites_Masked.shader",
+      "recovered_lines": 71
+    },
+    {
+      "shader_name": "Sprites/PatternOverlaySC",
+      "upstream": "Assets/Shaders/Scenecontrol/PatternOverlaySC.shader",
+      "upstream_lines": 113,
+      "recovered": "Assets/Shader/Sprites_PatternOverlaySC.shader",
+      "recovered_lines": 109
+    },
+    {
+      "shader_name": "UI/ColorPicker",
+      "upstream": "Assets/Plugins/ColorPicker/ColorPickerShader.shader",
+      "upstream_lines": 160,
+      "recovered": "Assets/Shader/UI_ColorPicker.shader",
+      "recovered_lines": 161
+    },
+    {
+      "shader_name": "UI/PatternOverlay",
+      "upstream": "Assets/Shaders/UI/PatternOverlay.shader",
+      "upstream_lines": 124,
+      "recovered": "Assets/Shader/UI_PatternOverlay.shader",
+      "recovered_lines": 131
+    },
+    {
+      "shader_name": "UI/TriangleTile",
+      "upstream": "Assets/Shaders/UI/TriangleTile.shader",
+      "upstream_lines": 61,
+      "recovered": "Assets/Shader/UI_TriangleTile.shader",
+      "recovered_lines": 79
+    }
+  ],
+  "upstream_named_only": [
+    {
+      "rel": "Assets/Plugins/Graphy/Shaders/GraphMobile.shader",
+      "ext": ".shader",
+      "shader_name": "Graphy/Graph Mobile",
+      "total_lines": 189,
+      "code_lines": 140,
+      "bytes": 5426
+    },
+    {
+      "rel": "Assets/Plugins/Graphy/Shaders/GraphStandard.shader",
+      "ext": ".shader",
+      "shader_name": "Graphy/Graph Standard",
+      "total_lines": 188,
+      "code_lines": 140,
+      "bytes": 5428
+    },
+    {
+      "rel": "Assets/Shaders/UI/FadeMiddle.shader",
+      "ext": ".shader",
+      "shader_name": "Sprites/FadeMiddle",
+      "total_lines": 80,
+      "code_lines": 71,
+      "bytes": 1614
+    },
+    {
+      "rel": "Assets/Shaders/Scenecontrol/Mesh.shader",
+      "ext": ".shader",
+      "shader_name": "Unlit/Mesh",
+      "total_lines": 65,
+      "code_lines": 55,
+      "bytes": 1634
+    }
+  ],
+  "recovered_named_only": [],
+  "upstream_unnamed_includes_or_graphs": [
+    {
+      "rel": "Assets/Shaders/ColorSpace.cginc",
+      "ext": ".cginc",
+      "shader_name": "",
+      "total_lines": 18,
+      "code_lines": 16,
+      "bytes": 707
+    },
+    {
+      "rel": "Assets/Shaders/Scenecontrol/BlendModes.cginc",
+      "ext": ".cginc",
+      "shader_name": "",
+      "total_lines": 112,
+      "code_lines": 91,
+      "bytes": 2637
+    }
+  ],
+  "recovered_unnamed": []
+}

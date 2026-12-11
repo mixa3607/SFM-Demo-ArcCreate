@@ -1,0 +1,288 @@
+using System.Text;
+using System.Text.RegularExpressions;
+using Microsoft.Extensions.Logging;
+
+namespace Sfm.Tools.Commands.Unity;
+
+internal sealed record UnityRebindOptions(
+    string ProjectDir,
+    IReadOnlyList<string> DllMetaPaths,
+    IReadOnlyList<string> DllMetaDirs,
+    IReadOnlyList<string> ExcludeDlls,
+    IReadOnlyList<string> SourceDirs,
+    string? UnityDataDir,
+    bool RemapShaders,
+    IReadOnlyList<string> DummyShaderDirs,
+    bool RemapComputes,
+    IReadOnlyList<string> DummyComputeDirs,
+    bool DedupDummyShaders,
+    bool DryRun,
+    bool FailOnUnresolved);
+
+internal sealed record UnityRebindUnresolvedSample(
+    string File,
+    string DllName,
+    string DllGuid,
+    long FileId);
+
+internal sealed record UnityRebindResult(
+    string ProjectDir,
+    bool DryRun,
+    int DllsTargeted,
+    int ScriptsIndexed,
+    int ShadersIndexed,
+    int ComputesIndexed,
+    int FilesScanned,
+    int FilesModified,
+    int ScriptsRemapped,
+    int ScriptsUnresolved,
+    int ShadersRemapped,
+    int ComputesRemapped,
+    int DummyShadersDeduplicated,
+    Dictionary<string, int> ScriptsRemappedByDll,
+    List<UnityRebindUnresolvedSample> UnresolvedSamples);
+
+internal sealed partial class UnityRebindService(
+    UnityScriptIndexer scriptIndexer,
+    ILogger<UnityRebindService> logger)
+{
+    [GeneratedRegex(@"\{fileID:\s*(-?\d+),\s*guid:\s*([0-9a-f]{32}),\s*type:\s*(\d+)\}")]
+    private static partial Regex YamlRefRegex();
+
+    private readonly UnityScriptIndexer _scriptIndexer = scriptIndexer;
+    private readonly ILogger<UnityRebindService> _logger = logger;
+
+    public UnityRebindResult Rebind(UnityRebindOptions options)
+    {
+        var projectDir = Path.GetFullPath(options.ProjectDir);
+        var assetsDir = Path.Combine(projectDir, "Assets");
+        if (!Directory.Exists(assetsDir))
+            throw new DirectoryNotFoundException($"Unity project Assets directory not found: '{assetsDir}'.");
+
+        var doShaders = options.RemapShaders || options.DummyShaderDirs.Count > 0;
+        var doComputes = options.RemapComputes || options.DummyComputeDirs.Count > 0;
+        var doDedup = options.DedupDummyShaders;
+
+        // 1. Collect targeted DLL GUIDs (dllGuid -> dllName)
+        var dllNameByGuid = _scriptIndexer.CollectTargetDllGuids(
+            options.DllMetaPaths, options.DllMetaDirs, options.ExcludeDlls);
+
+        if (dllNameByGuid.Count == 0 && !doShaders && !doComputes && !doDedup)
+        {
+            throw new InvalidDataException(
+                "No rebind targets specified. Pass --dll-meta, --dll-meta-dir, --remap-shaders/--dummy-shader-dir, --remap-computes/--dummy-compute-dir, or --dedup-dummy-shaders.");
+        }
+
+        // 2. Index .cs, .shader, and .compute sources across resolved source roots
+        var scriptByFileId = new Dictionary<long, IndexedScript>();
+        var shaderByName = new Dictionary<string, string>(StringComparer.Ordinal);
+        var computeByStem = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        if (dllNameByGuid.Count > 0 || doShaders || doComputes)
+        {
+            var sourceRoots = ResolveSourceRoots(projectDir, assetsDir, options);
+            var excludedShaderDirs = options.DummyShaderDirs.Select(UnityAssetIndexer.NormalizeDirPrefix).ToList();
+
+            foreach (var root in sourceRoots)
+            {
+                foreach (var file in UnityScriptIndexer.EnumerateIndexableFiles(root))
+                {
+                    var ext = Path.GetExtension(file);
+                    if (ext.Equals(".cs", StringComparison.OrdinalIgnoreCase))
+                    {
+                        if (dllNameByGuid.Count == 0)
+                            continue;
+                        if (UnityPackageTools.TryReadMetaGuid(file + ".meta") is { } guid)
+                            _scriptIndexer.IndexCSharpFile(file, guid, scriptByFileId);
+                    }
+                    else if (ext.Equals(".shader", StringComparison.OrdinalIgnoreCase) && doShaders)
+                    {
+                        UnityAssetIndexer.IndexShaderFile(file, excludedShaderDirs, shaderByName);
+                    }
+                    else if (ext.Equals(".compute", StringComparison.OrdinalIgnoreCase) && doComputes)
+                    {
+                        UnityAssetIndexer.IndexComputeFile(file, computeByStem);
+                    }
+                }
+            }
+        }
+
+        // 3. Build dummy shader / compute GUID maps and optional dummy shader dedup plan
+        var shaderGuidMap = doShaders
+            ? UnityAssetIndexer.BuildDummyShaderGuidMap(options.DummyShaderDirs, shaderByName)
+            : new Dictionary<string, string>(StringComparer.Ordinal);
+
+        var computeGuidMap = doComputes
+            ? UnityAssetIndexer.BuildDummyComputeGuidMap(options.DummyComputeDirs, computeByStem)
+            : new Dictionary<string, string>(StringComparer.Ordinal);
+
+        var dedupPlan = doDedup
+            ? UnityAssetIndexer.BuildDummyShaderDedupPlan(projectDir, assetsDir)
+            : new DummyShaderDedupPlan(new Dictionary<string, string>(StringComparer.Ordinal), []);
+
+        foreach (var (dupGuid, canonicalGuid) in dedupPlan.GuidRemaps)
+        {
+            // Resolve transitive remap if the canonical dummy shader is also being remapped to a real shader.
+            var targetGuid = shaderGuidMap.TryGetValue(canonicalGuid, out var realGuid) ? realGuid : canonicalGuid;
+            if (!string.Equals(dupGuid, targetGuid, StringComparison.Ordinal))
+                shaderGuidMap.TryAdd(dupGuid, targetGuid);
+        }
+
+        // 4. Scan and rewrite YAML assets in <project>/Assets
+        var filesScanned = 0;
+        var filesModified = 0;
+        var scriptsRemapped = 0;
+        var scriptsUnresolved = 0;
+        var shadersRemapped = 0;
+        var computesRemapped = 0;
+        var remappedByDll = new Dictionary<string, int>(StringComparer.Ordinal);
+        var unresolvedSamples = new List<UnityRebindUnresolvedSample>();
+
+        foreach (var fullPath in UnityYamlFileTools.EnumerateYamlFiles(assetsDir, UnityYamlFileTools.AllYamlExtensions))
+        {
+            if (UnityYamlFileTools.IsSkippableNonScriptAsset(fullPath))
+                continue;
+
+            filesScanned++;
+            var relPath = UnityProjectPaths.NormalizeRelativePath(Path.GetRelativePath(projectDir, fullPath));
+            var original = File.ReadAllText(fullPath, Encoding.UTF8);
+            var changed = false;
+
+            var updated = YamlRefRegex().Replace(original, match =>
+            {
+                var fidStr = match.Groups[1].Value;
+                var guid = match.Groups[2].Value;
+
+                if (dllNameByGuid.TryGetValue(guid, out var dllName))
+                {
+                    if (long.TryParse(fidStr, out var fid) && scriptByFileId.TryGetValue(fid, out var script))
+                    {
+                        scriptsRemapped++;
+                        remappedByDll[dllName] = remappedByDll.TryGetValue(dllName, out var c) ? c + 1 : 1;
+                        changed = true;
+                        return $"{{fileID: 11500000, guid: {script.Guid}, type: 3}}";
+                    }
+
+                    scriptsUnresolved++;
+                    if (unresolvedSamples.Count < 50 && long.TryParse(fidStr, out var unresolvedFid))
+                        unresolvedSamples.Add(new UnityRebindUnresolvedSample(relPath, dllName, guid, unresolvedFid));
+
+                    return match.Value;
+                }
+
+                if (shaderGuidMap.TryGetValue(guid, out var nextShader))
+                {
+                    shadersRemapped++;
+                    changed = true;
+                    return $"{{fileID: {fidStr}, guid: {nextShader}, type: 3}}";
+                }
+
+                if (computeGuidMap.TryGetValue(guid, out var nextCompute))
+                {
+                    computesRemapped++;
+                    changed = true;
+                    return $"{{fileID: {fidStr}, guid: {nextCompute}, type: 3}}";
+                }
+
+                return match.Value;
+            });
+
+            if (!changed)
+                continue;
+
+            filesModified++;
+            if (!options.DryRun)
+                UnityYamlFileTools.WriteFileSafely(projectDir, fullPath, updated);
+        }
+
+        // 5. Delete duplicate dummy .shader and .shader.meta files when applying
+        if (!options.DryRun)
+        {
+            foreach (var dupShader in dedupPlan.DuplicateShaderFiles)
+            {
+                UnityYamlFileTools.DeleteFileSafely(projectDir, dupShader);
+                UnityYamlFileTools.DeleteFileSafely(projectDir, dupShader + ".meta");
+            }
+        }
+
+        _logger.LogInformation(
+            "Unity rebind ({Mode}) on '{Project}': dlls={Dlls}, scriptsIndexed={Indexed}, scanned={Scanned}, modified={Modified}, scriptsRemapped={Remapped}, scriptsUnresolved={Unresolved}, shadersRemapped={Shaders}, computesRemapped={Computes}, dummyShadersDeduped={Deduped}",
+            options.DryRun ? "dry-run" : "apply",
+            projectDir,
+            dllNameByGuid.Count,
+            scriptByFileId.Count,
+            filesScanned,
+            filesModified,
+            scriptsRemapped,
+            scriptsUnresolved,
+            shadersRemapped,
+            computesRemapped,
+            dedupPlan.DuplicateShaderFiles.Count);
+
+        if (scriptsUnresolved > 0)
+        {
+            _logger.LogWarning(
+                "Unity rebind left {Count} unresolved DLL script reference(s); first sample: {Sample}",
+                scriptsUnresolved,
+                unresolvedSamples.Count > 0 ? unresolvedSamples[0] : null);
+        }
+
+        return new UnityRebindResult(
+            ProjectDir: projectDir,
+            DryRun: options.DryRun,
+            DllsTargeted: dllNameByGuid.Count,
+            ScriptsIndexed: scriptByFileId.Count,
+            ShadersIndexed: shaderGuidMap.Count,
+            ComputesIndexed: computeGuidMap.Count,
+            FilesScanned: filesScanned,
+            FilesModified: filesModified,
+            ScriptsRemapped: scriptsRemapped,
+            ScriptsUnresolved: scriptsUnresolved,
+            ShadersRemapped: shadersRemapped,
+            ComputesRemapped: computesRemapped,
+            DummyShadersDeduplicated: dedupPlan.DuplicateShaderFiles.Count,
+            ScriptsRemappedByDll: remappedByDll
+                .OrderBy(kv => kv.Key, StringComparer.Ordinal)
+                .ToDictionary(kv => kv.Key, kv => kv.Value, StringComparer.Ordinal),
+            UnresolvedSamples: unresolvedSamples);
+    }
+
+    private static List<string> ResolveSourceRoots(string projectDir, string assetsDir, UnityRebindOptions options)
+    {
+        var roots = new List<string>();
+        var seen = new HashSet<string>(StringComparer.Ordinal);
+
+        void AddIfExists(string dir)
+        {
+            var full = Path.GetFullPath(dir);
+            if (Directory.Exists(full) && seen.Add(full))
+                roots.Add(full);
+        }
+
+        if (options.SourceDirs.Count > 0)
+        {
+            foreach (var dir in options.SourceDirs)
+            {
+                var full = Path.GetFullPath(dir);
+                if (!Directory.Exists(full))
+                    throw new DirectoryNotFoundException($"Source directory not found: '{full}'.");
+                if (seen.Add(full))
+                    roots.Add(full);
+            }
+        }
+        else
+        {
+            AddIfExists(assetsDir);
+            AddIfExists(Path.Combine(projectDir, "Library", "PackageCache"));
+        }
+
+        if (!string.IsNullOrWhiteSpace(options.UnityDataDir))
+        {
+            var builtIn = Path.Combine(
+                Path.GetFullPath(options.UnityDataDir), "Resources", "PackageManager", "BuiltInPackages");
+            AddIfExists(builtIn);
+        }
+
+        return roots;
+    }
+}

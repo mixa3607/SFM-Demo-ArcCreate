@@ -125,5 +125,80 @@ grep -l 'DummyShader' Assets/Shader/*.shader | wc -l   # expect 0
    - Fix any startup exceptions (e.g. unstripped third-party interop quirks like
      duplicate MoonSharp operator registration) directly in the Unity repo,
      commit, rebuild, and re-verify `0` startup exceptions.
-4. Optionally hand off to the operator for interactive visual inspection in the
-   rebuilt player or Unity Editor (`./Tools/unity.sh open`).
+
+## 6. Final Two-Phase Bug Hunting Pass (Before Stage 3b)
+
+Before declaring Stage 3a complete (and ideally before starting Stage 3b runtime
+mods), ask the operator for approval to run a **two-phase Bug Hunting pass** on
+the recovered Unity project. **Phase A** and **Phase B** require separate
+confirmation because Phase B launches live game builds.
+
+### Phase A — Static & Unity Editor Bug Hunting (Parallel Subagents)
+
+Ask the operator to launch parallel read-only audit subagents (no edits and no
+concurrent `Unity.exe` invocations inside subagents):
+
+1. **C#, OSS Plugins & Scene Wiring Hunter**:
+   - Inspect Stage 2 surgical fixes and `notes.jsonl` workarounds for runtime
+     hazards (e.g. `extern` stubs without `[DllImport]`, `throw null;`, double
+     awaits, missing `DownloadHandler`).
+   - Compare every UPM/vendored third-party plugin against
+     `extracted/decompiled-cs/output/cpp2il/` and `dump.cs` for game-specific
+     forks, schema drift, and **`PackageCache/.../Resources/` collisions**
+     shadowing `Assets/Resources/` prefabs (e.g. `DynamicPanels`,
+     `SimpleFileBrowser`).
+   - Audit `Awake`/`Start`/`OnEnable`/`OnDisable`/`OnDestroy` lifecycles for
+     fresh-install `PlayerPrefs` nulls, interface-typed Unity object null checks
+     on teardown, and `+=` leaks in `OnDestroy`.
+2. **Shaders, Materials, Fonts & Rendering Hunter**:
+   - Verify every `.mat` shader/texture GUID (especially secondary TMP material
+     presets like `* Overlay.mat` that may still point to deleted dynamic atlas
+     GUIDs!).
+   - Cross-check all `Shader.Find` / `Shader.PropertyToID` calls against
+     `GraphicsSettings.asset` and reconstructed `.shader` files.
+   - Verify TMP settings, fallback chains, sprite assets, and PostProcessing
+     profiles/resources.
+3. **ProjectSettings, StreamingAssets, Resources & Importers Hunter**:
+   - Verify byte-for-byte SHA-256 parity of `Assets/StreamingAssets/` vs
+     `original/files/<dataDir>/StreamingAssets/`.
+   - Check `ProjectSettings/*.asset`, `TagManager` sorting layers, `Resources.Load`
+     targets, dangling GUIDs in active scenes/prefabs, and AssetRipper
+     `.png.meta` `platformSettings` over-compression (`Cursor` textures, SMAA
+     LUTs, blue noise, static TMP SDF atlases compressed to BC7).
+
+Triage all Phase A findings, apply confirmed fixes directly in the NTFS Unity
+repo, run `./Tools/unity.sh compile`, `./Tools/unity.sh verify-shaders`, and
+`./Tools/unity.sh build`, and commit.
+
+### Phase B — Live Build Visual & Behavioral Parity (Separate Operator Approval)
+
+> [!IMPORTANT]
+> Separately ask the operator for permission to spawn subagent(s) with access to
+> launch **both the original game and the rebuilt Unity player** for live visual
+> and log comparison.
+>
+> **NEVER launch the original game inside `original/files/`!** Create and sync a
+> clean vanilla NTFS profile (e.g. `profiles/vanilla/profile.yaml` with only
+> `/original/layer.yaml`) via `./tools/sfm-tools.sh profile sync profiles/vanilla`,
+> and launch only from that NTFS run directory.
+
+Run the two builds **sequentially** (never simultaneously) at identical window
+dimensions (e.g. `-screen-width 1280 -screen-height 720 -screen-fullscreen 0
+-logFile <log>`):
+
+1. Capture client-area PNG screenshots of the default screen and key interactive
+   modals/panels on both Original and Rebuilt (backing up/restoring shared
+   `PlayerPrefs` layout keys if needed, and closing cleanly with `0` leftover
+   processes).
+2. Inspect the screenshots visually and compute per-pixel diff heatmaps + MAE.
+   - Common AssetRipper visual bug to watch for: standalone 1:1
+     `Assets/Sprite/*.asset` files whose `m_Rect` was tight-trimmed with
+     `textureRectOffset == (0, 0)`, causing `UI.Image` to stretch logos/icons.
+     Fix by remapping references to the native `Texture2D` `{fileID: 21300000,
+     guid: <pngGuid>, type: 3}` (excluding multi-sprite sheets and integer sheet
+     tiles) and deleting the redundant `.asset` files.
+3. Compare `original_player.log` vs `rebuilt_player.log` for shader warmup
+   parity and `0` runtime/shutdown exceptions.
+4. Fix confirmed Phase B discrepancies, rebuild, re-capture to confirm visual
+   parity (`~0%` high-delta pixels, `0` log errors), commit in the NTFS Unity
+   repo, and optionally hand off to the operator for interactive playtesting.

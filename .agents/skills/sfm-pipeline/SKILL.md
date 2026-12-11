@@ -32,7 +32,7 @@ Load and follow the skill matching the first incomplete gate in `STATUS.md`:
 | **Stage 1 — Static Extraction** | `il2cpp-metadata`, `ida-db`, `cpp2il`, `decompiled-cs`, `unity-assets`, `bepinex-libs` | `sfm-stage1-extraction` |
 | **Stage 2 — Source Loop** | `reconstructed-cs`, `polished-cs`, `lowered-cs` | `sfm-stage2-source-loop` |
 | **Hard-Lock #2 — Unity Handoff** | Freeze Git tag + bootstrapped NTFS Unity repo (`0` compile errors) | `sfm-unity-handoff` |
-| **Stage 3a — Unity Recovery** | Custom shaders (`3dmigoto`), fonts/assets, `StandaloneWindows64` rebuild & smoke-test | `sfm-stage3-unity-recovery` |
+| **Stage 3a — Unity Recovery** | Custom shaders (`3dmigoto`), fonts/assets, `StandaloneWindows64` build, Phase A static + Phase B live parity bug hunting | `sfm-stage3-unity-recovery` |
 | **Stage 3b — Runtime Mods** | Working BepInEx IL2CPP mod in `mods/` + layered NTFS profile in `profiles/` | `sfm-stage3-mods` |
 
 > All six stage skills are maintained under `.agents/skills/`. Always check

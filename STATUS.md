@@ -37,5 +37,5 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 
 ## Stage 3 — Ongoing Work
 
-- [x] **Unity project** (`unityProject.localDir`, orphan branch `unity-project`) — all 42 custom shaders recovered (`0` errors), 10 dynamic TMP fonts fixed, `StandaloneWindows64` built & smoke-tested (`0` startup errors)
+- [x] **Unity project** (`unityProject.localDir`, orphan branch `unity-project`) — all 42 custom shaders recovered (`0` errors), 10 dynamic TMP fonts fixed, `StandaloneWindows64` built, Phase A static & Phase B live visual parity bug-hunting passed (`0` log errors, `0.0000%` `>15px` diff on main Compose screen)
 - [x] **Runtime mods & profiles** (`mods/`, `profiles/`) — `UnityExplorer` + `Sfm.Mods.ConfigReloader` + `Sfm.Mods.ComposeTweaks` verified live on `profiles/compose-tweaks` (NTFS)

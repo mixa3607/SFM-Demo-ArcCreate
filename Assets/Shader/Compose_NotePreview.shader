@@ -1,47 +1,72 @@
-Shader "Compose/NotePreview" {
-	Properties {
-		_Color ("Tint", Vector) = (1,1,1,1)
-		[Enum(UnityEngine.Rendering.CullMode)] _Cull ("Cull", Float) = 0
-	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType"="Opaque" }
-		LOD 200
+Shader "Compose/NotePreview"
+{
+    Properties
+    {
+        _Color ("Tint", Color) = (1,1,1,1)
+        [Enum(UnityEngine.Rendering.CullMode)] _Cull ("Cull", Float) = 0
+    }
 
-		Pass
-		{
-			HLSLPROGRAM
-			#pragma vertex vert
-			#pragma fragment frag
+    SubShader
+    {
+        Tags
+        {
+            "Queue" = "Transparent"
+            "IgnoreProjector" = "True"
+            "RenderType" = "Transparent"
+            "PreviewType" = "Plane"
+            "CanUseSpriteAtlas" = "True"
+        }
 
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
+        Cull [_Cull]
+        ZWrite On
+        ZTest Always
+        Blend SrcAlpha OneMinusSrcAlpha
+        ColorMask RGBA
 
-			struct Vertex_Stage_Input
-			{
-				float4 pos : POSITION;
-			};
+        Stencil
+        {
+            Ref 0
+            ReadMask 255
+            WriteMask 255
+            Comp Equal
+            Pass IncrSat
+            Fail Keep
+            ZFail Keep
+        }
 
-			struct Vertex_Stage_Output
-			{
-				float4 pos : SV_POSITION;
-			};
+        Pass
+        {
+            CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma target 3.0
 
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
-			{
-				Vertex_Stage_Output output;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
-			}
+            #include "UnityCG.cginc"
 
-			float4 _Color;
+            struct appdata
+            {
+                float4 vertex : POSITION;
+            };
 
-			float4 frag(Vertex_Stage_Output input) : SV_TARGET
-			{
-				return _Color; // RGBA
-			}
+            struct v2f
+            {
+                float4 vertex : SV_POSITION;
+            };
 
-			ENDHLSL
-		}
-	}
+            float4 _Color;
+
+            v2f vert(appdata v)
+            {
+                v2f o;
+                o.vertex = UnityObjectToClipPos(v.vertex);
+                return o;
+            }
+
+            float4 frag(v2f i) : SV_Target
+            {
+                return _Color;
+            }
+            ENDCG
+        }
+    }
 }

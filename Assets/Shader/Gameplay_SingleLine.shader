@@ -1,60 +1,74 @@
-Shader "Gameplay/SingleLine" {
-	Properties {
-		_MainTex ("Texture", 2D) = "white" {}
-		_Offset ("Offset", Float) = 0
-		_Color ("Color", Vector) = (1,1,1,1)
-		_Modify ("Modify", Vector) = (0,0,1,1)
-	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType"="Opaque" }
-		LOD 200
+Shader "Gameplay/SingleLine"
+{
+    Properties
+    {
+        _MainTex ("Texture", 2D) = "white" {}
+        _Offset ("Offset", Float) = 0
+        _Color ("Color", Color) = (1,1,1,1)
+        _Modify ("Modify", Vector) = (0,0,1,1)
+    }
 
-		Pass
-		{
-			HLSLPROGRAM
-			#pragma vertex vert
-			#pragma fragment frag
+    SubShader
+    {
+        Tags
+        {
+            "Queue" = "Transparent"
+            "RenderType" = "Transparent"
+            "CanUseSpriteAtlas" = "True"
+        }
 
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
-			float4 _MainTex_ST;
+        Cull Off
+        ZWrite Off
+        ZTest Always
+        Blend SrcAlpha One
+        ColorMask RGBA
 
-			struct Vertex_Stage_Input
-			{
-				float4 pos : POSITION;
-				float2 uv : TEXCOORD0;
-			};
+        Pass
+        {
+            CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma target 3.0
 
-			struct Vertex_Stage_Output
-			{
-				float2 uv : TEXCOORD0;
-				float4 pos : SV_POSITION;
-			};
+            #include "UnityCG.cginc"
 
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
-			{
-				Vertex_Stage_Output output;
-				output.uv = (input.uv.xy * _MainTex_ST.xy) + _MainTex_ST.zw;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
-			}
+            struct appdata
+            {
+                float4 vertex : POSITION;
+                float4 color : COLOR;
+                float2 uv : TEXCOORD0;
+            };
 
-			Texture2D<float4> _MainTex;
-			SamplerState sampler_MainTex;
-			float4 _Color;
+            struct v2f
+            {
+                float4 vertex : SV_POSITION;
+                float4 color : COLOR;
+                float2 uv : TEXCOORD0;
+            };
 
-			struct Fragment_Stage_Input
-			{
-				float2 uv : TEXCOORD0;
-			};
+            sampler2D _MainTex;
+            float _Offset;
+            float4 _Color;
+            float4 _Modify;
 
-			float4 frag(Fragment_Stage_Input input) : SV_TARGET
-			{
-				return _MainTex.Sample(sampler_MainTex, input.uv.xy) * _Color;
-			}
+            v2f vert(appdata v)
+            {
+                v2f o;
+                o.vertex = UnityObjectToClipPos(v.vertex);
+                o.color = v.color * _Color;
+                o.uv = v.uv;
+                return o;
+            }
 
-			ENDHLSL
-		}
-	}
+            float4 frag(v2f i) : SV_Target
+            {
+                float2 uv = fmod((i.uv + _Modify.xy) * _Modify.zw, float2(1.0, 1.0));
+                uv.y += _Offset;
+                float4 col = tex2D(_MainTex, uv) * i.color;
+                col.a *= 0.75;
+                return col;
+            }
+            ENDCG
+        }
+    }
 }

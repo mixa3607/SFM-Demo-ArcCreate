@@ -1,57 +1,71 @@
-Shader "Gameplay/ArcJudge" {
-	Properties {
-		_TintColor ("Tint Color", Vector) = (1,1,1,1)
-		_MainTex ("Particle Texture", 2D) = "white" {}
-	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType"="Opaque" }
-		LOD 200
+Shader "Gameplay/ArcJudge"
+{
+    Properties
+    {
+        _TintColor ("Tint Color", Color) = (1,1,1,1)
+        _MainTex ("Particle Texture", 2D) = "white" {}
+    }
 
-		Pass
-		{
-			HLSLPROGRAM
-			#pragma vertex vert
-			#pragma fragment frag
+    SubShader
+    {
+        Tags
+        {
+            "Queue" = "Transparent"
+            "IgnoreProjector" = "True"
+            "RenderType" = "Transparent"
+            "PreviewType" = "Plane"
+        }
 
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
-			float4 _MainTex_ST;
+        Cull Off
+        ZWrite Off
+        ZTest Off
+        Blend SrcAlpha OneMinusSrcAlpha
+        ColorMask RGBA
 
-			struct Vertex_Stage_Input
-			{
-				float4 pos : POSITION;
-				float2 uv : TEXCOORD0;
-			};
+        Pass
+        {
+            CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
 
-			struct Vertex_Stage_Output
-			{
-				float2 uv : TEXCOORD0;
-				float4 pos : SV_POSITION;
-			};
+            #include "UnityCG.cginc"
 
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
-			{
-				Vertex_Stage_Output output;
-				output.uv = (input.uv.xy * _MainTex_ST.xy) + _MainTex_ST.zw;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
-			}
+            struct appdata
+            {
+                float4 vertex : POSITION;
+                float4 color : COLOR;
+                float2 uv : TEXCOORD0;
+            };
 
-			Texture2D<float4> _MainTex;
-			SamplerState sampler_MainTex;
+            struct v2f
+            {
+                float4 vertex : SV_POSITION;
+                float4 color : COLOR;
+                float2 uv : TEXCOORD0;
+            };
 
-			struct Fragment_Stage_Input
-			{
-				float2 uv : TEXCOORD0;
-			};
+            sampler2D _MainTex;
+            float4 _MainTex_ST;
+            float4 _TintColor;
 
-			float4 frag(Fragment_Stage_Input input) : SV_TARGET
-			{
-				return _MainTex.Sample(sampler_MainTex, input.uv.xy);
-			}
+            v2f vert(appdata v)
+            {
+                v2f o;
+                o.vertex = UnityObjectToClipPos(v.vertex);
+                o.color = v.color;
+                o.uv = TRANSFORM_TEX(v.uv, _MainTex);
+                return o;
+            }
 
-			ENDHLSL
-		}
-	}
+            float4 frag(v2f i) : SV_Target
+            {
+                float4 tex = tex2D(_MainTex, i.uv);
+                float4 col = 2.0 * i.color * _TintColor * tex;
+                col.rgb = saturate(col.rgb + saturate(tex.a - 0.7) * 7.0);
+                col.a = saturate(col.a);
+                return col;
+            }
+            ENDCG
+        }
+    }
 }

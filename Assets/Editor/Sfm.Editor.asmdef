@@ -2,6 +2,7 @@
     "name": "Sfm.Editor",
     "rootNamespace": "",
     "references": [
+        "Unity.TextMeshPro",
         "Unity.Addressables",
         "Unity.Addressables.Editor",
         "Unity.Localization"

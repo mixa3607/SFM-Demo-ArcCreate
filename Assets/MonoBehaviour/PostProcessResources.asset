@@ -115,15 +115,15 @@ MonoBehaviour:
     multiScaleAO: {fileID: 4800000, guid: 67f9497810829eb4791ec19e95781e51, type: 3}
     screenSpaceReflections: {fileID: 4800000, guid: f997a3dc9254c44459323cced085150c, type: 3}
   computeShaders:
-    autoExposure: {fileID: 7200000, guid: a7bf8cce142066c42987418928fbff1c, type: 2}
-    exposureHistogram: {fileID: 7200000, guid: 5789e3c25041d8b428274d02efe7e29c, type: 2}
-    lut3DBaker: {fileID: 7200000, guid: c96d5fc25f98e8e4f911e9ab42773373, type: 2}
-    texture3dLerp: {fileID: 7200000, guid: 46b1551d932f5e042aec7a490af4d4ff, type: 2}
-    gammaHistogram: {fileID: 7200000, guid: 8e26ba41bda3b8040bc1af944577e31f, type: 2}
-    waveform: {fileID: 7200000, guid: 505843a032ca2a841a3d107fe702fc33, type: 2}
-    vectorscope: {fileID: 7200000, guid: e61ef580a990d9b4c9c0937eaa14f73f, type: 2}
-    multiScaleAODownsample1: {fileID: 7200000, guid: 568fddc41b3a99044a2b09dc63773583, type: 2}
-    multiScaleAODownsample2: {fileID: 7200000, guid: 67927b45ff992ad4d8af907a994b0728, type: 2}
-    multiScaleAORender: {fileID: 7200000, guid: 516f6d927d306534ba82383c158cc4c4, type: 2}
-    multiScaleAOUpsample: {fileID: 7200000, guid: 74ddc7a2ae712a140bc0989d7f3587d0, type: 2}
-    gaussianDownsample: {fileID: 7200000, guid: ae167af9dd2c3fc49b049454b62defce, type: 2}
+    autoExposure: {fileID: 7200000, guid: 34845e0ca016b7448842e965db5890a5, type: 3}
+    exposureHistogram: {fileID: 7200000, guid: 8c2fcbdf9bc58664f89917f7b9d79501, type: 3}
+    lut3DBaker: {fileID: 7200000, guid: 42496b74c071f5749950ca1abe33e945, type: 3}
+    texture3dLerp: {fileID: 7200000, guid: 31e9175024adfd44aba2530ff9b77494, type: 3}
+    gammaHistogram: {fileID: 7200000, guid: 18183ebfeeab97749b43e38b928604a7, type: 3}
+    waveform: {fileID: 7200000, guid: 92c63830cd50c0b4fbb8233613839958, type: 3}
+    vectorscope: {fileID: 7200000, guid: e1efca7c36fd01840aae0dd10378de5c, type: 3}
+    multiScaleAODownsample1: {fileID: 7200000, guid: 4c63bc487e6c29a4a99f85a6c47b292b, type: 3}
+    multiScaleAODownsample2: {fileID: 7200000, guid: e4d3e4779e48a374f91d48d4c0aedb7b, type: 3}
+    multiScaleAORender: {fileID: 7200000, guid: 34a460e8a2e66c243a9c12024e5a798d, type: 3}
+    multiScaleAOUpsample: {fileID: 7200000, guid: 600d6212b59bb40409d19d750b5fd1e9, type: 3}
+    gaussianDownsample: {fileID: 7200000, guid: 6dba4103d23a7904fbc49099355aff3e, type: 3}

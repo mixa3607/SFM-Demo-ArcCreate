@@ -299,8 +299,8 @@ Observations are recorded separately from hypotheses and recommendations.
 | Metric | Value | Notes |
 | --- | --- | --- |
 | **Total pipeline wall-clock** | **~6h 35m** | Stage 0 (`3m`) + Stage 1 (`21m`, IDA `18.5m`) + Stage 2 (`5h 04m`) + Hard-Lock #2 (`22m`) + Stage 3a (`42m`, incl. `29m` Phase A+B bug hunting) + Stage 3b (`2m`) |
-| **Stage 2 LLM API spend (external)** | **381.9M tokens total** (`340.7M` clean + `41.2M` wasted pre-F15) | `class-reconstruct`: `313.7M` (`90.7%` cache read, `544` runs, `~250k` median / `577k` avg); `class-polish`: `27.0M` clean (`~41k`/file, `654/654` passed) |
-| **Stages 0, 1, Handoff, 3a, 3b external API** | **$0** | Orchestrator + 4 shader subagents + 3 Phase A static bug hunters + 1 Phase B live parity subagent |
+| **Stage 2 batch worker spend (`opencode-go/deepseek-v4.1-flash`)** | **381.9M tokens total** (`340.7M` clean + `41.2M` wasted pre-F15) — **12.5% of a $10/mo subscription quota (~$1.25 effective)** | `class-reconstruct`: `313.7M` (`90.7%` cache read, `544` runs, `~250k` median / `577k` avg); `class-polish`: `27.0M` clean (`~41k`/file, `654/654` passed) |
+| **Orchestrator & subagent spend (Stages 0–3b)** | **Unquantified share of a $20/mo Google AI Pro subscription (`Gemini 4 Neon`)** (`$0` direct pay-per-token API) | Main session fit within **2 `/compact` cycles** + **8 clean-room subagents** (`4` shader reconstructors, `3` Phase A static bug hunters, `1` Phase B live parity verifier); post-cutoff upstream-diff research used `6` additional subagents |
 | **Total operator interventions** | **~14 decisions / ~10–15 min active human time** | Baseline mode, `Assembly-CSharp` fix, NTFS `profiles.localDir` alarm, interactive `game.local.yaml` (`2m 17s`), `ida-db` gitignore, OSS exclusion, `config/runs/`, `concurrency=16` + step caps, F15 fix approval, orphan+LFS handoff, >50 MB Unity commit approval, subagent delegation policy, Phase A+B bug-hunting gate |
 | **Toolkit friction items logged** | **26 (`F01`–`F26`)** | Full evidence recorded above for the upcoming backport/regression pass |
 

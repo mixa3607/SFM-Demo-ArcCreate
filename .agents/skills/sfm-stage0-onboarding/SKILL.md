@@ -93,17 +93,33 @@ done
 Optional Stage 3 tools (`vendor/3dmigoto`, `vendor/unity-plugins`) can be
 installed now or deferred until Stage 3.
 
-## 6. Operator-owned local configuration
+## 6. Interactive `game.local.yaml` setup (immediately after game detection)
 
-Check the two host/secret items that require the operator:
-- **`game.local.yaml`** (gitignored): copy from `game.local.example.yaml` and
-  populate `opencode.providers` / `opencode.env` (required before Stage 2) plus
-  NTFS paths `unityProject.localDir` and `profiles.localDir` (required before
-  Stage 3).
-- **Unity Editor**: confirm the exact `game.unityVersion` is installed (or
-  planned) before Stage 3. Note `tools/doctor.sh` only probes default
-  `C:\` and `D:\Program Files\Unity\Hub\Editor`; if installed elsewhere, set
-  `UNITY_EXE`.
+Do **not** leave `game.local.yaml` as a passive TODO for the operator — run a
+short interactive questionnaire right after `game.yaml` is populated so
+`profiles.localDir` is ready before Stage 1b (`bepinex-libs`).
+
+1. Inspect available Windows NTFS drives (`df -h /mnt/[a-z]`) and derive a
+   clean repo slug (e.g., `<owner>--<repo>` from `git remote get-url origin`)
+   to propose concrete defaults such as `/mnt/<drive>/SFM/<slug>/profiles` and
+   `/mnt/<drive>/SFM/<slug>/unity-project`.
+2. Ask the operator (via `ask_question` or structured prompts) for:
+   - **`profiles.localDir`**: Windows NTFS path (`/mnt/<drive>/...`, outside
+     the repo). **Mandatory before Stage 1b (`bepinex-libs`)** because
+     launching Windows games with BepInEx/Doorstop from WSL ext4
+     (`\\wsl.localhost\...`) silently breaks BepInEx initialization.
+   - **`unityProject.localDir`**: Windows NTFS path (`/mnt/<drive>/...`,
+     required before Stage 3). Keep the main repo itself on WSL Linux `ext4`.
+   - **LLM provider(s) for `opencode`** (used at Stage 2): e.g., OpenCode Go
+     (`deepseek-v4.1-flash`), Nous Research, custom OpenAI-compatible, or defer.
+   - **Secret handling**: default to writing `game.local.yaml` (gitignored)
+     with `sk-replace-me` placeholders so the operator inserts API keys
+     directly into the file without pasting secrets into chat.
+3. Write `game.local.yaml` from the operator's answers (copying provider
+   templates from `game.local.example.yaml`).
+4. Confirm Unity Editor matching `game.unityVersion` is detected by
+   `./tools/doctor.sh` (or note `UNITY_EXE` if installed outside default
+   `C:\`/`D:\Program Files\Unity\Hub\Editor`).
 
 ## 7. Stage 0 exit check
 

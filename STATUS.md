@@ -12,14 +12,14 @@ Stage definitions, propagation rules, and exit criteria live in [`docs/workflow.
 ## Stage 1 — Static Extraction (Soft-Lock)
 
 ### Stage 1a — Binary & code extraction
-- [ ] `extracted/il2cpp-metadata`
-- [ ] `extracted/ida-db`
-- [ ] `extracted/cpp2il`
-- [ ] `extracted/decompiled-cs`
+- [x] `extracted/il2cpp-metadata`
+- [x] `extracted/ida-db`
+- [x] `extracted/cpp2il`
+- [x] `extracted/decompiled-cs`
 
 ### Stage 1b — Independent extracts
-- [ ] `extracted/unity-assets`
-- [ ] `extracted/bepinex-libs`
+- [x] `extracted/unity-assets`
+- [x] `extracted/bepinex-libs`
 
 ## Stage 2 — Source Loop (Replayable until Unity Handoff)
 

@@ -29,7 +29,10 @@ namespace ArcCreate.Utility.Lua
 				DispatchingUserDataDescriptor dispatchingUserDataDescriptor = (DispatchingUserDataDescriptor)UserData.RegisterType(type);
 				foreach (KeyValuePair<string, IMemberDescriptor> operatorMember in operatorMembers)
 				{
-					dispatchingUserDataDescriptor.AddMember(operatorMember.Key, operatorMember.Value);
+					if (!dispatchingUserDataDescriptor.HasMember(operatorMember.Key))
+					{
+						dispatchingUserDataDescriptor.AddMember(operatorMember.Key, operatorMember.Value);
+					}
 				}
 			}
 		}

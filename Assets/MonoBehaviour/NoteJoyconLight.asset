@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db636dae7ad90d1d0a5e00de7215bb72, type: 3}
+  m_Name: NoteJoyconLight
+  m_EditorClassIdentifier:
+  Name: light
+  arcTapSfxSkin: {fileID: 2800000, guid: aac1734ce255c914c830425a6f90d01c, type: 3}
+  ConnectionLineColor: {r: 0.47058824, g: 0.78431374, b: 0.8627451, a: 1}
+  tapSkinLeft: {fileID: 2800000, guid: 229a13a85acd85b45bcfa7f44e2a56cd, type: 3}
+  tapSkinRight: {fileID: 2800000, guid: 7eb6fd9559442ad4cbbab57130bf1e21, type: 3}
+  holdSkinLeft: {fileID: 2800000, guid: dd88fef81d4137946934c0dbebf58d0e, type: 3}
+  holdSkinRight: {fileID: 2800000, guid: 9d4e2ee0e3aed2f4e86e8fce9fe7efe2, type: 3}
+  arcCapSprites:
+  - {fileID: 2800000, guid: 55c266c364f73094aa9828cf15c89940, type: 3}
+  - {fileID: 2800000, guid: 0250958221ef79c4d86a5779a3af2c9c, type: 3}
+  - {fileID: 2800000, guid: 082148c76df16984fbca68fd7964a875, type: 3}
+  - {fileID: 2800000, guid: 98ceb77d6761f624f885e390a06492f4, type: 3}
+  arcTapSkinLeft: {fileID: 2800000, guid: 8cebb5aabf5b7f542884cfede71b61d4, type: 3}
+  arcTapSkinMiddle: {fileID: 2800000, guid: f43ea91b7faa558419713f51de16cc45, type: 3}
+  arcTapSkinRight: {fileID: 2800000, guid: 7830867e1a17b3c48957b4da435d0c0c, type: 3}

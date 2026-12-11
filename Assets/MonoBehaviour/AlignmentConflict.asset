@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3b34fffe27c1ab0c3057933a389ec9a, type: 3}
+  m_Name: AlignmentConflict
+  m_EditorClassIdentifier:
+  Name: conflict
+  DefaultNoteOption: {fileID: 11400000, guid: cf1675171b26d124d9040c75b0d158f8, type: 2}
+  DefaultParticleOption: {fileID: 11400000, guid: 4c2cf82cae13f374291334705fd0d6f9, type: 2}
+  DefaultTrackOption: {fileID: 11400000, guid: effd235c8f303b34293329b8d0d5da16, type: 2}
+  DefaultSingleLineOption: {fileID: 11400000, guid: de478155c4046344fb565d1d47445157, type: 2}
+  DefaultAccentOption: {fileID: 11400000, guid: 7dc901922c5496c4381d80d0492a49a3, type: 2}
+  defaultBackground: {fileID: 21300000, guid: 8896cabc42240ca458cf39248840497c, type: 2}
+  infoPanelSprite: {fileID: 21300000, guid: 7067dc525b636464ca65df723d857e00, type: 2}
+  pauseButtonSprite: {fileID: 21300000, guid: 4f65bc7dc2acd6744858f903701e6ab0, type: 2}

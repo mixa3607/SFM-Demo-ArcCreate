@@ -1,0 +1,32 @@
+{
+    "name": "ArcCreate.Compose",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "ArcCreate.Data",
+        "ArcCreate.Settings",
+        "ArcCreate.Utility",
+        "ArcCreate.ChartFormat",
+        "ArcCreate.Remote.Common",
+        "SceneTransition",
+        "ArcCreate.Gameplay",
+        "ArcCreate.Storage",
+        "DynamicPanels.Runtime",
+        "SimpleFileBrowser.Runtime",
+        "UIGradient",
+        "ColorPicker",
+        "MaterialIcon",
+        "Demigiant.DOTween"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

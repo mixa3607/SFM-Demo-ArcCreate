@@ -1,0 +1,22 @@
+{
+    "name": "ArcCreate.Utility",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "ArcCreate.Settings",
+        "ArcCreate.Data",
+        "SFB.Runtime",
+        "Demigiant.DOTween"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

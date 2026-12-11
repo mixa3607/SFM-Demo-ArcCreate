@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5bc3c9ab8ced005c7467ba144dbcea7, type: 3}
+  m_Name: KeystrokeSprites
+  m_EditorClassIdentifier:
+  leftMouseSprite: {fileID: 21300000, guid: 219e0c44cb362214e9fa4c90ac021c73, type: 2}
+  midMouseSprite: {fileID: 21300000, guid: 505b6bbf9aa435c499206da881a959b2, type: 2}
+  rightMouseSprite: {fileID: 21300000, guid: 2ce2127ff623184478ebfef4d3928a0a, type: 2}

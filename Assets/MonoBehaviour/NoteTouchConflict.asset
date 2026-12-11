@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52d59eafbfe9e9dbc0871808541114c6, type: 3}
+  m_Name: NoteTouchConflict
+  m_EditorClassIdentifier:
+  Name: conflict
+  arcTapSfxSkin: {fileID: 2800000, guid: f6250934e71aa034c891056444e5b112, type: 3}
+  ConnectionLineColor: {r: 0.6666667, g: 0.32941177, b: 0.627451, a: 1}
+  tapSkin: {fileID: 2800000, guid: b7ccdbb2ea3549348ba9652c08dd0167, type: 3}
+  holdSkin: {fileID: 2800000, guid: 9fc504365811fdf4b8837d02da69a6d9, type: 3}
+  arcTapSkin: {fileID: 2800000, guid: ebf03e6156505f846a56412017659fc5, type: 3}
+  arcCapSprite: {fileID: 2800000, guid: baadbedf2ae979142b98d632b3c8a3d8, type: 3}

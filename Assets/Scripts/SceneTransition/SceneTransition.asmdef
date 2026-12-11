@@ -1,0 +1,21 @@
+{
+    "name": "SceneTransition",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "ArcCreate.Utility",
+        "ArcCreate.Settings",
+        "Demigiant.DOTween"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

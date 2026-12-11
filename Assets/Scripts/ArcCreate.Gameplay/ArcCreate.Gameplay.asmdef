@@ -1,0 +1,24 @@
+{
+    "name": "ArcCreate.Gameplay",
+    "rootNamespace": "",
+    "references": [
+        "ArcCreate.Data",
+        "ArcCreate.Settings",
+        "ArcCreate.ChartFormat",
+        "ArcCreate.Utility",
+        "SceneTransition",
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.Postprocessing.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -12,7 +12,7 @@
 ## Clean-room reverse-engineering boundary
 
 - This repository is a clean-room reverse-engineering demo/workshop targeting the
-  compiled IL2CPP build of *Chop Chop* (`original/files/`). Although *Chop Chop*
+  compiled IL2CPP build of *ArcCreate* (`original/files/`). Although *ArcCreate*
   originates from an open-source Unity project (`Arcthesia/ArcCreate`),
   **never read, search, fetch, reference, or otherwise inspect its original
   upstream source code** — whether on local disks (for example under

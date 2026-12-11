@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "ArcCreate.Gameplay",
-  "count": 143,
+  "count": 144,
   "classes": [
     {
       "fullType": "ArcCreate.Gameplay.ArcColorLogic",
@@ -145,6 +145,14 @@
       "model": "opencode-go/deepseek-v4.1-flash#high",
       "run": "2026-12-11T17-51-59-025Z-f720e296",
       "verifiedAt": "2026-12-11T18:07:50.647Z",
+      "notes": []
+    },
+    {
+      "fullType": "ArcCreate.Gameplay.Chart.ShortNoteGroup\u003CNote\u003E",
+      "path": "ArcCreate/Gameplay/Chart/ShortNoteGroup.cs",
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "run": "2026-12-11T18-27-31-730Z-dee4cf74",
+      "verifiedAt": "2026-12-11T18:41:44.726Z",
       "notes": []
     },
     {

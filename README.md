@@ -9,15 +9,15 @@ This repository is currently configured for the target declared in [`game.yaml`]
 
 Start by checking host prerequisites with `./tools/doctor.sh`, then hand [`docs/setup.md`](docs/setup.md) and [`docs/workflow.md`](docs/workflow.md) to your coding agent.
 
-## End-to-end demo
+## Clean-room demo & audit results
 
-[![Original vs Rebuilt — 1:1 Frame-Locked Wipe](https://raw.githubusercontent.com/mixa3607/SFM-Demo-ChopChop/master/research/2026-12-11-demo-capture/output/original-vs-rebuilt-wipe.webp)](https://github.com/mixa3607/SFM-Demo-ChopChop)
+![Original vs Rebuilt — 1:1](./demo-comparison.jpg)
 
-*1:1 frame-locked wipe comparing the compiled IL2CPP build of **Chop Chop** (`Original`) against the SFM-recovered Unity rebuild (`Rebuilt`). Full showcase repository: [**mixa3607/SFM-Demo-ChopChop**](https://github.com/mixa3607/SFM-Demo-ChopChop).*
+*Side-by-side comparison of the compiled Windows x64 IL2CPP build of **ArcCreate 1.2.68** (`Original`) against the SFM-recovered Unity `2022.3.62f3` rebuild (`Rebuilt`). Standalone Unity project branch: [`unity-project`](https://github.com/mixa3607/SFM-Demo-ArcCreate/tree/unity-project).*
 
-- **Full pipeline (`Unity 2020.3.17f1`, IL2CPP `v27.1`):** `363/363` runtime C# types recovered, `16/16` custom URP shaders rebuilt from DXBC, `15/15` scenes, `878/878` Addressables entries, playable `StandaloneWindows64` rebuild, plus two live BepInEx IL2CPP mods (code-only `ChefFu` + AssetBundle-backed `ChefsWardrobe`).
-- **Verified against upstream source ([audit report](https://github.com/mixa3607/SFM-Demo-ChopChop/blob/master/research/2026-12-11-upstream-audit/README.md)):** `0` blockers (`P4`), `0` runtime logic defects across all `110` gameplay/`StateMachine` files, and `D0` math parity across all `16` shaders and `514` matched materials.
-- **Cost & autonomy:** completed in ~1 day using **~4% of a $10/month OpenCode Go plan** (~$0.40 amortized on `deepseek-v4.1-flash`) plus a single cycle of **Google AI Pro ($20/month)**, at ~85–90% agent autonomy (~95%+ projected with the backported toolkit).
+- **Full clean-room pipeline (`Unity 2022.3.62f3`, IL2CPP `v31.1`, pure `.asmdef`):** `540/540` classes reconstructed across all `9` first-party assemblies (no `Assembly-CSharp`), `654/654` files polished (`0` IL diffs) and lowered to C# `9.0` (`0` errors, `77.3k` LOC), `43/43` custom shaders recovered from DXBC (`0` errors), `10/10` dynamic TMP fonts restored, `StandaloneWindows64` rebuild running with `0` runtime/shutdown errors and `0.0000%` `>15px` diff (`MAE 0.0945/255`) on the Compose UI, plus live BepInEx IL2CPP modding (`Sfm.Mods.ComposeTweaks` + `ConfigReloader` + `UnityExplorer`).
+- **Post-cutoff upstream audit ([upstream diff report](research/2026-12-12-upstream-diff/README.md)):** **`0` `D4` / `0` `P4` blockers** across the entire project; **`93.3%`** (`610/654`) of C# files are semantically 1:1 (`D0`/`D1`), **`88.7%`** (`580/654`) have zero practical pain (`P0`), **`43/43`** custom shaders have `0` rendering regressions (`D3=0`, `P2+=0`), and all `8` `P3` defects sit in interactive Stage 2 C# paths (`51%` of C# regressions come from Cpp2IL exception-handler loss; blind Stage 3a bug-hunting also fixed `5` genuine latent upstream bugs).
+- **Cost, speed & autonomy ([pipeline evaluation](research/2026-12-11-pipeline-evaluation/README.md) · [3-game benchmark](research/2026-12-12-toolkit-benchmark/README.md)):** completed end-to-end in **~6h 35m** wall-clock with **~14 operator decisions (~10–15 min active human time)** using **12.5% of a \$10/month OpenCode Go plan** (~\$1.25 effective, `381.9M` tokens on `deepseek-v4.1-flash`) plus **Google AI Pro (\$20/month)** for the orchestrator and subagents (`$0` pay-per-token API).
 
 ## High-level flow
 
